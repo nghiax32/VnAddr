@@ -38,6 +38,12 @@ full,Nhập toàn bộ,
 full,Nhập toàn bộ,
 08,Tỉnh Tuyên Quang,02494,Xã Thái Bình,02485,Xã Phú Thịnh,075,Huyện Yên Sơn,08,Tỉnh Tuyên Quang,\
 full,Nhập toàn bộ,
+66,Tỉnh Đắk Lắk,22111,Xã Xuân Phước,22108,Xuân Quang 3,558,Huyện Đồng Xuân,54,Tỉnh Phú Yên,full,\
+Nhập toàn bộ,
+66,Tỉnh Đắk Lắk,22111,Xã Xuân Phước,22111,Xuân Phước,558,Huyện Đồng Xuân,54,Tỉnh Phú Yên,full,\
+Nhập toàn bộ,
+96,Tỉnh Cà Mau,31843,Xã Hồng Dân,31843,Thi trấn Ngan Dừa,956,Huyện Hồng Dân,95,Tỉnh Bạc Liêu,full,\
+Nhập toàn bộ,
 """
 
 
@@ -82,6 +88,12 @@ def test_corrections_apply_to_the_wrong_values() -> None:
     )
     assert [r["old_ward_name"] for r in rows if r["old_ward_code"] == "00553"] == ["Xã Cổ Bi"]
     assert [r["old_ward_name"] for r in rows if r["old_ward_code"] == "00556"] == ["Xã Đặng Xá"]
+    # Names published without their type word, or with it misspelt, get it from the list.
+    assert [row[c]["old_ward_name"] for c in ("22108", "22111", "31843")] == [
+        "Xã Xuân Quang 3",
+        "Xã Xuân Phước",
+        "Thị trấn Ngan Dừa",
+    ]
 
 
 def test_a_value_already_changed_is_reported_and_left_alone() -> None:
@@ -92,5 +104,5 @@ def test_a_value_already_changed_is_reported_and_left_alone() -> None:
     # including the correction column, stay as they are.
     missed = correct(again)
     assert again == rows
-    assert len(missed) == 10
+    assert len(missed) == 13
     assert "13369 old_ward_name: 'Phường Tiên Sơn' not in the table" in missed
