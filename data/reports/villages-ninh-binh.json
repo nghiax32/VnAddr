@@ -109,7 +109,7 @@
     "files": 2,
     "scanned_files": 1,
     "best_evidence": "other",
-    "rows": 20,
+    "rows": 16,
     "unread_clauses": []
   },
   "13396": {
@@ -257,7 +257,7 @@
     "files": 1,
     "scanned_files": 1,
     "best_evidence": "resolution_ocr",
-    "rows": 25,
+    "rows": 24,
     "unread_clauses": [
       "1. Thành lập thôn Tiên Xuân, với tổng số hộ gia đình là 844 hộ, số nhân khẩu là “S⁄ 2.800 ngHốt Mông CƠ SỞ TIÊNH to bộ bố 3 an HỀ 4 ke, Su : An biệt 1.785 người trên cơ sở nhập một phần của thôn 2 Bối Cầu (thôn Bồi Cầu cũ) với một phần của thôn 3 Bối Cầu (thôn Phú Đa cũ) nằm ở phía Tây đường 495B.",
       "3. Thành lập thôn An Viễn với tổng số hộ gia đình là 652 hộ, số nhân khẩu là 2.012 người trên cơ sở nhập một phần của thôn 2 Bối Cầu (thôn An Đề cũ) với một phần của thôn 3 Bồi Cầu (thôn Viễn Lai cũ) nằm ở phía Đông đường 495B."
@@ -1274,7 +1274,7 @@
     "files": 3,
     "scanned_files": 0,
     "best_evidence": "resolution",
-    "rows": 34,
+    "rows": 38,
     "unread_clauses": []
   },
   "14677": {
@@ -1344,7 +1344,7 @@
     "files": 3,
     "scanned_files": 0,
     "best_evidence": "resolution",
-    "rows": 59,
+    "rows": 45,
     "unread_clauses": []
   }
 }

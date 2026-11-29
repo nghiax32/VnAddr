@@ -50,7 +50,8 @@ FOUND = re.compile(
 )
 KEEP = re.compile(rf"^Giữ nguyên\s+(?P<list>(?:{VILLAGE_TYPES})\s+.+?)\.?$", re.IGNORECASE)
 RENAME = re.compile(
-    rf"^Đổi tên\s+(?P<old>(?:{VILLAGE_TYPES})\s+.+?)\s+thành\s+"
+    # "Đổi tên thôn từ thôn 26 thành thôn Liêu Đông 1"
+    rf"^Đổi tên\s+(?:(?:{VILLAGE_TYPES})\s+từ\s+)?(?P<old>(?:{VILLAGE_TYPES})\s+.+?)\s+thành\s+"
     rf"(?P<new>(?:{VILLAGE_TYPES})\s+.+?)\.?$",
     re.IGNORECASE,
 )
@@ -60,6 +61,24 @@ PLAN = re.compile(
     re.IGNORECASE,
 )
 SPLIT_LIST = re.compile(r",\s*|\s+với\s+|\s+và\s+")
+# Household, population and area counts written into the sentence, removed up to "trên cơ sở"
+# or the end: "thôn Cổ Viễn với tổng số hộ gia đình là 603 hộ, số nhân khẩu là 2.503 người trên
+# cơ sở ...", "Tổ dân phố Yên Lạc, số hộ gia đình là 583 hộ, số nhân khẩu là 1.941 người.",
+# "... Đông Xá với tổng số hộ gia đình là 542 hộ; số nhân khẩu là 1.968 người; diện tích tự
+# nhiên: 529,01 ha.", "thôn Hưng Đông số hộ gia đình là 507 hộ" (OCR also reads "tông số").
+COUNTS = re.compile(
+    r",?\s*(?:với\s+)?(?:t[ổôo]ng\s+)?số hộ gia đình\b.*?(?=,?\s+trên cơ sở\b|$)",
+    re.IGNORECASE,
+)
+# Notes in parentheses: "(gồm 45 hộ, 185 nhân khẩu)", "(Có phụ lục II kèm theo)".
+NOTE = re.compile(r"\s*\([^()]*\)")
+# Part of a village: "khu dân cư các hộ phía Tây đường 495B của thôn Duy Dương", "cụm dân cư
+# xóm 12".
+PART = re.compile(
+    rf"(?:,\s*|\s+với\s+|\s+và\s+|^)(?:khu|cụm) dân cư\b[^,]*?(?<!\S)"
+    rf"(?P<unit>(?:{VILLAGE_TYPES})\s+[^,]+?)(?=,|\s+và\s+|\s+với\s+|$)",
+    re.IGNORECASE,
+)
 
 
 @dataclass
@@ -72,7 +91,7 @@ class Row:
     adopted: str
     effective: str
     clause: str
-    action: str  # "merged" | "unchanged" | "renamed"
+    action: str  # "merged" | "split_partial" | "unchanged" | "renamed"
     new_type: str
     new_name: str
     old_type: str
@@ -223,14 +242,17 @@ def parse_document(text: str, base: dict[str, str]) -> tuple[list[Row], list[str
     for number, clause in clauses(body):
         common = dict(base, evidence=kind, adopted=adopted, effective=effective, clause=number)
         source = f"{number}. {clause}"
-        sentence = first_sentence(clause)
+        sentence = NOTE.sub("", COUNTS.sub("", first_sentence(clause)))
         if match := FOUND.match(sentence):
             new_type, new_name = unit(match.group("new"))
-            for old_type, old_name in units(match.group("old")):
+            old = match.group("old")
+            whole = [(t, n, "merged") for t, n in units(PART.sub("", old))]
+            part = [(*unit(m.group("unit")), "split_partial") for m in PART.finditer(old)]
+            for old_type, old_name, action in whole + part:
                 rows.append(
                     Row(
                         **common,
-                        action="merged",
+                        action=action,
                         new_type=new_type,
                         new_name=new_name,
                         old_type=old_type,
