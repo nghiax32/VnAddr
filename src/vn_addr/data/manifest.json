@@ -1,0 +1,80 @@
+{
+  "version": "2026.09.20-r1",
+  "sources": {
+    "new_units": "19/2025/QĐ-TTg, with the changes listed in entity_changes",
+    "mapping": {
+      "title": "Bảng chuyển đổi ĐVHC mới - cũ (Cục Thống kê)",
+      "url": "https://danhmuchanhchinh.nso.gov.vn/TAPTIN/BangChuyendoi%C4%90VHCmoi_cu_final.xlsx",
+      "sha256": "213966723785859dedd7c88965d6f12f8c3c508c91796e003804cf60a1054fc2"
+    },
+    "clauses": "the Standing Committee resolutions of 2025 and the earlier rounds"
+  },
+  "skipped": {
+    "crosswalk rows without an old commune code": 1
+  },
+  "villages": {
+    "villages": 4045,
+    "mappings": 3030,
+    "linked_2021_2026": 67,
+    "communes_2026": 15,
+    "rows_2026_left_out": 156
+  },
+  "files": {
+    "province_new": {
+      "rows": 34,
+      "sha256": "4af46f961c4c0c6875b4774c04f18a7077ab30256e6e04adcb08a11c2bdf179a"
+    },
+    "ward_new": {
+      "rows": 3321,
+      "sha256": "f6c306962642cd141387d231c7c59872b61178242bc6c8a2136966eccfb4b68c"
+    },
+    "entity_changes": {
+      "rows": 25,
+      "sha256": "fbbd0608e07d24b47497b4964f05ab96a5f61a0a598cf434cb6dd9c49caf2d14"
+    },
+    "province_old": {
+      "rows": 63,
+      "sha256": "4407ff9103bdbe518e1860686124a8f4799f6877dd7e777a20d45d91d3963132"
+    },
+    "district_old": {
+      "rows": 696,
+      "sha256": "80fe64e646b87350d9b70bab65d622c5532efa794e1cb1c5ff7bbee66b3fa354"
+    },
+    "ward_old": {
+      "rows": 10035,
+      "sha256": "ba340a2d83f604c60db25577b35b197c984aaef9de68ee9c021d7d60c5323a6f"
+    },
+    "province_mapping": {
+      "rows": 63,
+      "sha256": "1850698a7e06b8076f96f24050216c7ba810360247fa60d93adafd8d6235a1d2"
+    },
+    "ward_mapping": {
+      "rows": 10565,
+      "sha256": "6bfef509ad013b1fc59d1cb37d4c0d84a0ae504a8c5a3dbd623e764f9b2fb2a2"
+    },
+    "district_mapping": {
+      "rows": 5,
+      "sha256": "ae6e92c9d6ee9a11b52fdf75299a4e71c0a2b1af898155eaae68a6899ae5815a"
+    },
+    "clauses": {
+      "rows": 3218,
+      "sha256": "c87b0ccdb5e755f0bab23f1ff9d260205256f1f4019f92ed7232a84e0d133043"
+    },
+    "commune_history": {
+      "rows": 12000,
+      "sha256": "4d35074eb34d7ad92eaaf955782194b777d35edd310b491fc4a078c9a17873ac"
+    },
+    "village": {
+      "rows": 4045,
+      "sha256": "09c04be54890f85a1332f16a2ce18e50e1d57601f13549dc02cf93191af8a2c6"
+    },
+    "village_mapping": {
+      "rows": 3030,
+      "sha256": "ab17158d7f90e871b02786b27cbb2d23fb1c7d0ba17f19a30a77213d8ceb1482"
+    },
+    "commune_lookup": {
+      "rows": 33720,
+      "sha256": "f31651249111105e06b594101c612732f06310e242e96b2451bc4341638ac1c4"
+    }
+  }
+}

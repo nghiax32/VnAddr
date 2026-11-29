@@ -6,6 +6,9 @@ Run with: uv run python -m pipeline.crosscheck_crosswalk
 
 Output: data/reports/crosscheck_crosswalk.csv  pairs found in only one source, or whose
         whole/part status differs
+        data/interim/parsed/crosswalk_sources.csv  the clause each crosswalk row was matched to
+        (new_ward_code, old_ward_code, old_ward_name, source_doc, source_clause, source_text),
+        read by pipeline.export
 """
 
 from __future__ import annotations
@@ -66,6 +69,20 @@ def main() -> int:
     with (PARSED_DIR / "crosswalk.csv").open(encoding="utf-8") as handle:
         crosswalk = list(csv.DictReader(handle))
     problems: list[dict[str, str]] = []
+    sources: list[dict[str, str]] = []
+
+    def source(r: dict[str, str], p: dict[str, str]) -> None:
+        sources.append(
+            {
+                "new_ward_code": r["new_ward_code"],
+                "old_ward_code": r["old_ward_code"],
+                "old_ward_name": r["old_ward_name"],
+                "source_doc": p["doc_id"],
+                "source_clause": f"Điều 1, khoản {p['clause']}",
+                "source_text": p["source_text"],
+            }
+        )
+
     # Province code of each 2025 province, by the folder name of its resolution ("ninh-binh").
     provinces = {
         slug(re.sub(r"^(Tỉnh|Thành phố)\s+", "", r["new_province_name"])): r["new_province_code"]
@@ -99,6 +116,8 @@ def main() -> int:
                     and norm(r["new_ward_name"], typed=True) == norm(p["new_name"])
                 ]
                 matched.update(id(r) for r in district)
+                for r in district:
+                    source(r, p)
                 agree += 1
                 if not district:
                     problems.append(
@@ -135,6 +154,7 @@ def main() -> int:
             # Two old communes of the same name (different districts) each take their own row.
             c = next((c for c in candidates if id(c) not in matched), candidates[0])
             matched.add(id(c))
+            source(c, p)
             resolution_share = {
                 "merged_full": "full",
                 "split_partial": "part",
@@ -187,6 +207,10 @@ def main() -> int:
         writer = csv.DictWriter(h, fieldnames=fields)
         writer.writeheader()
         writer.writerows(problems)
+    with (PARSED_DIR / "crosswalk_sources.csv").open("w", encoding="utf-8", newline="") as h:
+        writer = csv.DictWriter(h, fieldnames=list(sources[0]))
+        writer.writeheader()
+        writer.writerows(sources)
     return 0
 
 
