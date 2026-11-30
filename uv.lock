@@ -1589,6 +1589,24 @@ wheels = [
 ]
 
 [[package]]
+name = "onflow-location-platform"
+version = "1.1.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "geopy" },
+    { name = "pandas", version = "2.3.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "pandas", version = "3.1.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+    { name = "shapely", version = "2.1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "shapely", version = "2.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+    { name = "tqdm" },
+    { name = "unidecode" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ea/3a/80227b6a5e82132f7eaf93f4bdd6f38580a32213ecc06a5385f846bed7c9/onflow_location_platform-1.1.2.tar.gz", hash = "sha256:a71a89a530166237d4fd2bc4f5560f5377104e9e1e84880c88b4cf709c7aa77a", size = 2517115, upload-time = "2026-09-22T06:38:57.613Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d0/72/60607a6da7461649d0c0c077a37dd635d38d22f48438cdfa162bafe467d9/onflow_location_platform-1.1.2-py3-none-any.whl", hash = "sha256:1e31ccdfb6f022f05ac443d41d6f3da807986db1a9bb0de26ea94188762a2a62", size = 2559710, upload-time = "2026-09-22T06:38:55.776Z" },
+]
+
+[[package]]
 name = "openpyxl"
 version = "3.1.5"
 source = { registry = "https://pypi.org/simple" }
@@ -2941,14 +2959,23 @@ polars = [
 
 [package.dev-dependencies]
 dev = [
+    { name = "duckdb", version = "1.5.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "duckdb", version = "2.0.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
     { name = "hypothesis", version = "6.168.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
     { name = "hypothesis", version = "6.170.17", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
     { name = "mypy" },
+    { name = "pandas", version = "2.3.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "pandas", version = "3.1.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+    { name = "polars", version = "2.0.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "polars", version = "2.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
     { name = "pytest" },
     { name = "pytest-benchmark" },
     { name = "pytest-cov" },
     { name = "ruff" },
     { name = "vietnamadminunits" },
+]
+eval = [
+    { name = "onflow-location-platform" },
 ]
 pipeline = [
     { name = "beautifulsoup4" },
@@ -2974,14 +3001,18 @@ provides-extras = ["polars", "pandas", "duckdb"]
 
 [package.metadata.requires-dev]
 dev = [
+    { name = "duckdb", specifier = ">=1" },
     { name = "hypothesis", specifier = ">=6" },
     { name = "mypy", specifier = ">=1.11" },
+    { name = "pandas", specifier = ">=2" },
+    { name = "polars", specifier = ">=1" },
     { name = "pytest", specifier = ">=8" },
     { name = "pytest-benchmark", specifier = ">=4" },
     { name = "pytest-cov", specifier = ">=7.1.0" },
     { name = "ruff", specifier = ">=0.6" },
     { name = "vietnamadminunits", specifier = ">=1.0.4" },
 ]
+eval = [{ name = "onflow-location-platform", specifier = ">=1.1.2" }]
 pipeline = [
     { name = "beautifulsoup4", specifier = ">=4.12" },
     { name = "httpx", specifier = ">=0.27" },

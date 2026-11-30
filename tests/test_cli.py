@@ -54,3 +54,18 @@ def test_batch_rejects_an_unknown_column(tmp_path: Path) -> None:
     source.write_text("address\nHà Nội\n", encoding="utf-8")
     assert main(["batch", str(source), "--column", "addr", "-o", str(tmp_path / "o.csv")]) == 2
     assert main(["batch", str(source), "--column", "address", "-o", str(tmp_path / "o.pq")]) == 2
+
+
+def test_batch_to_parquet(tmp_path: Path) -> None:
+    import polars as pl
+
+    source = tmp_path / "in.csv"
+    source.write_text('code,address\n00001,"Phúc Xá, Ba Đình, Hà Nội"\n', encoding="utf-8")
+    target = tmp_path / "out.parquet"
+    assert main(["batch", str(source), "--column", "address", "-o", str(target)]) == 0
+    out = pl.read_parquet(target)
+    assert out.get_column("code").to_list() == ["00001"]  # codes keep their leading zeros
+    assert out.get_column("new_ward_code").to_list() == ["00097"]
+    again = tmp_path / "again.csv"
+    assert main(["batch", str(target), "--column", "address", "-o", str(again)]) == 0
+    assert main(["batch", str(target), "--column", "addr", "-o", str(again)]) == 2

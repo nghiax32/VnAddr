@@ -12,17 +12,9 @@ from pathlib import Path
 from typing import Any
 
 from vn_addr import _data
+from vn_addr.batch import NEW_COLUMNS, convert_batch, convert_values
 from vn_addr.converter import convert
 from vn_addr.models import ConversionResult
-
-NEW_COLUMNS = [
-    "new_status",
-    "new_address",
-    "new_province_code",
-    "new_ward_code",
-    "new_candidates",
-    "new_source",
-]
 
 
 def _as_dict(result: ConversionResult) -> dict[str, Any]:
@@ -30,20 +22,6 @@ def _as_dict(result: ConversionResult) -> dict[str, Any]:
     data["status"] = result.status.value
     data["formatted"] = result.formatted()
     return data
-
-
-def _columns(result: ConversionResult) -> dict[str, str]:
-    best = result.best
-    return {
-        "new_status": result.status.value,
-        "new_address": result.formatted(),
-        "new_province_code": best.province_code if best else "",
-        "new_ward_code": (best.ward_code or "") if best else "",
-        "new_candidates": "; ".join(
-            c.unit.ward_code or c.unit.province_code for c in result.candidates
-        ),
-        "new_source": result.source or "",
-    }
 
 
 def _convert(args: argparse.Namespace) -> int:
@@ -63,8 +41,11 @@ def _convert(args: argparse.Namespace) -> int:
 
 
 def _batch(args: argparse.Namespace) -> int:
-    if Path(args.output).suffix.lower() != ".csv":
-        print("only .csv output is supported", file=sys.stderr)
+    suffix = Path(args.output).suffix.lower()
+    if suffix == ".parquet" or Path(args.input).suffix.lower() == ".parquet":
+        return _batch_polars(args)
+    if suffix != ".csv":
+        print("the output must be a .csv or .parquet file", file=sys.stderr)
         return 2
     with open(args.input, encoding="utf-8", newline="") as handle:
         reader = csv.DictReader(handle)
@@ -73,17 +54,38 @@ def _batch(args: argparse.Namespace) -> int:
     if args.column not in fields:
         print(f"no column {args.column!r} in {args.input}", file=sys.stderr)
         return 2
-    cache: dict[str, dict[str, str]] = {}
-    for r in rows:
-        text = r[args.column] or ""
-        if text not in cache:
-            cache[text] = _columns(convert(text))
-        r.update(cache[text])
+    new = convert_values([r[args.column] for r in rows])
+    for r, columns in zip(rows, new, strict=True):
+        r.update({k: v or "" for k, v in columns.items()})
     with open(args.output, "w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=fields + NEW_COLUMNS)
+        writer = csv.DictWriter(handle, fieldnames=[*fields, *NEW_COLUMNS])
         writer.writeheader()
         writer.writerows(rows)
-    print(f"{len(rows)} rows ({len(cache)} distinct addresses) -> {args.output}")
+    print(f"{len(rows)} rows -> {args.output}")
+    return 0
+
+
+def _batch_polars(args: argparse.Namespace) -> int:
+    """Parquet in or out: needs Polars (pip install vn-addr[polars])."""
+    try:
+        import polars as pl
+    except ImportError:
+        print("Parquet files need Polars: pip install vn-addr[polars]", file=sys.stderr)
+        return 2
+    source = Path(args.input)
+    if source.suffix.lower() == ".parquet":
+        df = pl.read_parquet(source)
+    else:  # every column as text: codes keep their leading zeros
+        df = pl.read_csv(source, infer_schema=False)
+    if args.column not in df.columns:
+        print(f"no column {args.column!r} in {args.input}", file=sys.stderr)
+        return 2
+    out = convert_batch(df, args.column)
+    if Path(args.output).suffix.lower() == ".parquet":
+        out.write_parquet(args.output)
+    else:
+        out.write_csv(args.output)
+    print(f"{out.height} rows -> {args.output}")
     return 0
 
 
