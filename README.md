@@ -36,6 +36,66 @@ For a free-text address such as `70 nguyễn sỹ sách, p.15, Tân Bình, Tp.HC
 - **Candidates, not a single guess.** When a commune was split, every new commune it went into is returned with a score and a reason.
 - **Village history.** When a village was merged or renamed, the result lists each name it went through, with the resolution and effective date.
 
+## Quickstart
+
+```bash
+pip install vn-addr            # optional: vn-addr[polars], vn-addr[pandas], vn-addr[duckdb]
+```
+
+```python
+from vn_addr import convert
+
+r = convert("Phường Phúc Xá, Quận Ba Đình, Hà Nội")
+r.status  # Status.MERGED_FULL
+r.formatted()  # 'Phường Hồng Hà, Thành phố Hà Nội'
+r.source  # '1656/NQ-UBTVQH15, Điều 1, khoản 14'
+
+r = convert("70 nguyễn sỹ sách, p.15, Tân Bình, Tp.HCM")
+r.status  # Status.AMBIGUOUS: Phường 15 of Tân Bình was split
+[(c.unit.formatted(), c.source) for c in r.candidates]
+# [('70 Nguyễn Sỹ Sách, Phường Tân Bình, Thành phố Hồ Chí Minh', '1685/NQ-UBTVQH15, Điều 1, khoản 60'),
+#  ('70 Nguyễn Sỹ Sách, Phường Tân Sơn, Thành phố Hồ Chí Minh', '1685/NQ-UBTVQH15, Điều 1, khoản 61')]
+
+r = convert("An Lễ, xã Liên Minh, huyện Vụ Bản, Nam Định")
+r.formatted()  # 'Thôn Hào Kiệt, Xã Liên Minh, Tỉnh Ninh Bình'
+r.village_history
+# ('Thôn An Lễ -> Thôn Nhất Giáp (63/2021/NQ-HĐND, Phụ lục, trang 12 của PDF, 2021-12-12)',
+#  'Thôn Nhất Giáp -> Thôn Hào Kiệt (..., Điều 1, khoản 3, 2026-07-01)')
+```
+
+A column of a Polars or pandas DataFrame, each distinct address converted once:
+
+```python
+import polars as pl
+from vn_addr import convert_batch
+
+df = convert_batch(
+    pl.DataFrame({"address": ["Phúc Xá, Ba Đình, Hà Nội", "Phường Đa Kao, Quận 1, TP.HCM"]})
+)
+df.select("new_status", "new_ward_code", "new_candidates")
+# merged_full  00097  00097
+# ambiguous    null   26737;26740
+```
+
+In SQL, with DuckDB:
+
+```python
+import duckdb
+import vn_addr.duckdb
+
+con = duckdb.connect()
+vn_addr.duckdb.register(con)
+con.sql("SELECT address, vn_addr_convert(address).new_ward_code FROM customers")
+```
+
+From the command line:
+
+```bash
+vn-addr convert "Phường Đa Kao, Quận 1, TP.HCM"     # --json for the full result
+vn-addr batch customers.csv --column address -o customers_new.parquet
+vn-addr info                                        # data version and table sizes
+```
+
 ## Architecture
 
 ```mermaid
@@ -70,12 +130,52 @@ flowchart TD
     T --> O[Result: status, best,<br/>candidates, source]
 ```
 
-- **Two official sources for every commune row:** the Statistics Office's conversion table gives the old → new pairs with codes, and the resolution gives the article and clause. The resolutions are parsed and checked against the table (for Ho Chi Minh City and Ninh Bình, 896 of 898 pairs agree, including whether the old commune was merged whole or in part); any disagreement becomes a report to review rather than a silent choice. The trade-off is that the table carries no document number or date, so each downloaded copy is recorded by its SHA-256 and later corrections from the Statistics Office have to be tracked.
+- **Two official sources for every commune row:** the Statistics Office's conversion table gives the old → new pairs with codes, and the resolution gives the article and clause. The resolutions are parsed and checked against the table, including whether the old commune was merged whole or in part (10,560 of the 10,566 rows are matched to a clause); any disagreement becomes a report to review rather than a silent choice. The trade-off is that the table carries no document number or date, so each downloaded copy is recorded by its SHA-256 and later corrections from the Statistics Office have to be tracked.
 - **Villages come from a second set of sources:** People's Council resolutions (provincial before 2025, communal in 2026), as appendix tables or numbered clauses, with an effective date for each change, so a village renamed twice is followed to its current name. The trade-off is uneven coverage: these resolutions are spread over many provincial and commune websites, some only as scans that need OCR, and where data is missing the village name is kept as written and the result says it was not converted.
 - **The build pipeline is separate from the package:** fetching, extraction and parsing run once per data release and are not installed with the library. The package only ships the validated data, loaded on first use rather than at import.
 - **Matching goes from cheap to expensive:** exact lookup on (province, district, commune), then (province, commune), then without diacritics, and only then fuzzy matching, limited to the province already identified. Limiting the search keeps it fast and avoids matching a name from another province; the trade-off is that a province that cannot be recognised has to be resolved first, by fuzzy matching on the province names.
 - **Old-format input needs the old district:** names such as `Phường 15` exist in many districts, so the parser keeps the district even though the new system no longer has one.
-- **Data is versioned by date**, for example `2025.07.01-r1`, so a later change to a unit (such as the communes made wards in 2026) becomes a new data release, and the same input with the same data version always gives the same result.
+- **Data is versioned by date**, currently `2026.09.20-r1`, so a later change to a unit (such as the communes made wards in 2026) becomes a new data release, and the same input with the same data version always gives the same result.
+
+## Results
+
+**Data** (version `2026.09.20-r1`, the units in force on 20 September 2026): 34 provinces and 3,321 communes, 10,035 old communes, 10,565 old → new commune rows of which 10,560 carry the article and clause of a 2025 resolution (the other 5 are rows where the resolution and the conversion table disagree, listed for review), the communes of 2019 followed to 2025 (all but 4, whose 2023 resolution has not been found), and 4,045 villages: the 2021 round of the old Nam Định province and the 15 of 129 Ninh Bình communes that published their 2026 resolution. Details and checks are in [data/README.md](data/README.md).
+
+**Accuracy** on 1,800 synthetic addresses ([eval/](eval/), each category 150 addresses made from the official lists; the other libraries' online geocoding turned off):
+
+| Category | VnAddr | vietnamadminunits 1.0.4 | onflow-location-platform 1.1.2 |
+|---|---:|---:|---:|
+| clean | 100.0% | 99.3% | 99.3% |
+| no diacritics | 98.7% | 98.7% | 100.0% |
+| abbreviations (`p.`, `q.`, `tp.`) | 100.0% | 100.0% | 96.7% |
+| one-letter typo | 96.0% | 2.7% | 2.7% |
+| district left out | 98.0% | 0.0% | 6.7% |
+| components in the other order | 100.0% | 97.3% | 100.0% |
+| no commas, with a street, upper case | 100.0% | 100.0% | 99.8% |
+| already in the 2025 units | 97.3% | 0.0% | 1.3% |
+| commune under a district without it (right answer: none) | 100.0% | 100.0% | 97.3% |
+| **all of the above** | **99.1%** | **72.5%** | **73.0%** |
+| split commune: the answer is one of the parts | 100% | 100% | 100% |
+| split commune: all the parts are returned | 100% | 0% | 0% |
+
+The remaining misses are mostly addresses that are ambiguous as written, such as `Phường 11, Thành phố Hồ Chí Minh` without its district, which VnAddr reports as `ambiguous`. The other two libraries convert addresses written in the old units, which is why they score low on addresses already in the 2025 units.
+
+| | VnAddr | vietnamadminunits | onflow-location-platform |
+|---|---|---|---|
+| Source of each answer | resolution, article, clause | not in the result | not in the result |
+| Split commune | every part, `ambiguous` | one ward, by online geocoding when there is a street | one ward, by online geocoding when there is a street |
+| Villages | followed through each change | no | no |
+| Batch | Polars, pandas, DuckDB | pandas | pandas |
+
+**Throughput** ([benchmarks/](benchmarks/), one thread, Intel Core i5-1135G7): about 2,500 addresses per second one at a time; a batch of one million rows drawn from 1,800 distinct addresses runs at 708,000 rows per second with Polars and 867,000 with pandas, and from 100,000 distinct addresses at about 26,600 rows per second. The first call reads the data in 0.16 s.
+
+## Known limits
+
+- **Villages are covered in one province.** Village data exists for Ninh Bình only (the 2021 round of the old Nam Định province and the 2026 resolutions of 15 of its 129 communes); elsewhere the village name is kept as written.
+- **A split commune needs the village to be resolved.** There is no street or coordinate data, so an address in a split commune without a known village returns every part as `ambiguous`.
+- **The district matters for some names.** Numbered wards (`Phường 11`) and names found in both the old and the 2025 units of one province are `ambiguous` without the district.
+- **Typos are matched within the district or the province.** Fuzzy matching uses a cutoff of 83 within a known district and 88 within a province: a one-letter typo is found in 96% of the evaluation addresses, and a commune name put under a district without it matches another commune in 0.7% of a separate sample.
+- **Changes after the data date need a new release.** The data covers the changes up to 20 September 2026; later resolutions (such as the boundary between Hà Nội and Phú Thọ, proposed in Government resolution 351/NQ-CP) come in a later data version.
 
 ## Goals
 
@@ -116,12 +216,12 @@ flowchart TD
 | 34 resolutions of the NA Standing Committee (in force 16 June 2025) | Which old communes form each new commune | Article and clause of each commune row; cross-check |
 | Earlier resolutions of the NA Standing Committee: 2019–2021 (…/NQ-UBTVQH14, 70 documents) and 2023–2025 (…/NQ-UBTVQH15, 60 documents) | Communes merged, renamed or made wards, boundaries adjusted, districts merged or formed | Each commune of 2019 followed to 2025, for addresses written before the 2025 reorganisation |
 | Conversion table, old to new communes (Statistics Office, danhmuchanhchinh.nso.gov.vn) | Old commune (name, code, district) → new commune, whole or part | Commune mapping and list of old communes |
-| Resolution 202/2025/QH15 | Reorganisation of provinces (63 → 34) | Province mapping |
+| Resolution 202/2025/QH15 | Reorganisation of provinces (63 → 34) | Not read: the province mapping comes from the conversion table |
 | Official Letter 1027/CTK-CSCL (Statistics Office, Ministry of Finance) | Official list and corrections to names and codes | Not applied: it predates Decision 19/2025 (30 June 2025), whose list is used as published |
 | Decision 124/2004/QĐ-TTg and later updates | Old list (63 provinces, 3 levels) | Not yet found in machine-readable form; old communes come from the conversion table |
 | Resolutions of People's Councils on villages: provincial before 2025 (for example 63/2021/NQ-HĐND, Nam Định), communal in 2026 | Which villages are merged or renamed, and when | Village mapping |
 
-Legal documents and the Statistics Office's tables are public data. Results are cross-checked against [vietnamadminunits](https://github.com/tranngocminhhieu/vietnamadminunits) (MIT), [onflow-location-platform](https://pypi.org/project/onflow-location-platform/), [vietnam-address-converter](https://pypi.org/project/vietnam-address-converter/) and [undertheseanlp/address](https://huggingface.co/undertheseanlp/address).
+Legal documents and the Statistics Office's tables are public data. The data is compared with that of [vietnamadminunits](https://github.com/tranngocminhhieu/vietnamadminunits) (MIT), and the accuracy with vietnamadminunits and [onflow-location-platform](https://pypi.org/project/onflow-location-platform/) (MIT); neither is a source of the mapping. The code is released under the MIT license ([LICENSE](LICENSE)).
 
 ## Tech stack
 
@@ -171,6 +271,66 @@ Với một địa chỉ tự do như `70 nguyễn sỹ sách, p.15, Tân Bình,
 - **Trả danh sách ứng viên, không đoán một kết quả.** Khi một xã bị chia tách, mọi xã mới nhận một phần của nó đều được trả về kèm điểm và lý do.
 - **Lịch sử thôn.** Khi thôn bị sáp nhập hoặc đổi tên, kết quả liệt kê từng tên thôn đã qua, kèm nghị quyết và ngày hiệu lực.
 
+## Bắt đầu nhanh
+
+```bash
+pip install vn-addr            # tùy chọn: vn-addr[polars], vn-addr[pandas], vn-addr[duckdb]
+```
+
+```python
+from vn_addr import convert
+
+r = convert("Phường Phúc Xá, Quận Ba Đình, Hà Nội")
+r.status  # Status.MERGED_FULL
+r.formatted()  # 'Phường Hồng Hà, Thành phố Hà Nội'
+r.source  # '1656/NQ-UBTVQH15, Điều 1, khoản 14'
+
+r = convert("70 nguyễn sỹ sách, p.15, Tân Bình, Tp.HCM")
+r.status  # Status.AMBIGUOUS: Phường 15 quận Tân Bình bị chia tách
+[(c.unit.formatted(), c.source) for c in r.candidates]
+# [('70 Nguyễn Sỹ Sách, Phường Tân Bình, Thành phố Hồ Chí Minh', '1685/NQ-UBTVQH15, Điều 1, khoản 60'),
+#  ('70 Nguyễn Sỹ Sách, Phường Tân Sơn, Thành phố Hồ Chí Minh', '1685/NQ-UBTVQH15, Điều 1, khoản 61')]
+
+r = convert("An Lễ, xã Liên Minh, huyện Vụ Bản, Nam Định")
+r.formatted()  # 'Thôn Hào Kiệt, Xã Liên Minh, Tỉnh Ninh Bình'
+r.village_history
+# ('Thôn An Lễ -> Thôn Nhất Giáp (63/2021/NQ-HĐND, Phụ lục, trang 12 của PDF, 2021-12-12)',
+#  'Thôn Nhất Giáp -> Thôn Hào Kiệt (..., Điều 1, khoản 3, 2026-07-01)')
+```
+
+Một cột của DataFrame Polars hoặc pandas, mỗi địa chỉ khác nhau chỉ chuyển một lần:
+
+```python
+import polars as pl
+from vn_addr import convert_batch
+
+df = convert_batch(
+    pl.DataFrame({"address": ["Phúc Xá, Ba Đình, Hà Nội", "Phường Đa Kao, Quận 1, TP.HCM"]})
+)
+df.select("new_status", "new_ward_code", "new_candidates")
+# merged_full  00097  00097
+# ambiguous    null   26737;26740
+```
+
+Trong SQL, với DuckDB:
+
+```python
+import duckdb
+import vn_addr.duckdb
+
+con = duckdb.connect()
+vn_addr.duckdb.register(con)
+con.sql("SELECT address, vn_addr_convert(address).new_ward_code FROM customers")
+```
+
+Từ dòng lệnh:
+
+```bash
+vn-addr convert "Phường Đa Kao, Quận 1, TP.HCM"     # --json để xem đủ kết quả
+vn-addr batch customers.csv --column address -o customers_new.parquet
+vn-addr info                                        # version dữ liệu và kích thước các bảng
+```
+
 ## Kiến trúc
 
 ```mermaid
@@ -205,12 +365,52 @@ flowchart TD
     T --> O[Kết quả: status, best,<br/>candidates, source]
 ```
 
-- **Mỗi dòng cấp xã có hai nguồn chính thức:** bảng chuyển đổi của Cục Thống kê cho cặp xã cũ → xã mới kèm mã, nghị quyết cho điều, khoản. Nghị quyết được parse và đối chiếu với bảng (với TP.HCM và Ninh Bình, 896/898 cặp khớp, kể cả việc xã cũ được nhập toàn bộ hay một phần); chỗ lệch thành báo cáo để review thay vì âm thầm chọn một bên. Trade-off là bảng không có số hiệu hay ngày ban hành, nên mỗi bản tải về được ghi sha256 và phải theo dõi các lần đính chính của Cục Thống kê.
+- **Mỗi dòng cấp xã có hai nguồn chính thức:** bảng chuyển đổi của Cục Thống kê cho cặp xã cũ → xã mới kèm mã, nghị quyết cho điều, khoản. Nghị quyết được parse và đối chiếu với bảng, kể cả việc xã cũ được nhập toàn bộ hay một phần (10.560/10.566 dòng được nối với một khoản); chỗ lệch thành báo cáo để review thay vì âm thầm chọn một bên. Trade-off là bảng không có số hiệu hay ngày ban hành, nên mỗi bản tải về được ghi sha256 và phải theo dõi các lần đính chính của Cục Thống kê.
 - **Thôn lấy từ một nguồn thứ hai:** nghị quyết HĐND (tỉnh với các đợt trước 2025, xã với đợt 2026), dạng bảng phụ lục hoặc các khoản đánh số, mỗi thay đổi có ngày hiệu lực, nên thôn đổi tên hai lần vẫn được lần tới tên hiện hành. Trade-off là độ phủ không đều: các nghị quyết này nằm rải rác trên cổng của nhiều tỉnh và xã, có văn bản chỉ là bản scan phải OCR, và chỗ thiếu dữ liệu thì tên thôn được giữ như input, kết quả ghi rõ là chưa chuyển đổi.
 - **Pipeline build dữ liệu tách khỏi package:** fetch, extract và parse chạy một lần cho mỗi bản dữ liệu và không được cài cùng thư viện. Package chỉ chứa dữ liệu đã validate, load khi dùng lần đầu chứ không load lúc import.
 - **Match đi từ rẻ đến đắt:** exact lookup theo (tỉnh, huyện, xã), rồi (tỉnh, xã), rồi bản bỏ dấu, sau cùng mới fuzzy match, giới hạn trong tỉnh đã xác định. Giới hạn phạm vi giúp chạy nhanh và tránh khớp nhầm tên ở tỉnh khác; trade-off là nếu chưa nhận ra tỉnh thì phải xác định tỉnh trước, bằng fuzzy match trên danh sách tên tỉnh.
 - **Địa chỉ theo hệ cũ cần cả huyện cũ:** những tên như `Phường 15` có ở nhiều quận, nên parser giữ lại huyện dù hệ mới không còn cấp này.
-- **Dữ liệu có version theo ngày**, ví dụ `2025.07.01-r1`, nên một thay đổi đơn vị về sau (như các xã lên phường năm 2026) thành một bản dữ liệu mới, và cùng input với cùng version dữ liệu luôn cho cùng kết quả.
+- **Dữ liệu có version theo ngày**, hiện là `2026.09.20-r1`, nên một thay đổi đơn vị về sau (như các xã lên phường năm 2026) thành một bản dữ liệu mới, và cùng input với cùng version dữ liệu luôn cho cùng kết quả.
+
+## Kết quả đo
+
+**Dữ liệu** (phiên bản `2026.09.20-r1`, các đơn vị hiện hành ngày 20/9/2026): 34 tỉnh và 3.321 xã, 10.035 xã cũ, 10.565 dòng xã cũ → xã mới, trong đó 10.560 dòng có điều, khoản của nghị quyết 2025 (5 dòng còn lại là chỗ nghị quyết và bảng chuyển đổi lệch nhau, đã liệt kê để duyệt), các xã năm 2019 được nối tới 2025 (trừ 4 xã, chưa tìm được nghị quyết năm 2023 của chúng), và 4.045 thôn: đợt 2021 của tỉnh Nam Định cũ và 15/129 xã của Ninh Bình đã đăng nghị quyết năm 2026. Chi tiết và các phép kiểm tra ở [data/README.md](data/README.md).
+
+**Độ chính xác** trên 1.800 địa chỉ tự sinh ([eval/](eval/), mỗi loại 150 địa chỉ sinh từ danh mục chính thức; tắt geocoding trực tuyến của các thư viện khác):
+
+| Loại | VnAddr | vietnamadminunits 1.0.4 | onflow-location-platform 1.1.2 |
+|---|---:|---:|---:|
+| chuẩn | 100,0% | 99,3% | 99,3% |
+| không dấu | 98,7% | 98,7% | 100,0% |
+| viết tắt (`p.`, `q.`, `tp.`) | 100,0% | 100,0% | 96,7% |
+| sai một chữ cái | 96,0% | 2,7% | 2,7% |
+| thiếu huyện | 98,0% | 0,0% | 6,7% |
+| đảo thứ tự các thành phần | 100,0% | 97,3% | 100,0% |
+| không dấu phẩy, có tên đường, viết hoa | 100,0% | 100,0% | 99,8% |
+| đã ở hệ 2025 | 97,3% | 0,0% | 1,3% |
+| xã đặt dưới huyện không có xã đó (đáp án đúng: không có) | 100,0% | 100,0% | 97,3% |
+| **tất cả các loại trên** | **99,1%** | **72,5%** | **73,0%** |
+| xã bị chia tách: kết quả là một trong các phần | 100% | 100% | 100% |
+| xã bị chia tách: trả đủ mọi phần | 100% | 0% | 0% |
+
+Phần lớn chỗ trượt còn lại là địa chỉ mơ hồ ngay từ cách viết, như `Phường 11, Thành phố Hồ Chí Minh` không có quận, VnAddr trả `ambiguous`. Hai thư viện kia chuyển địa chỉ viết theo hệ cũ, nên điểm thấp ở loại địa chỉ đã ở hệ 2025.
+
+| | VnAddr | vietnamadminunits | onflow-location-platform |
+|---|---|---|---|
+| Nguồn của mỗi kết quả | nghị quyết, điều, khoản | không có trong kết quả | không có trong kết quả |
+| Xã bị chia tách | mọi phần, `ambiguous` | một xã, chọn bằng geocoding trực tuyến khi có tên đường | một xã, chọn bằng geocoding trực tuyến khi có tên đường |
+| Thôn | theo từng lần thay đổi | không | không |
+| Theo lô | Polars, pandas, DuckDB | pandas | pandas |
+
+**Tốc độ** ([benchmarks/](benchmarks/), một luồng, Intel Core i5-1135G7): khoảng 2.500 địa chỉ mỗi giây khi chuyển từng địa chỉ; batch một triệu dòng lấy từ 1.800 địa chỉ khác nhau chạy 708.000 dòng mỗi giây với Polars và 867.000 với pandas, từ 100.000 địa chỉ khác nhau khoảng 26.600 dòng mỗi giây. Lần gọi đầu đọc dữ liệu mất 0,16 giây.
+
+## Giới hạn
+
+- **Cấp thôn mới có ở một tỉnh.** Dữ liệu thôn mới có ở Ninh Bình (đợt 2021 của tỉnh Nam Định cũ và nghị quyết 2026 của 15/129 xã); nơi khác tên thôn được giữ như input.
+- **Xã bị chia tách cần thôn để phân giải.** Chưa có dữ liệu đường phố hay tọa độ, nên địa chỉ ở xã bị chia mà không có thôn đã biết sẽ trả mọi phần, trạng thái `ambiguous`.
+- **Một số tên cần có huyện.** Phường đánh số (`Phường 11`) và tên có ở cả hệ cũ lẫn hệ 2025 trong cùng một tỉnh sẽ là `ambiguous` nếu thiếu huyện.
+- **Lỗi gõ được khớp trong phạm vi huyện hoặc tỉnh.** Fuzzy match dùng ngưỡng 83 khi đã biết huyện và 88 trong phạm vi tỉnh: sai một chữ cái được nhận ra ở 96% địa chỉ đánh giá, và tên xã đặt dưới một huyện không có xã đó bị khớp nhầm sang xã khác ở 0,7% một mẫu riêng.
+- **Thay đổi sau ngày dữ liệu cần bản mới.** Dữ liệu gồm các thay đổi tới ngày 20/9/2026; nghị quyết về sau (như điều chỉnh địa giới Hà Nội – Phú Thọ, đang ở hồ sơ trình theo Nghị quyết 351/NQ-CP của Chính phủ) sẽ có trong bản dữ liệu sau.
 
 ## Mục tiêu
 
@@ -251,12 +451,12 @@ flowchart TD
 | 34 nghị quyết của UBTVQH (hiệu lực 16/06/2025) | Xã cũ nào hợp thành từng xã mới | Điều, khoản của từng dòng cấp xã; đối chiếu |
 | Nghị quyết UBTVQH các đợt trước: 2019–2021 (…/NQ-UBTVQH14, 70 văn bản) và 2023–2025 (…/NQ-UBTVQH15, 60 văn bản) | Nhập, đổi tên xã, xã lên phường, điều chỉnh địa giới; nhập, thành lập huyện | Chuỗi từng xã từ 2019 tới 2025, cho địa chỉ ghi trước đợt sắp xếp 2025 |
 | Bảng chuyển đổi ĐVHC mới - cũ (Cục Thống kê, danhmuchanhchinh.nso.gov.vn) | Xã cũ (tên, mã, huyện) → xã mới, nhập toàn bộ hay một phần | Mapping cấp xã và danh mục xã cũ |
-| Nghị quyết 202/2025/QH15 | Sắp xếp cấp tỉnh (63 → 34) | Mapping cấp tỉnh |
+| Nghị quyết 202/2025/QH15 | Sắp xếp cấp tỉnh (63 → 34) | Chưa đọc: mapping cấp tỉnh lấy từ bảng chuyển đổi |
 | Công văn 1027/CTK-CSCL (Cục Thống kê) | Danh sách chính thức và đính chính tên, mã | Không áp: ký trước Quyết định 19/2025 (30/6/2025), danh mục được đọc nguyên như quyết định |
 | Quyết định 124/2004/QĐ-TTg và các bản cập nhật | Danh mục cũ (63 tỉnh, 3 cấp) | Chưa tìm được bản máy đọc được; danh mục xã cũ lấy từ bảng chuyển đổi |
 | Nghị quyết HĐND về thôn, tổ dân phố: HĐND tỉnh với các đợt trước 2025 (ví dụ 63/2021/NQ-HĐND của Nam Định), HĐND xã với đợt 2026 | Thôn nào được sáp nhập, đổi tên, và từ khi nào | Mapping cấp thôn |
 
-Văn bản pháp luật và các bảng của Cục Thống kê là dữ liệu công. Kết quả được cross-check với [vietnamadminunits](https://github.com/tranngocminhhieu/vietnamadminunits) (MIT), [onflow-location-platform](https://pypi.org/project/onflow-location-platform/), [vietnam-address-converter](https://pypi.org/project/vietnam-address-converter/) và [undertheseanlp/address](https://huggingface.co/undertheseanlp/address).
+Văn bản pháp luật và các bảng của Cục Thống kê là dữ liệu công. Dữ liệu được đối chiếu với dữ liệu của [vietnamadminunits](https://github.com/tranngocminhhieu/vietnamadminunits) (MIT), độ chính xác được so với vietnamadminunits và [onflow-location-platform](https://pypi.org/project/onflow-location-platform/) (MIT); cả hai không phải nguồn của mapping. Code phát hành theo giấy phép MIT ([LICENSE](LICENSE)).
 
 ## Công nghệ
 
