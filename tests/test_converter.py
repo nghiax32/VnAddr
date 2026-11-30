@@ -1,0 +1,187 @@
+"""Tests for vn_addr.convert on the shipped data.
+
+The expected units and clauses are those of the data (the Statistics Office conversion table
+and the Standing Committee resolutions it is checked against)."""
+
+import pytest
+from hypothesis import given, settings
+from hypothesis import strategies as st
+
+from vn_addr import Status, convert, villages
+from vn_addr.converter import _convert
+from vn_addr.villages import Village
+
+# Reference cases from the README of vietnamadminunits (https://github.com/tranngocminhhieu/
+# vietnamadminunits), not taken from the resolutions. That library picks one ward for a split
+# ward; here a split ward gives all its parts, so the expected ward must be among them.
+REFERENCE = [
+    ("70 nguyễn sỹ sách, p.15, Tân Bình, Tp.HCM", "Phường Tân Sơn"),
+    ("Phường Phúc Xá, Quận Ba Đình, Thành phố Hà Nội", "Phường Hồng Hà"),
+    ("Phường Bến Nghé, Quận 1, TP.HCM", "Phường Sài Gòn"),
+    ("Phường Đa Kao, Quận 1, TP.HCM", "Phường Sài Gòn"),
+    ("Phường Tân Định, Quận 1, TP.HCM", "Phường Tân Định"),
+    ("Phường Bến Thành, Quận 1, TP.HCM", "Phường Bến Thành"),
+    ("Phường Nguyễn Thái Bình, Quận 1, TP.HCM", "Phường Bến Thành"),
+]
+
+
+@pytest.mark.reference
+@pytest.mark.parametrize(("address", "ward"), REFERENCE)
+def test_reference_cases(address: str, ward: str) -> None:
+    result = convert(address)
+    assert ward in [c.unit.ward_name for c in result.candidates]
+    if result.status is not Status.AMBIGUOUS:
+        assert result.best is not None and result.best.ward_name == ward
+
+
+def test_merged_full_with_its_clause() -> None:
+    result = convert("Phường Phúc Xá, Quận Ba Đình, Thành phố Hà Nội")
+    assert result.status is Status.MERGED_FULL
+    assert result.formatted() == "Phường Hồng Hà, Thành phố Hà Nội"
+    assert result.source == "1656/NQ-UBTVQH15, Điều 1, khoản 14"
+    assert result.parsed_legacy is not None and result.parsed_legacy.ward_code == "00001"
+
+
+def test_split_ward_gives_every_part() -> None:
+    # 1685/NQ-UBTVQH15, khoản 60 and 61: Phường 15 of Tân Bình went to two wards.
+    result = convert("70 nguyễn sỹ sách, p.15, Tân Bình, Tp.HCM")
+    assert result.status is Status.AMBIGUOUS
+    assert result.best is None
+    assert sorted(c.unit.ward_name or "" for c in result.candidates) == [
+        "Phường Tân Bình",
+        "Phường Tân Sơn",
+    ]
+    assert all(c.unit.street == "70 Nguyễn Sỹ Sách" for c in result.candidates)
+    assert result.source is not None and "khoản 61" in result.source
+
+
+def test_unchanged_and_renamed() -> None:
+    unchanged = convert("Xã Ngọc Long, Huyện Yên Minh, Tỉnh Hà Giang")
+    assert unchanged.status is Status.UNCHANGED
+    assert unchanged.formatted() == "Xã Ngọc Long, Tỉnh Tuyên Quang"
+    renamed = convert("Thị trấn Mường Lát, Huyện Mường Lát, Tỉnh Thanh Hóa")
+    assert renamed.status is Status.RENAMED
+    assert renamed.formatted() == "Xã Mường Lát, Tỉnh Thanh Hóa"
+
+
+def test_an_address_already_in_the_2025_units() -> None:
+    result = convert("Phường Hồng Hà, Thành phố Hà Nội")
+    assert result.status is Status.UNCHANGED
+    assert result.best is not None and result.best.ward_code == "00097"
+
+
+def test_a_commune_made_a_ward_after_2025() -> None:
+    # 237/NQ-UBTVQH16: xã Trảng Bom became a ward on 30 April 2026, keeping its code.
+    result = convert("Xã Trảng Bom, Đồng Nai")
+    assert result.status is Status.UNCHANGED
+    assert result.formatted() == "Phường Trảng Bom, Thành phố Đồng Nai"
+    assert result.source == "237/NQ-UBTVQH16, Điều 1, khoản 1, điểm a"
+
+
+def test_a_commune_of_an_earlier_round() -> None:
+    # Mỹ Lộc district merged into thành phố Nam Định in 2024 (1104/NQ-UBTVQH15).
+    result = convert("xã Mỹ Thành, huyện Mỹ Lộc, Nam Định")
+    assert result.status is Status.MERGED_FULL
+    assert result.formatted() == "Phường Mỹ Lộc, Tỉnh Ninh Bình"
+    assert result.source is not None and result.source.startswith("1104/NQ-UBTVQH15")
+
+
+def test_a_commune_split_in_an_earlier_round() -> None:
+    # 861/NQ-UBTVQH14, khoản 1, điểm b and c: xã Yên Mật went in part to two communes.
+    result = convert("xã Yên Mật, huyện Kim Sơn, Ninh Bình")
+    assert result.status is Status.AMBIGUOUS
+    assert sorted(c.unit.ward_name or "" for c in result.candidates) == [
+        "Xã Phát Diệm",
+        "Xã Quang Thiện",
+    ]
+
+
+def test_a_commune_moved_in_part_only_once() -> None:
+    result = convert("xã Bình Long, huyện Hòa An, Cao Bằng")
+    assert result.status is Status.SPLIT_PARTIAL
+    assert result.formatted() == "Xã Hòa An, Tỉnh Cao Bằng"
+
+
+def test_an_island_district_without_communes() -> None:
+    result = convert("Huyện Côn Đảo, Tỉnh Bà Rịa - Vũng Tàu")
+    assert result.status is Status.MERGED_FULL
+    assert result.formatted() == "Đặc khu Côn Đảo, Thành phố Hồ Chí Minh"
+    assert result.source == "1685/NQ-UBTVQH15, Điều 1, khoản 163"
+
+
+def test_a_corrected_code() -> None:
+    # The conversion table gives xã Mỹ Hưng the code of xã Hồng Quang; corrected to 01651.
+    result = convert("Xã Mỹ Hưng, Huyện Quảng Hòa, Cao Bằng")
+    assert result.status is Status.MERGED_FULL
+    assert result.formatted() == "Xã Phục Hòa, Tỉnh Cao Bằng"
+
+
+def test_the_village_is_followed_through_both_rounds() -> None:
+    # CLAUDE.md, section 2.6: Resolution 63/2021/NQ-HĐND of Nam Định, then the 2026
+    # resolution of the People's Council of Liên Minh commune.
+    result = convert("An Lễ, xã Liên Minh, huyện Vụ Bản, Nam Định")
+    assert result.status is Status.MERGED_FULL
+    assert result.formatted() == "Thôn Hào Kiệt, Xã Liên Minh, Tỉnh Ninh Bình"
+    assert len(result.village_history) == 2
+    assert result.village_history[0].startswith("Thôn An Lễ -> Thôn Nhất Giáp (63/2021/NQ-HĐND")
+    assert result.village_history[1].startswith("Thôn Nhất Giáp -> Thôn Hào Kiệt")
+
+
+def test_an_unknown_village_stays_in_the_street() -> None:
+    result = convert("Xóm Không Có, Phường Phúc Xá, Quận Ba Đình, Hà Nội")
+    assert result.best is not None
+    assert result.best.street == "Xóm Không Có"
+    assert result.village_history == ()
+
+
+def test_the_village_chooses_between_the_parts(monkeypatch: pytest.MonkeyPatch) -> None:
+    # Made-up village data: no split ward of the shipped data has village data yet. A village
+    # of Đa Kao (split between Tân Định and Sài Gòn) is made to lead to a village of Tân Định.
+    tan_dinh = convert("Phường Tân Định, Quận 1, TP.HCM").best
+    assert tan_dinh is not None and tan_dinh.ward_code is not None
+    old = Village("v-old", "Khu phố 1", "legacy", "26737")
+    new = Village("v-new", "Khu phố 1", "2025", tan_dinh.ward_code)
+    monkeypatch.setattr(villages, "find", lambda *args, **kwargs: [old])
+    monkeypatch.setattr(villages, "follow", lambda village: ([new], ("Khu phố 1 -> Khu phố 1",)))
+    result = convert("Khu phố 1, Phường Đa Kao, Quận 1, TP.HCM")
+    assert result.status is Status.SPLIT_PARTIAL
+    assert result.best is not None and result.best.ward_name == "Phường Tân Định"
+    assert result.best.village_name == "Khu phố 1"
+
+
+def test_province_only() -> None:
+    result = convert("Tỉnh Hà Giang")
+    assert result.status is Status.MERGED_FULL
+    assert result.formatted() == "Tỉnh Tuyên Quang"
+    assert convert("Hà Nội").status is Status.UNCHANGED
+
+
+def test_not_found() -> None:
+    for text in ("", "   ", "không phải địa chỉ", ",,,"):
+        result = convert(text)
+        assert result.status is Status.NOT_FOUND
+        assert result.formatted() == ""
+
+
+def test_short_format_leaves_out_type_words() -> None:
+    result = convert("Phường Phúc Xá, Quận Ba Đình, Thành phố Hà Nội")
+    assert result.formatted(short=True) == "Hồng Hà, Hà Nội"
+
+
+def test_the_same_input_gives_the_same_result() -> None:
+    address = "Phường Đa Kao, Quận 1, TP.HCM"
+    assert convert(address) == convert(address)
+
+
+@settings(max_examples=200, deadline=None)
+@given(st.text(max_size=80))
+def test_a_dirty_input_never_raises(text: str) -> None:
+    result = convert(text)
+    assert isinstance(result.status, Status)
+
+
+@settings(max_examples=300, deadline=None)
+@given(st.text(alphabet="aăâbcdđeêghiklmnoôơpqrstuưvxyàáảãạ ,.-0123456789PQXHTp", max_size=60))
+def test_the_conversion_itself_does_not_fail(text: str) -> None:
+    # convert() turns any error into NOT_FOUND; the conversion under it must not need that.
+    _convert(text, 88.0)

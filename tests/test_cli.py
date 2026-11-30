@@ -1,0 +1,56 @@
+"""Tests for the vn-addr command line."""
+
+import csv
+import json
+from pathlib import Path
+
+import pytest
+
+from vn_addr.cli import main
+
+
+def test_convert(capsys: pytest.CaptureFixture[str]) -> None:
+    assert main(["convert", "Phường Phúc Xá, Quận Ba Đình, Hà Nội"]) == 0
+    out = capsys.readouterr().out
+    assert out.startswith("merged_full: Phường Hồng Hà, Thành phố Hà Nội")
+    assert "1656/NQ-UBTVQH15, Điều 1, khoản 14" in out
+
+
+def test_convert_lists_the_candidates_of_a_split_ward(capsys: pytest.CaptureFixture[str]) -> None:
+    assert main(["convert", "Phường Đa Kao, Quận 1, TP.HCM"]) == 0
+    out = capsys.readouterr().out
+    assert out.startswith("ambiguous: -")
+    assert out.count("candidate:") == 2
+
+
+def test_convert_json(capsys: pytest.CaptureFixture[str]) -> None:
+    assert main(["convert", "Phúc Xá, Ba Đình, Hà Nội", "--json"]) == 0
+    data = json.loads(capsys.readouterr().out)
+    assert data["status"] == "merged_full"
+    assert data["best"]["ward_code"] == "00097"
+
+
+def test_info(capsys: pytest.CaptureFixture[str]) -> None:
+    assert main(["info"]) == 0
+    assert capsys.readouterr().out.startswith("data version: ")
+
+
+def test_batch(tmp_path: Path) -> None:
+    source = tmp_path / "in.csv"
+    source.write_text(
+        'id,address\n1,"Phúc Xá, Ba Đình, Hà Nội"\n2,"Phúc Xá, Ba Đình, Hà Nội"\n3,xyz\n',
+        encoding="utf-8",
+    )
+    target = tmp_path / "out.csv"
+    assert main(["batch", str(source), "--column", "address", "-o", str(target)]) == 0
+    with target.open(encoding="utf-8") as handle:
+        rows = list(csv.DictReader(handle))
+    assert [r["new_status"] for r in rows] == ["merged_full", "merged_full", "not_found"]
+    assert rows[0]["new_ward_code"] == "00097"
+
+
+def test_batch_rejects_an_unknown_column(tmp_path: Path) -> None:
+    source = tmp_path / "in.csv"
+    source.write_text("address\nHà Nội\n", encoding="utf-8")
+    assert main(["batch", str(source), "--column", "addr", "-o", str(tmp_path / "o.csv")]) == 2
+    assert main(["batch", str(source), "--column", "address", "-o", str(tmp_path / "o.pq")]) == 2

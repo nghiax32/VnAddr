@@ -28,7 +28,7 @@ For a free-text address such as `70 nguyễn sỹ sách, p.15, Tân Bình, Tp.HC
 | `unchanged` | The commune was not reorganised |
 | `renamed` | Only the name changed |
 | `merged_full` | The whole old commune belongs to one new commune |
-| `split_partial` | The old commune was split; extra information (street, coordinates) picked one candidate |
+| `split_partial` | The old commune was split and one part is known: the village of the address leads to one of the new communes, or the data lists a single part |
 | `ambiguous` | The old commune was split and the input does not say which part |
 | `not_found` | The address could not be recognised |
 
@@ -163,7 +163,7 @@ Với một địa chỉ tự do như `70 nguyễn sỹ sách, p.15, Tân Bình,
 | `unchanged` | Xã không thuộc diện sắp xếp |
 | `renamed` | Chỉ đổi tên |
 | `merged_full` | Toàn bộ xã cũ thuộc một xã mới |
-| `split_partial` | Xã cũ bị chia tách; thông tin bổ sung (tên đường, tọa độ) đã chọn được một ứng viên |
+| `split_partial` | Xã cũ bị chia tách và biết được một phần: thôn trong địa chỉ dẫn tới một trong các xã mới, hoặc dữ liệu chỉ ghi một phần |
 | `ambiguous` | Xã cũ bị chia tách và địa chỉ không cho biết thuộc phần nào |
 | `not_found` | Không nhận diện được địa chỉ |
 
