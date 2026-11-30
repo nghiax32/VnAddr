@@ -7,6 +7,7 @@ all of them as candidates (AMBIGUOUS) unless the village of the address tells wh
 from __future__ import annotations
 
 from collections import defaultdict
+from dataclasses import replace
 from functools import cache
 from typing import Any
 
@@ -182,8 +183,9 @@ def _from_history(parsed: Parsed, original: str) -> ConversionResult | None:
         within = [r for r in rows if key(r["district"]) == key(district)]
         # A district merged later (Mỹ Lộc into thành phố Nam Định in 2024) is known only under
         # the district it merged into: the commune is then looked up in the whole province.
-        elsewhere = not within
-        rows = within or rows
+        # A district still listed in 2025 is not: the commune is simply not in it.
+        elsewhere = not within and not parsed.district
+        rows = within if within or parsed.district else rows
     if kind:
         rows = [r for r in rows if r["commune_type"] == kind] or rows
     if not rows:
@@ -261,13 +263,21 @@ def _province_only(parsed: Parsed, original: str, system: str) -> ConversionResu
     status = Status.UNCHANGED if same else Status.MERGED_FULL
     best = Candidate(unit, parsed.province[0].score, f"{_how(parsed.province)} (province only)")
     legacy_unit = unit_of(parsed) if system == "legacy" else None
+    if split_type(parsed.ward_text, WARD_TYPES)[0]:
+        # A commune was written ("xã Bìnj Văn") but not found: not a province-only address.
+        found = Candidate(
+            replace(unit, street=parsed.street_before_commune or None),
+            best.score,
+            f"commune not found: {parsed.ward_text}; province only",
+        )
+        return _result(original, Status.NOT_FOUND, None, [found], None, (), legacy_unit)
     return _result(original, status, best, [best], None, (), legacy_unit)
 
 
 def _island_district(parsed: Parsed, original: str) -> ConversionResult | None:
     row = _district_mapping().get(parsed.district[0].code) if parsed.district else None
-    if not row:
-        return None
+    if not row or split_type(parsed.ward_text, WARD_TYPES)[0]:
+        return None  # these districts had no communes: a commune written is not there
     unit = _new_unit(row["new_ward_code"], None, parsed.street or None)
     best = Candidate(
         unit,
@@ -319,10 +329,38 @@ def convert(address: str, fuzzy_cutoff: float = matcher.FUZZY_CUTOFF) -> Convers
 def _convert(address: str, fuzzy: float) -> ConversionResult:
     if not isinstance(address, str) or not normalize(address):
         return _not_found(str(address))
+    result = _convert_in_order(address, fuzzy)
+    if result.status is Status.NOT_FOUND or (result.best and not result.best.ward_code):
+        # "Tỉnh Nghệ An, Huyện Anh Sơn, Xã Cao Sơn": the components in the other order.
+        parts = [p for p in address.split(",") if p.strip()]
+        if len(parts) > 1:
+            reversed_result = _convert_in_order(", ".join(reversed(parts)), fuzzy)
+            if any(c.unit.ward_code for c in reversed_result.candidates):
+                return replace(reversed_result, input=address)
+    return result
+
+
+def _best_score(matches: list[Match]) -> float:
+    return max((m.score for m in matches), default=0.0)
+
+
+def _convert_in_order(address: str, fuzzy: float) -> ConversionResult:
     legacy = read(address, "legacy", fuzzy)
     new = read(address, "2025", fuzzy)
     if new.ward and not legacy.district and not legacy.district_text:
-        return _already_new(new, address)
+        # No district: the address may already be in the 2025 units. The better match wins;
+        # equally good matches leading to different communes are both given (AMBIGUOUS).
+        if not legacy.ward or _best_score(new.ward) > _best_score(legacy.ward):
+            return _already_new(new, address)
+        old = _from_old_communes(legacy, address)
+        if _best_score(legacy.ward) > _best_score(new.ward):
+            return old
+        current = _already_new(new, address)
+        targets = {c.unit.ward_code for c in old.candidates}
+        if targets <= {c.unit.ward_code for c in current.candidates}:
+            return current
+        both = list({c.unit.ward_code: c for c in (*current.candidates, *old.candidates)}.values())
+        return _result(address, Status.AMBIGUOUS, None, both, None, (), old.parsed_legacy)
     if legacy.ward:
         return _from_old_communes(legacy, address)
     if legacy.ward_text and (found := _from_history(legacy, address)):

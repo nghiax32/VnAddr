@@ -15,6 +15,7 @@ from vn_addr.models import AdminUnit
 from vn_addr.normalize import normalize
 
 MAX_WORDS = 6  # longest unit name tried as a suffix of a component
+SUFFIX = 0.9  # score factor for a unit matched as the end of a component
 
 
 @dataclass
@@ -63,7 +64,8 @@ def read(address: str, system: str, fuzzy: float = matcher.FUZZY_CUTOFF) -> Pars
             if found and keep(rest):
                 segments[-1] = rest
                 matched[0] = tail
-                return found
+                # A unit read from the end of a longer text is less sure than a whole one.
+                return [Match(m.code, m.score * SUFFIX, m.how) for m in found]
         return []
 
     parsed.province = take(matcher.find_province, system)

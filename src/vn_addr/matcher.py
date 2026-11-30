@@ -13,7 +13,7 @@ from __future__ import annotations
 import re
 from collections import defaultdict
 from dataclasses import dataclass
-from functools import cache
+from functools import cache, lru_cache
 
 from rapidfuzz import fuzz, process
 
@@ -21,6 +21,8 @@ from vn_addr._data import table
 from vn_addr.normalize import normalize, strip_accents
 
 FUZZY_CUTOFF = 88.0
+DISTRICT_RELAX = 5.0  # fuzzy cutoff lowered by this much within a known district (see eval/)
+TYPE_MISMATCH = 0.9  # score factor for a unit whose type differs from the type word written
 
 PROVINCE_TYPES = {"tỉnh": "tinh", "thành phố": "thanh_pho"}
 DISTRICT_TYPES = {"quận": "quan", "huyện": "huyen", "thị xã": "thi_xa", "thành phố": "thanh_pho"}
@@ -73,11 +75,13 @@ PROVINCE_ALIASES = {
 }
 
 
+@lru_cache(maxsize=1 << 16)
 def key(name: str) -> str:
     """A name in matching form: normalised, numbers without leading zeros ("01" -> "1")."""
     return re.sub(r"\b0+(\d)", r"\1", normalize(name))
 
 
+@lru_cache(maxsize=1 << 16)
 def loose(name: str) -> str:
     return strip_accents(key(name))
 
@@ -129,6 +133,7 @@ class Index:
         self.exact: dict[str, list[str]] = defaultdict(list)
         self.plain: dict[str, list[str]] = defaultdict(list)
         self.kind: dict[str, str] = {}
+        self._names: list[str] | None = None
 
     def add(self, code: str, name: str, kind: str) -> None:
         if code not in self.exact[key(name)]:
@@ -136,18 +141,22 @@ class Index:
         if code not in self.plain[loose(name)]:
             self.plain[loose(name)].append(code)
         self.kind[code] = kind
+        self._names = None
 
     def find(self, name: str, kind: str | None, fuzzy: float = FUZZY_CUTOFF) -> list[Match]:
         found = [Match(c, 1.0, "exact") for c in self.exact.get(key(name), [])]
         if not found:
             found = [Match(c, 0.95, "no_accent") for c in self.plain.get(loose(name), [])]
         if not found and fuzzy <= 100:
-            best = process.extractOne(key(name), list(self.exact), scorer=fuzz.ratio)
+            if self._names is None:
+                self._names = list(self.exact)
+            best = process.extractOne(key(name), self._names, scorer=fuzz.ratio, score_cutoff=fuzzy)
             if best and best[1] >= fuzzy:
                 found = [Match(c, best[1] / 100, "fuzzy") for c in self.exact[best[0]]]
         if kind:
             typed = [m for m in found if self.kind[m.code] == kind]
-            found = typed or found
+            # Units of another type are kept (a type can change), with a lower score.
+            found = typed or [Match(m.code, m.score * TYPE_MISMATCH, m.how) for m in found]
         return found
 
 
@@ -196,7 +205,10 @@ def find_ward(
     text: str, system: str, province: str, district: str | None, fuzzy: float = FUZZY_CUTOFF
 ) -> list[Match]:
     if system == "legacy" and district:
+        # Within one district (10 to 30 communes) a looser fuzzy match is safe.
         index = wards_by_district().get(district)
+        if fuzzy <= 100:
+            fuzzy -= DISTRICT_RELAX
     else:
         index = wards_by_province(system).get(province)
     return _find(index, text, WARD_TYPES, fuzzy)

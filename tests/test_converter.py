@@ -185,3 +185,40 @@ def test_a_dirty_input_never_raises(text: str) -> None:
 def test_the_conversion_itself_does_not_fail(text: str) -> None:
     # convert() turns any error into NOT_FOUND; the conversion under it must not need that.
     _convert(text, 88.0)
+
+
+def test_components_in_the_other_order() -> None:
+    result = convert("Thành phố Hà Nội, Quận Ba Đình, Phường Phúc Xá")
+    assert result.status is Status.MERGED_FULL
+    assert result.formatted() == "Phường Hồng Hà, Thành phố Hà Nội"
+
+
+def test_a_typo_within_the_district() -> None:
+    # One letter wrong ("Bìnj"); within huyện Chợ Mới the closest commune is xã Bình Văn.
+    result = convert("Xã Bìnj Văn, Huyện Chợ Mới, Tỉnh Bắc Kạn")
+    assert result.parsed_legacy is not None
+    assert result.parsed_legacy.ward_name == "Xã Bình Văn"
+    assert result.best is not None
+    assert "fuzzy" in result.candidates[0].reason
+
+
+def test_a_commune_not_in_its_district_is_not_found() -> None:
+    # xã Phú Châu is a commune of huyện Ba Vì, not of quận Nam Từ Liêm.
+    result = convert("Xã Phú Châu, Quận Nam Từ Liêm, Thành phố Hà Nội")
+    assert result.status is Status.NOT_FOUND
+    assert result.best is None
+    assert result.candidates[0].unit.province_code == "01"
+
+
+def test_an_exact_old_commune_beats_a_fuzzy_new_one() -> None:
+    # No district: "Ia Tô" is an old commune of Gia Lai; "Ia Tôr" is a 2025 commune.
+    result = convert("Xã Ia Tô, Tỉnh Gia Lai")
+    assert result.best is not None and result.best.ward_name != "Xã Ia Tôr"
+
+
+def test_an_old_and_a_new_commune_of_one_name_are_both_given() -> None:
+    # No district: xã Mường Than (huyện Than Uyên) went to xã Than Uyên in 2025, and there is
+    # also a 2025 xã Mường Than in the same province.
+    result = convert("Xã Mường Than, Tỉnh Lai Châu")
+    assert result.status is Status.AMBIGUOUS
+    assert {"Xã Mường Than", "Xã Than Uyên"} <= {c.unit.ward_name for c in result.candidates}
