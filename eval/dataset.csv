@@ -1,0 +1,1801 @@
+input,expected_province_code,expected_ward_code,category
+"Xã Vĩnh Hòa Hưng Nam, Huyện Gò Quao, Tỉnh Kiên Giang",91,30970,clean
+"Xã Kiên Thành, Huyện Trấn Yên, Tỉnh Yên Bái",15,04531,clean
+"Xã Châu Pha, Thành phố Phú Mỹ, Tỉnh Bà Rịa - Vũng Tàu",79,26728,clean
+"Xã Hòa Thạch, Huyện Quốc Oai, Thành phố Hà Nội",01,09952,clean
+"Xã Bình Hòa Phước, Huyện Long Hồ, Tỉnh Vĩnh Long",86,29584,clean
+"Phường Hàng Mã, Quận Hoàn Kiếm, Thành phố Hà Nội",01,00070,clean
+"Xã An Quang, Huyện An Lão, Tỉnh Bình Định",52,21628,clean
+"Xã Vĩnh An, Huyện Tây Sơn, Tỉnh Bình Định",52,21835,clean
+"Xã Thuận Hưng, Huyện Long Mỹ, Tỉnh Hậu Giang",92,31495,clean
+"Xã Yên Dương, Huyện Ý Yên, Tỉnh Nam Định",37,13834,clean
+"Phường Chiềng Sinh, Thành phố Sơn La, Tỉnh Sơn La",14,03679,clean
+"Xã Suối Bạc, Huyện Sơn Hòa, Tỉnh Phú Yên",66,22165,clean
+"Xã Tân Thành, Huyện Hàm Thuận Nam, Tỉnh Bình Thuận",68,23143,clean
+"Phường Tân Long, Thành phố Thái Nguyên, Tỉnh Thái Nguyên",19,05482,clean
+"Xã Mường Hum, Huyện Bát Xát, Tỉnh Lào Cai",15,02728,clean
+"Xã Đồng Thắng, Huyện Đình Lập, Tỉnh Lạng Sơn",20,06637,clean
+"Xã An Vinh, Huyện Quỳnh Phụ, Tỉnh Thái Bình",33,12577,clean
+"Xã Bình Tường, Huyện Tây Sơn, Tỉnh Bình Định",52,21835,clean
+"Thị trấn Chợ Chu, Huyện Định Hóa, Tỉnh Thái Nguyên",19,05569,clean
+"Phường An Phú, Thị xã An Khê, Tỉnh Gia Lai",52,23617,clean
+"Xã Mường Bo, Thị xã Sa Pa, Tỉnh Lào Cai",15,03043,clean
+"Xã Bành Trạch, Huyện Ba Bể, Tỉnh Bắc Kạn",19,01894,clean
+"Xã Hòa Điền, Huyện Kiên Lương, Tỉnh Kiên Giang",91,30790,clean
+"Xã Phú Kiết, Huyện Chợ Gạo, Tỉnh Tiền Giang",82,28615,clean
+"Xã Chiềng Ngàm, Huyện Thuận Châu, Tỉnh Sơn La",14,03754,clean
+"Phường Bàng La, Quận Đồ Sơn, Thành phố Hải Phòng",31,11737,clean
+"Xã Gia Tiến, Huyện Gia Lộc, Tỉnh Hải Dương",31,10999,clean
+"Xã Đức Xuân, Huyện Thạch An, Tỉnh Cao Bằng",04,01786,clean
+"Xã La Sơn, Huyện Bình Lục, Tỉnh Hà Nam",37,13501,clean
+"Xã Vĩnh Tân, Huyện Tuy Phong, Tỉnh Bình Thuận",68,22981,clean
+"Phường Chánh Phú Hòa, Thành phố Bến Cát, Tỉnh Bình Dương",79,25837,clean
+"Xã Bình Lâm, Huyện Hiệp Đức, Tỉnh Quảng Nam",48,20767,clean
+"Xã Thới Thuận, Huyện Bình Đại, Tỉnh Bến Tre",86,29107,clean
+"Xã Bằng Phúc, Huyện Chợ Đồn, Tỉnh Bắc Kạn",19,01933,clean
+"Xã Hồng Thái, Huyện Văn Lãng, Tỉnh Lạng Sơn",20,06172,clean
+"Xã Phú Thành, Huyện Phú Tân, Tỉnh An Giang",91,30409,clean
+"Xã Kiến Thiết, Huyện Tiên Lãng, Thành phố Hải Phòng",31,11779,clean
+"Thị trấn Trần Cao, Huyện Phù Cừ, Tỉnh Hưng Yên",33,12391,clean
+"Phường Nam Khê, Thành phố Uông Bí, Tỉnh Quảng Ninh",22,06820,clean
+"Xã Tiến Thắng, Huyện Gia Viễn, Tỉnh Ninh Bình",37,14500,clean
+"Xã Lương Thượng, Huyện Na Rì, Tỉnh Bắc Kạn",19,02143,clean
+"Xã Bắc Thủy, Huyện Chi Lăng, Tỉnh Lạng Sơn",20,06496,clean
+"Xã Cẩm Đàn, Huyện Sơn Động, Tỉnh Bắc Giang",24,07642,clean
+"Phường Vĩnh Lợi, Thành phố Rạch Giá, Tỉnh Kiên Giang",91,30742,clean
+"Phường Phổ Văn, Thị xã Đức Phổ, Tỉnh Quảng Ngãi",51,21451,clean
+"Xã Bảo Ái, Huyện Yên Bình, Tỉnh Yên Bái",15,04750,clean
+"Phường Tân Định, Thành phố Bến Cát, Tỉnh Bình Dương",79,25849,clean
+"Xã Đại Hùng, Thành phố Sầm Sơn, Tỉnh Thanh Hóa",38,16516,clean
+"Xã Hiệp Thạnh, Huyện Đức Trọng, Tỉnh Lâm Đồng",68,24967,clean
+"Xã Hiệp Thành, Thành phố Bạc Liêu, Tỉnh Bạc Liêu",96,31840,clean
+"Xã Mỹ Hưng, Huyện Thanh Oai, Thành phố Hà Nội",01,10144,clean
+"Xã Phú Định, Huyện Bố Trạch, Tỉnh Quảng Bình",44,19141,clean
+"Xã Hàm Tân, Huyện Trà Cú, Tỉnh Trà Vinh",86,29489,clean
+"Thị trấn Phước Cát, Huyện Đạ Huoai, Tỉnh Lâm Đồng",68,25180,clean
+"Xã Trung Ngãi, Huyện Vũng Liêm, Tỉnh Vĩnh Long",86,29698,clean
+"Xã Thành Long, Huyện Châu Thành, Tỉnh Tây Ninh",80,25621,clean
+"Thị trấn Phú Long, Huyện Hàm Thuận Bắc, Tỉnh Bình Thuận",68,22933,clean
+"Xã Chiềng Hắc, Thị xã Mộc Châu, Tỉnh Sơn La",14,03980,clean
+"Xã Vĩnh Bình, Huyện Vĩnh Thạnh, Thành phố Cần Thơ",92,31237,clean
+"Xã Yang Mao, Huyện Krông Bông, Tỉnh Đắk Lắk",66,24484,clean
+"Xã Quảng Khê, Huyện Ba Bể, Tỉnh Bắc Kạn",19,01933,clean
+"Xã Đakrông, Huyện Đa Krông, Tỉnh Quảng Trị",44,19564,clean
+"Xã Khánh Cường, Huyện Yên Khánh, Tỉnh Ninh Bình",37,14563,clean
+"Phường Hòa Hải, Quận Ngũ Hành Sơn, Thành phố Đà Nẵng",48,20285,clean
+"Xã Thanh Tâm, Huyện Thanh Liêm, Tỉnh Hà Nam",37,13495,clean
+"Xã Vĩnh Tế, Thành phố Châu Đốc, Tỉnh An Giang",91,30325,clean
+"Xã Trung Thành Tây, Huyện Vũng Liêm, Tỉnh Vĩnh Long",86,29668,clean
+"Thị trấn Hương Khê, Huyện Hương Khê, Tỉnh Hà Tĩnh",42,18496,clean
+"Phường Thị Cầu, Thành phố Bắc Ninh, Tỉnh Bắc Ninh",24,09169,clean
+"Xã Tân Trường, Thị xã Nghi Sơn, Tỉnh Thanh Hóa",38,16636,clean
+"Xã Hướng Hiệp, Huyện Đa Krông, Tỉnh Quảng Trị",44,19555,clean
+"Xã Diễn Hoàng, Huyện Diễn Châu, Tỉnh Nghệ An",40,17419,clean
+"Xã Bình Thanh, Huyện Bình Sơn, Tỉnh Quảng Ngãi",51,21109,clean
+"Xã Nà Ớt, Huyện Mai Sơn, Tỉnh Sơn La",14,04159,clean
+"Xã Thượng Long, Huyện Yên Lập, Tỉnh Phú Thọ",25,08323,clean
+"Phường Đông Lĩnh, Thành phố Thanh Hóa, Tỉnh Thanh Hóa",38,15853,clean
+"Thị trấn Chợ Vàm, Huyện Phú Tân, Tỉnh An Giang",91,30409,clean
+"Xã Vạn Thắng, Huyện Nông Cống, Tỉnh Thanh Hóa",38,16279,clean
+"Xã Trung Hưng, Huyện Cờ Đỏ, Thành phố Cần Thơ",92,31255,clean
+"Xã Vạn Xuân, Huyện Tam Nông, Tỉnh Phú Thọ",25,08467,clean
+"Phường Giảng Võ, Quận Ba Đình, Thành phố Hà Nội",01,00025,clean
+"Xã Duy Phú, Huyện Duy Xuyên, Tỉnh Quảng Nam",48,20611,clean
+"Phường Tịnh Biên, Thị xã Tịnh Biên, Tỉnh An Giang",91,30520,clean
+"Xã Phong Mỹ, Huyện Cao Lãnh, Tỉnh Đồng Tháp",82,30088,clean
+"Thị trấn Hòn Đất, Huyện Hòn Đất, Tỉnh Kiên Giang",91,30817,clean
+"Xã Thới An Hội, Huyện Kế Sách, Tỉnh Sóc Trăng",92,31540,clean
+"Xã Cao Minh, Thành phố Phúc Yên, Tỉnh Vĩnh Phúc",25,08746,clean
+"Xã Đông Thạnh, Huyện Cần Giuộc, Tỉnh Long An",80,28207,clean
+"Thị trấn Phú Thứ, Huyện Tây Hoà, Tỉnh Phú Yên",66,22255,clean
+"Phường Phước Ninh, Quận Hải Châu, Thành phố Đà Nẵng",48,20242,clean
+"Thị trấn Châu Thành, Huyện Châu Thành, Tỉnh Bến Tre",86,28810,clean
+"Xã Định Hoá, Huyện Kim Sơn, Tỉnh Ninh Bình",37,14677,clean
+"Xã Sơn Lễ, Huyện Hương Sơn, Tỉnh Hà Tĩnh",42,18163,clean
+"Xã Bạch Đằng, Huyện Hoà An, Tỉnh Cao Bằng",04,01708,clean
+"Xã Hậu Mỹ Bắc A, Huyện Cái Bè, Tỉnh Tiền Giang",82,28366,clean
+"Xã Tân Thạnh, Huyện Long Phú, Tỉnh Sóc Trăng",92,31666,clean
+"Xã Ngọk Tem, Huyện Kon Plông, Tỉnh Kon Tum",51,23476,clean
+"Xã Đổng Xá, Huyện Na Rì, Tỉnh Bắc Kạn",19,02191,clean
+"Xã Dân Tiến, Huyện Khoái Châu, Tỉnh Hưng Yên",33,12238,clean
+"Xã Đức Hợp, Huyện Kim Động, Tỉnh Hưng Yên",33,12313,clean
+"Xã Đặng Lễ, Huyện Ân Thi, Tỉnh Hưng Yên",33,12184,clean
+"Xã Hồng An, Huyện Hưng Hà, Tỉnh Thái Bình",33,12676,clean
+"Xã Bằng Giã, Huyện Hạ Hoà, Tỉnh Phú Thọ",25,08134,clean
+"Xã Ninh Loan, Huyện Đức Trọng, Tỉnh Lâm Đồng",68,24991,clean
+"Xã An Thạnh Đông, Huyện Cù Lao Dung, Tỉnh Sóc Trăng",92,31615,clean
+"Xã Văn Miếu, Huyện Thanh Sơn, Tỉnh Phú Thọ",25,08611,clean
+"Xã Vĩnh Phúc, Huyện Vĩnh Lộc, Tỉnh Thanh Hóa",38,15349,clean
+"Xã Hòa Tịnh, Huyện Chợ Gạo, Tỉnh Tiền Giang",82,28603,clean
+"Thị trấn Yên Phú, Huyện Bắc Mê, Tỉnh Hà Giang",08,00991,clean
+"Xã Tân Lập, Huyện Lạc Sơn, Tỉnh Hoà Bình",25,05287,clean
+"Xã Tân Phú, Huyện Thới Bình, Tỉnh Cà Mau",96,32071,clean
+"Xã Buôn Tría, Huyện Lắk, Tỉnh Đắk Lắk",66,24595,clean
+"Phường Nam Sơn, Quận An Dương, Thành phố Hải Phòng",31,11581,clean
+"Xã Hùng Long, Huyện Đoan Hùng, Tỉnh Phú Thọ",25,08038,clean
+"Xã Cát Quế, Huyện Hoài Đức, Thành phố Hà Nội",01,09856,clean
+"Thị trấn Yên Định, Huyện Hải Hậu, Tỉnh Nam Định",37,14215,clean
+"Xã Yên Hòa, Huyện Cẩm Xuyên, Tỉnh Hà Tĩnh",42,18682,clean
+"Xã Yên Trường, Huyện Yên Định, Tỉnh Thanh Hóa",38,15421,clean
+"Xã Tuấn Đạo, Huyện Sơn Động, Tỉnh Bắc Giang",24,07663,clean
+"Xã Thượng Hóa, Huyện Minh Hóa, Tỉnh Quảng Bình",44,18943,clean
+"Xã Tịnh Ấn Tây, Thành phố Quảng Ngãi, Tỉnh Quảng Ngãi",51,21172,clean
+"Xã Thục Luyện, Huyện Thanh Sơn, Tỉnh Phú Thọ",25,08542,clean
+"Xã Phước Kháng, Huyện Thuận Bắc, Tỉnh Ninh Thuận",56,22849,clean
+"Xã Xuân Khê, Huyện Lý Nhân, Tỉnh Hà Nam",37,13609,clean
+"Xã Thanh Phú, Thị xã Bình Long, Tỉnh Bình Phước",75,25333,clean
+"Xã Trần Phú, Huyện Nam Sách, Tỉnh Hải Dương",31,10633,clean
+"Phường Nguyễn Thái Học, Thành phố Yên Bái, Tỉnh Yên Bái",15,04252,clean
+"Xã Trung Hòa, Huyện Chợ Gạo, Tỉnh Tiền Giang",82,28603,clean
+"Phường Định Trung, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",25,08716,clean
+"Xã Ninh Tiến, Thành phố Hoa Lư, Tỉnh Ninh Bình",37,14329,clean
+"Xã Ia Mơ, Huyện Chư Prông, Tỉnh Gia Lai",52,23938,clean
+"Xã Cẩm Thành, Huyện Cẩm Xuyên, Tỉnh Hà Tĩnh",42,18685,clean
+"Xã Vĩnh Phú, Huyện Giồng Riềng, Tỉnh Kiên Giang",91,30943,clean
+"Xã Nguyên Lý, Huyện Lý Nhân, Tỉnh Hà Nam",37,13591,clean
+"Thị trấn Nông trường Việt Lâm, Huyện Vị Xuyên, Tỉnh Hà Giang",08,00913,clean
+"Xã Chơ Chun, Huyện Nam Giang, Tỉnh Quảng Nam",48,20698,clean
+"Xã Đa Phước Hội, Huyện Mỏ Cày Nam, Tỉnh Bến Tre",86,28903,clean
+"Xã Trà Dương, Huyện Bắc Trà My, Tỉnh Quảng Nam",48,20900,clean
+"Xã Ba Trang, Huyện Ba Tơ, Tỉnh Quảng Ngãi",51,21520,clean
+"Xã Mỹ Thạnh, Huyện Giồng Trôm, Tỉnh Bến Tre",86,28993,clean
+"Xã Suối Rao, Huyện Châu Đức, Tỉnh Bà Rịa - Vũng Tàu",79,26584,clean
+"Xã Cam Thủy, Huyện Lệ Thủy, Tỉnh Quảng Bình",44,19255,clean
+"Xã Định Thành, Huyện Yên Định, Tỉnh Thanh Hóa",38,15448,clean
+"Xã Chiềng Pha, Huyện Thuận Châu, Tỉnh Sơn La",14,03724,clean
+"Xã Thanh Đình, Thành phố Việt Trì, Tỉnh Phú Thọ",25,08515,clean
+"Xã Sơn Bằng, Huyện Hương Sơn, Tỉnh Hà Tĩnh",42,18133,clean
+"Xã Mỹ Hạnh Trung, Thị xã Cai Lậy, Tỉnh Tiền Giang",82,28435,clean
+"Phường IV, Thành phố Tây Ninh, Tỉnh Tây Ninh",80,25459,clean
+"Xã Ea M'Droh, Huyện Cư M'gar, Tỉnh Đắk Lắk",66,24286,clean
+"Xã Ia Dom, Huyện Đức Cơ, Tỉnh Gia Lai",52,23872,clean
+"Thi tran Krong Klang, Huyen Da Krong, Tinh Quang Tri",44,19555,no_accent
+"Xa Gio Quang, Huyen Gio Linh, Tinh Quang Tri",44,19495,no_accent
+"Xa Dong Quan, Huyen Loc Binh, Tinh Lang Son",20,06526,no_accent
+"Phuong Dong Son, Thi xa Bim Son, Tinh Thanh Hoa",38,14812,no_accent
+"Xa Tu Yen, Huyen Song Lo, Tinh Vinh Phuc",25,08848,no_accent
+"Xa Ha Giang, Huyen Ha Trung, Tinh Thanh Hoa",38,15274,no_accent
+"Xa Bac Quynh, Huyen Bac Son, Tinh Lang Son",20,06325,no_accent
+"Xa Hai Son, Huyen Hai Lang, Tinh Quang Tri",44,19735,no_accent
+"Thi tran Lam, Huyen Y Yen, Tinh Nam Dinh",37,13795,no_accent
+"Xa Phong Thinh, Huyen Cam Khe, Tinh Phu Tho",25,08341,no_accent
+"Xa Tan Lap, Huyen Tan Thanh, Tinh Long An",80,27838,no_accent
+"Phuong Viet Hoa, Thanh pho Hai Duong, Tinh Hai Duong",31,10543,no_accent
+"Xa Tan Thach, Huyen Chau Thanh, Tinh Ben Tre",86,28810,no_accent
+"Xa Chieng Khoa, Huyen Van Ho, Tinh Son La",14,04018,no_accent
+"Thi tran Hoa Thuong, Huyen Dong Hy, Tinh Thai Nguyen",19,05692,no_accent
+"Phuong Hoang Tan, Thanh pho Chi Linh, Tinh Hai Duong",31,10573,no_accent
+"Xa Van Xuan, Huyen Thuong Xuan, Tinh Thanh Hoa",38,15622,no_accent
+"Phuong Dien Nam Dong, Thi xa Dien Ban, Tinh Quang Nam",48,20579,no_accent
+"Thi tran Nam Nhun, Huyen Nam Nhun, Tinh Lai Chau",12,03434,no_accent
+"Xa Giang Chu Phin, Huyen Meo Vac, Tinh Ha Giang",08,00769,no_accent
+"Xa Thanh Tung, Huyen Dam Doi, Tinh Ca Mau",96,32185,no_accent
+"Phuong Cam Thanh, Thanh pho Cam Pha, Tinh Quang Ninh",22,06793,no_accent
+"Xa Phong Son, Thi xa Phong Dien, Thanh pho Hue",46,19858,no_accent
+"Xa Trung Thanh, Huyen Yen Thanh, Tinh Nghe An",40,17569,no_accent
+"Xa Van Xa, Thi xa Kim Bang, Tinh Ha Nam",37,13384,no_accent
+"Xa Thuan Minh, Huyen Tho Xuan, Tinh Thanh Hoa",38,15568,no_accent
+"Xa Hoang Truong, Huyen Hoang Hoa, Tinh Thanh Hoa",38,15991,no_accent
+"Phuong Quan Toan, Quan Hong Bang, Thanh pho Hai Phong",31,11602,no_accent
+"Xa Ta Phin, Huyen Tua Chua, Tinh Dien Bien",11,03241,no_accent
+"Xa Hong Phong, Huyen Bac Binh, Tinh Binh Thuan",68,23053,no_accent
+"Xa Ngoc Chuc, Huyen Giong Rieng, Tinh Kien Giang",91,30928,no_accent
+"Xa Tam Giang, Huyen Nam Can, Tinh Ca Mau",96,32206,no_accent
+"Xa Dray Sap, Huyen Krong A Na, Tinh Dak Lak",66,24559,no_accent
+"Xa Nam Can, Huyen Ky Son, Tinh Nghe An",40,16837,no_accent
+"Phuong Phuoc Thoi, Quan O Mon, Thanh pho Can Tho",92,31162,no_accent
+"Xa Thieu Toan, Huyen Thieu Hoa, Tinh Thanh Hoa",38,15820,no_accent
+"Xa Lam Hop, Huyen Ky Anh, Tinh Ha Tinh",42,18838,no_accent
+"Xa Tien Thang, Huyen Tien Lang, Thanh pho Hai Phong",31,11791,no_accent
+"Xa Quang Binh, Huyen Quang Xuong, Tinh Thanh Hoa",38,16543,no_accent
+"Phuong Phu Hoa, Thanh pho Thu Dau Mot, Tinh Binh Duong",79,25750,no_accent
+"Xa Sinh Phinh, Huyen Tua Chua, Tinh Dien Bien",11,03241,no_accent
+"Xa Tra Tan, Huyen Bac Tra My, Tinh Quang Nam",48,20923,no_accent
+"Xa Cach Linh, Huyen Quang Hoa, Tinh Cao Bang",04,01636,no_accent
+"Xa Trung Thanh, Huyen Vung Liem, Tinh Vinh Long",86,29659,no_accent
+"Xa Ta An Khuong Nam, Huyen Dam Doi, Tinh Ca Mau",96,32155,no_accent
+"Xa Phu Son, Huyen Tan Phu, Tinh Dong Nai",75,26158,no_accent
+"Phuong My Duc, Thanh pho Ha Tien, Tinh Kien Giang",91,30769,no_accent
+"Xa Thach Son, Huyen Lam Thao, Tinh Phu Tho",25,08494,no_accent
+"Xa Tan Duong, Huyen Dinh Hoa, Tinh Thai Nguyen",19,05563,no_accent
+"Xa Dien Lam, Huyen Dien Khanh, Tinh Khanh Hoa",56,22660,no_accent
+"Xa Ham Liem, Huyen Ham Thuan Bac, Tinh Binh Thuan",68,23095,no_accent
+"Xa Dien Tien, Thi xa Dien Ban, Tinh Quang Nam",48,20557,no_accent
+"Xa Ia Kly, Huyen Chu Prong, Tinh Gia Lai",52,23887,no_accent
+"Xa Thanh Binh, Thi xa Sa Pa, Tinh Lao Cai",15,03046,no_accent
+"Xa Dong Ruong, Huyen Da Bac, Tinh Hoa Binh",25,04873,no_accent
+"Xa Lien Hop, Huyen Quy Hop, Tinh Nghe An",40,17056,no_accent
+"Thi tran Da Bac, Huyen Da Bac, Tinh Hoa Binh",25,04831,no_accent
+"Xa Phu Dinh, Huyen Dinh Hoa, Tinh Thai Nguyen",19,05602,no_accent
+"Xa Ngai Hung, Huyen Tieu Can, Tinh Tra Vinh",86,29362,no_accent
+"Xa Cu Ne, Huyen Krong Buk, Tinh Dak Lak",66,24310,no_accent
+"Xa Binh Chanh, Huyen Binh Chanh, Thanh pho Ho Chi Minh",79,27637,no_accent
+"Xa My Hoa Hung, Thanh pho Long Xuyen, Tinh An Giang",91,30313,no_accent
+"Phuong Tran Quang Dieu, Thanh pho Quy Nhon, Tinh Binh Dinh",52,21553,no_accent
+"Xa Cuoi Ha, Huyen Kim Boi, Tinh Hoa Binh",25,05086,no_accent
+"Xa Lam Son, Huyen Ngoc Lac, Tinh Thanh Hoa",38,15124,no_accent
+"Thi tran Huu Lung, Huyen Huu Lung, Tinh Lang Son",20,06385,no_accent
+"Xa Quang Loi, Huyen Quang Dien, Thanh pho Hue",46,19885,no_accent
+"Xa Hanh Minh, Huyen Nghia Hanh, Tinh Quang Ngai",51,21370,no_accent
+"Xa Long Dinh, Huyen Binh Dai, Tinh Ben Tre",86,29062,no_accent
+"Xa Xuan La, Huyen Pac Nam, Tinh Bac Kan",19,01882,no_accent
+"Xa An Thuong, Huyen Yen The, Tinh Bac Giang",24,07264,no_accent
+"Phuong Long Hung, Thi xa Tan Chau, Tinh An Giang",91,30377,no_accent
+"Xa Dinh An, Huyen Dau Tieng, Tinh Binh Duong",79,25777,no_accent
+"Xa Son Ninh, Huyen Huong Son, Tinh Ha Tinh",42,18133,no_accent
+"Xa Tu Xuyen, Huyen Van Quan, Tinh Lang Son",20,06253,no_accent
+"Phuong Hoa An, Quan Cam Le, Thanh pho Da Nang",48,20305,no_accent
+"Xa Yen Son, Huyen Ha Trung, Tinh Thanh Hoa",38,15271,no_accent
+"Xa Yen Thai, Huyen Yen Dinh, Tinh Thanh Hoa",38,15421,no_accent
+"Thi tran Cai Rong, Huyen Van Don, Tinh Quang Ninh",22,06994,no_accent
+"Phuong Tan Thuan Tay, Quan 7, Thanh pho Ho Chi Minh",79,27478,no_accent
+"Phuong Buoi, Quan Tay Ho, Thanh pho Ha Noi",01,00103,no_accent
+"Xa Ky Phong, Huyen Ky Anh, Tinh Ha Tinh",42,18766,no_accent
+"Xa Dong Thanh, Huyen Yen Thanh, Tinh Nghe An",40,17506,no_accent
+"Xa Cam Van, Huyen Cam Thuy, Tinh Thanh Hoa",38,15163,no_accent
+"Xa Ta Van Chu, Huyen Bac Ha, Tinh Lao Cai",15,02848,no_accent
+"Xa Phu Nam, Huyen Bac Me, Tinh Ha Giang",08,01012,no_accent
+"Xa Ho Quang Phin, Huyen Dong Van, Tinh Ha Giang",08,00763,no_accent
+"Xa Nam Cat, Huyen Nam Dan, Tinh Nghe An",40,17971,no_accent
+"Xa Phuc Tho, Thanh pho Vinh, Tinh Nghe An",40,16708,no_accent
+"Xa Ea Po, Huyen Cu Jut, Tinh Dak Nong",68,24646,no_accent
+"Xa Nhan Muc, Huyen Ham Yen, Tinh Tuyen Quang",08,02374,no_accent
+"Xa Vong Xuyen, Huyen Phuc Tho, Thanh pho Ha Noi",01,09739,no_accent
+"Xa An Thanh, Huyen Hoai An, Tinh Binh Dinh",52,21703,no_accent
+"Xa Phu Tho, Huyen Phu Tan, Tinh An Giang",91,30436,no_accent
+"Xa Gio Mai, Huyen Gio Linh, Tinh Quang Tri",44,19496,no_accent
+"Xa Phuoc Tra, Huyen Hiep Duc, Tinh Quang Nam",48,20770,no_accent
+"Xa Sa Ly, Huyen Luc Ngan, Tinh Bac Giang",24,07534,no_accent
+"Xa Long Son, Huyen Son Dong, Tinh Bac Giang",24,07672,no_accent
+"Phuong Ngo Quyen, Thanh pho Vinh Yen, Tinh Vinh Phuc",25,08716,no_accent
+"Xa Nam Hong, Huyen Nam Truc, Tinh Nam Dinh",37,13987,no_accent
+"Xa Tho The, Huyen Trieu Son, Tinh Thanh Hoa",38,15763,no_accent
+"Xa Ha Hieu, Huyen Ba Be, Tinh Bac Kan",19,01894,no_accent
+"Xa Huu Thanh, Huyen Duc Hoa, Tinh Long An",80,27937,no_accent
+"Xa Binh Chau, Huyen Xuyen Moc, Tinh Ba Ria - Vung Tau",79,26656,no_accent
+"Xa Xuan Duong, Huyen Cam My, Tinh Dong Nai",75,26347,no_accent
+"Xa An Thuong, Thanh pho Hai Duong, Tinh Hai Duong",31,10507,no_accent
+"Xa Chi Dao, Huyen Van Lam, Tinh Hung Yen",33,11992,no_accent
+"Xa Xuan Tan, Huyen Xuan Truong, Tinh Nam Dinh",37,14104,no_accent
+"Xa Hoa Tham, Huyen Binh Gia, Tinh Lang Son",20,06073,no_accent
+"Xa Ia Krai, Huyen Ia Grai, Tinh Gia Lai",52,23776,no_accent
+"Phuong Hung Dong, Thanh pho Vinh, Tinh Nghe An",40,17920,no_accent
+"Xa Phuong Vi, Huyen Cam Khe, Tinh Phu Tho",25,08344,no_accent
+"Phuong Ha Tu, Thanh pho Ha Long, Tinh Quang Ninh",22,06652,no_accent
+"Phuong Quang Cat, Thanh pho Thanh Hoa, Tinh Thanh Hoa",38,16522,no_accent
+"Xa Nga Phuong, Huyen Nga Son, Tinh Thanh Hoa",38,16114,no_accent
+"Thi tran Yen Dinh, Huyen Hai Hau, Tinh Nam Dinh",37,14215,no_accent
+"Xa Noong Luong, Huyen Dien Bien, Tinh Dien Bien",11,03349,no_accent
+"Thi tran Nhon Hoa, Huyen Chu Puh, Tinh Gia Lai",52,23942,no_accent
+"Xa Hoa Tinh, Huyen Mang Thit, Tinh Vinh Long",86,29638,no_accent
+"Xa Binh Tri, Huyen Kien Luong, Tinh Kien Giang",91,30787,no_accent
+"Xa Lan Mau, Huyen Luc Nam, Tinh Bac Giang",24,07498,no_accent
+"Xa Binh Thuan, Huyen Tay Son, Tinh Binh Dinh",52,21817,no_accent
+"Xa Thai Xuyen, Huyen Thai Thuy, Tinh Thai Binh",33,12943,no_accent
+"Xa Dinh Cao, Huyen Phu Cu, Tinh Hung Yen",33,12424,no_accent
+"Xa Ban Me, Huyen Si Ma Cai, Tinh Lao Cai",15,02824,no_accent
+"Xa Vinh Binh, Huyen Cho Lach, Tinh Ben Tre",86,28879,no_accent
+"Xa Dien Xa, Huyen Tien Yen, Tinh Quang Ninh",22,06874,no_accent
+"Phuong Quang Long, Thi xa Ba Don, Tinh Quang Binh",44,19009,no_accent
+"Xa Tan Phu Trung, Huyen Cu Chi, Thanh pho Ho Chi Minh",79,27553,no_accent
+"Xa Tan Hop, Huyen Tan Ky, Tinh Nghe An",40,17278,no_accent
+"Xa Dien Dien, Huyen Dien Khanh, Tinh Khanh Hoa",56,22657,no_accent
+"Xa Pho La, Huyen Dong Van, Tinh Ha Giang",08,00745,no_accent
+"Phuong Song Da, Thi xa Muong Lay, Tinh Dien Bien",11,03151,no_accent
+"Xa Thinh Son, Huyen Do Luong, Tinh Nghe An",40,17662,no_accent
+"Xa Van Son, Huyen Son Dong, Tinh Bac Giang",24,07621,no_accent
+"Xa Hanh Phuc, Huyen Quang Hoa, Tinh Cao Bang",04,01618,no_accent
+"Xa Bai Say, Huyen An Thi, Tinh Hung Yen",33,12148,no_accent
+"Xa Duy Vinh, Huyen Duy Xuyen, Tinh Quang Nam",48,20599,no_accent
+"Xa Hien Quan, Huyen Tam Nong, Tinh Phu Tho",25,08443,no_accent
+"Xa Hoang Duc, Huyen Hoang Hoa, Tinh Thanh Hoa",38,15865,no_accent
+"Xa Lien Hiep, Huyen Bac Quang, Tinh Ha Giang",08,01192,no_accent
+"Xa An Sinh, Thanh pho Dong Trieu, Tinh Quang Ninh",22,07090,no_accent
+"Xa Tan Xuan, Huyen Van Ho, Tinh Son La",14,04057,no_accent
+"Xa Ngoc Son, Huyen Hiep Hoa, Tinh Bac Giang",24,07822,no_accent
+"Xa Lung Tam, Huyen Quan Ba, Tinh Ha Giang",08,00901,no_accent
+"Xa Dong Cuong, Huyen Dong Hung, Tinh Thai Binh",33,12694,no_accent
+"Xa Cao Minh, Thanh pho Phuc Yen, Tinh Vinh Phuc",25,08746,no_accent
+"Phuong 12, Quan 10, Thanh pho Ho Chi Minh",79,27163,no_accent
+"Xa Lam Hai, Huyen Nam Can, Tinh Ca Mau",96,32201,no_accent
+"Xa Chu Hoa, Thanh pho Viet Tri, Tinh Phu Tho",25,08515,no_accent
+"X. Lạc Thịnh, H. Yên Thủy, Hoà Bình",25,05353,abbreviation
+"X. Văn Giáo, TX. Tịnh Biên, An Giang",91,30526,abbreviation
+"X. Leng Su Sìn, H. Mường Nhé, Điện Biên",11,03158,abbreviation
+"P. Nhân Hòa, TX. Mỹ Hào, Hưng Yên",33,12103,abbreviation
+"X. Tân An, H. Tân Hiệp, Kiên Giang",91,30856,abbreviation
+"X. Ngọc Mỹ, H. Lập Thạch, Vĩnh Phúc",25,08770,abbreviation
+"X. Hòa Cư, H. Cao Lộc, Lạng Sơn",20,06220,abbreviation
+"X. Nậm Sỏ, H. Tân Uyên, Lai Châu",12,03613,abbreviation
+"X. Châu Hóa, H. Tuyên Hóa, Quảng Bình",44,18997,abbreviation
+"TT. Ân Thi, H. Ân Thi, Hưng Yên",33,12142,abbreviation
+"X. Sơn Kỳ, H. Sơn Hà, Quảng Ngãi",51,21325,abbreviation
+"X. Ngọc Vừng, H. Vân Đồn, Quảng Ninh",22,06994,abbreviation
+"X. Đỉnh Bàn, TP. Hà Tĩnh, Hà Tĩnh",42,18604,abbreviation
+"X. Vĩnh Trạch, TP. Bạc Liêu, Bạc Liêu",96,31834,abbreviation
+"X. Ia Ka, H. Chư Păh, Gia Lai",52,23749,abbreviation
+"X. Thủy Đông, H. Thạnh Hóa, Long An",80,27889,abbreviation
+"X. Yên Lộc, H. Kim Sơn, Ninh Bình",37,14674,abbreviation
+"X. Bình Dương, H. Gia Bình, Bắc Ninh",24,09475,abbreviation
+"X. Vĩnh Tú, H. Vĩnh Linh, Quảng Trị",44,19372,abbreviation
+"X. Thổ Sơn, H. Hòn Đất, Kiên Giang",91,30817,abbreviation
+"P. Ngọc Sơn, Q. Kiến An, TP. Hải Phòng",31,11446,abbreviation
+"X. Nam Cường, H. Tiền Hải, Thái Bình",33,13057,abbreviation
+"X. Hưng Trung, H. Hưng Nguyên, Nghệ An",40,18007,abbreviation
+"TT. Mỹ Thọ, H. Cao Lãnh, Đồng Tháp",82,30076,abbreviation
+"X. Đông Hợp, H. Đông Hưng, Thái Bình",33,12688,abbreviation
+"X. Thạch Bình, TP. Hà Tĩnh, Hà Tĩnh",42,18685,abbreviation
+"X. Thạch Liên, H. Thạch Hà, Hà Tĩnh",42,18586,abbreviation
+"X. Hội Thịnh, H. Tam Dương, Vĩnh Phúc",25,08905,abbreviation
+"X. Trường Long Tây, H. Châu Thành A, Hậu Giang",92,31348,abbreviation
+"X. Đông Hòa, H. Trảng Bom, Đồng Nai",75,26281,abbreviation
+"X. Phổ An, TX. Đức Phổ, Quảng Ngãi",51,21451,abbreviation
+"X. Đắk D'rông, H. Cư Jút, Đắk Nông",68,24649,abbreviation
+"P. Minh Xuân, TP. Tuyên Quang, Tuyên Quang",08,02215,abbreviation
+"X. Tân Ước, H. Thanh Oai, HN",01,10180,abbreviation
+"X. Kiên Thành, TX. Chũ, Bắc Giang",24,07552,abbreviation
+"X. Cường Lợi, H. Đình Lập, Lạng Sơn",20,06637,abbreviation
+"X. Đoàn Kết, H. Thanh Miện, Hải Dương",31,11257,abbreviation
+"X. Tân Dương, H. Bảo Yên, Lào Cai",15,02962,abbreviation
+"X. Phú An, H. Phú Vang, TP. Huế",46,19930,abbreviation
+"X. Nghi Thuận, H. Nghi Lộc, Nghệ An",40,17866,abbreviation
+"X. Việt Tiến, TX. Việt Yên, Bắc Giang",24,07774,abbreviation
+"X. Thới Xuân, H. Cờ Đỏ, TP. Cần Thơ",92,31261,abbreviation
+"X. Phú Cường, H. Tam Nông, Đồng Tháp",82,30025,abbreviation
+"X. Quang Vinh, H. Ân Thi, Hưng Yên",33,12142,abbreviation
+"X. Bông Trang, H. Xuyên Mộc, Bà Rịa - Vũng Tàu",79,26632,abbreviation
+"X. An Thái Trung, H. Cái Bè, Tiền Giang",82,28426,abbreviation
+"TT. Ia Ly, H. Chư Păh, Gia Lai",52,23734,abbreviation
+"TT. Vĩnh An, H. Vĩnh Cửu, Đồng Nai",75,26170,abbreviation
+"X. Thượng Cường, H. Chi Lăng, Lạng Sơn",20,06475,abbreviation
+"P. Mũi Né, TP. Phan Thiết, Bình Thuận",68,22918,abbreviation
+"X. Quảng Châu, H. Quảng Trạch, Quảng Bình",44,19033,abbreviation
+"X. Thanh Lương, TX. Bình Long, Bình Phước",75,25333,abbreviation
+"X. Liên Vị, TX. Quảng Yên, Quảng Ninh",22,07180,abbreviation
+"P. Trần Hưng Đạo, TP. Hạ Long, Quảng Ninh",22,06685,abbreviation
+"X. Đại An, H. Đại Lộc, Quảng Nam",48,20500,abbreviation
+"X. Đồng Quang, H. Quốc Oai, HN",01,09931,abbreviation
+"X. Long Đống, H. Bắc Sơn, Lạng Sơn",20,06325,abbreviation
+"X. Tân Hưng, H. Cái Nước, Cà Mau",96,32137,abbreviation
+"P. Thủy Bằng, Q. Thuận Hóa, TP. Huế",46,19813,abbreviation
+"X. Phục Linh, H. Đại Từ, Thái Nguyên",19,05788,abbreviation
+"X. Phan Thanh, H. Bảo Lạc, Cao Bằng",04,01336,abbreviation
+"X. Du Già, H. Yên Minh, Hà Giang",08,00871,abbreviation
+"X. Xuân Trường, H. Thọ Xuân, Thanh Hóa",38,15499,abbreviation
+"X. Trúc Lâu, H. Lục Yên, Yên Bái",15,04363,abbreviation
+"X. Kim Song Trường, H. Can Lộc, Hà Tĩnh",42,18436,abbreviation
+"X. Quỳnh Đôi, H. Quỳnh Lưu, Nghệ An",40,17176,abbreviation
+"P. Kỳ Ninh, TX. Kỳ Anh, Hà Tĩnh",42,18781,abbreviation
+"X. Yên Định, H. Sơn Động, Bắc Giang",24,07642,abbreviation
+"X. Dương Xá, H. Gia Lâm, HN",01,00565,abbreviation
+"P. Minh Long, TX. Chơn Thành, Bình Phước",75,25441,abbreviation
+"X. Định Thủy, H. Mỏ Cày Nam, Bến Tre",86,28945,abbreviation
+"X. Tường Thượng, H. Phù Yên, Sơn La",14,03958,abbreviation
+"TT. Cờ Đỏ, H. Cờ Đỏ, TP. Cần Thơ",92,31261,abbreviation
+"X. Quỳnh Hội, H. Quỳnh Phụ, Thái Bình",33,12472,abbreviation
+"P. Bắc Cường, TP. Lào Cai, Lào Cai",15,02671,abbreviation
+"P. Thủy Phương, TX. Hương Thủy, TP. Huế",46,19969,abbreviation
+"X. Cương Sơn, H. Lục Nam, Bắc Giang",24,07444,abbreviation
+"X. Hòa Thạnh, H. Tam Bình, Vĩnh Long",86,29734,abbreviation
+"X. Tân Thanh, H. Giồng Trôm, Bến Tre",86,29044,abbreviation
+"X. Phước Xuân, H. Phước Sơn, Quảng Nam",48,20722,abbreviation
+"X. Hải Quy, H. Hải Lăng, Quảng Trị",44,19699,abbreviation
+"X. Tân Phú, H. Châu Thành, An Giang",91,30604,abbreviation
+"X. Trung Xuân, H. Quan Sơn, Thanh Hóa",38,15001,abbreviation
+"P. Lập Lễ, TP. Thuỷ Nguyên, TP. Hải Phòng",31,11542,abbreviation
+"P. Ka Long, TP. Móng Cái, Quảng Ninh",22,06709,abbreviation
+"X. Hà Lâu, H. Tiên Yên, Quảng Ninh",22,06874,abbreviation
+"P. Tân Vĩnh Hiệp, TP. Tân Uyên, Bình Dương",79,25891,abbreviation
+"P. Hiệp An, TX. Kinh Môn, Hải Dương",31,10675,abbreviation
+"X. Sen Thượng, H. Mường Nhé, Điện Biên",11,03158,abbreviation
+"X. Bảo Thuận, H. Ba Tri, Bến Tre",86,29125,abbreviation
+"X. Xuân Phổ, H. Nghi Xuân, Hà Tĩnh",42,18364,abbreviation
+"X. Tức Tranh, H. Phú Lương, Thái Nguyên",19,05641,abbreviation
+"X. Hanh Cù, H. Thanh Ba, Phú Thọ",25,08152,abbreviation
+"X. Phú Lương, H. Đông Hưng, Thái Bình",33,12700,abbreviation
+"P. Đồng Hải, TP. Đồng Hới, Quảng Bình",44,18880,abbreviation
+"P. Phả Lại, TP. Chí Linh, Hải Dương",31,10546,abbreviation
+"X. Phước Trung, H. Gò Công Đông, Tiền Giang",82,28702,abbreviation
+"TT. Liên Sơn, H. Lắk, Đắk Lắk",66,24580,abbreviation
+"X. Phúc Lâm, H. Mỹ Đức, HN",01,10459,abbreviation
+"P. Phú Thủy, TP. Phan Thiết, Bình Thuận",68,22924,abbreviation
+"P. 15, Q. 10, TP.HCM",79,27163,abbreviation
+"P. Cửa Ông, TP. Cẩm Phả, Quảng Ninh",22,06781,abbreviation
+"X. Châu Thuận, H. Quỳ Châu, Nghệ An",40,16792,abbreviation
+"X. Cẩm Văn, H. Cẩm Giàng, Hải Dương",31,10909,abbreviation
+"X. Thái Bảo, H. Gia Bình, Bắc Ninh",24,09475,abbreviation
+"X. Hưng Long, H. Ninh Giang, Hải Dương",31,11218,abbreviation
+"TT. Tam Đường, H. Tam Đường, Lai Châu",12,03390,abbreviation
+"X. Đức Xuyên, H. Krông Nô, Đắk Nông",68,24712,abbreviation
+"X. Xuân Vân, H. Yên Sơn, Tuyên Quang",08,02449,abbreviation
+"X. Đồng Tiến, H. Yên Thế, Bắc Giang",24,07246,abbreviation
+"X. Phù Lưu, H. Thạch Hà, Hà Tĩnh",42,18583,abbreviation
+"X. Hương Xạ, H. Hạ Hoà, Phú Thọ",25,08113,abbreviation
+"X. Hữu Kiên, H. Chi Lăng, Lạng Sơn",20,06517,abbreviation
+"X. Điềm Mặc, H. Định Hóa, Thái Nguyên",19,05602,abbreviation
+"X. Ia Hrú, H. Chư Pưh, Gia Lai",52,23971,abbreviation
+"X. Nhơn Hòa, H. Tân Thạnh, Long An",80,27838,abbreviation
+"X. Hòa Thành, H. Krông Bông, Đắk Lắk",66,24454,abbreviation
+"X. Nghĩa Thành, H. Châu Đức, Bà Rịa - Vũng Tàu",79,26617,abbreviation
+"X. Tân Chánh, H. Cần Đước, Long An",80,28108,abbreviation
+"X. Bằng Cả, TP. Hạ Long, Quảng Ninh",22,07054,abbreviation
+"X. Xuân Lam, H. Nghi Xuân, Hà Tĩnh",42,18115,abbreviation
+"X. Diễn Liên, H. Diễn Châu, Nghệ An",40,17443,abbreviation
+"X. Sao Đại Việt, H. Vĩnh Tường, Vĩnh Phúc",25,09106,abbreviation
+"P. Tam Quan Nam, TX. Hoài Nhơn, Bình Định",52,21664,abbreviation
+"X. Hoằng Thắng, H. Hoằng Hóa, Thanh Hóa",38,15976,abbreviation
+"X. Thanh Chăn, H. Điện Biên, Điện Biên",11,03328,abbreviation
+"X. Long Khánh, H. Duyên Hải, Trà Vinh",86,29513,abbreviation
+"X. Đại Tâm, H. Mỹ Xuyên, Sóc Trăng",92,31684,abbreviation
+"X. Kim Lập, H. Kim Bôi, Hoà Bình",25,05068,abbreviation
+"X. Bình Phú, H. Thăng Bình, Quảng Nam",48,20827,abbreviation
+"X. Sơn Tiến, H. Hương Sơn, Hà Tĩnh",42,18163,abbreviation
+"X. Quảng Lạc, H. Nho Quan, Ninh Bình",37,14371,abbreviation
+"P. 4, TP. Đà Lạt, Lâm Đồng",68,24781,abbreviation
+"X. Lộc Châu, TP. Bảo Lộc, Lâm Đồng",68,24841,abbreviation
+"P. Quang Tiến, TX. Thái Hoà, Nghệ An",40,17011,abbreviation
+"P. Thới Hòa, Q. Ô Môn, TP. Cần Thơ",92,31153,abbreviation
+"X. Yên Ninh, H. Ý Yên, Nam Định",37,13834,abbreviation
+"X. Đại Đồng, H. Vĩnh Tường, Vĩnh Phúc",25,09100,abbreviation
+"X. Gia Bắc, H. Di Linh, Lâm Đồng",68,25051,abbreviation
+"X. Định Hoá, H. Kim Sơn, Ninh Bình",37,14677,abbreviation
+"X. Liên Am, H. Vĩnh Bảo, TP. Hải Phòng",31,11887,abbreviation
+"P. Võ Cường, TP. Bắc Ninh, Bắc Ninh",24,09190,abbreviation
+"P. Hưng Phúc, TP. Vinh, Nghệ An",40,16690,abbreviation
+"X. Minh Thanh, H. Sơn Dương, Tuyên Quang",08,02554,abbreviation
+"TT. Nga Sơn, H. Nga Sơn, Thanh Hóa",38,16093,abbreviation
+"X. Thành Hưng, H. Thạch Thành, Thanh Hóa",38,15187,abbreviation
+"X. Hoàng Khai, H. Yên Sơn, Tuyên Quang",08,02512,abbreviation
+"X. An Thanh, H. Quỳnh Phụ, Thái Bình",33,12523,abbreviation
+"X. Hạnh Lâm, H. Thanh Chương, Nghệ An",40,17722,abbreviation
+"X. Ia Bă, H. Ia Grai, Gia Lai",52,23764,abbreviation
+"Phường Vn Trung, Thị xã Việt Yên, Tỉnh Bắc Giang",24,07795,typo
+"Xã Bìnj Văn, Huyện Chợ Mới, Tỉnh Bắc Kạn",19,02116,typo
+"Phường Trn Phú, Thành phố Hà Tĩnh, Tỉnh Hà Tĩnh",42,18073,typo
+"Xã Tân Dươnh, Huyện Định Hóa, Tỉnh Thái Nguyên",19,05563,typo
+"Xã Hpằng Tân, Huyện Hoằng Hóa, Tỉnh Thanh Hóa",38,15961,typo
+"Xã Nghi Lâ, Huyện Nghi Lộc, Tỉnh Nghệ An",40,17857,typo
+"Xã Quảng jòa, Thị xã Ba Đồn, Tỉnh Quảng Bình",44,19093,typo
+"Xã Phước fức, Huyện Phước Sơn, Tỉnh Quảng Nam",48,20734,typo
+"Phường Tân Bìnj, Thành phố Đồng Xoài, Tỉnh Bình Phước",75,25195,typo
+"Xã Hòa Bìmh, Huyện Bình Gia, Tỉnh Lạng Sơn",20,06103,typo
+"Thị trấn Tsn Thạnh, Huyện Tân Thạnh, Tỉnh Long An",80,27826,typo
+"Xã Phước Hoệp, Huyện Mỏ Cày Nam, Tỉnh Bến Tre",86,28945,typo
+"Xã Tring Chánh, Huyện Vũng Liêm, Tỉnh Vĩnh Long",86,29683,typo
+"Xã Tân Phpng, Huyện Bình Xuyên, Tỉnh Vĩnh Phúc",25,08971,typo
+"Phường 7, Quận Phú Nhuận, Thành phố Hồ Chí Minh",79,27058,typo
+"Xã Lnog Môn, Huyện Minh Long, Tỉnh Quảng Ngãi",51,21361,typo
+"Xã Hò Xuân, Thành phố Buôn Ma Thuột, Tỉnh Đắk Lắk",66,24175,typo
+"Xã Thịnh Minj, Thành phố Hòa Bình, Tỉnh Hoà Bình",25,04897,typo
+"Xã Quan zạn, Huyện Vân Đồn, Tỉnh Quảng Ninh",22,06994,typo
+"Xã E Khăl, Huyện Ea H'leo, Tỉnh Đắk Lắk",66,24208,typo
+"Xã Hảo An, Huyện Hải Lăng, Tỉnh Quảng Trị",44,19741,typo
+"Xã Vang Quới ông, Huyện Bình Đại, Tỉnh Bến Tre",86,29077,typo
+"Xã Tân jòa, Huyện Châu Thành A, Tỉnh Hậu Giang",92,31342,typo
+"Xã Đồg Ý, Huyện Bắc Sơn, Tỉnh Lạng Sơn",20,06337,typo
+"Xã Yên lhê, Huyện Con Cuông, Tỉnh Nghệ An",40,17254,typo
+"Xã Cjư Á, Thành phố Pleiku, Tỉnh Gia Lai",52,23602,typo
+"Xã Đông Hưnh B, Huyện An Minh, Tỉnh Kiên Giang",91,31018,typo
+"Xã Chu Hưng A, Huyện Vĩnh Lợi, Tỉnh Bạc Liêu",96,31900,typo
+"Phường Nguễyn Nghiêm, Thành phố Quảng Ngãi, Tỉnh Quảng Ngãi",51,21025,typo
+"Xã Lê Nnh, Thị xã Kinh Môn, Tỉnh Hải Dương",31,10678,typo
+"Xã Bình Tân Ph, Huyện Bình Sơn, Tỉnh Quảng Ngãi",51,21109,typo
+"Phường Ninh Tạnh, Thành phố Tây Ninh, Tỉnh Tây Ninh",80,25567,typo
+"Phường Yn Bắc, Thị xã Duy Tiên, Tỉnh Hà Nam",37,13348,typo
+"Xã Đại Quanh, Huyện Đại Lộc, Tỉnh Quảng Nam",48,20515,typo
+"Xã Na Kh, Huyện Yên Minh, Tỉnh Hà Giang",08,00832,typo
+"Xã Vĩnh jòa, Huyện Chợ Lách, Tỉnh Bến Tre",86,28901,typo
+"Xã Tri Hảo, Huyện Ninh Hải, Tỉnh Ninh Thuận",56,22852,typo
+"Phường Hiơng Sơn, Thành phố Thái Nguyên, Tỉnh Thái Nguyên",19,05467,typo
+"Thị trấn Kon Dơgn, Huyện Mang Yang, Tỉnh Gia Lai",52,23794,typo
+"Xã Tam Gang, Huyện Năm Căn, Tỉnh Cà Mau",96,32206,typo
+"Xã Ninh Dâm, Huyện Thanh Ba, Tỉnh Phú Thọ",25,08203,typo
+"Xã Gia ahú, Huyện Bảo Thắng, Tỉnh Lào Cai",15,02923,typo
+"Xã Bình Lcộ, Huyện Diên Khánh, Tỉnh Khánh Hòa",56,22702,typo
+"Xã Vạn Nonh, Huyện Quảng Ninh, Tỉnh Quảng Bình",44,19237,typo
+"Xã Cát Thnàh, Huyện Phù Cát, Tỉnh Bình Định",52,21880,typo
+"Xã Đắk Gsn, Huyện Đắk Mil, Tỉnh Đắk Nông",68,24670,typo
+"Xã Đại Loà, Thành phố Bảo Lộc, Tỉnh Lâm Đồng",68,24841,typo
+"Xã Hng Điền B, Huyện Tân Hưng, Tỉnh Long An",80,27727,typo
+"Xã Tân Đinề, Huyện Gò Công Đông, Tỉnh Tiền Giang",82,28738,typo
+"Phường Hosng Diệu, Thành phố Thái Bình, Tỉnh Thái Bình",33,12817,typo
+"Xã P Cheo, Huyện Bát Xát, Tỉnh Lào Cai",15,02725,typo
+"Xã An ông, Thị xã Tịnh Biên, Tỉnh An Giang",91,30520,typo
+"Xã Phú ệ, Huyện Quan Hóa, Tỉnh Thanh Hóa",38,14878,typo
+"Xã Trựv Thái, Huyện Trực Ninh, Tỉnh Nam Định",37,14071,typo
+"Xã An hNơn, Huyện Thạnh Phú, Tỉnh Bến Tre",86,29224,typo
+"Xã Phi Lũng, Huyện Yên Minh, Tỉnh Hà Giang",08,00832,typo
+"Xã Sen Thưng, Huyện Mường Nhé, Tỉnh Điện Biên",11,03158,typo
+"Xã Am Thái, Huyện Phú Giáo, Tỉnh Bình Dương",79,25864,typo
+"Xã Thạnh Quớ, Huyện Mỹ Xuyên, Tỉnh Sóc Trăng",92,31726,typo
+"Phường Mỹ Lâq, Thành phố Tuyên Quang, Tỉnh Tuyên Quang",08,02509,typo
+"Xã Hồng Tháo, Huyện Bình Gia, Tỉnh Lạng Sơn",20,06115,typo
+"Phường Hing Lộc, Thành phố Nam Định, Tỉnh Nam Định",37,13708,typo
+"Xã P Toong, Huyện Mường La, Tỉnh Sơn La",14,03808,typo
+"Phường 1, Thành phố Sa Đéc, Tỉnh Đồng Tháp",82,29905,typo
+"Thị trấn Quý Lộv, Huyện Yên Định, Tỉnh Thanh Hóa",38,15412,typo
+"Xã Bs Lòng, Huyện Đa Krông, Tỉnh Quảng Trị",44,19567,typo
+"Xã Xân Quế, Huyện Cẩm Mỹ, Tỉnh Đồng Nai",75,26332,typo
+"Phường Phước Trnug, Thành phố Bà Rịa, Tỉnh Bà Rịa - Vũng Tàu",79,26560,typo
+"Xã Tòng Sàh, Huyện Bát Xát, Tỉnh Lào Cai",15,02746,typo
+"Phường Điện Minj, Thị xã Điện Bàn, Tỉnh Quảng Nam",48,20551,typo
+"Thị trấn Ttảng Bom, Huyện Trảng Bom, Tỉnh Đồng Nai",75,26248,typo
+"Xã Tân Mcộ, Huyện Lục Ngạn, Tỉnh Bắc Giang",24,07603,typo
+"Xã Tn Xuân, Huyện Hàm Tân, Tỉnh Bình Thuận",68,23236,typo
+"Xã P Nhi, Huyện Mường Lát, Tỉnh Thanh Hóa",38,14863,typo
+"Xã Trờưng Giang, Huyện Lục Nam, Tỉnh Bắc Giang",24,07486,typo
+"Phường Bình Tâm, Thị xã La Gi, Tỉnh Bình Thuận",68,23235,typo
+"Xã Tjái Lai, Huyện Hà Trung, Tỉnh Thanh Hóa",38,15298,typo
+"Xã Phạm hKa, Huyện Thanh Miện, Tỉnh Hải Dương",31,11242,typo
+"Xã Cửu A, Thị xã An Khê, Tỉnh Gia Lai",52,23629,typo
+"Phường Mỹ Thạhn, Thành phố Long Xuyên, Tỉnh An Giang",91,30301,typo
+"Phường Nih Sơn, Thành phố Tây Ninh, Tỉnh Tây Ninh",80,25480,typo
+"Xã Hpp Tiến, Huyện Kim Bôi, Tỉnh Hoà Bình",25,05014,typo
+"Phường Phi Tài, Thành phố Phan Thiết, Tỉnh Bình Thuận",68,22960,typo
+"Xã Tân An yhạnh, Huyện Bình Tân, Tỉnh Vĩnh Long",86,29785,typo
+"Xã Đoàn lết, Huyện Thanh Miện, Tỉnh Hải Dương",31,11257,typo
+"Xã Ân Ngĩha, Huyện Hoài Ân, Tỉnh Bình Định",52,21727,typo
+"Xã Pong Thạnh Tây, Thị xã Giá Rai, Tỉnh Bạc Liêu",96,31957,typo
+"Xã Thnh Hưng, Huyện Tân Hưng, Tỉnh Long An",80,27736,typo
+"Xã I Hrú, Huyện Chư Pưh, Tỉnh Gia Lai",52,23971,typo
+"Xã Thọ Tâm, Huyện Triệu Sơn, Tỉnh Thanh Hóa",38,15763,typo
+"Phường Nhà Máy, Thành phố Bạc Liêu, Tỉnh Bạc Liêu",96,31840,typo
+"Xã Phưpng Thạnh, Huyện Càng Long, Tỉnh Trà Vinh",86,29287,typo
+"Xã Xuân Châi, Huyện Xuân Trường, Tỉnh Nam Định",37,14095,typo
+"Phường Tô Chsu, Thành phố Hà Tiên, Tỉnh Kiên Giang",91,30766,typo
+"Xã Thinệ Trí, Huyện Cái Bè, Tỉnh Tiền Giang",82,28405,typo
+"Xã Gia Sơm, Huyện Nho Quan, Tỉnh Ninh Bình",37,14389,typo
+"Xã An jòa Hải, Huyện Tuy An, Tỉnh Phú Yên",66,22147,typo
+"Thị trấn Nưa, Huyện Triệu Sơn, Tỉnh Thanh Hóa",38,15715,typo
+"Xã Thuận òa, Huyện Hàm Thuận Bắc, Tỉnh Bình Thuận",68,23089,typo
+"Xã Bắ Hưng, Huyện Tiên Lãng, Thành phố Hải Phòng",31,11806,typo
+"Xã Ia Rbo, Thị xã Ayun Pa, Tỉnh Gia Lai",52,24065,typo
+"Xã Xunâ Thọ, Huyện Xuân Lộc, Tỉnh Đồng Nai",75,26425,typo
+"Xã Thường Thớo Hậu A, Huyện Hồng Ngự, Tỉnh Đồng Tháp",82,29978,typo
+"Xã Cấp iTến, Huyện Sơn Dương, Tỉnh Tuyên Quang",08,02548,typo
+"Phường Lê Lpi, Thành phố Kon Tum, Tỉnh Kon Tum",51,23302,typo
+"Xã Kom Anh, Huyện Kim Thành, Tỉnh Hải Dương",31,10750,typo
+"Xã Phúv Ứng, Huyện Sơn Dương, Tỉnh Tuyên Quang",08,02536,typo
+"Xã Đồgn Tâm, Huyện Đồng Phú, Tỉnh Bình Phước",75,25390,typo
+"Xã Tân Ci, Huyện Tiên Du, Tỉnh Bắc Ninh",24,09343,typo
+"Xã Sơn Xân, Huyện Sơn Hòa, Tỉnh Phú Yên",66,22177,typo
+"Xã Bờ goong, Huyện Chư Sê, Tỉnh Gia Lai",52,23947,typo
+"Phường Khâq Thiên, Quận Đống Đa, Thành phố Hà Nội",01,00226,typo
+"Phường Thanh Bìnj, Thành phố Hải Dương, Tỉnh Hải Dương",31,10532,typo
+"Xã Thổ Bìnj, Huyện Lâm Bình, Tỉnh Tuyên Quang",08,02296,typo
+"Phường Vĩnh Nuơn, Thành phố Châu Đốc, Tỉnh An Giang",91,30316,typo
+"Xã Vĩh Xương, Thị xã Tân Châu, Tỉnh An Giang",91,30385,typo
+"Thị trấn Ci Lăng, Huyện Chi Lăng, Tỉnh Lạng Sơn",20,06463,typo
+"Xã Vsng San, Huyện Mường Tè, Tỉnh Lai Châu",12,03460,typo
+"Xã Văn Hós, Huyện Tuyên Hóa, Tỉnh Quảng Bình",44,18997,typo
+"Xã Hưpng Vĩnh, Huyện Hương Khê, Tỉnh Hà Tĩnh",42,18544,typo
+"Xã Bản Phiệy, Huyện Bảo Thắng, Tỉnh Lào Cai",15,02647,typo
+"Xã Cao Viê, Huyện Thanh Oai, Thành phố Hà Nội",01,10126,typo
+"Xã Vệit Thắng, Huyện Phú Tân, Tỉnh Cà Mau",96,32227,typo
+"Phường Bắv Hà, Thành phố Hà Tĩnh, Tỉnh Hà Tĩnh",42,18073,typo
+"Xã Bình Nho, Huyện Gò Công Tây, Tỉnh Tiền Giang",82,28660,typo
+"Xã Liên Phưng, Thành phố Hưng Yên, Tỉnh Hưng Yên",33,11953,typo
+"Xã Phú hành A, Huyện Tam Nông, Tỉnh Đồng Tháp",82,30034,typo
+"Xã Ngho Vạn, Huyện Nghi Lộc, Tỉnh Nghệ An",40,17827,typo
+"Phường Gia Hộo, Quận Phú Xuân, Thành phố Huế",46,19753,typo
+"Xã Long hPước, Huyện Long Thành, Tỉnh Đồng Nai",75,26413,typo
+"Xã Tam Táhi, Huyện Tương Dương, Tỉnh Nghệ An",40,16936,typo
+"Xã Quảng fịnh, Huyện Quảng Xương, Tỉnh Thanh Hóa",38,16438,typo
+"Xã Njị Long, Huyện Càng Long, Tỉnh Trà Vinh",86,29302,typo
+"Phường Đsc Sơn, Thành phố Phổ Yên, Tỉnh Thái Nguyên",19,05860,typo
+"Phường Hưgn Lợi, Quận Ninh Kiều, Thành phố Cần Thơ",92,31147,typo
+"Thị trấn Cầu Git, Huyện Quỳnh Lưu, Tỉnh Nghệ An",40,17179,typo
+"Xã Cá Hưng, Huyện Phù Cát, Tỉnh Bình Định",52,21901,typo
+"Phường Chímh Gián, Quận Thanh Khê, Thành phố Đà Nẵng",48,20209,typo
+"Xã Hnạh Lâm, Huyện Thanh Chương, Tỉnh Nghệ An",40,17722,typo
+"Xã Vệit Ngọc, Huyện Tân Yên, Tỉnh Bắc Giang",24,07351,typo
+"Xã Ea Klu, Huyện Krông Pắc, Tỉnh Đắk Lắk",66,24496,typo
+"Xã Phơưng Tú, Huyện Ứng Hòa, Thành phố Hà Nội",01,10354,typo
+"Xã Đắk t'Moan, Thành phố Gia Nghĩa, Tỉnh Đắk Nông",68,24615,typo
+"Xã Triờng Sơn, Huyện Đức Thọ, Tỉnh Hà Tĩnh",42,18244,typo
+"Phường Nma Sơn, Thành phố Tam Điệp, Tỉnh Ninh Bình",37,14365,typo
+"Xã Thiy Tây, Huyện Thạnh Hóa, Tỉnh Long An",80,27865,typo
+"Phường Hươn Văn, Thị xã Hương Trà, Thành phố Huế",46,19996,typo
+"Phường Bửi Long, Thành phố Biên Hòa, Tỉnh Đồng Nai",75,26041,typo
+"Xã Chinềg Phung, Huyện Sông Mã, Tỉnh Sơn La",14,04186,typo
+"Xã Sôg Trà, Huyện Hiệp Đức, Tỉnh Quảng Nam",48,20770,typo
+"Phường Kinh Bắc, Tỉnh Bắc Ninh",24,09187,no_district
+"Xã Xuân Phú, Tỉnh Nam Định",37,14104,no_district
+"Phường Mỹ Xuân, Tỉnh Bà Rịa - Vũng Tàu",79,26704,no_district
+"Xã Sơn Tân, Tỉnh Quảng Ngãi",51,21340,no_district
+"Xã Văn Môn, Tỉnh Bắc Ninh",24,09238,no_district
+"Phường Thiên Hương, Thành phố Hải Phòng",31,11557,no_district
+"Xã Hòa Thắng, Tỉnh Lạng Sơn",20,06457,no_district
+"Thị trấn Thọ Xuân, Tỉnh Thanh Hóa",38,15499,no_district
+"Phường 11, Thành phố Hồ Chí Minh",79,27364,no_district
+"Xã Thái Phương, Tỉnh Thái Bình",33,12634,no_district
+"Phường Xuất Hóa, Tỉnh Bắc Kạn",19,01843,no_district
+"Xã An Hòa Thịnh, Tỉnh Hà Tĩnh",42,18163,no_district
+"Xã Công Chính, Tỉnh Thanh Hóa",38,16369,no_district
+"Xã Phúc Khoa, Tỉnh Lai Châu",12,03601,no_district
+"Xã Lìa, Tỉnh Quảng Trị",44,19489,no_district
+"Phường Vĩnh Lạc, Tỉnh Kiên Giang",91,30742,no_district
+"Xã Ia Tô, Tỉnh Gia Lai",52,23776,no_district
+"Thị trấn Nà Phặc, Tỉnh Bắc Kạn",19,01936,no_district
+"Xã Diễn Phong, Tỉnh Nghệ An",40,17416,no_district
+"Xã Quảng Phước, Thành phố Huế",46,19867,no_district
+"Xã Đồng Ruộng, Tỉnh Hoà Bình",25,04873,no_district
+"Phường An Đồng, Thành phố Hải Phòng",31,11617,no_district
+"Xã Đa Lộc, Tỉnh Phú Yên",66,22090,no_district
+"Thị trấn Cái Tàu Hạ, Tỉnh Đồng Tháp",82,30244,no_district
+"Phường Hưng Lợi, Thành phố Cần Thơ",92,31147,no_district
+"Xã Thuận Hóa, Tỉnh Quảng Bình",44,18949,no_district
+"Xã Tam Tiến, Tỉnh Bắc Giang",24,07264,no_district
+"Phường Hai Bà Trưng, Tỉnh Vĩnh Phúc",25,08740,no_district
+"Xã Lộc Lâm, Tỉnh Lâm Đồng",68,25063,no_district
+"Thị trấn Đà Bắc, Tỉnh Hoà Bình",25,04831,no_district
+"Xã Sơn Trung, Tỉnh Quảng Ngãi",51,21319,no_district
+"Thị trấn Vĩnh Tường, Tỉnh Vĩnh Phúc",25,09076,no_district
+"Xã Thanh Hòa, Tỉnh Bình Phước",75,25308,no_district
+"Phường Thọ Xương, Tỉnh Bắc Giang",24,07210,no_district
+"Xã Hướng Việt, Tỉnh Quảng Trị",44,19435,no_district
+"Xã A Vao, Tỉnh Quảng Trị",44,19588,no_district
+"Xã Xuân Thành, Tỉnh Nghệ An",40,17569,no_district
+"Xã Vạn Phúc, Thành phố Hà Nội",01,00685,no_district
+"Phường Nam Ngạn, Tỉnh Thanh Hóa",38,14758,no_district
+"Xã Quảng Trường, Tỉnh Thanh Hóa",38,16489,no_district
+"Xã Yên Sở, Thành phố Hà Nội",01,09856,no_district
+"Phường Long Xuyên, Tỉnh Hải Dương",31,10675,no_district
+"Xã Hoàng Đồng, Tỉnh Lạng Sơn",20,05986,no_district
+"Xã Bắc Sơn, Tỉnh Thái Bình",33,12631,no_district
+"Xã Diên Sơn, Tỉnh Khánh Hòa",56,22657,no_district
+"Xã Tân Phú, Tỉnh Hậu Giang",92,31480,no_district
+"Xã Nam Động, Tỉnh Thanh Hóa",38,14908,no_district
+"Xã Thành Hòa, Tỉnh Lạng Sơn",20,06154,no_district
+"Xã Sơn Giang, Tỉnh Quảng Ngãi",51,21307,no_district
+"Xã Hòa Mục, Tỉnh Bắc Kạn",19,02104,no_district
+"Xã Ninh Tân, Tỉnh Khánh Hòa",56,22597,no_district
+"Xã Kim Tân, Tỉnh Hải Dương",31,10792,no_district
+"Xã Hải Giang, Tỉnh Nam Định",37,14281,no_district
+"Xã Hưng Điền B, Tỉnh Long An",80,27727,no_district
+"Phường 8, Tỉnh Bạc Liêu",96,31825,no_district
+"Xã Lộc Sơn, Tỉnh Thanh Hóa",38,16012,no_district
+"Xã Phong Minh, Tỉnh Bắc Giang",24,07534,no_district
+"Xã Hương Trạch, Tỉnh Hà Tĩnh",42,18547,no_district
+"Phường Hồng Thái, Tỉnh Bắc Giang",24,07777,no_district
+"Thị trấn Cốc Pài, Tỉnh Hà Giang",08,01096,no_district
+"Xã Hướng Phùng, Tỉnh Quảng Trị",44,19441,no_district
+"Xã Bằng Hữu, Tỉnh Lạng Sơn",20,06475,no_district
+"Xã Chiềng Kheo, Tỉnh Sơn La",14,04132,no_district
+"Xã Thượng Bình, Tỉnh Hà Giang",08,01165,no_district
+"Xã Quốc Tuấn, Thành phố Hải Phòng",31,11647,no_district
+"Xã Đồng Tiến, Tỉnh Hưng Yên",33,12238,no_district
+"Xã Quảng Thạch, Tỉnh Thanh Hóa",38,16549,no_district
+"Phường Bắc Sơn, Tỉnh Thái Nguyên",19,05857,no_district
+"Thị trấn Chí Thạnh, Tỉnh Phú Yên",66,22114,no_district
+"Xã Yên Giả, Tỉnh Bắc Ninh",24,09313,no_district
+"Xã Cốc Đán, Tỉnh Bắc Kạn",19,01954,no_district
+"Xã Bình Lợi, Thành phố Hồ Chí Minh",79,27610,no_district
+"Xã Bằng Phúc, Tỉnh Bắc Kạn",19,01933,no_district
+"Phường Dĩnh Kế, Tỉnh Bắc Giang",24,07210,no_district
+"Xã Xuân Dục, Tỉnh Hưng Yên",33,12133,no_district
+"Xã Cự Nẫm, Tỉnh Quảng Bình",44,19141,no_district
+"Xã Minh Thanh, Tỉnh Tuyên Quang",08,02554,no_district
+"Xã Tào Sơn, Tỉnh Nghệ An",40,17365,no_district
+"Xã Như Cố, Tỉnh Bắc Kạn",19,02086,no_district
+"Xã Chi Thiết, Tỉnh Tuyên Quang",08,02608,no_district
+"Xã Tri Lễ, Tỉnh Nghệ An",40,16756,no_district
+"Xã Phước Hậu, Tỉnh Long An",80,28165,no_district
+"Xã Vĩnh Tân, Tỉnh Bình Thuận",68,22981,no_district
+"Phường Hiệp Tân, Tỉnh Tây Ninh",80,25633,no_district
+"Xã Triệu Trung, Tỉnh Quảng Trị",44,19654,no_district
+"Xã Chân Lý, Tỉnh Hà Nam",37,13579,no_district
+"Xã Hưng Phú, Tỉnh Sóc Trăng",92,31579,no_district
+"Xã Lũng Nặm, Tỉnh Cao Bằng",04,01393,no_district
+"Phường Trà Lồng, Tỉnh Hậu Giang",92,31480,no_district
+"Xã Trường Minh, Tỉnh Thanh Hóa",38,16348,no_district
+"Xã Bar Măih, Tỉnh Gia Lai",52,23947,no_district
+"Xã Tân Dân, Tỉnh Cà Mau",96,32152,no_district
+"Phường Bồng Lai, Tỉnh Bắc Ninh",24,09295,no_district
+"Xã Nàng Đôn, Tỉnh Hà Giang",08,01057,no_district
+"Phường Ô Quý Hồ, Tỉnh Lào Cai",15,03006,no_district
+"Xã Dền Sáng, Tỉnh Lào Cai",15,02707,no_district
+"Xã Ba Điền, Tỉnh Quảng Ngãi",51,21490,no_district
+"Xã Trung Thành Tây, Tỉnh Vĩnh Long",86,29668,no_district
+"Xã Di Trạch, Thành phố Hà Nội",01,09832,no_district
+"Xã Mường Than, Tỉnh Lai Châu",12,03595,no_district
+"Phường Đằng Lâm, Thành phố Hải Phòng",31,11413,no_district
+"Phường Ngọc Hà, Tỉnh Hà Giang",08,00691,no_district
+"Phường Bình Thuận, Thành phố Hồ Chí Minh",79,27478,no_district
+"Xã Thạnh Phú, Tỉnh Tiền Giang",82,28537,no_district
+"Xã Hiền Kiệt, Tỉnh Thanh Hóa",38,14896,no_district
+"Xã Thanh Hóa, Tỉnh Quảng Bình",44,18958,no_district
+"Xã Phước Kiển, Thành phố Hồ Chí Minh",79,27655,no_district
+"Xã Thạnh Tây, Tỉnh Tây Ninh",80,25486,no_district
+"Xã Tạ An Khương Đông, Tỉnh Cà Mau",96,32155,no_district
+"Thị trấn M'Drắk, Tỉnh Đắk Lắk",66,24412,no_district
+"Xã Duy Ninh, Tỉnh Quảng Bình",44,19225,no_district
+"Xã Đức Phổ, Tỉnh Lâm Đồng",68,25180,no_district
+"Xã Phú Hữu, Tỉnh Sóc Trăng",92,31654,no_district
+"Xã Châu Khê, Tỉnh Nghệ An",40,17248,no_district
+"Phường Lộc Hưng, Tỉnh Tây Ninh",80,25732,no_district
+"Xã Vĩnh Trinh, Thành phố Cần Thơ",92,31237,no_district
+"Xã Bình Hẻm, Tỉnh Hoà Bình",25,05305,no_district
+"Phường Giếng Đáy, Tỉnh Quảng Ninh",22,06661,no_district
+"Xã Tân Trào, Thành phố Hải Phòng",31,11728,no_district
+"Xã Trung Kiên, Tỉnh Vĩnh Phúc",25,09052,no_district
+"Phường Quảng Châu, Tỉnh Thanh Hóa",38,16531,no_district
+"Xã Sơn Phú, Tỉnh Bến Tre",86,28777,no_district
+"Xã Song Giang, Tỉnh Bắc Ninh",24,09469,no_district
+"Xã Trường Sơn, Tỉnh Thanh Hóa",38,16348,no_district
+"Xã Nhị Long Phú, Tỉnh Trà Vinh",86,29266,no_district
+"Xã Tiên Mỹ, Tỉnh Quảng Nam",48,20854,no_district
+"Thị trấn Mù Cang Chải, Tỉnh Yên Bái",15,04456,no_district
+"Xã Ẳng Tở, Tỉnh Điện Biên",11,03301,no_district
+"Xã Chiềng Sinh, Tỉnh Điện Biên",11,03283,no_district
+"Xã Khánh Thạnh Tân, Tỉnh Bến Tre",86,28948,no_district
+"Xã Suối Bu, Tỉnh Yên Bái",15,04672,no_district
+"Xã Bảo Thắng, Tỉnh Nghệ An",40,16855,no_district
+"Xã Hồng Trị, Tỉnh Cao Bằng",04,01321,no_district
+"Xã Xuân Lộc, Tỉnh Thanh Hóa",38,15763,no_district
+"Xã Tứ Cường, Tỉnh Hải Dương",31,11239,no_district
+"Xã Thành Minh, Tỉnh Thanh Hóa",38,15229,no_district
+"Xã Thanh Phú, Tỉnh Long An",80,27991,no_district
+"Xã Trường Giang, Tỉnh Thanh Hóa",38,16348,no_district
+"Xã Tịnh Thiện, Tỉnh Quảng Ngãi",51,21211,no_district
+"Xã Noong Luống, Tỉnh Điện Biên",11,03349,no_district
+"Xã Hồng Sơn, Tỉnh Tuyên Quang",08,02608,no_district
+"Thị trấn Mađaguôi, Tỉnh Lâm Đồng",68,25099,no_district
+"Xã Tân Trường, Tỉnh Hải Dương",31,10930,no_district
+"Xã Măng Bút, Tỉnh Kon Tum",51,23455,no_district
+"Xã Gia Lộc, Tỉnh Lạng Sơn",20,06475,no_district
+"Phường Chính Gián, Thành phố Đà Nẵng",48,20209,no_district
+"Xã Phú Thành, Tỉnh An Giang",91,30409,no_district
+"Xã Trường Thành, Thành phố Hải Phòng",31,11635,no_district
+"Xã Nam Xuân, Tỉnh Đắk Nông",68,24678,no_district
+"Xã Long Hưng B, Tỉnh Đồng Tháp",82,30184,no_district
+"Tỉnh Nghệ An, Huyện Anh Sơn, Xã Cao Sơn",40,17380,reordered
+"Tỉnh Yên Bái, Huyện Văn Chấn, Xã Nghĩa Tâm",15,04711,reordered
+"Tỉnh Quảng Nam, Huyện Phước Sơn, Xã Phước Thành",48,20752,reordered
+"Tỉnh Hà Nam, Huyện Lý Nhân, Xã Nhân Thịnh",37,13609,reordered
+"Tỉnh An Giang, Huyện Chợ Mới, Xã An Thạnh Trung",91,30664,reordered
+"Tỉnh An Giang, Huyện Châu Phú, Xã Đào Hữu Cảnh",91,30481,reordered
+"Tỉnh Long An, Huyện Cần Đước, Xã Tân Trạch",80,28132,reordered
+"Tỉnh Quảng Nam, Huyện Nam Giang, Xã Đắc Pre",48,20716,reordered
+"Tỉnh Hà Tĩnh, Huyện Hương Khê, Xã Điền Mỹ",42,18502,reordered
+"Tỉnh Sơn La, Huyện Yên Châu, Xã Chiềng Sàng",14,04075,reordered
+"Tỉnh Lai Châu, Huyện Mường Tè, Xã Pa Ủ",12,03442,reordered
+"Tỉnh Lâm Đồng, Thành phố Bảo Lộc, Xã ĐamBri",68,24820,reordered
+"Tỉnh Cà Mau, Huyện Đầm Dơi, Xã Tân Đức",96,32167,reordered
+"Tỉnh Hoà Bình, Huyện Lạc Sơn, Xã Xuất Hóa",25,05305,reordered
+"Tỉnh Hưng Yên, Huyện Khoái Châu, Xã Đông Tảo",33,12070,reordered
+"Tỉnh Vĩnh Phúc, Huyện Tam Đảo, Xã Đạo Trù",25,08914,reordered
+"Thành phố Huế, Thị xã Hương Trà, Xã Hương Bình",46,20035,reordered
+"Tỉnh Kon Tum, Thành phố Kon Tum, Xã Đoàn Kết",51,23326,reordered
+"Tỉnh Phú Thọ, Huyện Tam Nông, Xã Quang Húc",25,08467,reordered
+"Tỉnh Bình Phước, Thị xã Phước Long, Xã Phước Tín",75,25217,reordered
+"Tỉnh Nghệ An, Huyện Thanh Chương, Xã Thanh Sơn",40,17759,reordered
+"Thành phố Hà Nội, Huyện Gia Lâm, Xã Phù Đổng",01,00541,reordered
+"Tỉnh Hà Giang, Huyện Vị Xuyên, Xã Kim Linh",08,00706,reordered
+"Thành phố Hồ Chí Minh, Huyện Nhà Bè, Xã Phước Lộc",79,27655,reordered
+"Tỉnh Bắc Giang, Huyện Lạng Giang, Xã Quang Thịnh",24,07399,reordered
+"Tỉnh Nghệ An, Thị xã Hoàng Mai, Xã Quỳnh Lộc",40,17128,reordered
+"Tỉnh Đồng Tháp, Huyện Châu Thành, Xã An Phú Thuận",82,30244,reordered
+"Tỉnh Bến Tre, Huyện Bình Đại, Xã Long Hòa",86,29083,reordered
+"Tỉnh Thanh Hóa, Thành phố Thanh Hóa, Phường Quảng Tâm",38,16522,reordered
+"Tỉnh Nghệ An, Huyện Yên Thành, Xã Bắc Thành",40,17569,reordered
+"Tỉnh Bình Thuận, Huyện Tánh Linh, Thị trấn Lạc Tánh",68,23149,reordered
+"Tỉnh Vĩnh Long, Thị xã Bình Minh, Xã Mỹ Hòa",86,29770,reordered
+"Tỉnh Cà Mau, Huyện Trần Văn Thời, Xã Khánh Lộc",96,32095,reordered
+"Tỉnh Đồng Nai, Huyện Thống Nhất, Xã Gia Tân 1",75,26299,reordered
+"Thành phố Đà Nẵng, Quận Sơn Trà, Phường Mân Thái",48,20263,reordered
+"Tỉnh Đồng Tháp, Thành phố Cao Lãnh, Xã Mỹ Tân",82,29884,reordered
+"Tỉnh Hà Tĩnh, Huyện Hương Sơn, Xã Sơn Hồng",42,18160,reordered
+"Tỉnh Nam Định, Huyện Hải Hậu, Xã Hải Nam",37,14248,reordered
+"Tỉnh Thái Bình, Huyện Vũ Thư, Xã Nguyên Xá",33,12466,reordered
+"Tỉnh Bắc Ninh, Thị xã Quế Võ, Phường Bồng Lai",24,09295,reordered
+"Tỉnh Cao Bằng, Thành phố Cao Bằng, Xã Vĩnh Quang",04,01279,reordered
+"Tỉnh Bình Phước, Thị xã Bình Long, Xã Thanh Phú",75,25333,reordered
+"Tỉnh Bạc Liêu, Thành phố Bạc Liêu, Phường 2",96,31825,reordered
+"Tỉnh Hưng Yên, Huyện Ân Thi, Xã Bãi Sậy",33,12148,reordered
+"Thành phố Hồ Chí Minh, Quận Tân Phú, Phường Tây Thạnh",79,27013,reordered
+"Tỉnh Bình Định, Thành phố Quy Nhơn, Phường Nhơn Bình",52,21601,reordered
+"Tỉnh Quảng Bình, Thị xã Ba Đồn, Xã Quảng Hòa",44,19093,reordered
+"Tỉnh Bình Định, Huyện Phù Cát, Xã Cát Lâm",52,21868,reordered
+"Tỉnh Hà Giang, Huyện Yên Minh, Xã Du Tiến",08,00871,reordered
+"Tỉnh Vĩnh Long, Huyện Trà Ôn, Xã Trà Côn",86,29836,reordered
+"Tỉnh An Giang, Huyện Chợ Mới, Xã Long Giang",91,30658,reordered
+"Thành phố Hồ Chí Minh, Quận 3, Phường Võ Thị Sáu",79,27139,reordered
+"Tỉnh Hà Giang, Huyện Đồng Văn, Xã Lũng Thầu",08,00745,reordered
+"Tỉnh Lạng Sơn, Huyện Văn Quan, Xã Tri Lễ",20,06313,reordered
+"Tỉnh Thanh Hóa, Huyện Nông Cống, Xã Trường Sơn",38,16348,reordered
+"Tỉnh Quảng Ngãi, Huyện Bình Sơn, Xã Bình Chương",51,21100,reordered
+"Tỉnh Kon Tum, Huyện Đắk Glei, Xã Đăk Nhoong",51,23344,reordered
+"Tỉnh Vĩnh Phúc, Thành phố Vĩnh Yên, Phường Đồng Tâm",25,08707,reordered
+"Tỉnh Thanh Hóa, Huyện Bá Thước, Xã Điền Lư",38,14950,reordered
+"Tỉnh Lạng Sơn, Huyện Tràng Định, Xã Tân Minh",20,06037,reordered
+"Tỉnh Hưng Yên, Huyện Tiên Lữ, Xã Thụy Lôi",33,12364,reordered
+"Tỉnh Thái Bình, Thành phố Thái Bình, Xã Tân Bình",33,13225,reordered
+"Tỉnh Bến Tre, Huyện Mỏ Cày Nam, Xã Hương Mỹ",86,28981,reordered
+"Tỉnh Quảng Trị, Thành phố Đông Hà, Phường Đông Lễ",44,19351,reordered
+"Tỉnh Cao Bằng, Huyện Bảo Lạc, Xã Hồng An",04,01339,reordered
+"Tỉnh Ninh Thuận, Huyện Thuận Bắc, Xã Bắc Sơn",56,22852,reordered
+"Tỉnh Nghệ An, Huyện Đô Lương, Xã Nhân Sơn",40,17689,reordered
+"Tỉnh Quảng Bình, Huyện Minh Hóa, Xã Yên Hóa",44,18901,reordered
+"Tỉnh Quảng Bình, Huyện Tuyên Hóa, Xã Tiến Hóa",44,18997,reordered
+"Thành phố Hải Phòng, Huyện Tiên Lãng, Xã Vinh Quang",31,11809,reordered
+"Tỉnh Quảng Bình, Huyện Lệ Thủy, Xã Ngư Thủy Bắc",44,19255,reordered
+"Tỉnh Đồng Tháp, Huyện Lấp Vò, Xã Bình Thành",82,30169,reordered
+"Tỉnh Thanh Hóa, Huyện Triệu Sơn, Xã Thọ Tân",38,15763,reordered
+"Tỉnh Lâm Đồng, Huyện Di Linh, Thị trấn Di Linh",68,25000,reordered
+"Tỉnh Lào Cai, Huyện Bảo Thắng, Xã Phú Nhuận",15,02908,reordered
+"Tỉnh Kiên Giang, Huyện Giồng Riềng, Xã Ngọc Thuận",91,30928,reordered
+"Tỉnh Thanh Hóa, Huyện Triệu Sơn, Xã Thọ Cường",38,15754,reordered
+"Tỉnh Ninh Bình, Thành phố Hoa Lư, Phường Vân Giang",37,14329,reordered
+"Tỉnh Điện Biên, Huyện Tủa Chùa, Thị trấn Tủa Chùa",11,03217,reordered
+"Tỉnh Thanh Hóa, Thành phố Sầm Sơn, Xã Quảng Minh",38,16516,reordered
+"Thành phố Hà Nội, Huyện Mê Linh, Xã Tiến Thắng",01,08995,reordered
+"Tỉnh Bắc Kạn, Huyện Na Rì, Xã Trần Phú",19,02176,reordered
+"Tỉnh Sơn La, Thị xã Mộc Châu, Xã Chiềng Hắc",14,03980,reordered
+"Tỉnh Thanh Hóa, Huyện Triệu Sơn, Xã Thái Hòa",38,15715,reordered
+"Tỉnh Phú Yên, Huyện Tuy An, Xã An Dân",66,22114,reordered
+"Tỉnh Lâm Đồng, Huyện Lạc Dương, Xã Đưng K'Nớ",68,24853,reordered
+"Thành phố Huế, Huyện A Lưới, Xã A Ngo",46,20044,reordered
+"Tỉnh Tuyên Quang, Huyện Hàm Yên, Xã Thành Long",08,02407,reordered
+"Thành phố Hồ Chí Minh, Quận 10, Phường 13",79,27163,reordered
+"Tỉnh Nghệ An, Huyện Nghi Lộc, Xã Nghi Quang",40,17866,reordered
+"Tỉnh Sơn La, Huyện Mai Sơn, Xã Chiềng Mung",14,04123,reordered
+"Tỉnh Hà Giang, Huyện Quản Bạ, Xã Tả Ván",08,00892,reordered
+"Tỉnh Trà Vinh, Thị xã Duyên Hải, Phường 1",86,29512,reordered
+"Tỉnh Bà Rịa - Vũng Tàu, Thành phố Phú Mỹ, Xã Sông Xoài",79,26725,reordered
+"Tỉnh Quảng Trị, Huyện Vĩnh Linh, Xã Vĩnh Sơn",44,19405,reordered
+"Tỉnh Bắc Kạn, Huyện Pác Nặm, Xã Xuân La",19,01882,reordered
+"Tỉnh Bến Tre, Huyện Mỏ Cày Nam, Xã An Thạnh",86,28903,reordered
+"Tỉnh Thái Nguyên, Thành phố Sông Công, Phường Thắng Lợi",19,05518,reordered
+"Tỉnh Quảng Nam, Huyện Duy Xuyên, Xã Duy Tân",48,20611,reordered
+"Tỉnh Bến Tre, Huyện Bình Đại, Xã Thừa Đức",86,29107,reordered
+"Tỉnh Bình Định, Huyện Hoài Ân, Xã Ân Mỹ",52,21697,reordered
+"Tỉnh Long An, Thành phố Tân An, Phường 5",80,27694,reordered
+"Tỉnh Ninh Thuận, Huyện Bác Ái, Xã Phước Tân",56,22786,reordered
+"Tỉnh Lâm Đồng, Thành phố Bảo Lộc, Xã Lộc Nga",68,24829,reordered
+"Tỉnh Bến Tre, Huyện Bình Đại, Xã Long Định",86,29062,reordered
+"Tỉnh Nam Định, Huyện Ý Yên, Xã Yên Lương",37,13864,reordered
+"Tỉnh Cao Bằng, Huyện Thạch An, Xã Trọng Con",04,01786,reordered
+"Tỉnh Cao Bằng, Huyện Hà Quảng, Xã Cải Viên",04,01414,reordered
+"Tỉnh Trà Vinh, Huyện Duyên Hải, Xã Đôn Châu",86,29497,reordered
+"Thành phố Cần Thơ, Huyện Thới Lai, Xã Đông Thuận",92,31282,reordered
+"Tỉnh Khánh Hòa, Thị xã Ninh Hòa, Xã Ninh Xuân",56,22576,reordered
+"Tỉnh Nghệ An, Thành phố Vinh, Phường Hưng Dũng",40,16690,reordered
+"Tỉnh Yên Bái, Huyện Văn Chấn, Xã Nậm Mười",15,04651,reordered
+"Tỉnh Kon Tum, Huyện Kon Rẫy, Thị trấn Đăk Rve",51,23479,reordered
+"Tỉnh Điện Biên, Huyện Điện Biên, Xã Pa Thơm",11,03349,reordered
+"Tỉnh Sơn La, Huyện Sông Mã, Xã Đứa Mòn",14,04183,reordered
+"Tỉnh Bình Dương, Thành phố Thủ Dầu Một, Phường Phú Thọ",79,25747,reordered
+"Tỉnh Phú Yên, Huyện Tuy An, Xã An Thạch",66,22120,reordered
+"Tỉnh Thanh Hóa, Thành phố Thanh Hóa, Phường Quảng Hưng",38,16522,reordered
+"Tỉnh Bắc Kạn, Huyện Chợ Đồn, Xã Yên Phong",19,02083,reordered
+"Tỉnh Yên Bái, Huyện Yên Bình, Xã Xuân Long",15,04726,reordered
+"Tỉnh Yên Bái, Huyện Trấn Yên, Xã Báo Đáp",15,04498,reordered
+"Tỉnh Cao Bằng, Huyện Hạ Lang, Xã Minh Long",04,01537,reordered
+"Tỉnh Lai Châu, Huyện Sìn Hồ, Xã Phăng Sô Lin",12,03478,reordered
+"Tỉnh Yên Bái, Huyện Văn Chấn, Xã Tân Thịnh",15,04699,reordered
+"Tỉnh Quảng Ninh, Thành phố Cẩm Phả, Phường Cẩm Trung",22,06793,reordered
+"Tỉnh Lạng Sơn, Huyện Đình Lập, Xã Châu Sơn",20,06637,reordered
+"Tỉnh Hà Nam, Huyện Thanh Liêm, Xã Thanh Nguyên",37,13495,reordered
+"Thành phố Hà Nội, Huyện Đan Phượng, Xã Tân Hội",01,09817,reordered
+"Tỉnh Thái Bình, Huyện Tiền Hải, Xã Đông Cơ",33,13003,reordered
+"Tỉnh Thanh Hóa, Thị xã Nghi Sơn, Xã Hải Nhân",38,16561,reordered
+"Tỉnh Thanh Hóa, Thị xã Nghi Sơn, Phường Mai Lâm",38,16645,reordered
+"Tỉnh Thái Bình, Huyện Quỳnh Phụ, Xã Châu Sơn",33,12532,reordered
+"Tỉnh Hà Tĩnh, Huyện Kỳ Anh, Xã Lâm Hợp",42,18838,reordered
+"Tỉnh Bình Phước, Huyện Hớn Quản, Xã Minh Đức",75,25349,reordered
+"Tỉnh Cao Bằng, Huyện Thạch An, Xã Kim Đồng",04,01792,reordered
+"Tỉnh Quảng Ngãi, Thành phố Quảng Ngãi, Phường Chánh Lộ",51,21025,reordered
+"Tỉnh Hà Tĩnh, Huyện Thạch Hà, Xã Ngọc Sơn",42,18634,reordered
+"Tỉnh Bình Định, Huyện Phù Cát, Xã Cát Hiệp",52,21871,reordered
+"Tỉnh Lạng Sơn, Huyện Bắc Sơn, Xã Long Đống",20,06325,reordered
+"Tỉnh Hải Dương, Thành phố Hải Dương, Xã An Thượng",31,10507,reordered
+"Tỉnh Đắk Lắk, Huyện Ea Súp, Xã Ia Lốp",66,24214,reordered
+"Tỉnh Hậu Giang, Thị xã Long Mỹ, Phường Trà Lồng",92,31480,reordered
+"Tỉnh Thái Nguyên, Thành phố Thái Nguyên, Phường Quan Triều",19,05482,reordered
+"Thành phố Huế, Thị xã Phong Điền, Xã Phong Thạnh",46,19828,reordered
+"Tỉnh Phú Yên, Huyện Sơn Hòa, Xã Ea Chà Rang",66,22192,reordered
+"Tỉnh Ninh Bình, Huyện Yên Mô, Xã Yên Thắng",37,14725,reordered
+"Tỉnh Nghệ An, Huyện Đô Lương, Xã Thượng Sơn",40,17677,reordered
+"Tỉnh Hưng Yên, Thị xã Mỹ Hào, Phường Phan Đình Phùng",33,12103,reordered
+"Tỉnh Bình Định, Thị xã Hoài Nhơn, Phường Hoài Đức",52,21640,reordered
+xã an bình huyện thoại sơn tỉnh an giang,91,30691,no_commas
+xã hưng hà huyện tân hưng tỉnh long an,80,27727,no_commas
+xã ea sô huyện ea kar tỉnh đắk lắk,66,24376,no_commas
+xã bắc sơn thành phố móng cái tỉnh quảng ninh,22,06724,no_commas
+xã nga thủy huyện nga sơn tỉnh thanh hóa,38,16093,no_commas
+xã yên lạc huyện như thanh tỉnh thanh hóa,38,16264,no_commas
+xã nậm cắn huyện kỳ sơn tỉnh nghệ an,40,16837,no_commas
+xã hưng hòa huyện bàu bàng tỉnh bình dương,79,25837,no_commas
+thị trấn hùng sơn huyện đại từ tỉnh thái nguyên,19,05488,no_commas
+xã ea kly huyện krông pắc tỉnh đắk lắk,66,24496,no_commas
+xã gia hiệp huyện di linh tỉnh lâm đồng,68,25015,no_commas
+phường bình minh thị xã mộc châu tỉnh sơn la,14,04033,no_commas
+xã xuân thái huyện như thanh tỉnh thanh hóa,38,16258,no_commas
+xã nghĩa hưng huyện nghĩa đàn tỉnh nghệ an,40,16972,no_commas
+phường phú nhuận quận thuận hóa thành phố huế,46,19789,no_commas
+xã hùng cường thành phố hưng yên tỉnh hưng yên,33,11983,no_commas
+xã yên bình huyện vĩnh tường tỉnh vĩnh phúc,25,09079,no_commas
+xã ba trinh huyện kế sách tỉnh sóc trăng,92,31561,no_commas
+xã cư yên huyện lương sơn tỉnh hoà bình,25,04960,no_commas
+phường dương đông thành phố phú quốc tỉnh kiên giang,91,31078,no_commas
+thị trấn phú phong huyện tây sơn tỉnh bình định,52,21808,no_commas
+phường hương xuân thị xã hương trà thành phố huế,46,20017,no_commas
+xã quy mông huyện trấn yên tỉnh yên bái,15,04531,no_commas
+xã vũ đông thành phố thái bình tỉnh thái bình,33,12454,no_commas
+xã quảng chính huyện quảng xương tỉnh thanh hóa,38,16489,no_commas
+xã tùng bá huyện vị xuyên tỉnh hà giang,08,00925,no_commas
+xã tân nhựt huyện bình chánh thành phố hồ chí minh,79,27595,no_commas
+phường hợp minh thành phố yên bái tỉnh yên bái,15,04543,no_commas
+thị trấn thịnh long huyện hải hậu tỉnh nam định,37,14221,no_commas
+xã sơn phú huyện giồng trôm tỉnh bến tre,86,28777,no_commas
+phường 9 thành phố trà vinh tỉnh trà vinh,86,29242,no_commas
+xã thủy phù thị xã hương thủy thành phố huế,46,19960,no_commas
+xã lương phong huyện hiệp hòa tỉnh bắc giang,24,07840,no_commas
+xã bình văn huyện chợ mới tỉnh bắc kạn,19,02116,no_commas
+xã cẩm nhượng huyện cẩm xuyên tỉnh hà tĩnh,42,18676,no_commas
+xã sơn hải huyện kiên lương tỉnh kiên giang,91,30811,no_commas
+xã đổng xá huyện na rì tỉnh bắc kạn,19,02191,no_commas
+xã tân văn huyện lâm hà tỉnh lâm đồng,68,24871,no_commas
+xã lộc hòa huyện long hồ tỉnh vĩnh long,86,29611,no_commas
+phường 2 quận 10 thành phố hồ chí minh,79,27190,no_commas
+xã bình dương huyện bình sơn tỉnh quảng ngãi,51,21040,no_commas
+phường hội nghĩa thành phố tân uyên tỉnh bình dương,79,25915,no_commas
+xã ia pia huyện chư prông tỉnh gia lai,52,23926,no_commas
+xã cam nghĩa huyện cam lộ tỉnh quảng trị,44,19597,no_commas
+xã thanh trạch huyện bố trạch tỉnh quảng bình,44,19126,no_commas
+thị trấn tân nghĩa huyện hàm tân tỉnh bình thuận,68,23236,no_commas
+xã ngọk yêu huyện tu mơ rông tỉnh kon tum,51,23446,no_commas
+xã ya xiêr huyện sa thầy tỉnh kon tum,51,23548,no_commas
+xã thượng bình huyện bắc quang tỉnh hà giang,08,01165,no_commas
+xã nhất hòa huyện bắc sơn tỉnh lạng sơn,20,06376,no_commas
+xã vĩnh tuy huyện gò quao tỉnh kiên giang,91,30982,no_commas
+phường đại phúc thành phố bắc ninh tỉnh bắc ninh,24,09190,no_commas
+xã vĩnh hiệp huyện vĩnh thạnh tỉnh bình định,52,21796,no_commas
+xã giao an huyện lang chánh tỉnh thanh hóa,38,15043,no_commas
+xã quang hà huyện phú xuyên thành phố hà nội,01,10273,no_commas
+xã vị trung huyện vị thuỷ tỉnh hậu giang,92,31441,no_commas
+xã thanh bình huyện trảng bom tỉnh đồng nai,75,26254,no_commas
+xã phong nẫm thành phố phan thiết tỉnh bình thuận,68,22960,no_commas
+xã bản thi huyện chợ đồn tỉnh bắc kạn,19,02044,no_commas
+xã an hiệp huyện quỳnh phụ tỉnh thái bình,33,12499,no_commas
+phường hàng bạc quận hoàn kiếm thành phố hà nội,01,00070,no_commas
+xã mỹ lộc huyện phù mỹ tỉnh bình định,52,21739,no_commas
+xã thanh lâm huyện thanh chương tỉnh nghệ an,40,17818,no_commas
+xã tây phú huyện tây sơn tỉnh bình định,52,21835,no_commas
+xã vũ sơn huyện bắc sơn tỉnh lạng sơn,20,06364,no_commas
+thị trấn yên thịnh huyện yên mô tỉnh ninh bình,37,14701,no_commas
+xã tân hội huyện tân hiệp tỉnh kiên giang,91,30856,no_commas
+xã đông cơ huyện tiền hải tỉnh thái bình,33,13003,no_commas
+phường trần hưng đạo thành phố thái bình tỉnh thái bình,33,12452,no_commas
+xã tân tiến huyện krông pắc tỉnh đắk lắk,66,24526,no_commas
+xã thái an huyện quản bạ tỉnh hà giang,08,00901,no_commas
+xã hưng phong huyện giồng trôm tỉnh bến tre,86,29020,no_commas
+xã quảng tín huyện đắk r'lấp tỉnh đắk nông,68,24760,no_commas
+xã phước minh huyện thuận nam tỉnh ninh thuận,56,22897,no_commas
+phường cái khế quận ninh kiều thành phố cần thơ,92,31120,no_commas
+xã phú hội huyện đức trọng tỉnh lâm đồng,68,24958,no_commas
+xã đăk sao huyện tu mơ rông tỉnh kon tum,51,23416,no_commas
+xã điền thượng huyện bá thước tỉnh thanh hóa,38,14932,no_commas
+xã phú xuân huyện phú tân tỉnh an giang,91,30436,no_commas
+xã lộc thịnh huyện ngọc lặc tỉnh thanh hóa,38,15091,no_commas
+xã quang vĩnh huyện đức thọ tỉnh hà tĩnh,42,18262,no_commas
+xã đông kinh huyện đông hưng tỉnh thái bình,33,12745,no_commas
+xã trung lèng hồ huyện bát xát tỉnh lào cai,15,02728,no_commas
+xã văn lý huyện lý nhân tỉnh hà nam,37,13573,no_commas
+xã hòa tiến huyện krông pắc tỉnh đắk lắk,66,24490,no_commas
+phường phước mỹ thành phố phan rang-tháp chàm tỉnh ninh thuận,56,22741,no_commas
+xã cư huê huyện ea kar tỉnh đắk lắk,66,24373,no_commas
+xã vĩnh hậu a huyện hoà bình tỉnh bạc liêu,96,31927,no_commas
+phường đống đa thành phố pleiku tỉnh gia lai,52,23584,no_commas
+xã ninh phú thị xã ninh hòa tỉnh khánh hòa,56,22591,no_commas
+phường tân hòa thành phố hòa bình tỉnh hoà bình,25,04792,no_commas
+xã đông minh thành phố thanh hóa tỉnh thanh hóa,38,16378,no_commas
+xã thanh luông huyện điện biên tỉnh điện biên,11,03328,no_commas
+xã bình hẻm huyện lạc sơn tỉnh hoà bình,25,05305,no_commas
+xã lâu thượng huyện võ nhai tỉnh thái nguyên,19,05716,no_commas
+xã chư ngọc huyện krông pa tỉnh gia lai,52,24076,no_commas
+phường bình thuận quận 7 thành phố hồ chí minh,79,27478,no_commas
+xã hà tiến huyện hà trung tỉnh thanh hóa,38,15316,no_commas
+xã đạ pal huyện đạ huoai tỉnh lâm đồng,68,25138,no_commas
+xã minh đức thị xã việt yên tỉnh bắc giang,24,07777,no_commas
+thị trấn cầu giát huyện quỳnh lưu tỉnh nghệ an,40,17179,no_commas
+phường bằng an thị xã quế võ tỉnh bắc ninh,24,09247,no_commas
+xã lương an trà huyện tri tôn tỉnh an giang,91,30568,no_commas
+xã đồng phú huyện long hồ tỉnh vĩnh long,86,29584,no_commas
+xã hưng chính thành phố vinh tỉnh nghệ an,40,16681,no_commas
+xã yang nam huyện kông chro tỉnh gia lai,52,23824,no_commas
+xã tân hiệp huyện hớn quản tỉnh bình phước,75,25357,no_commas
+xã tân hiệp huyện long thành tỉnh đồng nai,75,26422,no_commas
+xã quảng khê huyện quảng xương tỉnh thanh hóa,38,16489,no_commas
+xã trà nam huyện nam trà my tỉnh quảng nam,48,20950,no_commas
+xã võng xuyên huyện phúc thọ thành phố hà nội,01,09739,no_commas
+xã đại lào thành phố bảo lộc tỉnh lâm đồng,68,24841,no_commas
+xã sơn vi huyện lâm thao tỉnh phú thọ,25,08521,no_commas
+phường hương chữ thị xã hương trà thành phố huế,46,20017,no_commas
+xã hoàng kim huyện mê linh thành phố hà nội,01,08980,no_commas
+phường long thạnh thị xã tân châu tỉnh an giang,91,30376,no_commas
+xã vĩnh thành huyện thạnh trị tỉnh sóc trăng,92,31777,no_commas
+phường ngọc sơn quận kiến an thành phố hải phòng,31,11446,no_commas
+xã phước an huyện hớn quản tỉnh bình phước,75,25351,no_commas
+phường đậu liêu thị xã hồng lĩnh tỉnh hà tĩnh,42,18118,no_commas
+xã nam xuân huyện krông nô tỉnh đắk nông,68,24678,no_commas
+xã hoàng văn thụ huyện bình gia tỉnh lạng sơn,20,06112,no_commas
+xã kim lũ huyện sóc sơn thành phố hà nội,01,00430,no_commas
+xã đắk r’măng huyện đăk glong tỉnh đắk nông,68,24637,no_commas
+xã phan tiến huyện bắc bình tỉnh bình thuận,68,23023,no_commas
+xã cư an huyện đăk pơ tỉnh gia lai,52,23614,no_commas
+xã sơn phú huyện định hóa tỉnh thái nguyên,19,05605,no_commas
+phường 4 thành phố mỹ tho tỉnh tiền giang,82,28249,no_commas
+xã xuân an thị xã an khê tỉnh gia lai,52,23629,no_commas
+thị trấn văn giang huyện văn giang tỉnh hưng yên,33,12019,no_commas
+xã kim anh huyện kim thành tỉnh hải dương,31,10750,no_commas
+phường văn chương quận đống đa thành phố hà nội,01,00226,no_commas
+xã gio an huyện gio linh tỉnh quảng trị,44,19537,no_commas
+phường mỹ xá thành phố nam định tỉnh nam định,37,13699,no_commas
+xã vĩnh sơn huyện vĩnh thạnh tỉnh bình định,52,21787,no_commas
+xã hòa lạc huyện phú tân tỉnh an giang,91,30430,no_commas
+xã sơn hóa huyện tuyên hóa tỉnh quảng bình,44,18949,no_commas
+xã mỹ lý huyện kỳ sơn tỉnh nghệ an,40,16816,no_commas
+xã nông trường huyện triệu sơn tỉnh thanh hóa,38,15766,no_commas
+xã đắk nang huyện krông nô tỉnh đắk nông,68,24712,no_commas
+xã thanh quang huyện thanh hà tỉnh hải dương,31,10882,no_commas
+phường 14 quận 3 thành phố hồ chí minh,79,27142,no_commas
+xã quế long huyện quế sơn tỉnh quảng nam,48,20641,no_commas
+xã an ninh tây huyện đức hòa tỉnh long an,80,27943,no_commas
+xã ayun hạ huyện phú thiện tỉnh gia lai,52,24049,no_commas
+phường song khê thành phố bắc giang tỉnh bắc giang,24,07696,no_commas
+xã đức liễu huyện bù đăng tỉnh bình phước,75,25417,no_commas
+xã thanh sơn huyện thanh chương tỉnh nghệ an,40,17759,no_commas
+xã xuân thượng huyện xuân trường tỉnh nam định,37,14095,no_commas
+xã thuận hòa huyện vị xuyên tỉnh hà giang,08,00922,no_commas
+"Số 171, ngõ 53, Xã Đức Lập Hạ, Huyện Đức Hòa, Tỉnh Long An",80,27964,with_street
+"Số 293, ngõ 15, Xã Yên Thổ, Huyện Bảo Lâm, Tỉnh Cao Bằng",04,01318,with_street
+"Số 25, ngõ 29, Xã Hoằng Hà, Huyện Hoằng Hóa, Tỉnh Thanh Hóa",38,15865,with_street
+"Số 144, ngõ 10, Xã Thủy Liễu, Huyện Gò Quao, Tỉnh Kiên Giang",91,30958,with_street
+"Số 298, ngõ 37, Thị trấn Cổ Lễ, Huyện Trực Ninh, Tỉnh Nam Định",37,14026,with_street
+"Số 218, ngõ 56, Xã Văn Lang, Huyện Hạ Hoà, Tỉnh Phú Thọ",25,08134,with_street
+"Số 78, ngõ 20, Xã Đức Thành, Huyện Yên Thành, Tỉnh Nghệ An",40,17515,with_street
+"Số 197, ngõ 7, Xã Tân Huề, Huyện Thanh Bình, Tỉnh Đồng Tháp",82,30154,with_street
+"Số 200, ngõ 41, Xã Xuất Lễ, Huyện Cao Lộc, Tỉnh Lạng Sơn",20,06196,with_street
+"Số 6, ngõ 20, Xã Hàm Hiệp, Huyện Hàm Thuận Bắc, Tỉnh Bình Thuận",68,22960,with_street
+"Số 232, ngõ 35, Thị trấn Ba Tri, Huyện Ba Tri, Tỉnh Bến Tre",86,29110,with_street
+"Số 127, ngõ 59, Xã Văn Tiến, Huyện Yên Lạc, Tỉnh Vĩnh Phúc",25,09052,with_street
+"Số 253, ngõ 13, Phường Đồng Lạc, Thành phố Chí Linh, Tỉnh Hải Dương",31,10603,with_street
+"Số 169, ngõ 22, Xã Phước Trạch, Huyện Gò Dầu, Tỉnh Tây Ninh",80,25663,with_street
+"Số 105, ngõ 4, Phường Hòa Cường Bắc, Quận Hải Châu, Thành phố Đà Nẵng",48,20257,with_street
+"Số 109, ngõ 9, Phường Hồng Thái, Quận An Dương, Thành phố Hải Phòng",31,11617,with_street
+"Số 250, ngõ 53, Phường 10, Thành phố Sóc Trăng, Tỉnh Sóc Trăng",92,31684,with_street
+"Số 189, ngõ 31, Xã Tân Long, Huyện Thủ Thừa, Tỉnh Long An",80,28072,with_street
+"Số 136, ngõ 16, Xã Đăk Pling, Huyện Kông Chro, Tỉnh Gia Lai",52,23842,with_street
+"Số 211, ngõ 18, Xã Châu Can, Huyện Phú Xuyên, Thành phố Hà Nội",01,10330,with_street
+"Số 136, ngõ 17, Xã Nhân Chính, Huyện Lý Nhân, Tỉnh Hà Nam",37,13597,with_street
+"Số 140, ngõ 47, Xã Cao Xá, Huyện Tân Yên, Tỉnh Bắc Giang",24,07339,with_street
+"Số 137, ngõ 26, Xã Tung Chung Phố, Huyện Mường Khương, Tỉnh Lào Cai",15,02761,with_street
+"Số 180, ngõ 9, Xã Long Tân, Huyện Dầu Tiếng, Tỉnh Bình Dương",79,25792,with_street
+"Số 95, ngõ 48, Xã Hoằng Trạch, Huyện Hoằng Hóa, Tỉnh Thanh Hóa",38,15961,with_street
+"Số 151, ngõ 6, Xã Tân Hợp, Huyện Tân Kỳ, Tỉnh Nghệ An",40,17278,with_street
+"Số 89, ngõ 38, Phường 2, Quận 5, Thành phố Hồ Chí Minh",79,27301,with_street
+"Số 155, ngõ 25, Xã An Sơn, Thành phố Thuận An, Tỉnh Bình Dương",79,25978,with_street
+"Số 276, ngõ 46, Xã Liệp Tè, Huyện Thuận Châu, Tỉnh Sơn La",14,03757,with_street
+"Số 42, ngõ 19, Xã Tân Long, Huyện Phụng Hiệp, Tỉnh Hậu Giang",92,31408,with_street
+"Số 48, ngõ 8, Xã Nâm Nung, Huyện Krông Nô, Tỉnh Đắk Nông",68,24703,with_street
+"Số 247, ngõ 59, Phường Mỹ Xuyên, Thành phố Long Xuyên, Tỉnh An Giang",91,30307,with_street
+"Số 15, ngõ 43, Thị trấn Tân Thạnh, Huyện Tân Thạnh, Tỉnh Long An",80,27826,with_street
+"Số 63, ngõ 22, Xã Phong Vân, Huyện Ba Vì, Thành phố Hà Nội",01,09634,with_street
+"Số 254, ngõ 29, Xã An Hải, Huyện Ninh Phước, Tỉnh Ninh Thuận",56,22888,with_street
+"Số 11, ngõ 27, Xã Tân Thuận, Huyện Vĩnh Thuận, Tỉnh Kiên Giang",91,31069,with_street
+"Số 207, ngõ 5, Phường Hà Huy Tập, Thành phố Hà Tĩnh, Tỉnh Hà Tĩnh",42,18073,with_street
+"Số 253, ngõ 7, Xã Chiềng Hắc, Thị xã Mộc Châu, Tỉnh Sơn La",14,03980,with_street
+"Số 49, ngõ 28, Xã Hà Sơn, Huyện Hà Trung, Tỉnh Thanh Hóa",38,15316,with_street
+"Số 16, ngõ 38, Phường Mỹ Xá, Thành phố Nam Định, Tỉnh Nam Định",37,13699,with_street
+"Số 122, ngõ 16, Xã Ninh Tiến, Thành phố Hoa Lư, Tỉnh Ninh Bình",37,14329,with_street
+"Số 99, ngõ 11, Phường Xóm Củi, Quận 8, Thành phố Hồ Chí Minh",79,27427,with_street
+"Số 136, ngõ 60, Xã Vĩnh Lạc, Huyện Lục Yên, Tỉnh Yên Bái",15,04345,with_street
+"Số 57, ngõ 23, Xã Đông Ninh, Huyện Khoái Châu, Tỉnh Hưng Yên",33,12247,with_street
+"Số 79, ngõ 10, Xã Tiên Hải, Thành phố Hà Tiên, Tỉnh Kiên Giang",91,30781,with_street
+"Số 190, ngõ 15, Xã Hòa Thuận, Thành phố Buôn Ma Thuột, Tỉnh Đắk Lắk",66,24163,with_street
+"Số 233, ngõ 60, Xã Trà Ka, Huyện Bắc Trà My, Tỉnh Quảng Nam",48,20929,with_street
+"Số 258, ngõ 35, Xã Trung Tâm, Huyện Lục Yên, Tỉnh Yên Bái",15,04363,with_street
+"Số 40, ngõ 38, Xã Nậm Nhoóng, Huyện Quế Phong, Tỉnh Nghệ An",40,16756,with_street
+"Số 280, ngõ 37, Xã Phước An, Huyện Hớn Quản, Tỉnh Bình Phước",75,25351,with_street
+"Số 206, ngõ 24, Phường Trung Dũng, Thành phố Biên Hòa, Tỉnh Đồng Nai",75,26041,with_street
+"Số 18, ngõ 57, Xã Tiến Thắng, Huyện Gia Viễn, Tỉnh Ninh Bình",37,14500,with_street
+"Số 9, ngõ 52, Thị trấn Mèo Vạc, Huyện Mèo Vạc, Tỉnh Hà Giang",08,00769,with_street
+"Số 127, ngõ 43, Thị trấn Nam Phước, Huyện Duy Xuyên, Tỉnh Quảng Nam",48,20599,with_street
+"Số 20, ngõ 13, Thị trấn Di Linh, Huyện Di Linh, Tỉnh Lâm Đồng",68,25000,with_street
+"Số 267, ngõ 10, Xã Rạch Chèo, Huyện Phú Tân, Tỉnh Cà Mau",96,32227,with_street
+"Số 142, ngõ 25, Xã Quỳnh Phú, Huyện Gia Bình, Tỉnh Bắc Ninh",24,09454,with_street
+"Số 18, ngõ 58, Xã Đức Mỹ, Huyện Càng Long, Tỉnh Trà Vinh",86,29302,with_street
+"Số 272, ngõ 13, Xã Sơn Trung, Huyện Khánh Sơn, Tỉnh Khánh Hòa",56,22732,with_street
+"Số 282, ngõ 44, Xã Vũ Đoài, Huyện Vũ Thư, Tỉnh Thái Bình",33,13279,with_street
+"Số 259, ngõ 24, Xã Tân Bửu, Huyện Bến Lức, Tỉnh Long An",80,28003,with_street
+"Số 123, ngõ 2, Xã Ninh Quới, Huyện Hồng Dân, Tỉnh Bạc Liêu",96,31849,with_street
+"Số 112, ngõ 31, Thị trấn Phủ Thông, Huyện Bạch Thông, Tỉnh Bắc Kạn",19,01969,with_street
+"Số 291, ngõ 42, Xã Hưng Lễ, Huyện Giồng Trôm, Tỉnh Bến Tre",86,29044,with_street
+"Số 243, ngõ 20, Xã HBông, Huyện Chư Sê, Tỉnh Gia Lai",52,23971,with_street
+"Số 196, ngõ 55, Xã Tú Mịch, Huyện Lộc Bình, Tỉnh Lạng Sơn",20,06541,with_street
+"Số 250, ngõ 27, Xã Quang Trung, Thị xã Bỉm Sơn, Tỉnh Thanh Hóa",38,14818,with_street
+"Số 9, ngõ 44, Phường 5, Quận 11, Thành phố Hồ Chí Minh",79,27211,with_street
+"Số 85, ngõ 15, Xã Thạnh Đông B, Huyện Tân Hiệp, Tỉnh Kiên Giang",91,30850,with_street
+"Số 189, ngõ 35, Xã Liêm Túc, Huyện Thanh Liêm, Tỉnh Hà Nam",37,13483,with_street
+"Số 107, ngõ 43, Xã Phước Hòa, Huyện Bác Ái, Tỉnh Ninh Thuận",56,22786,with_street
+"Số 147, ngõ 18, Xã Thái Bảo, Huyện Gia Bình, Tỉnh Bắc Ninh",24,09475,with_street
+"Số 187, ngõ 28, Xã Chiềng Mai, Huyện Mai Sơn, Tỉnh Sơn La",14,04132,with_street
+"Số 219, ngõ 3, Xã Chiềng Sung, Huyện Mai Sơn, Tỉnh Sơn La",14,04108,with_street
+"Số 175, ngõ 18, Xã Mường Và, Huyện Sốp Cộp, Tỉnh Sơn La",14,04231,with_street
+"Số 114, ngõ 13, Xã Diên Phú, Thành phố Pleiku, Tỉnh Gia Lai",52,23563,with_street
+"Số 295, ngõ 35, Xã Phú Cần, Huyện Krông Pa, Tỉnh Gia Lai",52,24076,with_street
+"Số 81, ngõ 12, Xã Ia Phí, Huyện Chư Păh, Tỉnh Gia Lai",52,23749,with_street
+"Số 38, ngõ 1, Xã Ngam La, Huyện Yên Minh, Tỉnh Hà Giang",08,00847,with_street
+"Số 280, ngõ 11, Xã Cẩm Hưng, Huyện Cẩm Giàng, Tỉnh Hải Dương",31,10903,with_street
+"Số 299, ngõ 34, Xã An Thọ, Huyện Tuy An, Tỉnh Phú Yên",66,22153,with_street
+"Số 231, ngõ 45, Xã Phước Hòa, Huyện Tuy Phước, Tỉnh Bình Định",52,21970,with_street
+"Số 286, ngõ 16, Phường 1, Quận 4, Thành phố Hồ Chí Minh",79,27286,with_street
+"Số 33, ngõ 17, Xã Bàu Trâm, Thành phố Long Khánh, Tỉnh Đồng Nai",75,26080,with_street
+"Số 211, ngõ 49, Xã Cát Hanh, Huyện Phù Cát, Tỉnh Bình Định",52,21871,with_street
+"Số 68, ngõ 17, Phường 8, Thành phố Trà Vinh, Tỉnh Trà Vinh",86,29254,with_street
+"Số 48, ngõ 27, Xã Bình Phan, Huyện Chợ Gạo, Tỉnh Tiền Giang",82,28633,with_street
+"Số 228, ngõ 29, Xã Nam Cát, Huyện Nam Đàn, Tỉnh Nghệ An",40,17971,with_street
+"Số 71, ngõ 5, Xã Thiên Phủ, Huyện Quan Hóa, Tỉnh Thanh Hóa",38,14908,with_street
+"Số 72, ngõ 42, Thị trấn La Hà, Huyện Tư Nghĩa, Tỉnh Quảng Ngãi",51,21235,with_street
+"Số 36, ngõ 21, Xã Quỳnh Thanh, Huyện Quỳnh Lưu, Tỉnh Nghệ An",40,17176,with_street
+"Số 77, ngõ 34, Xã Vạn Thắng, Huyện Nông Cống, Tỉnh Thanh Hóa",38,16279,with_street
+"Số 293, ngõ 2, Xã Bản Lầu, Huyện Mường Khương, Tỉnh Lào Cai",15,02788,with_street
+"Số 252, ngõ 9, Xã Tam An, Huyện Long Đất, Tỉnh Bà Rịa - Vũng Tàu",79,26659,with_street
+"Số 297, ngõ 21, Xã Thái Thượng, Huyện Thái Thụy, Tỉnh Thái Bình",33,12922,with_street
+"Số 167, ngõ 39, Xã Trường Thịnh, Huyện Ứng Hòa, Thành phố Hà Nội",01,10369,with_street
+"Số 156, ngõ 14, Phường An Hòa, Thị xã Trảng Bàng, Tỉnh Tây Ninh",80,25708,with_street
+"Số 191, ngõ 58, Xã Nghĩa Hải, Huyện Nghĩa Hưng, Tỉnh Nam Định",37,13957,with_street
+"Số 97, ngõ 56, Phường 14, Quận 8, Thành phố Hồ Chí Minh",79,27427,with_street
+"Số 197, ngõ 24, Xã Hưng Chính, Thành phố Vinh, Tỉnh Nghệ An",40,16681,with_street
+"Số 290, ngõ 58, Xã Xốp, Huyện Đắk Glei, Tỉnh Kon Tum",51,23356,with_street
+"Số 238, ngõ 25, Thị trấn Lăng Can, Huyện Lâm Bình, Tỉnh Tuyên Quang",08,02266,with_street
+"Số 120, ngõ 36, Xã Liên Hồng, Thành phố Hải Dương, Tỉnh Hải Dương",31,11002,with_street
+"Số 91, ngõ 2, Phường Quán Toan, Quận Hồng Bàng, Thành phố Hải Phòng",31,11602,with_street
+"Số 74, ngõ 18, Xã Quang Long, Huyện Hạ Lang, Tỉnh Cao Bằng",04,01552,with_street
+"Số 42, ngõ 44, Xã Ích Hậu, Huyện Thạch Hà, Tỉnh Hà Tĩnh",42,18586,with_street
+"Số 189, ngõ 56, Xã Đồng Khởi, Huyện Châu Thành, Tỉnh Tây Ninh",80,25585,with_street
+"Số 131, ngõ 25, Xã Ayun, Huyện Mang Yang, Tỉnh Gia Lai",52,23798,with_street
+"Số 291, ngõ 49, Xã Hương Giang, Huyện Hương Khê, Tỉnh Hà Tĩnh",42,18532,with_street
+"Số 76, ngõ 38, Xã Phong Minh, Huyện Lục Ngạn, Tỉnh Bắc Giang",24,07534,with_street
+"Số 19, ngõ 5, Xã An Hòa, Huyện Tam Nông, Tỉnh Đồng Tháp",82,30019,with_street
+"Số 26, ngõ 36, Xã Phong Thạnh Tây, Thị xã Giá Rai, Tỉnh Bạc Liêu",96,31957,with_street
+"Số 95, ngõ 2, Xã Đạp Thanh, Huyện Ba Chẽ, Tỉnh Quảng Ninh",22,06979,with_street
+"Số 222, ngõ 25, Xã Quảng Trị, Huyện Đạ Huoai, Tỉnh Lâm Đồng",68,25138,with_street
+"Số 40, ngõ 41, Xã Long Hậu, Huyện Cần Giuộc, Tỉnh Long An",80,28159,with_street
+"Số 170, ngõ 5, Phường 7, Thành phố Đà Lạt, Tỉnh Lâm Đồng",68,24846,with_street
+"Số 235, ngõ 13, Xã Phú Hội, Huyện Nhơn Trạch, Tỉnh Đồng Nai",75,26485,with_street
+"Số 123, ngõ 41, Xã Vĩnh Trạch, Thành phố Bạc Liêu, Tỉnh Bạc Liêu",96,31834,with_street
+"Số 274, ngõ 36, Xã Na Cô Sa, Huyện Nậm Pồ, Tỉnh Điện Biên",11,03164,with_street
+"Số 132, ngõ 15, Xã Thụy Lôi, Huyện Tiên Lữ, Tỉnh Hưng Yên",33,12364,with_street
+"Số 42, ngõ 47, Xã Mường Bo, Thị xã Sa Pa, Tỉnh Lào Cai",15,03043,with_street
+"Số 289, ngõ 47, Phường 1, Thành phố Bạc Liêu, Tỉnh Bạc Liêu",96,31825,with_street
+"Số 70, ngõ 57, Xã Vĩnh Hà, Huyện Vĩnh Linh, Tỉnh Quảng Trị",44,19366,with_street
+"Số 261, ngõ 4, Xã Ia Me, Huyện Chư Prông, Tỉnh Gia Lai",52,23911,with_street
+"Số 26, ngõ 42, Phường Nhị Châu, Thành phố Hải Dương, Tỉnh Hải Dương",31,10525,with_street
+"Số 43, ngõ 31, Xã Ia Ko, Huyện Chư Sê, Tỉnh Gia Lai",52,23977,with_street
+"Số 209, ngõ 46, Xã Suối Nghệ, Huyện Châu Đức, Tỉnh Bà Rịa - Vũng Tàu",79,26575,with_street
+"Số 71, ngõ 50, Xã Cư Elang, Huyện Ea Kar, Tỉnh Đắk Lắk",66,24403,with_street
+"Số 43, ngõ 22, Phường Chiềng An, Thành phố Sơn La, Tỉnh Sơn La",14,03664,with_street
+"Số 281, ngõ 13, Xã Nhân Bình, Huyện Lý Nhân, Tỉnh Hà Nam",37,13594,with_street
+"Số 257, ngõ 5, Xã Mỹ Thạnh Tây, Huyện Đức Huệ, Tỉnh Long An",80,27898,with_street
+"Số 98, ngõ 13, Phường Trần Lãm, Thành phố Thái Bình, Tỉnh Thái Bình",33,12454,with_street
+"Số 73, ngõ 29, Xã Phú Lộc, Huyện Phù Ninh, Tỉnh Phú Thọ",25,08230,with_street
+"Số 237, ngõ 3, Xã Bản Máy, Huyện Hoàng Su Phì, Tỉnh Hà Giang",08,01024,with_street
+"Số 223, ngõ 57, Xã Phú Riềng, Huyện Phú Riềng, Tỉnh Bình Phước",75,25252,with_street
+"Số 146, ngõ 28, Xã Yên Mỹ, Huyện Chợ Đồn, Tỉnh Bắc Kạn",19,02083,with_street
+"Số 168, ngõ 48, Xã Nhơn Hạnh, Thị xã An Nhơn, Tỉnh Bình Định",52,21925,with_street
+"Số 161, ngõ 52, Xã Quảng Lãng, Huyện Ân Thi, Tỉnh Hưng Yên",33,12166,with_street
+"Số 88, ngõ 49, Xã Kiến Thành, Huyện Đắk R'Lấp, Tỉnh Đắk Nông",68,24733,with_street
+"Số 58, ngõ 37, Xã Ia Yeng, Huyện Phú Thiện, Tỉnh Gia Lai",52,24043,with_street
+"Số 153, ngõ 27, Xã Vân Nham, Huyện Hữu Lũng, Tỉnh Lạng Sơn",20,06415,with_street
+"Số 272, ngõ 23, Xã Nam Xuân, Huyện Nam Đàn, Tỉnh Nghệ An",40,17944,with_street
+"Số 146, ngõ 43, Xã Tân Phú, Thị xã Long Mỹ, Tỉnh Hậu Giang",92,31480,with_street
+"Số 234, ngõ 14, Xã Xín Cái, Huyện Mèo Vạc, Tỉnh Hà Giang",08,00778,with_street
+"Số 280, ngõ 26, Xã Liêu Tú, Huyện Trần Đề, Tỉnh Sóc Trăng",92,31675,with_street
+"Số 214, ngõ 28, Xã Đắk Liêng, Huyện Lắk, Tỉnh Đắk Lắk",66,24595,with_street
+"Số 249, ngõ 9, Xã Phú Tân, Huyện Định Quán, Tỉnh Đồng Nai",75,26215,with_street
+"Số 77, ngõ 16, Xã Đăk La, Huyện Đắk Hà, Tỉnh Kon Tum",51,23500,with_street
+"Số 235, ngõ 33, Xã Hiệp Thành, Thành phố Bạc Liêu, Tỉnh Bạc Liêu",96,31840,with_street
+"Số 225, ngõ 51, Xã Nậm Cần, Huyện Tân Uyên, Tỉnh Lai Châu",12,03598,with_street
+"XÃ QUẢNG LÂM, HUYỆN ĐẦM HÀ, TỈNH QUẢNG NINH",22,06913,upper_case
+"XÃ MỸ LỘC, HUYỆN THÁI THỤY, TỈNH THÁI BÌNH",33,12943,upper_case
+"PHƯỜNG PHÚ HÀI, THÀNH PHỐ PHAN THIẾT, TỈNH BÌNH THUẬN",68,22924,upper_case
+"XÃ ĐẮK PLAO, HUYỆN ĐĂK GLONG, TỈNH ĐẮK NÔNG",68,24631,upper_case
+"XÃ ĐÔNG HỢP, HUYỆN ĐÔNG HƯNG, TỈNH THÁI BÌNH",33,12688,upper_case
+"XÃ CHƯ RCĂM, HUYỆN KRÔNG PA, TỈNH GIA LAI",52,24112,upper_case
+"XÃ SƠN HẢI, HUYỆN BẢO THẮNG, TỈNH LÀO CAI",15,02905,upper_case
+"XÃ VĂN TỐ, HUYỆN TỨ KỲ, TỈNH HẢI DƯƠNG",31,11131,upper_case
+"XÃ NHỰT CHÁNH, HUYỆN BẾN LỨC, TỈNH LONG AN",80,28015,upper_case
+"XÃ VẠN THẮNG, HUYỆN VẠN NINH, TỈNH KHÁNH HÒA",56,22516,upper_case
+"XÃ SƠN NGUYÊN, HUYỆN SƠN HÒA, TỈNH PHÚ YÊN",66,22165,upper_case
+"XÃ MƯỜNG LAI, HUYỆN LỤC YÊN, TỈNH YÊN BÁI",15,04345,upper_case
+"XÃ THANH SƠN, HUYỆN TÂN PHÚ, TỈNH ĐỒNG NAI",75,26158,upper_case
+"XÃ BA BÍCH, HUYỆN BA TƠ, TỈNH QUẢNG NGÃI",51,21484,upper_case
+"XÃ MƯỜNG SO, HUYỆN PHONG THỔ, TỈNH LAI CHÂU",12,03549,upper_case
+"XÃ AN LƯƠNG, HUYỆN VĂN CHẤN, TỈNH YÊN BÁI",15,04450,upper_case
+"XÃ ĐÀ VỊ, HUYỆN NA HANG, TỈNH TUYÊN QUANG",08,02260,upper_case
+"PHƯỜNG PHỔ QUANG, THỊ XÃ ĐỨC PHỔ, TỈNH QUẢNG NGÃI",51,21451,upper_case
+"XÃ TRỪ VĂN THỐ, HUYỆN BÀU BÀNG, TỈNH BÌNH DƯƠNG",79,25819,upper_case
+"XÃ KỲ SƠN, HUYỆN TỨ KỲ, TỈNH HẢI DƯƠNG",31,11113,upper_case
+"XÃ XUÂN LẬP, HUYỆN THỌ XUÂN, TỈNH THANH HÓA",38,15592,upper_case
+"XÃ IA MƠ NÔNG, HUYỆN CHƯ PĂH, TỈNH GIA LAI",52,23734,upper_case
+"PHƯỜNG MỸ BÌNH, THÀNH PHỐ PHAN RANG-THÁP CHÀM, TỈNH NINH THUẬN",56,22780,upper_case
+"XÃ DIÊN LÃM, HUYỆN QUỲ CHÂU, TỈNH NGHỆ AN",40,16801,upper_case
+"XÃ MỸ CẨM, HUYỆN CÀNG LONG, TỈNH TRÀ VINH",86,29266,upper_case
+"XÃ SƠN THƯỢNG, HUYỆN SƠN HÀ, TỈNH QUẢNG NGÃI",51,21289,upper_case
+"PHƯỜNG QUẾ, THỊ XÃ KIM BẢNG, TỈNH HÀ NAM",37,13384,upper_case
+"XÃ TRƯỜNG THÀNH, HUYỆN THỚI LAI, THÀNH PHỐ CẦN THƠ",92,31288,upper_case
+"XÃ PHONG THẠNH, HUYỆN CẦU KÈ, TỈNH TRÀ VINH",86,29329,upper_case
+"XÃ HOÀI MỸ, THỊ XÃ HOÀI NHƠN, TỈNH BÌNH ĐỊNH",52,21670,upper_case
+"XÃ SÔNG KÔN, HUYỆN ĐÔNG GIANG, TỈNH QUẢNG NAM",48,20476,upper_case
+"XÃ IA NHIN, HUYỆN CHƯ PĂH, TỈNH GIA LAI",52,23749,upper_case
+"XÃ TIÊN MỸ, HUYỆN TIÊN PHƯỚC, TỈNH QUẢNG NAM",48,20854,upper_case
+"XÃ TRÀ HIỆP, HUYỆN TRÀ BỒNG, TỈNH QUẢNG NGÃI",51,21124,upper_case
+"XÃ PHƯỚC LỘC, HUYỆN NHÀ BÈ, THÀNH PHỐ HỒ CHÍ MINH",79,27655,upper_case
+"XÃ VIỆT ĐOÀN, HUYỆN TIÊN DU, TỈNH BẮC NINH",24,09334,upper_case
+"PHƯỜNG HÒA LONG, THÀNH PHỐ BẮC NINH, TỈNH BẮC NINH",24,09187,upper_case
+"PHƯỜNG VÂN GIANG, THÀNH PHỐ HOA LƯ, TỈNH NINH BÌNH",37,14329,upper_case
+"XÃ GIA KIỆM, HUYỆN THỐNG NHẤT, TỈNH ĐỒNG NAI",75,26311,upper_case
+"XÃ TÂN THỚI NHÌ, HUYỆN HÓC MÔN, THÀNH PHỐ HỒ CHÍ MINH",79,27577,upper_case
+"THỊ TRẤN NÚI SẬP, HUYỆN THOẠI SƠN, TỈNH AN GIANG",91,30682,upper_case
+"PHƯỜNG KIM DINH, THÀNH PHỐ BÀ RỊA, TỈNH BÀ RỊA - VŨNG TÀU",79,26566,upper_case
+"XÃ THỦ SỸ, HUYỆN TIÊN LỮ, TỈNH HƯNG YÊN",33,11977,upper_case
+"XÃ HÒA KHÁNH NAM, HUYỆN ĐỨC HÒA, TỈNH LONG AN",80,27979,upper_case
+"XÃ CẢM NHÂN, HUYỆN YÊN BÌNH, TỈNH YÊN BÁI",15,04726,upper_case
+"XÃ ÂN TƯỜNG TÂY, HUYỆN HOÀI ÂN, TỈNH BÌNH ĐỊNH",52,21715,upper_case
+"XÃ AN SƠN, HUYỆN NAM SÁCH, TỈNH HẢI DƯƠNG",31,10642,upper_case
+"XÃ PA CHEO, HUYỆN BÁT XÁT, TỈNH LÀO CAI",15,02725,upper_case
+"THỊ TRẤN THỔ TANG, HUYỆN VĨNH TƯỜNG, TỈNH VĨNH PHÚC",25,09112,upper_case
+"XÃ KHÁNH THIỆN, HUYỆN YÊN KHÁNH, TỈNH NINH BÌNH",37,14563,upper_case
+"XÃ XUÂN LỘC, HUYỆN PHÚ LỘC, THÀNH PHỐ HUẾ",46,20131,upper_case
+"XÃ ĐỊNH LONG, HUYỆN YÊN ĐỊNH, TỈNH THANH HÓA",38,15469,upper_case
+"PHƯỜNG TƯỢNG LĨNH, THỊ XÃ KIM BẢNG, TỈNH HÀ NAM",37,13396,upper_case
+"XÃ TR'HY, HUYỆN TÂY GIANG, TỈNH QUẢNG NAM",48,20443,upper_case
+"PHƯỜNG MÔNG DƯƠNG, THÀNH PHỐ CẨM PHẢ, TỈNH QUẢNG NINH",22,06760,upper_case
+"XÃ QUẾ THỌ, HUYỆN HIỆP ĐỨC, TỈNH QUẢNG NAM",48,20767,upper_case
+"XÃ TÂN THÀNH, HUYỆN TÂN CHÂU, TỈNH TÂY NINH",80,25534,upper_case
+"XÃ HÒA ĐÔNG, HUYỆN KRÔNG PẮC, TỈNH ĐẮK LẮK",66,24505,upper_case
+"XÃ NGỐI CÁY, HUYỆN MƯỜNG ẢNG, TỈNH ĐIỆN BIÊN",11,03316,upper_case
+"XÃ THUẬN QUÝ, HUYỆN HÀM THUẬN NAM, TỈNH BÌNH THUẬN",68,23143,upper_case
+"XÃ NGHỊ ĐỨC, HUYỆN TÁNH LINH, TỈNH BÌNH THUẬN",68,23158,upper_case
+"XÃ HỮU LỢI, HUYỆN YÊN THỦY, TỈNH HOÀ BÌNH",25,05386,upper_case
+"XÃ CƯ PƠNG, HUYỆN KRÔNG BÚK, TỈNH ĐẮK LẮK",66,24313,upper_case
+"XÃ TỨ QUẬN, HUYỆN YÊN SƠN, TỈNH TUYÊN QUANG",08,02473,upper_case
+"PHƯỜNG DUY TÂN, THÀNH PHỐ KON TUM, TỈNH KON TUM",51,23284,upper_case
+"PHƯỜNG PHÚ MỸ, THÀNH PHỐ THỦ DẦU MỘT, TỈNH BÌNH DƯƠNG",79,25760,upper_case
+"XÃ HỒNG QUANG, HUYỆN Ý YÊN, TỈNH NAM ĐỊNH",37,13795,upper_case
+"XÃ BÁO ĐÁP, HUYỆN TRẤN YÊN, TỈNH YÊN BÁI",15,04498,upper_case
+"PHƯỜNG NGHI HƯƠNG, THÀNH PHỐ VINH, TỈNH NGHỆ AN",40,16732,upper_case
+"XÃ THĂNG THỌ, HUYỆN NÔNG CỐNG, TỈNH THANH HÓA",38,16342,upper_case
+"XÃ THIỆU THỊNH, HUYỆN THIỆU HÓA, TỈNH THANH HÓA",38,15796,upper_case
+"XÃ HUỔI LẾCH, HUYỆN MƯỜNG NHÉ, TỈNH ĐIỆN BIÊN",11,03163,upper_case
+"XÃ THÁI BẢO, HUYỆN GIA BÌNH, TỈNH BẮC NINH",24,09475,upper_case
+"XÃ BÌNH THANH, HUYỆN BÌNH SƠN, TỈNH QUẢNG NGÃI",51,21109,upper_case
+"XÃ ĐỒN ĐẠC, HUYỆN BA CHẼ, TỈNH QUẢNG NINH",22,06970,upper_case
+"PHƯỜNG HOÀNG QUẾ, THÀNH PHỐ ĐÔNG TRIỀU, TỈNH QUẢNG NINH",22,07114,upper_case
+"THỊ TRẤN MƯỜNG KHƯƠNG, HUYỆN MƯỜNG KHƯƠNG, TỈNH LÀO CAI",15,02761,upper_case
+"PHƯỜNG CAM PHÚC NAM, THÀNH PHỐ CAM RANH, TỈNH KHÁNH HÒA",56,22420,upper_case
+"PHƯỜNG PHÚ HÒA, THÀNH PHỐ THỦ DẦU MỘT, TỈNH BÌNH DƯƠNG",79,25750,upper_case
+"XÃ NẬM BAN, HUYỆN MÈO VẠC, TỈNH HÀ GIANG",08,00808,upper_case
+"THỊ TRẤN PHỦ THÔNG, HUYỆN BẠCH THÔNG, TỈNH BẮC KẠN",19,01969,upper_case
+"XÃ PHÚ THANH, HUYỆN TÂN PHÚ, TỈNH ĐỒNG NAI",75,26116,upper_case
+"XÃ NGUYỆT ĐỨC, THỊ XÃ THUẬN THÀNH, TỈNH BẮC NINH",24,09445,upper_case
+"XÃ KHẢI XUÂN, HUYỆN THANH BA, TỈNH PHÚ THỌ",25,08209,upper_case
+"PHƯỜNG THI SƠN, THỊ XÃ KIM BẢNG, TỈNH HÀ NAM",37,13435,upper_case
+"XÃ MỄ SỞ, HUYỆN VĂN GIANG, TỈNH HƯNG YÊN",33,12049,upper_case
+"PHƯỜNG XUẤT HÓA, THÀNH PHỐ BẮC KẠN, TỈNH BẮC KẠN",19,01843,upper_case
+"XÃ VĨNH SƠN, HUYỆN VĨNH LINH, TỈNH QUẢNG TRỊ",44,19405,upper_case
+"THỊ TRẤN TAM SƠN, HUYỆN QUẢN BẠ, TỈNH HÀ GIANG",08,00874,upper_case
+"XÃ AN THẠNH, HUYỆN BẾN LỨC, TỈNH LONG AN",80,27991,upper_case
+"XÃ NAM HƯNG, HUYỆN NAM ĐÀN, TỈNH NGHỆ AN",40,17935,upper_case
+"XÃ ĐIỆN HÒA, THỊ XÃ ĐIỆN BÀN, TỈNH QUẢNG NAM",48,20557,upper_case
+"XÃ HƯNG HỘI, HUYỆN VĨNH LỢI, TỈNH BẠC LIÊU",96,31906,upper_case
+"THỊ TRẤN KON DƠNG, HUYỆN MANG YANG, TỈNH GIA LAI",52,23794,upper_case
+"XÃ TÂN ĐỨC, HUYỆN PHÚ BÌNH, TỈNH THÁI NGUYÊN",19,05953,upper_case
+"XÃ CHIỀNG KHEO, HUYỆN MAI SƠN, TỈNH SƠN LA",14,04132,upper_case
+"XÃ NAM KIM, HUYỆN NAM ĐÀN, TỈNH NGHỆ AN",40,17989,upper_case
+"XÃ MAI PHA, THÀNH PHỐ LẠNG SƠN, TỈNH LẠNG SƠN",20,05977,upper_case
+"PHƯỜNG NINH GIANG, THỊ XÃ NINH HÒA, TỈNH KHÁNH HÒA",56,22591,upper_case
+"XÃ MỸ THÀNH, HUYỆN YÊN THÀNH, TỈNH NGHỆ AN",40,17611,upper_case
+"XÃ LƯƠNG THƯỢNG, HUYỆN NA RÌ, TỈNH BẮC KẠN",19,02143,upper_case
+"XÃ TÂN LẬP, HUYỆN HƯỚNG HÓA, TỈNH QUẢNG TRỊ",44,19462,upper_case
+"XÃ THUẬN NGHĨA HÒA, HUYỆN THẠNH HÓA, TỈNH LONG AN",80,27877,upper_case
+"PHƯỜNG NHƠN BÌNH, THÀNH PHỐ QUY NHƠN, TỈNH BÌNH ĐỊNH",52,21601,upper_case
+"PHƯỜNG LONG THUẬN, THÀNH PHỐ GÒ CÔNG, TỈNH TIỀN GIANG",82,28297,upper_case
+"XÃ HẢI HÀ, THỊ XÃ NGHI SƠN, TỈNH THANH HÓA",38,16654,upper_case
+"XÃ TÂN PHÚC, HUYỆN HÀM TÂN, TỈNH BÌNH THUẬN",68,23230,upper_case
+"XÃ HẠ MỸ, HUYỆN BỐ TRẠCH, TỈNH QUẢNG BÌNH",44,19126,upper_case
+"THỊ TRẤN NGHĨA ĐÀN, HUYỆN NGHĨA ĐÀN, TỈNH NGHỆ AN",40,16941,upper_case
+"XÃ THẠCH CẨM, HUYỆN THẠCH THÀNH, TỈNH THANH HÓA",38,15211,upper_case
+"PHƯỜNG TÂN THUẬN ĐÔNG, QUẬN 7, THÀNH PHỐ HỒ CHÍ MINH",79,27478,upper_case
+"XÃ TÂN HÀO, HUYỆN GIỒNG TRÔM, TỈNH BẾN TRE",86,29029,upper_case
+"XÃ PHƯỚC KHÁNG, HUYỆN THUẬN BẮC, TỈNH NINH THUẬN",56,22849,upper_case
+"PHƯỜNG VII, THÀNH PHỐ VỊ THANH, TỈNH HẬU GIANG",92,31321,upper_case
+"XÃ VŨ MUỘN, HUYỆN BẠCH THÔNG, TỈNH BẮC KẠN",19,01981,upper_case
+"PHƯỜNG LONG SƠN, THỊ XÃ THÁI HOÀ, TỈNH NGHỆ AN",40,16939,upper_case
+"XÃ NHƠN TÂN, THỊ XÃ AN NHƠN, TỈNH BÌNH ĐỊNH",52,21940,upper_case
+"XÃ CƯ ELANG, HUYỆN EA KAR, TỈNH ĐẮK LẮK",66,24403,upper_case
+"XÃ SÍN CHẢI, HUYỆN TỦA CHÙA, TỈNH ĐIỆN BIÊN",11,03226,upper_case
+"XÃ HẬU THẠNH ĐÔNG, HUYỆN TÂN THẠNH, TỈNH LONG AN",80,27841,upper_case
+"XÃ MỸ LONG, HUYỆN CAO LÃNH, TỈNH ĐỒNG THÁP",82,30112,upper_case
+"XÃ XUÂN THƯỢNG, HUYỆN XUÂN TRƯỜNG, TỈNH NAM ĐỊNH",37,14095,upper_case
+"XÃ TÚ SƠN, HUYỆN KIẾN THUỴ, THÀNH PHỐ HẢI PHÒNG",31,11749,upper_case
+"XÃ ĐĂK PLÔ, HUYỆN ĐẮK GLEI, TỈNH KON TUM",51,23344,upper_case
+"PHƯỜNG PHƯƠNG CANH, QUẬN NAM TỪ LIÊM, THÀNH PHỐ HÀ NỘI",01,00622,upper_case
+"XÃ ĐẠI AN, HUYỆN VỤ BẢN, TỈNH NAM ĐỊNH",37,13699,upper_case
+"THỊ TRẤN DIÊM ĐIỀN, HUYỆN THÁI THỤY, TỈNH THÁI BÌNH",33,12826,upper_case
+"PHƯỜNG THUẬN AN, QUẬN THUẬN HÓA, THÀNH PHỐ HUẾ",46,19900,upper_case
+"XÃ BẮC SƠN, HUYỆN ÂN THI, TỈNH HƯNG YÊN",33,12148,upper_case
+"PHƯỜNG VĨNH PHƯỚC, THÀNH PHỐ NHA TRANG, TỈNH KHÁNH HÒA",56,22333,upper_case
+"XÃ TAM HỢP, HUYỆN BÌNH XUYÊN, TỈNH VĨNH PHÚC",25,08935,upper_case
+"PHƯỜNG TRÀNG CÁT, QUẬN HẢI AN, THÀNH PHỐ HẢI PHÒNG",31,11413,upper_case
+"PHƯỜNG MINH ĐỨC, QUẬN ĐỒ SƠN, THÀNH PHỐ HẢI PHÒNG",31,11737,upper_case
+"XÃ HÀM THẮNG, HUYỆN HÀM THUẬN BẮC, TỈNH BÌNH THUẬN",68,22933,upper_case
+"THỊ TRẤN TUẦN GIÁO, HUYỆN TUẦN GIÁO, TỈNH ĐIỆN BIÊN",11,03253,upper_case
+"PHƯỜNG CAO THẮNG, THÀNH PHỐ HẠ LONG, TỈNH QUẢNG NINH",22,06676,upper_case
+"XÃ QUẢNG HẢI, HUYỆN QUẢNG XƯƠNG, TỈNH THANH HÓA",38,16540,upper_case
+"XÃ AN VINH, HUYỆN QUỲNH PHỤ, TỈNH THÁI BÌNH",33,12577,upper_case
+"XÃ VINH HÀ, HUYỆN PHÚ VANG, THÀNH PHỐ HUẾ",46,19942,upper_case
+"XÃ PHONG TÂN, THỊ XÃ GIÁ RAI, TỈNH BẠC LIÊU",96,31951,upper_case
+"XÃ CHIỀNG KHƯƠNG, HUYỆN SÔNG MÃ, TỈNH SƠN LA",14,04222,upper_case
+"THỊ TRẤN KINH CÙNG, HUYỆN PHỤNG HIỆP, TỈNH HẬU GIANG",92,31393,upper_case
+"PHƯỜNG THỊNH QUANG, QUẬN ĐỐNG ĐA, THÀNH PHỐ HÀ NỘI",01,00235,upper_case
+"PHƯỜNG THỌ QUANG, QUẬN SƠN TRÀ, THÀNH PHỐ ĐÀ NẴNG",48,20263,upper_case
+"XÃ LIÊN TRẠCH, HUYỆN BỐ TRẠCH, TỈNH QUẢNG BÌNH",44,19126,upper_case
+"XÃ LƯƠNG THẾ TRÂN, HUYỆN CÁI NƯỚC, TỈNH CÀ MAU",96,32134,upper_case
+"PHƯỜNG QUANG TRUNG, THÀNH PHỐ QUY NHƠN, TỈNH BÌNH ĐỊNH",52,21592,upper_case
+"XÃ CHIỀNG SẠI, HUYỆN BẮC YÊN, TỈNH SƠN LA",14,03892,upper_case
+"XÃ NINH HIỆP, HUYỆN GIA LÂM, THÀNH PHỐ HÀ NỘI",01,00541,upper_case
+"PHƯỜNG TỊNH BIÊN, THỊ XÃ TỊNH BIÊN, TỈNH AN GIANG",91,30520,upper_case
+"Xã Đại Đồng, Tỉnh Hưng Yên",33,11995,new_system
+"Phường Sông Công, Tỉnh Thái Nguyên",19,05518,new_system
+"Xã Na Ngoi, Tỉnh Nghệ An",40,16870,new_system
+"Xã Phú An, Tỉnh An Giang",91,30436,new_system
+"Xã Ba Tri, Tỉnh Vĩnh Long",86,29110,new_system
+"Xã Thu Bồn, Thành phố Đà Nẵng",48,20611,new_system
+"Xã Hợp Tiến, Tỉnh Thanh Hóa",38,15682,new_system
+"Phường Trương Quang Trọng, Tỉnh Quảng Ngãi",51,21172,new_system
+"Xã Đèo Gia, Thành phố Bắc Ninh",24,07594,new_system
+"Xã An Toàn, Tỉnh Gia Lai",52,21622,new_system
+"Xã Mường Ảng, Tỉnh Điện Biên",11,03256,new_system
+"Xã Cao Dương, Tỉnh Phú Thọ",25,05047,new_system
+"Xã Sông Kôn, Thành phố Đà Nẵng",48,20476,new_system
+"Phường Ngô Quyền, Thành phố Hải Phòng",31,11329,new_system
+"Xã Phù Mỹ, Tỉnh Gia Lai",52,21730,new_system
+"Xã Bù Gia Mập, Thành phố Đồng Nai",75,25222,new_system
+"Xã Minh Châu, Thành phố Hà Nội",01,09661,new_system
+"Xã Tân Phước Hưng, Thành phố Cần Thơ",92,31432,new_system
+"Xã Tà Lài, Thành phố Đồng Nai",75,26134,new_system
+"Xã Cam Hồng, Tỉnh Quảng Trị",44,19255,new_system
+"Xã Hồng Minh, Tỉnh Hưng Yên",33,12685,new_system
+"Xã Mỹ Thọ, Tỉnh Đồng Tháp",82,30076,new_system
+"Xã Tân Sơn, Thành phố Bắc Ninh",24,07531,new_system
+"Xã Thụy Hùng, Tỉnh Lạng Sơn",20,06148,new_system
+"Xã Đông Hải, Tỉnh Vĩnh Long",86,29536,new_system
+"Phường Tây Mỗ, Thành phố Hà Nội",01,00634,new_system
+"Phường Gia Định, Thành phố Hồ Chí Minh",79,26944,new_system
+"Xã Chư Pưh, Tỉnh Gia Lai",52,23942,new_system
+"Xã Nam Sách, Thành phố Hải Phòng",31,10606,new_system
+"Xã Lam Vỹ, Tỉnh Thái Nguyên",19,05542,new_system
+"Phường An Khánh, Thành phố Hồ Chí Minh",79,27094,new_system
+"Xã Yang Mao, Tỉnh Đắk Lắk",66,24484,new_system
+"Xã Long Cốc, Tỉnh Phú Thọ",25,08620,new_system
+"Xã La Dạ, Tỉnh Lâm Đồng",68,23065,new_system
+"Xã Nam Trạch, Tỉnh Quảng Trị",44,19198,new_system
+"Xã Yên Hoa, Tỉnh Tuyên Quang",08,02248,new_system
+"Phường Mỹ Lộc, Tỉnh Ninh Bình",37,13708,new_system
+"Xã Hòa Vang, Thành phố Đà Nẵng",48,20320,new_system
+"Xã Ngũ Chỉ Sơn, Tỉnh Lào Cai",15,03004,new_system
+"Xã Phù Cát, Tỉnh Gia Lai",52,21853,new_system
+"Phường Bình Thuận, Tỉnh Lâm Đồng",68,22960,new_system
+"Phường Hòa Lợi, Thành phố Hồ Chí Minh",79,25849,new_system
+"Xã Kim Hoa, Tỉnh Hà Tĩnh",42,18223,new_system
+"Phường Thủ Đức, Thành phố Hồ Chí Minh",79,26824,new_system
+"Xã Phong Hiệp, Tỉnh Cà Mau",96,31885,new_system
+"Xã Pờ Tó, Tỉnh Gia Lai",52,24013,new_system
+"Phường Trung Thành, Tỉnh Thái Nguyên",19,05899,new_system
+"Phường Xuân Hòa, Tỉnh Phú Thọ",25,08746,new_system
+"Xã Xuân Trúc, Tỉnh Hưng Yên",33,12166,new_system
+"Xã Nhơn Hội, Tỉnh An Giang",91,30346,new_system
+"Xã Cầu Ngang, Tỉnh Vĩnh Long",86,29416,new_system
+"Phường Đông Hòa, Tỉnh Đắk Lắk",66,22258,new_system
+"Xã Con Cuông, Tỉnh Nghệ An",40,17254,new_system
+"Xã Mường Vang, Tỉnh Phú Thọ",25,05287,new_system
+"Xã Tú Lệ, Tỉnh Lào Cai",15,04630,new_system
+"Xã Châu Thành, Tỉnh Tây Ninh",80,25585,new_system
+"Xã Bình Giã, Thành phố Hồ Chí Minh",79,26590,new_system
+"Xã Bản Hồ, Tỉnh Lào Cai",15,03046,new_system
+"Xã Đức Minh, Tỉnh Hà Tĩnh",42,18244,new_system
+"Xã Trung Ngãi, Tỉnh Vĩnh Long",86,29698,new_system
+"Xã Tân Biên, Tỉnh Tây Ninh",80,25486,new_system
+"Phường Hàm Thắng, Tỉnh Lâm Đồng",68,22933,new_system
+"Xã Suối Kiết, Tỉnh Lâm Đồng",68,23188,new_system
+"Xã Hòn Nghệ, Tỉnh An Giang",91,30814,new_system
+"Xã Diễn Châu, Tỉnh Nghệ An",40,17464,new_system
+"Xã Mai Châu, Tỉnh Phú Thọ",25,05200,new_system
+"Phường Kỳ Sơn, Tỉnh Phú Thọ",25,04894,new_system
+"Phường Long Hưng, Thành phố Đồng Nai",75,26380,new_system
+"Xã Kiến Đức, Tỉnh Lâm Đồng",68,24733,new_system
+"Xã Mường Kim, Tỉnh Lai Châu",12,03637,new_system
+"Xã Sốp Cộp, Tỉnh Sơn La",14,04231,new_system
+"Xã Chí Minh, Tỉnh Hưng Yên",33,12271,new_system
+"Xã Nhơn Ái, Thành phố Cần Thơ",92,31315,new_system
+"Phường Bình Đức, Tỉnh An Giang",91,30292,new_system
+"Xã Bảo Nhai, Tỉnh Lào Cai",15,02890,new_system
+"Xã Trường Giang, Tỉnh Quảng Ngãi",51,21196,new_system
+"Phường Gia Lộc, Tỉnh Tây Ninh",80,25672,new_system
+"Phường Đức Nhuận, Thành phố Hồ Chí Minh",79,27043,new_system
+"Xã Pa Tần, Tỉnh Lai Châu",12,03503,new_system
+"Xã Dur Kmăl, Tỉnh Đắk Lắk",66,24568,new_system
+"Xã Tam Hồng, Tỉnh Phú Thọ",25,09043,new_system
+"Xã Tuyên Bình, Tỉnh Tây Ninh",80,27775,new_system
+"Phường Đoàn Kết, Tỉnh Lai Châu",12,03388,new_system
+"Phường Trung Nhứt, Thành phố Cần Thơ",92,31217,new_system
+"Xã Quảng Ninh, Tỉnh Thanh Hóa",38,16540,new_system
+"Xã Thạnh Xuân, Thành phố Cần Thơ",92,31360,new_system
+"Xã Cô Tô, Tỉnh An Giang",91,30580,new_system
+"Xã Đình Phong, Tỉnh Cao Bằng",04,01489,new_system
+"Xã Ngọc Thiện, Thành phố Bắc Ninh",24,07351,new_system
+"Xã Sóc Sơn, Thành phố Hà Nội",01,00376,new_system
+"Xã Hưng Thạnh, Tỉnh Đồng Tháp",82,28336,new_system
+"Xã Thạnh Phong, Tỉnh Vĩnh Long",86,29227,new_system
+"Xã Chiềng Mai, Tỉnh Sơn La",14,04132,new_system
+"Xã Bình Hiệp, Tỉnh Tây Ninh",80,27793,new_system
+"Xã Hòa Ninh, Tỉnh Lâm Đồng",68,25036,new_system
+"Phường Đông Mai, Thành phố Quảng Ninh",22,07135,new_system
+"Phường Hoài Nhơn Tây, Tỉnh Gia Lai",52,21661,new_system
+"Xã Đất Mới, Tỉnh Cà Mau",96,32201,new_system
+"Xã Tà Xi Láng, Tỉnh Lào Cai",15,04603,new_system
+"Xã Thông Nông, Tỉnh Cao Bằng",04,01363,new_system
+"Phường Nhân Hòa, Thành phố Bắc Ninh",24,09253,new_system
+"Xã Vĩnh Thực, Thành phố Quảng Ninh",22,06757,new_system
+"Xã Đức Lập, Tỉnh Lâm Đồng",68,24664,new_system
+"Xã Giao An, Tỉnh Thanh Hóa",38,15043,new_system
+"Phường Hà Giang 2, Tỉnh Tuyên Quang",08,00691,new_system
+"Xã Phú Phụng, Tỉnh Vĩnh Long",86,28879,new_system
+"Phường Duy Hà, Tỉnh Ninh Bình",37,13336,new_system
+"Xã Gò Công Đông, Tỉnh Đồng Tháp",82,28747,new_system
+"Xã Đồng Châu, Tỉnh Hưng Yên",33,13003,new_system
+"Xã Nhuận Đức, Thành phố Hồ Chí Minh",79,27511,new_system
+"Xã Đại Điền, Tỉnh Vĩnh Long",86,29194,new_system
+"Xã Chiềng Sung, Tỉnh Sơn La",14,04108,new_system
+"Phường Tân Ninh, Tỉnh Tây Ninh",80,25459,new_system
+"Xã Phước Thành, Thành phố Đà Nẵng",48,20752,new_system
+"Xã Cẩm Giàng, Thành phố Hải Phòng",31,10903,new_system
+"Phường An Lạc, Thành phố Hồ Chí Minh",79,27460,new_system
+"Phường Đông Hải, Tỉnh Khánh Hòa",56,22780,new_system
+"Xã Triệu Cơ, Tỉnh Quảng Trị",44,19654,new_system
+"Xã Sơn Tây, Tỉnh Hà Tĩnh",42,18172,new_system
+"Xã Bản Nguyên, Tỉnh Phú Thọ",25,08527,new_system
+"Xã Văn Miếu, Tỉnh Phú Thọ",25,08611,new_system
+"Xã Bắc Ruộng, Tỉnh Lâm Đồng",68,23152,new_system
+"Xã Thành Vinh, Tỉnh Thanh Hóa",38,15229,new_system
+"Xã Phước Chánh, Thành phố Đà Nẵng",48,20740,new_system
+"Xã Định Hòa, Tỉnh Thanh Hóa",38,15448,new_system
+"Xã Chiên Đàn, Thành phố Đà Nẵng",48,20364,new_system
+"Xã Tam Thái, Tỉnh Nghệ An",40,16936,new_system
+"Xã Lơ Pang, Tỉnh Gia Lai",52,23812,new_system
+"Xã Triệu Bình, Tỉnh Quảng Trị",44,19645,new_system
+"Xã Nhà Bè, Thành phố Hồ Chí Minh",79,27655,new_system
+"Phường Hạnh Thông, Thành phố Hồ Chí Minh",79,26890,new_system
+"Xã Giao Long, Tỉnh Vĩnh Long",86,28807,new_system
+"Đặc khu Thổ Châu, Tỉnh An Giang",91,31105,new_system
+"Xã Châu Đức, Thành phố Hồ Chí Minh",79,26596,new_system
+"Xã Bảo Lâm 1, Tỉnh Lâm Đồng",68,25054,new_system
+"Xã Xuân Phước, Tỉnh Đắk Lắk",66,22111,new_system
+"Xã An Phú, Thành phố Hải Phòng",31,10645,new_system
+"Xã Chợ Lách, Tỉnh Vĩnh Long",86,28870,new_system
+"Xã Trùng Khánh, Tỉnh Cao Bằng",04,01477,new_system
+"Xã Ea Trang, Tỉnh Đắk Lắk",66,24445,new_system
+"Phường Liêm Tuyền, Tỉnh Ninh Bình",37,13444,new_system
+"Phường Hồng Quang, Tỉnh Ninh Bình",37,13984,new_system
+"Xã Trà Tân, Tỉnh Lâm Đồng",68,23227,new_system
+"Xã Liên Minh, Tỉnh Phú Thọ",25,08227,new_system
+"Xã Chân Mây - Lăng Cô, Thành phố Huế",46,20137,new_system
+"Xã Đồng Lương, Tỉnh Thanh Hóa",38,15058,new_system
+"Phường Ninh Xá, Thành phố Bắc Ninh",24,09445,new_system
+"Xã Sơn Kỳ, Tỉnh Quảng Ngãi",51,21325,new_system
+"Xã Sơn Thủy, Tỉnh Thanh Hóa",38,15010,new_system
+"Xã Nà Tấu, Tỉnh Điện Biên",11,03316,new_system
+"Xã Cẩm Việt, Huyện Thanh Hà, Tỉnh Hải Dương",31,10756;10816,split
+"Xã Suối Tân, Huyện Cam Lâm, Tỉnh Khánh Hòa",56,22435;22453;22708,split
+"Phường Bồ Đề, Quận Long Biên, Thành phố Hà Nội",01,00097;00118;00145,split
+"Thị trấn Gia Lộc, Huyện Gia Lộc, Tỉnh Hải Dương",31,10999;11050,split
+"Xã Vân Côn, Huyện Hoài Đức, Thành phố Hà Nội",01,09871;09877,split
+"Xã Cam Tân, Huyện Cam Lâm, Tỉnh Khánh Hòa",56,22435;22453;22708,split
+"Xã Hữu Hòa, Huyện Thanh Trì, Thành phố Hà Nội",01,00664;09568,split
+"Xã Trần Hợi, Huyện Trần Văn Thời, Tỉnh Cà Mau",96,32095;32104,split
+"Xã Hưng Đạo, Huyện Tứ Kỳ, Tỉnh Hải Dương",31,11086;11113,split
+"Xã Kiến Hưng, Huyện Kiến Thuỵ, Thành phố Hải Phòng",31,11680;11728,split
+"Phường Tân Đông Hiệp, Thành phố Dĩ An, Tỉnh Bình Dương",79,25942;25945,split
+"Phường Thụy Phương, Quận Bắc Từ Liêm, Thành phố Hà Nội",01,00598;00602,split
+"Phường Cổ Nhuế 1, Quận Bắc Từ Liêm, Thành phố Hà Nội",01,00160;00611;00619,split
+"Phường Việt Hưng, Quận Long Biên, Thành phố Hà Nội",01,00127;00136,split
+"Xã Tả Thanh Oai, Huyện Thanh Trì, Thành phố Hà Nội",01,00643;00664,split
+"Phường Chánh Mỹ, Thành phố Thủ Dầu Một, Tỉnh Bình Dương",79,25747;25771,split
+"Phường Đồng Xuân, Quận Hoàn Kiếm, Thành phố Hà Nội",01,00004;00070,split
+"Xã An Nghĩa, Huyện An Lão, Tỉnh Bình Định",52,21622;21628,split
+"Thị trấn Lai Cách, Huyện Cẩm Giàng, Tỉnh Hải Dương",31,10543;10891,split
+"Xã Thạch Hòa, Huyện Thạch Thất, Thành phố Hà Nội",01,04930;09706;09988,split
+"Phường Vĩnh Tuy, Quận Hai Bà Trưng, Thành phố Hà Nội",01,00283;00301,split
+"Xã Tam Hiệp, Huyện Thanh Trì, Thành phố Hà Nội",01,00337;00664,split
+"Xã Thượng Quận, Thị xã Kinh Môn, Tỉnh Hải Dương",31,10729;10750,split
+"Phường Ngọc Thụy, Quận Long Biên, Thành phố Hà Nội",01,00097;00118,split
+"Phường Đông Hải 2, Quận Hải An, Thành phố Hải Phòng",31,11411;11413,split
+"Xã Hòa Trị, Huyện Phú Hoà, Tỉnh Phú Yên",66,22015;22303,split
+"Xã Chà Là, Huyện Dương Minh Châu, Tỉnh Tây Ninh",80,25567;25573,split
+"Xã Liên Trung, Huyện Đan Phượng, Thành phố Hà Nội",01,09022;09817,split
+"Phường Thanh Xuân Trung, Quận Thanh Xuân, Thành phố Hà Nội",01,00364;00367,split
+"Xã Tân Mỹ, Huyện Bắc Tân Uyên, Tỉnh Bình Dương",79,25888;25909,split
+"Phường Trung Văn, Quận Nam Từ Liêm, Thành phố Hà Nội",01,00367;00637,split
+"Xã Vũ Dũng, Huyện Kim Thành, Tỉnh Hải Dương",31,10705;10756,split
+"Phường Kim Mã, Quận Ba Đình, Thành phố Hà Nội",01,00004;00008;00025,split
+"Phường Tân Thới Hòa, Quận Tân Phú, Thành phố Hồ Chí Minh",79,27028;27031,split
+"Phường Cửa Nam, Quận Hoàn Kiếm, Thành phố Hà Nội",01,00004;00070;00082;00226,split
+"Xã Định Hiệp, Huyện Dầu Tiếng, Tỉnh Bình Dương",79,25777;25807,split
+"Xã La Phù, Huyện Hoài Đức, Thành phố Hà Nội",01,09877;09886,split
+"Xã Cam An Nam, Huyện Cam Lâm, Tỉnh Khánh Hòa",56,22453;22465,split
+"Phường 16, Quận 8, Thành phố Hồ Chí Minh",79,27364;27427;27595,split
+"Phường Phúc Lợi, Quận Long Biên, Thành phố Hà Nội",01,00127;00136,split
+"Phường Phú La, Quận Hà Đông, Thành phố Hà Nội",01,09552;09886,split
+"Phường Hải Thành, Quận Dương Kinh, Thành phố Hải Phòng",31,11689;11692,split
+"Xã Ninh Sở, Huyện Thường Tín, Thành phố Hà Nội",01,00685;10210,split
+"Xã Việt Hùng, Huyện Đông Anh, Thành phố Hà Nội",01,00454;00475,split
+"Phường Ô Chợ Dừa, Quận Đống Đa, Thành phố Hà Nội",01,00190;00235,split
+"Phường Đại Bản, Quận Hồng Bàng, Thành phố Hải Phòng",31,11593;11602,split
+"Xã Gia Phúc, Huyện Gia Lộc, Tỉnh Hải Dương",31,10999;11050,split
+"Xã Yên Thọ, Huyện Như Thanh, Tỉnh Thanh Hóa",38,16228;16264,split
+"Phường Nam Hải, Quận Hải An, Thành phố Hải Phòng",31,11411;11413,split
+"Xã Kim Thư, Huyện Thanh Oai, Thành phố Hà Nội",01,10096;10114,split
+"Phường Cự Khối, Quận Long Biên, Thành phố Hà Nội",01,00145;00577,split
+"Xã Đình Dù, Huyện Văn Lâm, Tỉnh Hưng Yên",33,11995;12004,split
+"Phường Quảng An, Quận Tây Hồ, Thành phố Hà Nội",01,00097;00103,split
+"Phường Vĩnh Phú, Thành phố Thuận An, Tỉnh Bình Dương",79,25966;25987,split
+"Xã Hạ Bằng, Huyện Thạch Thất, Thành phố Hà Nội",01,09982;09988,split
+"Xã Liên Xuân, Thành phố Thuỷ Nguyên, Thành phố Hải Phòng",31,11488;11503,split
+"Xã Tân Ân, Huyện Ngọc Hiển, Tỉnh Cà Mau",96,32244;32248,split
+"Phường Trung Hòa, Quận Cầu Giấy, Thành phố Hà Nội",01,00175;00367;00637,split
+"Xã Thạch Đà, Huyện Mê Linh, Thành phố Hà Nội",01,08980;08995,split
+"Phường Thịnh Liệt, Quận Hoàng Mai, Thành phố Hà Nội",01,00316;00331;00340;00352,split
+"Xã Phan, Huyện Dương Minh Châu, Tỉnh Tây Ninh",80,25480;25552,split
+"Phường Mễ Trì, Quận Nam Từ Liêm, Thành phố Hà Nội",01,00175;00592;00637,split
+"Xã Đoàn Tùng, Huyện Thanh Miện, Tỉnh Hải Dương",31,10993;11242,split
+"Xã Hòa An, Huyện Phú Hoà, Tỉnh Phú Yên",66,22015;22319,split
+"Thị trấn Trà Ôn, Huyện Trà Ôn, Tỉnh Vĩnh Long",86,29767;29821,split
+"Phường Hoàng Văn Thụ, Quận Hoàng Mai, Thành phố Hà Nội",01,00322;00331,split
+"Xã Phú Sơn, Huyện Gia Lâm, Thành phố Hà Nội",01,00562;00565,split
+"Phường Tân Tạo, Quận Bình Tân, Thành phố Hồ Chí Minh",79,27442;27457;27604,split
+"Phường Cống Vị, Quận Ba Đình, Thành phố Hà Nội",01,00008;00025,split
+"Xã Yên Than, Huyện Tiên Yên, Tỉnh Quảng Ninh",22,06862;06874,split
+"Xã Phượng Sơn, Huyện Quốc Oai, Thành phố Hà Nội",01,09895;10003,split
+"Phường Long Thạnh Mỹ, Thành phố Thủ Đức, Thành phố Hồ Chí Minh",79,26833;26842,split
+"Xã Hàm Rồng, Huyện Năm Căn, Tỉnh Cà Mau",96,32191;32201,split
+"Xã Hòa Bình 1, Huyện Tây Hoà, Tỉnh Phú Yên",66,22240;22255,split
+"Phường Bạch Đằng, Quận Hai Bà Trưng, Thành phố Hà Nội",01,00097;00256,split
+"Xã Kim Chung, Huyện Hoài Đức, Thành phố Hà Nội",01,00613;09832,split
+"Xã Thiệu Long, Huyện Thiệu Hóa, Tỉnh Thanh Hóa",38,15448;15772,split
+"Xã Vĩnh Quỳnh, Huyện Thanh Trì, Thành phố Hà Nội",01,00640;00664,split
+"Thị trấn Tây Đằng, Huyện Ba Vì, Thành phố Hà Nội",01,09619;09661,split
+"Xã Thái Dương, Huyện Bình Giang, Tỉnh Hải Dương",31,10972;10993,split
+"Phường Long Biên, Quận Long Biên, Thành phố Hà Nội",01,00118;00145,split
+"Phường An Biên, Quận Lê Chân, Thành phố Hải Phòng",31,11383;11407,split
+"Xã Tiên Ngoại, Thị xã Duy Tiên, Tỉnh Hà Nam",37,13363;13366,split
+"Xã Thụy An, Huyện Ba Vì, Thành phố Hà Nội",01,09619;09694,split
+"Phường 8, Quận 11, Thành phố Hồ Chí Minh",79,27226;27232,split
+"Xã Nguyên Khê, Huyện Đông Anh, Thành phố Hà Nội",01,00466;00475,split
+"Xã Thanh Tân, Huyện Như Thanh, Tỉnh Thanh Hóa",38,16273;16369,split
+"Xã Tiến Thịnh, Huyện Mê Linh, Thành phố Hà Nội",01,08980;09787,split
+"Thị trấn Văn Điển, Huyện Thanh Trì, Thành phố Hà Nội",01,00337;00640;00664,split
+"Xã Cẩm Lĩnh, Huyện Ba Vì, Thành phố Hà Nội",01,09676;09694,split
+"Phường 4, Quận 4, Thành phố Hồ Chí Minh",79,27265;27286,split
+"Xã Minh Thạnh, Huyện Dầu Tiếng, Tỉnh Bình Dương",79,25780;25792,split
+"Phường Sơn Lộc, Thị xã Sơn Tây, Thành phố Hà Nội",01,09574;09604,split
+"Phường Tây Tựu, Quận Bắc Từ Liêm, Thành phố Hà Nội",01,00598;00613;09817;09832,split
+"Phường Định Công, Quận Hoàng Mai, Thành phố Hà Nội",01,00316;00352,split
+"Xã Tuấn Việt, Huyện Kim Thành, Tỉnh Hải Dương",31,10705;10756,split
+"Phường Gia Viên, Quận Ngô Quyền, Thành phố Hải Phòng",31,11311;11329;11359,split
+"Xã An Khánh, Huyện Hoài Đức, Thành phố Hà Nội",01,00634;09871;09877,split
+"Xã Hòa Liên, Huyện Hòa Vang, Thành phố Đà Nẵng",48,20194;20197,split
+"Xã Quang Tiến, Huyện Sóc Sơn, Thành phố Hà Nội",01,00376;00433,split
+"Phường Dương Nội, Quận Hà Đông, Thành phố Hà Nội",01,00634;00637;09877;09886,split
+"Phường Tràng Tiền, Quận Hoàn Kiếm, Thành phố Hà Nội",01,00070;00082,split
+"Phường Tân Mai, Quận Hoàng Mai, Thành phố Hà Nội",01,00322;00331,split
+"Phường 15, Quận 4, Thành phố Hồ Chí Minh",79,27259;27265,split
+"Phường Hoàng Đông, Thị xã Duy Tiên, Tỉnh Hà Nam",37,13336;13366,split
+"Phường Điện Biên, Quận Ba Đình, Thành phố Hà Nội",01,00004;00070;00190;00226,split
+"Phường Cái Vồn, Thị xã Bình Minh, Tỉnh Vĩnh Long",86,29770;29771,split
+"Xã Tân Thạnh, Huyện Thanh Bình, Tỉnh Đồng Tháp",82,30130;30157,split
+"Phường Tiên Nội, Thị xã Duy Tiên, Tỉnh Hà Nam",37,13363;13366,split
+"Phường Văn Quán, Quận Hà Đông, Thành phố Hà Nội",01,00643;09556,split
+"Phường Thành Phước, Thị xã Bình Minh, Tỉnh Vĩnh Long",86,29770;29771,split
+"Phường Quang Trung, Thành phố Hà Giang, Tỉnh Hà Giang",08,00691;00694,split
+"Xã Thái Trị, Huyện Vĩnh Hưng, Tỉnh Long An",80,27757;27763,split
+"Phường Hạ Đình, Quận Thanh Xuân, Thành phố Hà Nội",01,00364;00643,split
+"Phường Vĩnh Hưng, Quận Hoàng Mai, Thành phố Hà Nội",01,00283;00301;00322;00331,split
+"Thị trấn Năm Căn, Huyện Năm Căn, Tỉnh Cà Mau",96,32191;32201,split
+"Xã An Lập, Huyện Dầu Tiếng, Tỉnh Bình Dương",79,25807;25843,split
+"Phường Sơn Kỳ, Quận Tân Phú, Thành phố Hồ Chí Minh",79,27013;27019;27439,split
+"Phường Quang Trung, Thành phố Phủ Lý, Tỉnh Hà Nam",37,13285;13366,split
+"Xã Hải Lạng, Huyện Tiên Yên, Tỉnh Quảng Ninh",22,06799;06886;06970,split
+"Phường Hàng Bột, Quận Đống Đa, Thành phố Hà Nội",01,00190;00226,split
+"Phường Thanh Xuân Bắc, Quận Thanh Xuân, Thành phố Hà Nội",01,00367;00643,split
+"Xã Suối Dây, Huyện Tân Châu, Tỉnh Tây Ninh",80,25516;25534,split
+"Phường Vạn Hương, Quận Đồ Sơn, Thành phố Hải Phòng",31,11455;11737,split
+"Xã Liên Ninh, Huyện Thanh Trì, Thành phố Hà Nội",01,00679;00685,split
+"Phường Tây Mỗ, Quận Nam Từ Liêm, Thành phố Hà Nội",01,00622;00634,split
+"Xã Bắc Hòa, Huyện Tân Thạnh, Tỉnh Long An",80,27817;27841,split
+"Xã Khánh Lâm, Huyện U Minh, Tỉnh Cà Mau",96,32047;32062,split
+"Phường An Phú, Thành phố Thủ Đức, Thành phố Hồ Chí Minh",79,27094;27097,split
+"Phường Phú Thượng, Quận Tây Hồ, Thành phố Hà Nội",01,00091;00097;00103,split
+"Phường Láng Hạ, Quận Đống Đa, Thành phố Hà Nội",01,00025;00199;00235,split
+"Phường Lạch Tray, Quận Ngô Quyền, Thành phố Hải Phòng",31,11359;11383,split
+"Phường Mai Dịch, Quận Cầu Giấy, Thành phố Hà Nội",01,00160;00592;00619,split
+"Xã Cự Khê, Huyện Thanh Oai, Thành phố Hà Nội",01,09568;10126,split
+"Phường Nhân Chính, Quận Thanh Xuân, Thành phố Hà Nội",01,00175;00367;00637,split
+"Xã Vĩnh Hồng, Huyện Bình Giang, Tỉnh Hải Dương",31,10945;10966,split
+"Xã Tân Phú, Huyện Tân Châu, Tỉnh Tây Ninh",80,25516;25549,split
+"Xã Cam Hòa, Huyện Cam Lâm, Tỉnh Khánh Hòa",56,22435;22453;22708,split
+"Xã Thái Minh, Huyện Bình Giang, Tỉnh Hải Dương",31,10972;10993,split
+"Phường Long Tuyền, Quận Bình Thuỷ, Thành phố Cần Thơ",92,31150;31183,split
+"Phường Đông Khê, Quận Ngô Quyền, Thành phố Hải Phòng",31,11329;11359,split
+"Phường 9, Thành phố Tuy Hoà, Tỉnh Phú Yên",66,22015;22045,split
+"Phường Bình Chuẩn, Thành phố Thuận An, Tỉnh Bình Dương",79,25969;25975,split
+"Xã Luận Khê, Huyện Thường Xuân, Tỉnh Thanh Hóa",38,15634;15661,split
+"Xã Vạn Nhất, Huyện Thường Tín, Thành phố Hà Nội",01,10237;10273,split
+"Phường Lê Hồng Phong, Thành phố Thuỷ Nguyên, Thành phố Hải Phòng",31,11506;11557,split
+"Phường Cầu Đất, Quận Ngô Quyền, Thành phố Hải Phòng",31,11359;11383,split
+"Xã Ngọc Mỹ, Huyện Quốc Oai, Thành phố Hà Nội",01,09895;09910,split
+"Phường Quang Trung, Quận Hà Đông, Thành phố Hà Nội",01,09552;09556,split
+"Xã Minh Tân, Huyện Dầu Tiếng, Tỉnh Bình Dương",79,25780;25792,split
+"Thị trấn Thanh Bình, Huyện Na Rì, Tỉnh Bắc Kạn",,,not_in_district
+"Xã Cửu An, Huyện Thiệu Hóa, Tỉnh Thanh Hóa",,,not_in_district
+"Xã Thanh Lâm, Huyện Phước Long, Tỉnh Bạc Liêu",,,not_in_district
+"Xã Bản Liền, Huyện Krông Bông, Tỉnh Đắk Lắk",,,not_in_district
+"Xã Nghi Thạch, Huyện Quỳ Châu, Tỉnh Nghệ An",,,not_in_district
+"Xã Thanh An, Huyện Cờ Đỏ, Thành phố Cần Thơ",,,not_in_district
+"Phường 7, Huyện Tam Dương, Tỉnh Vĩnh Phúc",,,not_in_district
+"Xã Hiệp Cường, Thị xã Long Mỹ, Tỉnh Hậu Giang",,,not_in_district
+"Xã Phú Xuân, Quận Thanh Khê, Thành phố Đà Nẵng",,,not_in_district
+"Phường Tân Long, Thị xã Nghĩa Lộ, Tỉnh Yên Bái",,,not_in_district
+"Xã Phước Tân, Quận Bắc Từ Liêm, Thành phố Hà Nội",,,not_in_district
+"Xã Hoằng Trung, Huyện Văn Quan, Tỉnh Lạng Sơn",,,not_in_district
+"Xã Tiền Phong, Huyện Lệ Thủy, Tỉnh Quảng Bình",,,not_in_district
+"Xã Ban Công, Huyện Xín Mần, Tỉnh Hà Giang",,,not_in_district
+"Xã Lộc Hưng, Thành phố Điện Biên Phủ, Tỉnh Điện Biên",,,not_in_district
+"Xã Quế Minh, Huyện Vĩnh Bảo, Thành phố Hải Phòng",,,not_in_district
+"Xã Kim Hỷ, Huyện Ân Thi, Tỉnh Hưng Yên",,,not_in_district
+"Thị trấn Đăk Hà, Huyện Vị Thuỷ, Tỉnh Hậu Giang",,,not_in_district
+"Xã Xuân Trường, Huyện Đức Cơ, Tỉnh Gia Lai",,,not_in_district
+"Xã Dực Yên, Huyện Võ Nhai, Tỉnh Thái Nguyên",,,not_in_district
+"Xã Phúc Thịnh, Thành phố Phổ Yên, Tỉnh Thái Nguyên",,,not_in_district
+"Xã An Mỹ, Quận Gò Vấp, Thành phố Hồ Chí Minh",,,not_in_district
+"Xã Na Tông, Huyện Trảng Bom, Tỉnh Đồng Nai",,,not_in_district
+"Xã Quách Phẩm, Huyện Quỳ Hợp, Tỉnh Nghệ An",,,not_in_district
+"Xã Phúc Trìu, Thành phố Việt Trì, Tỉnh Phú Thọ",,,not_in_district
+"Phường Đại Xuân, Huyện Vân Đồn, Tỉnh Quảng Ninh",,,not_in_district
+"Xã Ea Tar, Huyện Vĩnh Thạnh, Tỉnh Bình Định",,,not_in_district
+"Xã Bình Thuận, Thành phố Tân Uyên, Tỉnh Bình Dương",,,not_in_district
+"Xã Đăk Trăm, Huyện Lâm Thao, Tỉnh Phú Thọ",,,not_in_district
+"Xã Cẩm Đoài, Thành phố Bến Cát, Tỉnh Bình Dương",,,not_in_district
+"Xã Đạ M'Rông, Huyện Nông Cống, Tỉnh Thanh Hóa",,,not_in_district
+"Xã Yên Nhân, Thành phố Hà Tĩnh, Tỉnh Hà Tĩnh",,,not_in_district
+"Xã Yên Lập, Huyện Tây Giang, Tỉnh Quảng Nam",,,not_in_district
+"Xã Ia Sao, Huyện Long Đất, Tỉnh Bà Rịa - Vũng Tàu",,,not_in_district
+"Xã Phong Vân, Huyện Krông Búk, Tỉnh Đắk Lắk",,,not_in_district
+"Phường Vĩnh Điện, Thị xã Bỉm Sơn, Tỉnh Thanh Hóa",,,not_in_district
+"Phường Quỳnh Dị, Huyện Đầm Hà, Tỉnh Quảng Ninh",,,not_in_district
+"Xã Ái Quốc, Huyện Hải Hà, Tỉnh Quảng Ninh",,,not_in_district
+"Phường Quỳnh Lâm, Quận Hải An, Thành phố Hải Phòng",,,not_in_district
+"Phường Tĩnh Hải, Thị xã Duy Tiên, Tỉnh Hà Nam",,,not_in_district
+"Xã Chi Khê, Huyện Đức Hòa, Tỉnh Long An",,,not_in_district
+"Xã Tây Sơn, Huyện Cai Lậy, Tỉnh Tiền Giang",,,not_in_district
+"Xã Thành Lợi, Thành phố Thuỷ Nguyên, Thành phố Hải Phòng",,,not_in_district
+"Xã Tam Trà, Huyện Châu Thành, Tỉnh Kiên Giang",,,not_in_district
+"Xã Quang Trung, Huyện Can Lộc, Tỉnh Hà Tĩnh",,,not_in_district
+"Xã Long Châu, Huyện Nậm Pồ, Tỉnh Điện Biên",,,not_in_district
+"Xã Triệu Phước, Huyện Ba Tơ, Tỉnh Quảng Ngãi",,,not_in_district
+"Xã Phan Hiệp, Thành phố Phổ Yên, Tỉnh Thái Nguyên",,,not_in_district
+"Xã Yên Thọ, Thành phố Hòa Bình, Tỉnh Hoà Bình",,,not_in_district
+"Xã Tân Phước Tây, Huyện Bến Lức, Tỉnh Long An",,,not_in_district
+"Xã Yên Thắng, Huyện Thuận Châu, Tỉnh Sơn La",,,not_in_district
+"Xã Phước Tân, Thành phố Cao Bằng, Tỉnh Cao Bằng",,,not_in_district
+"Xã Nàn Ma, Huyện Phú Riềng, Tỉnh Bình Phước",,,not_in_district
+"Xã Hải Ninh, Huyện Đà Bắc, Tỉnh Hoà Bình",,,not_in_district
+"Xã Khánh Đông, Quận Thanh Xuân, Thành phố Hà Nội",,,not_in_district
+"Xã Vạn Phái, Huyện Thanh Chương, Tỉnh Nghệ An",,,not_in_district
+"Xã Trà Nam, Huyện Lương Tài, Tỉnh Bắc Ninh",,,not_in_district
+"Xã Quang Lộc, Huyện Trần Đề, Tỉnh Sóc Trăng",,,not_in_district
+"Phường Định Hòa, Huyện Đạ Huoai, Tỉnh Lâm Đồng",,,not_in_district
+"Phường Tự An, Huyện Tây Hoà, Tỉnh Phú Yên",,,not_in_district
+"Xã Phương Viên, Thành phố Bạc Liêu, Tỉnh Bạc Liêu",,,not_in_district
+"Xã Phước Tân Hưng, Thị xã Việt Yên, Tỉnh Bắc Giang",,,not_in_district
+"Xã Pù Nhi, Huyện Tràng Định, Tỉnh Lạng Sơn",,,not_in_district
+"Xã Cẩm Tú, Huyện Quảng Ninh, Tỉnh Quảng Bình",,,not_in_district
+"Xã Vinh Thanh, Huyện Thanh Ba, Tỉnh Phú Thọ",,,not_in_district
+"Xã Hra, Huyện Tân Phú, Tỉnh Đồng Nai",,,not_in_district
+"Phường Khai Quang, Huyện Vĩnh Lợi, Tỉnh Bạc Liêu",,,not_in_district
+"Xã Quyết Thắng, Huyện Lạc Thủy, Tỉnh Hoà Bình",,,not_in_district
+"Phường An Bình, Huyện Bắc Yên, Tỉnh Sơn La",,,not_in_district
+"Phường Vĩnh Trường, Quận Sơn Trà, Thành phố Đà Nẵng",,,not_in_district
+"Phường 2, Huyện Kiên Lương, Tỉnh Kiên Giang",,,not_in_district
+"Thị trấn Nông trường Việt Trung, Thành phố Đông Triều, Tỉnh Quảng Ninh",,,not_in_district
+"Xã Hướng Hiệp, Huyện Mường Lát, Tỉnh Thanh Hóa",,,not_in_district
+"Xã Đắk D'rông, Thành phố Cao Lãnh, Tỉnh Đồng Tháp",,,not_in_district
+"Xã Đức Long, Thành phố Phú Mỹ, Tỉnh Bà Rịa - Vũng Tàu",,,not_in_district
+"Xã Sập Xa, Thành phố Lạng Sơn, Tỉnh Lạng Sơn",,,not_in_district
+"Thị trấn Vĩnh An, Huyện Đơn Dương, Tỉnh Lâm Đồng",,,not_in_district
+"Phường Phước Hòa, Quận Phú Xuân, Thành phố Huế",,,not_in_district
+"Xã Ea Lâm, Huyện Cam Lộ, Tỉnh Quảng Trị",,,not_in_district
+"Xã Suối Hiệp, Huyện Lệ Thủy, Tỉnh Quảng Bình",,,not_in_district
+"Xã Lâm Phú, Huyện Nga Sơn, Tỉnh Thanh Hóa",,,not_in_district
+"Xã A Vao, Thành phố Đà Lạt, Tỉnh Lâm Đồng",,,not_in_district
+"Xã Ngũ Kiên, Thị xã Tịnh Biên, Tỉnh An Giang",,,not_in_district
+"Xã Diễn Đoài, Huyện Tiên Phước, Tỉnh Quảng Nam",,,not_in_district
+"Xã Tả Van, Quận 12, Thành phố Hồ Chí Minh",,,not_in_district
+"Xã Thành Sơn, Huyện Vĩnh Bảo, Thành phố Hải Phòng",,,not_in_district
+"Thị trấn Vĩnh Hưng, Huyện Yên Lập, Tỉnh Phú Thọ",,,not_in_district
+"Xã Tà Mung, Huyện Bình Liêu, Tỉnh Quảng Ninh",,,not_in_district
+"Xã Xuân Lạc, Huyện Mèo Vạc, Tỉnh Hà Giang",,,not_in_district
+"Xã Trung Nam, Huyện Dầu Tiếng, Tỉnh Bình Dương",,,not_in_district
+"Thị trấn Đại Đình, Thành phố Đồng Xoài, Tỉnh Bình Phước",,,not_in_district
+"Xã Trà Phú, Huyện Lập Thạch, Tỉnh Vĩnh Phúc",,,not_in_district
+"Xã Tam Thôn Hiệp, Huyện Hàm Thuận Bắc, Tỉnh Bình Thuận",,,not_in_district
+"Xã Hương Trà, Quận Tân Bình, Thành phố Hồ Chí Minh",,,not_in_district
+"Xã Phước Hiệp, Thành phố Cẩm Phả, Tỉnh Quảng Ninh",,,not_in_district
+"Xã Ẳng Cang, Huyện Cao Lộc, Tỉnh Lạng Sơn",,,not_in_district
+"Xã Hiệp Phước, Huyện Lương Sơn, Tỉnh Hoà Bình",,,not_in_district
+"Xã Hoàng Văn Thụ, Huyện Tân Sơn, Tỉnh Phú Thọ",,,not_in_district
+"Xã Phú Gia, Huyện Quan Sơn, Tỉnh Thanh Hóa",,,not_in_district
+"Phường Liên Bảo, Huyện Sông Mã, Tỉnh Sơn La",,,not_in_district
+"Xã Nghĩa Tâm, Huyện Cẩm Giàng, Tỉnh Hải Dương",,,not_in_district
+"Phường Đông Thịnh, Huyện Krông Bông, Tỉnh Đắk Lắk",,,not_in_district
+"Phường Định Hòa, Huyện Đắk Tô, Tỉnh Kon Tum",,,not_in_district
+"Xã Nghĩa Thành, Thành phố Hội An, Tỉnh Quảng Nam",,,not_in_district
+"Xã Nam Tiến, Quận 3, Thành phố Hồ Chí Minh",,,not_in_district
+"Xã Long Hiệp, Huyện Đăk Pơ, Tỉnh Gia Lai",,,not_in_district
+"Xã Tiến Đức, Quận 7, Thành phố Hồ Chí Minh",,,not_in_district
+"Xã Nà Tăm, Huyện Mường Lát, Tỉnh Thanh Hóa",,,not_in_district
+"Xã Diên Lạc, Huyện Vân Canh, Tỉnh Bình Định",,,not_in_district
+"Xã Tân Bình, Huyện Nguyên Bình, Tỉnh Cao Bằng",,,not_in_district
+"Phường Ninh Sơn, Huyện Bá Thước, Tỉnh Thanh Hóa",,,not_in_district
+"Xã Duy Tân, Huyện Đức Huệ, Tỉnh Long An",,,not_in_district
+"Xã Tân Thạnh, Huyện Hồng Ngự, Tỉnh Đồng Tháp",,,not_in_district
+"Xã Hữu Khánh, Huyện Yên Khánh, Tỉnh Ninh Bình",,,not_in_district
+"Xã Na Tông, Huyện An Lão, Tỉnh Bình Định",,,not_in_district
+"Xã Thanh Xuân, Huyện Yên Thế, Tỉnh Bắc Giang",,,not_in_district
+"Thị trấn Rạch Gòi, Huyện Định Hóa, Tỉnh Thái Nguyên",,,not_in_district
+"Xã Ngọc Long, Huyện Văn Giang, Tỉnh Hưng Yên",,,not_in_district
+"Xã Cái Chiên, Huyện Phong Điền, Thành phố Cần Thơ",,,not_in_district
+"Xã Mai Phụ, Huyện Mường Lát, Tỉnh Thanh Hóa",,,not_in_district
+"Phường Vĩnh Lợi, Huyện Tuy Đức, Tỉnh Đắk Nông",,,not_in_district
+"Xã Mỹ Long, Thị xã Sơn Tây, Thành phố Hà Nội",,,not_in_district
+"Xã Giáo Hiệu, Huyện Bình Xuyên, Tỉnh Vĩnh Phúc",,,not_in_district
+"Xã Thiệu Hòa, Thị xã Nghĩa Lộ, Tỉnh Yên Bái",,,not_in_district
+"Xã La Dêê, Huyện Mộc Hóa, Tỉnh Long An",,,not_in_district
+"Xã Hậu Thạnh, Huyện Na Rì, Tỉnh Bắc Kạn",,,not_in_district
+"Xã Tân Phước, Huyện Chợ Đồn, Tỉnh Bắc Kạn",,,not_in_district
+"Xã Quỳnh Mỹ, Huyện Lục Nam, Tỉnh Bắc Giang",,,not_in_district
+"Xã Quài Tở, Quận Hà Đông, Thành phố Hà Nội",,,not_in_district
+"Xã Liêng Srônh, Thị xã Sông Cầu, Tỉnh Phú Yên",,,not_in_district
+"Xã Hữu Sản, Huyện Đô Lương, Tỉnh Nghệ An",,,not_in_district
+"Xã Duy Phước, Huyện An Phú, Tỉnh An Giang",,,not_in_district
+"Thị trấn Thạnh An, Huyện Nghi Lộc, Tỉnh Nghệ An",,,not_in_district
+"Xã Đak Djrăng, Quận Bình Thuỷ, Thành phố Cần Thơ",,,not_in_district
+"Xã Tân Phú, Huyện Đam Rông, Tỉnh Lâm Đồng",,,not_in_district
+"Xã Hồng Sơn, Huyện Yên Minh, Tỉnh Hà Giang",,,not_in_district
+"Xã Phong Sơn, Huyện Yên Thành, Tỉnh Nghệ An",,,not_in_district
+"Xã Chung Chải, Huyện Thanh Sơn, Tỉnh Phú Thọ",,,not_in_district
+"Xã Kim Hòa, Huyện Chư Pưh, Tỉnh Gia Lai",,,not_in_district
+"Phường Bưởi, Huyện Đăk Glong, Tỉnh Đắk Nông",,,not_in_district
+"Xã Hồng Thái, Huyện Chương Mỹ, Thành phố Hà Nội",,,not_in_district
+"Phường Cải Đan, Huyện Quế Phong, Tỉnh Nghệ An",,,not_in_district
+"Phường Đa Phúc, Huyện Si Ma Cai, Tỉnh Lào Cai",,,not_in_district
+"Xã Bản Vược, Thành phố Bạc Liêu, Tỉnh Bạc Liêu",,,not_in_district
+"Xã Mỹ An, Huyện Vĩnh Thạnh, Tỉnh Bình Định",,,not_in_district
+"Xã Lương Nha, Huyện Lạng Giang, Tỉnh Bắc Giang",,,not_in_district
+"Xã Đông Sơn, Huyện Quỳnh Lưu, Tỉnh Nghệ An",,,not_in_district
+"Xã Quang Trung, Huyện Hoài Đức, Thành phố Hà Nội",,,not_in_district
+"Phường Thanh Vinh, Huyện Cẩm Mỹ, Tỉnh Đồng Nai",,,not_in_district
+"Xã Khởi Nghĩa, Thị xã Chũ, Tỉnh Bắc Giang",,,not_in_district
