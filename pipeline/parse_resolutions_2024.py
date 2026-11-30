@@ -235,6 +235,14 @@ def first_sentence(text: str) -> str:
 def clean(sentence: str) -> str:
     # Numbered wards are written "Phường 9", without a lower-case type word.
     sentence = re.sub(r"\bPhường (?=\d)", "phường ", sentence)
+    # "Thành lập phường Phương Liên - Trung Tự trên cơ sở điều chỉnh một phần ... của phường
+    # Trung Tự để nhập vào phường Phương Liên" (1286/NQ-UBTVQH15): the part joins the whole of
+    # the receiving commune.
+    sentence = re.sub(
+        rf"^(Thành lập .+?)\s+để nhập\s+vào\s+(?P<unit>(?:{COMMUNE}) [^,;.]+)",
+        r"\1 và toàn bộ diện tích tự nhiên của \g<unit>",
+        sentence,
+    )
     sentence = re.sub(r"\s+để nhập\s+vào\s+", " vào ", sentence)  # "Điều chỉnh ... để nhập vào"
     # "Điều chỉnh 11,10 km2 ... của xã Sa Pả về xã Trung Chải" (896/NQ-UBTVQH14).
     sentence = re.sub(rf"\s+về\s+(?=(?:{COMMUNE})\s)", " vào ", sentence)
@@ -257,10 +265,15 @@ def clean(sentence: str) -> str:
     # "của xã Yên Mật sau khi điều chỉnh địa giới ... quy định tại điểm b khoản này": the rest
     # of a commune that lost part of its area in an earlier point.
     text = re.sub(
-        r"\s+sau khi điều chỉnh (?:địa giới|theo quy định).*?(?:khoản|Điều) này",
+        r"\s+sau khi điều chỉnh (?:địa giới|theo quy định|tại)[^.;]*?(?:khoản|Điều) này",
         REMAINDER,
         sentence,
     )
+    # "của xã Xuân Thạnh sau khi điều chỉnh địa giới hành chính." (694/NQ-UBTVQH14)
+    text = re.sub(r"\s+sau khi điều chỉnh địa giới hành chính(?=[.,;]|$)", REMAINDER, text)
+    # "của thị trấn Trới sau khi sắp xếp các đơn vị hành chính cấp huyện theo quy định tại
+    # khoản 1 Điều này" (837/NQ-UBTVQH14): the whole commune, under its new district.
+    text = re.sub(r"\s+sau khi sắp xếp các đơn vị hành chính cấp huyện[^.;]*?Điều này", "", text)
     text = MEASURE.sub("", text)
     # Removing the measures leaves empty list slots: "của xã Tân Lang, , của xã Trùng Quán" and
     # "toàn bộ , của". Commas between units stay; the one after a share word goes.

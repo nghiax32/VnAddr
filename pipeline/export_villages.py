@@ -180,7 +180,7 @@ def village_tables(ward_old: Table, district_old: Table) -> tuple[Table, Table, 
                 r["effective"],
                 r["document"],
                 "",
-                f"Phụ lục, trang {r['page']}",
+                f"Phụ lục, trang {r['page']} của PDF",
                 r["source_text"],
                 r["evidence"],
             ]

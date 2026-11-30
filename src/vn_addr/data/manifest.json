@@ -61,8 +61,8 @@
       "sha256": "c87b0ccdb5e755f0bab23f1ff9d260205256f1f4019f92ed7232a84e0d133043"
     },
     "commune_history": {
-      "rows": 12000,
-      "sha256": "4d35074eb34d7ad92eaaf955782194b777d35edd310b491fc4a078c9a17873ac"
+      "rows": 12002,
+      "sha256": "a273a126f5670eeacbebe9882324d768dfeb2b602f3cfc36fd4337a9bcb808ed"
     },
     "village": {
       "rows": 4045,
@@ -70,11 +70,11 @@
     },
     "village_mapping": {
       "rows": 3030,
-      "sha256": "ab17158d7f90e871b02786b27cbb2d23fb1c7d0ba17f19a30a77213d8ceb1482"
+      "sha256": "f2f8a1b77ab47cb080fd30543d7992a0337bee2a9d41407aed81ffb3f3613b86"
     },
     "commune_lookup": {
-      "rows": 33720,
-      "sha256": "f31651249111105e06b594101c612732f06310e242e96b2451bc4341638ac1c4"
+      "rows": 33721,
+      "sha256": "4c6f00801353a1de86b66635076c17c02548b04162b39b948fff68e85be6c6fd"
     }
   }
 }

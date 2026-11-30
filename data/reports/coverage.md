@@ -43,7 +43,7 @@ Communes: in `ward_new.csv`, and as stated by the 2025 resolution. Reached: comm
 | 08 | Tuyên Quang | 124 | 124 | 124 | 330 | 336 | none |
 | 11 | Điện Biên | 45 | 45 | 45 | 129 | 131 | none |
 | 12 | Lai Châu | 38 | 38 | 38 | 106 | 107 | none |
-| 14 | Sơn La | 75 | 75 | 75 | 200 | 204 | none |
+| 14 | Sơn La | 75 | 75 | 75 | 200 | 203 | none |
 | 15 | Lào Cai | 99 | 99 | 99 | 319 | 341 | none |
 | 19 | Thái Nguyên | 92 | 92 | 92 | 280 | 301 | none |
 | 20 | Lạng Sơn | 65 | 65 | 65 | 194 | 223 | none |
@@ -64,7 +64,7 @@ Communes: in `ward_new.csv`, and as stated by the 2025 resolution. Reached: comm
 | 56 | Khánh Hòa | 65 | 65 | 65 | 194 | 205 | none |
 | 66 | Đắk Lắk | 102 | 102 | 102 | 286 | 296 | none |
 | 68 | Lâm Đồng | 124 | 124 | 124 | 329 | 344 | none |
-| 75 | Đồng Nai | 95 | 95 | 95 | 270 | 282 | none |
+| 75 | Đồng Nai | 95 | 95 | 95 | 270 | 281 | none |
 | 79 | Hồ Chí Minh | 168 | 168 | 167 | 441 | 495 | none |
 | 80 | Tây Ninh | 96 | 96 | 96 | 280 | 286 | none |
 | 82 | Đồng Tháp | 102 | 102 | 102 | 305 | 314 | none |

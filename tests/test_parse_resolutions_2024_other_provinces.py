@@ -4,7 +4,7 @@ resolution named in the test, line breaks kept and page markers ("[page 2]") lef
 pipeline.parse_resolutions_2024.main passes it to parse(). Where lines in between are left out,
 the test says so."""
 
-from pipeline.parse_resolutions_2024 import Row, parse
+from pipeline.parse_resolutions_2024 import Row, clean, first_sentence, parse, parse_sentence
 
 
 def moves(rows: list[Row]) -> list[tuple[str, str, str, str, str]]:
@@ -349,3 +349,34 @@ quy mô dân số 5.086 người.
         ("thị xã Sa Pa", "Sa Pả", "Trung Chải", "part"),
         ("thị xã Sa Pa", "Trung Chải", "Trung Chải", "absorbing"),
     ]
+
+
+def test_trailing_phrases_after_a_commune_name() -> None:
+    # Sentences copied from the Công báo copies of 1286/NQ-UBTVQH15 (Hà Nội, Điều 1, khoản 14,
+    # điểm đ), 1280/NQ-UBTVQH15 (Sơn La, khoản 2, điểm i), 694/NQ-UBTVQH14 (Đồng Nai, khoản 3)
+    # and 837/NQ-UBTVQH14 (Quảng Ninh, khoản 2), each up to the end of the clause's first
+    # sentence, as data/interim/parsed records it; cleaned as parse() does before reading it.
+    cases = {
+        "Thành lập phường Phương Liên - Trung Tự trên cơ sở điều chỉnh một phần diện tích tự "
+        "nhiên là 0,17 km2, quy mô dân số là 4.924 người của phường Trung Tự để nhập vào phường "
+        "Phương Liên.": [("Trung Tự", "part"), ("Phương Liên", "full")],
+        "Thành lập xã Chiềng Chung trên cơ sở nhập toàn bộ diện tích tự nhiên là 61,67 km2, quy "
+        "mô dân số là 5.209 người của xã Hua Păng, toàn bộ diện tích tự nhiên là 13,58 km2 của "
+        "xã Phiêng Luông sau khi điều chỉnh tại điểm e khoản này và một phần diện tích tự nhiên "
+        "là 22,40 km2 của thị trấn Nông trường Mộc Châu.": [
+            ("Hua Păng", "full"),
+            ("Phiêng Luông", "part"),
+            ("Nông trường Mộc Châu", "part"),
+        ],
+        "Thành lập thị trấn Dầu Giây trên cơ sở toàn bộ diện tích tự nhiên và dân số của xã "
+        "Xuân Thạnh sau khi điều chỉnh địa giới hành chính.": [("Xuân Thạnh", "part")],
+        "Thành lập phường Hoành Bồ thuộc thành phố Hạ Long trên cơ sở toàn bộ 12,24 km2 diện "
+        "tích tự nhiên và quy mô dân số 10.858 người của thị trấn Trới sau khi sắp xếp các đơn "
+        "vị hành chính cấp huyện theo quy định tại khoản 1 Điều này.": [("Trới", "renamed")],
+    }
+    for sentence, expected in cases.items():
+        rows: list[Row] = []
+        unread: list[str] = []
+        parse_sentence(clean(first_sentence(sentence)), "", "", "", "", "", rows, unread)
+        assert unread == []
+        assert [(r.old_name, r.share) for r in rows] == expected
