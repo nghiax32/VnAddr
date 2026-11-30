@@ -5,7 +5,7 @@ from vn_addr.converter import convert
 from vn_addr.models import AdminUnit, Candidate, ConversionResult, Status
 from vn_addr.parser import parse
 
-__version__ = "0.0.0"
+__version__ = "0.1.0"
 __all__ = [
     "AdminUnit",
     "Candidate",

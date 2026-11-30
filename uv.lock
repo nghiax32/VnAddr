@@ -2935,7 +2935,6 @@ wheels = [
 
 [[package]]
 name = "vn-addr"
-version = "0.0.0"
 source = { editable = "." }
 default-groups = ["dev", "pipeline"]
 dependencies = [
@@ -2997,7 +2996,7 @@ requires-dist = [
     { name = "polars", marker = "extra == 'polars'", specifier = ">=1" },
     { name = "rapidfuzz", specifier = ">=3" },
 ]
-provides-extras = ["polars", "pandas", "duckdb"]
+provides-extras = ["duckdb", "pandas", "polars"]
 
 [package.metadata.requires-dev]
 dev = [

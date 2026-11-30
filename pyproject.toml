@@ -1,10 +1,31 @@
 [project]
 name = "vn-addr"
-version = "0.0.0"
+dynamic = ["version"]
 description = "Convert Vietnamese addresses from the pre-2025 administrative system to the 2025 system, with mappings traced to the legal documents."
 readme = "README.md"
 requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["vietnam", "address", "administrative units", "geocoding", "data cleaning"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Natural Language :: Vietnamese",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Linguistic",
+    "Typing :: Typed",
+]
 dependencies = ["rapidfuzz>=3"]
+
+[project.urls]
+Homepage = "https://github.com/nghiax32/VnAddr"
+Repository = "https://github.com/nghiax32/VnAddr"
+Issues = "https://github.com/nghiax32/VnAddr/issues"
 
 [project.scripts]
 vn-addr = "vn_addr.cli:main"
@@ -40,11 +61,17 @@ pipeline = [
 ]
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/vn_addr/__init__.py"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/vn_addr"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src/vn_addr", "/README.md", "/LICENSE", "/pyproject.toml"]
 
 [tool.uv]
 default-groups = ["dev", "pipeline"]
