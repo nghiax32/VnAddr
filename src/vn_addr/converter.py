@@ -158,10 +158,13 @@ def _village_note(
         villages.known("2025", t) for t in targets
     ):
         return (
-            f"village not in the data for {name} (only the villages named in a published"
-            f" resolution are listed): {written}",
+            f"the village data of {name} does not list this village (it lists only the"
+            f' villages named in a published resolution): "{written}" is kept as written,'
+            " not checked",
         )
-    return (f"no village data for {name}: {written} kept as written",)
+    return (
+        f'the village data does not cover {name} yet: "{written}" is kept as written, not checked',
+    )
 
 
 def _from_old_communes(parsed: Parsed, original: str) -> ConversionResult:

@@ -27,7 +27,10 @@ def test_convert_shows_what_was_not_checked(capsys: pytest.CaptureFixture[str]) 
     assert main(["convert", "Xóm Không Có, Phường Phúc Xá, Quận Ba Đình, Hà Nội"]) == 0
     out = capsys.readouterr().out
     assert "  kept as written, not checked: Xóm Không Có\n" in out
-    assert "  note: no village data for Phường Phúc Xá: Xóm Không Có kept as written\n" in out
+    assert (
+        '  note: the village data does not cover Phường Phúc Xá yet: "Xóm Không Có" is kept as'
+        " written, not checked\n"
+    ) in out
 
 
 def test_convert_json(capsys: pytest.CaptureFixture[str]) -> None:

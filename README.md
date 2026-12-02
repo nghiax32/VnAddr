@@ -64,7 +64,7 @@ r.village_history
 
 r = convert("Tổ 5, Phường Phúc Xá, Quận Ba Đình, Hà Nội")
 r.formatted()  # 'Tổ 5, Phường Hồng Hà, Thành phố Hà Nội': text not recognised is kept as written
-r.notes  # ('no village data for Phường Phúc Xá: Tổ 5 kept as written',)
+r.notes  # ('the village data does not cover Phường Phúc Xá yet: "Tổ 5" is kept as written, not checked',)
 ```
 
 A column of a Polars or pandas DataFrame, each distinct address converted once:
@@ -303,7 +303,7 @@ r.village_history
 
 r = convert("Tổ 5, Phường Phúc Xá, Quận Ba Đình, Hà Nội")
 r.formatted()  # 'Tổ 5, Phường Hồng Hà, Thành phố Hà Nội': phần không nhận ra được giữ nguyên
-r.notes  # ('no village data for Phường Phúc Xá: Tổ 5 kept as written',)
+r.notes  # ('the village data does not cover Phường Phúc Xá yet: "Tổ 5" is kept as written, not checked',)
 ```
 
 Một cột của DataFrame Polars hoặc pandas, mỗi địa chỉ khác nhau chỉ chuyển một lần:

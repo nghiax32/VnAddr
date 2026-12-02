@@ -132,7 +132,10 @@ def test_an_unknown_village_stays_in_the_street() -> None:
     assert result.best is not None
     assert result.best.street == "Xóm Không Có"
     assert result.village_history == ()
-    assert result.notes == ("no village data for Phường Phúc Xá: Xóm Không Có kept as written",)
+    assert result.notes == (
+        'the village data does not cover Phường Phúc Xá yet: "Xóm Không Có" is kept as written,'
+        " not checked",
+    )
 
 
 def test_a_village_missing_from_the_village_data_is_noted() -> None:
@@ -141,11 +144,11 @@ def test_a_village_missing_from_the_village_data_is_noted() -> None:
     assert result.status is Status.MERGED_FULL
     assert result.formatted() == "làng abư;fịacvj, Xã Liên Minh, Tỉnh Ninh Bình"
     assert len(result.notes) == 1
-    assert result.notes[0].startswith("village not in the data for Xã Liên Minh")
-    assert result.notes[0].endswith(": làng abư;fịacvj")
+    assert result.notes[0].startswith("the village data of Xã Liên Minh does not list this")
+    assert result.notes[0].endswith(': "làng abư;fịacvj" is kept as written, not checked')
     new = convert("thôn Abc, xã Liên Minh, Ninh Bình")
     assert new.status is Status.UNCHANGED
-    assert new.notes[0].startswith("village not in the data for Xã Liên Minh")
+    assert new.notes[0].startswith("the village data of Xã Liên Minh does not list this")
 
 
 def test_a_known_village_or_a_street_gives_no_note() -> None:

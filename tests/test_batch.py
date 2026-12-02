@@ -37,7 +37,8 @@ def test_the_notes_column() -> None:
         pl.DataFrame({"address": ["Tổ 5, Phường Phúc Xá, Quận Ba Đình, Hà Nội", ADDRESSES[0]]})
     )
     assert out.get_column("new_notes").to_list() == [
-        "no village data for Phường Phúc Xá: Tổ 5 kept as written",
+        'the village data does not cover Phường Phúc Xá yet: "Tổ 5" is kept as written,'
+        " not checked",
         None,
     ]
 
