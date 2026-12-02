@@ -250,3 +250,21 @@ def test_an_old_and_a_new_commune_of_one_name_are_both_given() -> None:
     result = convert("Xã Mường Than, Tỉnh Lai Châu")
     assert result.status is Status.AMBIGUOUS
     assert {"Xã Mường Than", "Xã Than Uyên"} <= {c.unit.ward_name for c in result.candidates}
+
+
+@pytest.mark.parametrize(
+    "address",
+    [
+        "xã Vinh An, huyện Phú Vang, tỉnh Thừa Thiên Huế",
+        "xa vinh an phu vang thua thien hue",
+        "Vinh An, Phú Vang, TT-Huế",
+        "Vinh An, Phú Vang, TTH",
+        "Vinh An, Phú Vang, Huế",
+    ],
+)
+def test_the_former_name_of_hue_province(address: str) -> None:
+    # Tỉnh Thừa Thiên Huế became Thành phố Huế on 1 January 2025; 1675/NQ-UBTVQH15 then
+    # merged Vinh An into Phú Vinh.
+    result = convert(address)
+    assert result.status is Status.MERGED_FULL
+    assert result.formatted() == "Xã Phú Vinh, Thành phố Huế"

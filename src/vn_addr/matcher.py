@@ -72,6 +72,12 @@ PROVINCE_ALIASES = {
     "ho chi minh": "hồ chí minh",
     "hn": "hà nội",
     "brvt": "bà rịa vũng tàu",
+    # Tỉnh Thừa Thiên Huế became Thành phố Huế on 1 January 2025 (Resolution 175/2024/QH15);
+    # older addresses keep the former name. "tt huế" is normalised as "thị trấn huế".
+    "thừa thiên huế": "huế",
+    "thua thien hue": "huế",
+    "thị trấn huế": "huế",
+    "tth": "huế",
 }
 
 
@@ -191,8 +197,10 @@ def wards_by_province(system: str) -> dict[str, Index]:
 
 def find_province(text: str, system: str, fuzzy: float = FUZZY_CUTOFF) -> list[Match]:
     kind, name = split_type(normalize(text), PROVINCE_TYPES)
-    name = PROVINCE_ALIASES.get(name, name)
-    if kind is None and normalize(text) in PROVINCE_ALIASES:
+    if name in PROVINCE_ALIASES:
+        # The type written with a former name ("tỉnh Thừa Thiên Huế") is not that of the unit.
+        kind, name = None, PROVINCE_ALIASES[name]
+    elif kind is None and normalize(text) in PROVINCE_ALIASES:
         name = PROVINCE_ALIASES[normalize(text)]
     return provinces(system).find(name, kind, fuzzy)
 
