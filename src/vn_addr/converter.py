@@ -13,7 +13,7 @@ from typing import Any
 
 from vn_addr import matcher, villages
 from vn_addr._data import table
-from vn_addr.matcher import WARD_TYPES, Match, key, split_type
+from vn_addr.matcher import VILLAGE_TYPES, WARD_TYPES, Match, key, split_type
 from vn_addr.models import AdminUnit, Candidate, ConversionResult, Status
 from vn_addr.normalize import normalize
 from vn_addr.parser import Parsed, read, unit_of
@@ -107,28 +107,77 @@ def _how(matches: list[Match]) -> str:
 
 
 def _village_and_street(
-    parsed: Parsed, old_code: str | None, district: str = "", commune: str = ""
+    parsed: Parsed,
+    old_code: str | None,
+    district: str = "",
+    commune: str = "",
+    targets: tuple[str, ...] = (),
 ) -> tuple[list[villages.Village], tuple[str, ...], str | None]:
     """The villages the village text of the address leads to, the steps, and the street (the
-    village text joins the street when it is not a known village)."""
+    village text joins the street when it is not a known village). A village not listed under
+    the old commune is looked for in its 2025 communes (targets): a village of the 2025 units
+    written with the old commune."""
     street = parsed.street or None
     text = parsed.village_text
     if not text:
         return [], (), street
     found = villages.find(text, "legacy", old_code or "", district, commune)
-    if not found:
-        return [], (), street
-    reached, steps = villages.follow(found[0])
+    if found:
+        reached, steps = villages.follow(found[0])
+    else:
+        reached = []
+        all_steps: list[str] = []
+        for target in targets:
+            current = villages.find(text, "2025", target)
+            if current:
+                more, more_steps = villages.follow(current[0])
+                reached += more
+                all_steps += more_steps
+        if not reached:
+            return [], (), street
+        steps = tuple(dict.fromkeys(all_steps))
     rest = parsed.street.rsplit(", ", 1)[0] if ", " in parsed.street else ""
     return reached, steps, rest or None
+
+
+def _village_note(
+    parsed: Parsed,
+    code: str,
+    district: str = "",
+    commune: str = "",
+    targets: tuple[str, ...] = (),
+) -> tuple[str, ...]:
+    """A note when the address names a village (with its type word: thôn, xóm, tổ dân phố, ...)
+    that the data does not list. targets are the 2025 communes of an old commune."""
+    text = parsed.village_text
+    if not text or not split_type(text, VILLAGE_TYPES)[0]:
+        return ()
+    written = parsed.street.rsplit(", ", 1)[-1]
+    name = matcher.ward_label(code, parsed.system)
+    if villages.known(parsed.system, code, district, commune) or any(
+        villages.known("2025", t) for t in targets
+    ):
+        return (
+            f"village not in the data for {name} (only the villages named in a published"
+            f" resolution are listed): {written}",
+        )
+    return (f"no village data for {name}: {written} kept as written",)
 
 
 def _from_old_communes(parsed: Parsed, original: str) -> ConversionResult:
     old_codes = [m.code for m in parsed.ward]
     old = matcher.units("ward_old")[old_codes[0]]
     district_name = str(matcher.units("district_old")[str(old["district_code"])]["name"])
+    targets = tuple(
+        dict.fromkeys(r["new_ward_code"] for r in _ward_mapping().get(old_codes[0], []))
+    )
     reached, steps, street = _village_and_street(
-        parsed, old_codes[0], district_name, str(old["name"])
+        parsed, old_codes[0], district_name, str(old["name"]), targets
+    )
+    notes = (
+        ()
+        if reached
+        else _village_note(parsed, old_codes[0], district_name, str(old["name"]), targets)
     )
     village_names = {v.ward_code: v.name for v in reached if v.ward_system == "2025"}
     final_village = reached[0].name if len(reached) == 1 else None
@@ -150,13 +199,15 @@ def _from_old_communes(parsed: Parsed, original: str) -> ConversionResult:
     unique = list({c.unit.ward_code: c for c in candidates}.values())
     legacy_unit = unit_of(parsed, None, street)
     if not unique:
-        return _result(original, Status.NOT_FOUND, None, (), None, steps, legacy_unit)
+        return _result(original, Status.NOT_FOUND, None, (), None, steps, legacy_unit, notes)
     if len(old_codes) > 1:
-        return _result(original, Status.AMBIGUOUS, None, unique, None, steps, legacy_unit)
+        return _result(original, Status.AMBIGUOUS, None, unique, None, steps, legacy_unit, notes)
     rows = rows_by_old[old_codes[0]]
     if len(rows) == 1:
         status = STATUS_OF[rows[0]["mapping_type"]]
-        return _result(original, status, unique[0], unique, unique[0].source, steps, legacy_unit)
+        return _result(
+            original, status, unique[0], unique, unique[0].source, steps, legacy_unit, notes
+        )
     # Split between new communes: the village decides when it leads to one of them.
     chosen = [c for c in unique if c.unit.ward_code in village_names]
     if len(chosen) == 1:
@@ -167,9 +218,9 @@ def _from_old_communes(parsed: Parsed, original: str) -> ConversionResult:
             chosen[0].source,
         )
         return _result(
-            original, Status.SPLIT_PARTIAL, best, unique, best.source, steps, legacy_unit
+            original, Status.SPLIT_PARTIAL, best, unique, best.source, steps, legacy_unit, notes
         )
-    return _result(original, Status.AMBIGUOUS, None, unique, None, steps, legacy_unit)
+    return _result(original, Status.AMBIGUOUS, None, unique, None, steps, legacy_unit, notes)
 
 
 def _from_history(parsed: Parsed, original: str) -> ConversionResult | None:
@@ -235,6 +286,7 @@ def _already_new(parsed: Parsed, original: str) -> ConversionResult:
             reached, steps = villages.follow(found[0])
             rest = parsed.street.rsplit(", ", 1)[0] if ", " in parsed.street else ""
             street = rest or None
+    notes = () if reached else _village_note(parsed, code)
     village = reached[0].name if len(reached) == 1 else None
     reason = f"{_how(parsed.ward)} (province, ward) in the 2025 units"
     change = _entity_changes().get(code)
@@ -246,7 +298,7 @@ def _already_new(parsed: Parsed, original: str) -> ConversionResult:
     others = [Candidate(_new_unit(m.code, None, street), m.score, reason) for m in parsed.ward[1:]]
     status = Status.UNCHANGED if not others else Status.AMBIGUOUS
     chosen = best if not others else None
-    return _result(original, status, chosen, [best, *others], source, steps, None)
+    return _result(original, status, chosen, [best, *others], source, steps, None, notes)
 
 
 def _province_only(parsed: Parsed, original: str, system: str) -> ConversionResult:
@@ -299,6 +351,7 @@ def _result(
     source: str | None,
     steps: tuple[str, ...],
     legacy: AdminUnit | None,
+    notes: tuple[str, ...] = (),
 ) -> ConversionResult:
     if best is None and status is Status.AMBIGUOUS:
         source = "; ".join(dict.fromkeys(c.source for c in candidates if c.source)) or None
@@ -310,6 +363,7 @@ def _result(
         source=source,
         village_history=steps,
         parsed_legacy=legacy,
+        notes=notes,
     )
 
 
@@ -360,7 +414,8 @@ def _convert_in_order(address: str, fuzzy: float) -> ConversionResult:
         if targets <= {c.unit.ward_code for c in current.candidates}:
             return current
         both = list({c.unit.ward_code: c for c in (*current.candidates, *old.candidates)}.values())
-        return _result(address, Status.AMBIGUOUS, None, both, None, (), old.parsed_legacy)
+        notes = tuple(dict.fromkeys((*current.notes, *old.notes)))
+        return _result(address, Status.AMBIGUOUS, None, both, None, (), old.parsed_legacy, notes)
     if legacy.ward:
         return _from_old_communes(legacy, address)
     if legacy.ward_text and (found := _from_history(legacy, address)):

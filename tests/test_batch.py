@@ -32,6 +32,16 @@ def test_polars() -> None:
     assert out.get_column("new_candidates").to_list()[2] == "26737;26740"
 
 
+def test_the_notes_column() -> None:
+    out = convert_batch(
+        pl.DataFrame({"address": ["Tổ 5, Phường Phúc Xá, Quận Ba Đình, Hà Nội", ADDRESSES[0]]})
+    )
+    assert out.get_column("new_notes").to_list() == [
+        "no village data for Phường Phúc Xá: Tổ 5 kept as written",
+        None,
+    ]
+
+
 def test_polars_replaces_earlier_new_columns() -> None:
     once = convert_batch(pl.DataFrame({"address": ADDRESSES[:1]}))
     twice = convert_batch(once)
@@ -63,7 +73,20 @@ def test_each_distinct_address_is_converted_once(monkeypatch: pytest.MonkeyPatch
 
     monkeypatch.setattr(vn_addr.batch, "convert", counting)
     convert_values(ADDRESSES * 3)
-    assert len(calls) == 4  # the two spellings of Phúc Xá share one conversion
+    assert len(calls) == 5  # each distinct text once; None is the empty address
+
+
+def test_rows_keep_their_own_street_as_written() -> None:
+    rows = convert_values(
+        [
+            "số 5, Phường Phúc Xá, Quận Ba Đình, Hà Nội",
+            "Số 5, Phường Phúc Xá, Quận Ba Đình, Hà Nội",
+        ]
+    )
+    assert [r["new_address"] for r in rows] == [
+        "số 5, Phường Hồng Hà, Thành phố Hà Nội",
+        "Số 5, Phường Hồng Hà, Thành phố Hà Nội",
+    ]
 
 
 def test_duckdb() -> None:

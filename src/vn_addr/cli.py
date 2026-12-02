@@ -37,6 +37,12 @@ def _convert(args: argparse.Namespace) -> int:
         print(f"  source: {result.source}")
     for step in result.village_history:
         print(f"  village: {step}")
+    units = [result.best] if result.best else [c.unit for c in result.candidates]
+    street = next((u.street for u in units if u.street), None)
+    if street:
+        print(f"  kept as written, not checked: {street}")
+    for note in result.notes:
+        print(f"  note: {note}")
     return 0
 
 

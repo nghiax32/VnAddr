@@ -23,6 +23,13 @@ def test_convert_lists_the_candidates_of_a_split_ward(capsys: pytest.CaptureFixt
     assert out.count("candidate:") == 2
 
 
+def test_convert_shows_what_was_not_checked(capsys: pytest.CaptureFixture[str]) -> None:
+    assert main(["convert", "Xóm Không Có, Phường Phúc Xá, Quận Ba Đình, Hà Nội"]) == 0
+    out = capsys.readouterr().out
+    assert "  kept as written, not checked: Xóm Không Có\n" in out
+    assert "  note: no village data for Phường Phúc Xá: Xóm Không Có kept as written\n" in out
+
+
 def test_convert_json(capsys: pytest.CaptureFixture[str]) -> None:
     assert main(["convert", "Phúc Xá, Ba Đình, Hà Nội", "--json"]) == 0
     data = json.loads(capsys.readouterr().out)

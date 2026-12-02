@@ -51,7 +51,7 @@ def test_split_ward_gives_every_part() -> None:
         "Phường Tân Bình",
         "Phường Tân Sơn",
     ]
-    assert all(c.unit.street == "70 Nguyễn Sỹ Sách" for c in result.candidates)
+    assert all(c.unit.street == "70 nguyễn sỹ sách" for c in result.candidates)
     assert result.source is not None and "khoản 61" in result.source
 
 
@@ -132,6 +132,34 @@ def test_an_unknown_village_stays_in_the_street() -> None:
     assert result.best is not None
     assert result.best.street == "Xóm Không Có"
     assert result.village_history == ()
+    assert result.notes == ("no village data for Phường Phúc Xá: Xóm Không Có kept as written",)
+
+
+def test_a_village_missing_from_the_village_data_is_noted() -> None:
+    # Liên Minh (Vụ Bản) has village data; the villages below are made up and not in it.
+    result = convert("làng abư;fịacvj  xã Liên minh huyện vụ bản tỉnh Nam Định")
+    assert result.status is Status.MERGED_FULL
+    assert result.formatted() == "làng abư;fịacvj, Xã Liên Minh, Tỉnh Ninh Bình"
+    assert len(result.notes) == 1
+    assert result.notes[0].startswith("village not in the data for Xã Liên Minh")
+    assert result.notes[0].endswith(": làng abư;fịacvj")
+    new = convert("thôn Abc, xã Liên Minh, Ninh Bình")
+    assert new.status is Status.UNCHANGED
+    assert new.notes[0].startswith("village not in the data for Xã Liên Minh")
+
+
+def test_a_known_village_or_a_street_gives_no_note() -> None:
+    assert convert("An Lễ, xã Liên Minh, huyện Vụ Bản, Nam Định").notes == ()
+    assert convert("số 5 ngõ 10, Phường Phúc Xá, Quận Ba Đình, Hà Nội").notes == ()
+
+
+def test_a_village_of_the_2025_units_with_the_old_commune() -> None:
+    # Thôn Hào Kiệt was formed on 1 July 2026 in the new Liên Minh commune; written with the
+    # old commune, it is found among the villages of the commune that commune became.
+    result = convert("thôn Hào Kiệt, xã Liên Minh, huyện Vụ Bản, Nam Định")
+    assert result.formatted() == "Thôn Hào Kiệt, Xã Liên Minh, Tỉnh Ninh Bình"
+    assert result.best is not None and result.best.street is None
+    assert result.notes == ()
 
 
 def test_the_village_chooses_between_the_parts(monkeypatch: pytest.MonkeyPatch) -> None:

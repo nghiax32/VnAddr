@@ -12,23 +12,17 @@ from __future__ import annotations
 from functools import lru_cache
 from typing import Any
 
-from vn_addr.batch import NEW_COLUMNS, batch_key, columns_of
+from vn_addr.batch import NEW_COLUMNS, columns_of
 from vn_addr.converter import convert
 
 FUNCTION = "vn_addr_convert"
 
 
 @lru_cache(maxsize=1 << 18)
-def _convert(key: str, address: str) -> dict[str, str | None]:
-    del key  # the cache key: addresses with the same normalised text share one entry
-    return columns_of(convert(address))
-
-
-@lru_cache(maxsize=1 << 18)
 def _udf(address: str | None) -> dict[str, str | None]:
-    """Cached by the value as written too, so a repeated value is not normalised again."""
-    text = address or ""
-    return _convert(batch_key(text), text)
+    """Cached by the text as written: the text that is not recognised (a street, a village not
+    in the data) is kept as written in the result."""
+    return columns_of(convert(address or ""))
 
 
 def register(con: Any, name: str = FUNCTION) -> None:

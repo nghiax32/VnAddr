@@ -12,7 +12,7 @@ from dataclasses import dataclass, field
 from vn_addr import matcher
 from vn_addr.matcher import Match
 from vn_addr.models import AdminUnit
-from vn_addr.normalize import normalize
+from vn_addr.normalize import _PUNCTUATION, normalize
 
 MAX_WORDS = 6  # longest unit name tried as a suffix of a component
 SUFFIX = 0.9  # score factor for a unit matched as the end of a component
@@ -104,12 +104,21 @@ def read(address: str, system: str, fuzzy: float = matcher.FUZZY_CUTOFF) -> Pars
 
 
 def _rest(originals: list[str], segments: list[str]) -> str:
-    """The segments left, as written where a whole component is left."""
-    out = []
-    for i, segment in enumerate(segments):
-        written = originals[i] if normalize(originals[i]) == segment else segment
-        out.append(written.title() if written == written.lower() else written)
+    """The segments left, as written: they were not recognised, so they are not rewritten."""
+    out = [_as_written(originals[i], segment) for i, segment in enumerate(segments)]
     return ", ".join(p for p in out if p)
+
+
+def _as_written(original: str, segment: str) -> str:
+    """The text of original that segment was read from. A segment is the whole component or,
+    after units were read from its end, its start: the shortest start of the component, cut
+    before a space or a punctuation mark, that reads as segment."""
+    if normalize(original) == segment:
+        return original
+    for cut in _PUNCTUATION.finditer(original):
+        if normalize(original[: cut.start()]) == segment:
+            return original[: cut.start()]
+    return segment
 
 
 def unit_of(

@@ -42,7 +42,6 @@ def fresh() -> None:
 
     matcher.key.cache_clear()
     matcher.loose.cache_clear()
-    vn_addr.duckdb._convert.cache_clear()
     vn_addr.duckdb._udf.cache_clear()
 
 

@@ -75,6 +75,14 @@ def find(
     return [_village(r) for r in found]
 
 
+def known(system: str, commune_code: str, district: str = "", commune: str = "") -> bool:
+    """Whether the data lists villages of the commune."""
+    rows = _by_commune()
+    if (system, commune_code) in rows:
+        return True
+    return bool(district and commune) and (system, _name_ref(district, commune)) in rows
+
+
 def follow(village: Village) -> tuple[list[Village], tuple[str, ...]]:
     """Follow a village through its mappings to the villages in force. Returns the villages
     reached (more than one when it was split) and the steps, old -> new, with their source."""

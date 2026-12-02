@@ -53,14 +53,18 @@ r.source  # '1656/NQ-UBTVQH15, Điều 1, khoản 14'
 r = convert("70 nguyễn sỹ sách, p.15, Tân Bình, Tp.HCM")
 r.status  # Status.AMBIGUOUS: Phường 15 of Tân Bình was split
 [(c.unit.formatted(), c.source) for c in r.candidates]
-# [('70 Nguyễn Sỹ Sách, Phường Tân Bình, Thành phố Hồ Chí Minh', '1685/NQ-UBTVQH15, Điều 1, khoản 60'),
-#  ('70 Nguyễn Sỹ Sách, Phường Tân Sơn, Thành phố Hồ Chí Minh', '1685/NQ-UBTVQH15, Điều 1, khoản 61')]
+# [('70 nguyễn sỹ sách, Phường Tân Bình, Thành phố Hồ Chí Minh', '1685/NQ-UBTVQH15, Điều 1, khoản 60'),
+#  ('70 nguyễn sỹ sách, Phường Tân Sơn, Thành phố Hồ Chí Minh', '1685/NQ-UBTVQH15, Điều 1, khoản 61')]
 
 r = convert("An Lễ, xã Liên Minh, huyện Vụ Bản, Nam Định")
 r.formatted()  # 'Thôn Hào Kiệt, Xã Liên Minh, Tỉnh Ninh Bình'
 r.village_history
 # ('Thôn An Lễ -> Thôn Nhất Giáp (63/2021/NQ-HĐND, Phụ lục, trang 12 của PDF, 2021-12-12)',
 #  'Thôn Nhất Giáp -> Thôn Hào Kiệt (..., Điều 1, khoản 3, 2026-07-01)')
+
+r = convert("Tổ 5, Phường Phúc Xá, Quận Ba Đình, Hà Nội")
+r.formatted()  # 'Tổ 5, Phường Hồng Hà, Thành phố Hà Nội': text not recognised is kept as written
+r.notes  # ('no village data for Phường Phúc Xá: Tổ 5 kept as written',)
 ```
 
 A column of a Polars or pandas DataFrame, each distinct address converted once:
@@ -167,7 +171,7 @@ The remaining misses are mostly addresses that are ambiguous as written, such as
 | Villages | followed through each change | no | no |
 | Batch | Polars, pandas, DuckDB | pandas | pandas |
 
-**Throughput** ([benchmarks/](benchmarks/), one thread, Intel Core i5-1135G7): about 2,500 addresses per second one at a time; a batch of one million rows drawn from 1,800 distinct addresses runs at 708,000 rows per second with Polars and 867,000 with pandas, and from 100,000 distinct addresses at about 26,600 rows per second. The first call reads the data in 0.16 s.
+**Throughput** ([benchmarks/](benchmarks/), one thread, Intel Core i5-1135G7): about 2,400 addresses per second one at a time; a batch of one million rows drawn from 1,800 distinct addresses runs at 710,000 rows per second with Polars and 831,000 with pandas, and from 100,000 distinct addresses at about 26,000 rows per second. The first call reads the data in 0.16 s.
 
 ## Known limits
 
@@ -288,14 +292,18 @@ r.source  # '1656/NQ-UBTVQH15, Điều 1, khoản 14'
 r = convert("70 nguyễn sỹ sách, p.15, Tân Bình, Tp.HCM")
 r.status  # Status.AMBIGUOUS: Phường 15 quận Tân Bình bị chia tách
 [(c.unit.formatted(), c.source) for c in r.candidates]
-# [('70 Nguyễn Sỹ Sách, Phường Tân Bình, Thành phố Hồ Chí Minh', '1685/NQ-UBTVQH15, Điều 1, khoản 60'),
-#  ('70 Nguyễn Sỹ Sách, Phường Tân Sơn, Thành phố Hồ Chí Minh', '1685/NQ-UBTVQH15, Điều 1, khoản 61')]
+# [('70 nguyễn sỹ sách, Phường Tân Bình, Thành phố Hồ Chí Minh', '1685/NQ-UBTVQH15, Điều 1, khoản 60'),
+#  ('70 nguyễn sỹ sách, Phường Tân Sơn, Thành phố Hồ Chí Minh', '1685/NQ-UBTVQH15, Điều 1, khoản 61')]
 
 r = convert("An Lễ, xã Liên Minh, huyện Vụ Bản, Nam Định")
 r.formatted()  # 'Thôn Hào Kiệt, Xã Liên Minh, Tỉnh Ninh Bình'
 r.village_history
 # ('Thôn An Lễ -> Thôn Nhất Giáp (63/2021/NQ-HĐND, Phụ lục, trang 12 của PDF, 2021-12-12)',
 #  'Thôn Nhất Giáp -> Thôn Hào Kiệt (..., Điều 1, khoản 3, 2026-07-01)')
+
+r = convert("Tổ 5, Phường Phúc Xá, Quận Ba Đình, Hà Nội")
+r.formatted()  # 'Tổ 5, Phường Hồng Hà, Thành phố Hà Nội': phần không nhận ra được giữ nguyên
+r.notes  # ('no village data for Phường Phúc Xá: Tổ 5 kept as written',)
 ```
 
 Một cột của DataFrame Polars hoặc pandas, mỗi địa chỉ khác nhau chỉ chuyển một lần:
@@ -402,7 +410,7 @@ Phần lớn chỗ trượt còn lại là địa chỉ mơ hồ ngay từ cách
 | Thôn | theo từng lần thay đổi | không | không |
 | Theo lô | Polars, pandas, DuckDB | pandas | pandas |
 
-**Tốc độ** ([benchmarks/](benchmarks/), một luồng, Intel Core i5-1135G7): khoảng 2.500 địa chỉ mỗi giây khi chuyển từng địa chỉ; batch một triệu dòng lấy từ 1.800 địa chỉ khác nhau chạy 708.000 dòng mỗi giây với Polars và 867.000 với pandas, từ 100.000 địa chỉ khác nhau khoảng 26.600 dòng mỗi giây. Lần gọi đầu đọc dữ liệu mất 0,16 giây.
+**Tốc độ** ([benchmarks/](benchmarks/), một luồng, Intel Core i5-1135G7): khoảng 2.400 địa chỉ mỗi giây khi chuyển từng địa chỉ; batch một triệu dòng lấy từ 1.800 địa chỉ khác nhau chạy 710.000 dòng mỗi giây với Polars và 831.000 với pandas, từ 100.000 địa chỉ khác nhau khoảng 26.000 dòng mỗi giây. Lần gọi đầu đọc dữ liệu mất 0,16 giây.
 
 ## Giới hạn
 

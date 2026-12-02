@@ -11,7 +11,14 @@ def test_three_levels_with_a_street() -> None:
     assert (unit.province_code, unit.district_code, unit.ward_code) == ("01", "001", "00001")
     assert unit.ward_name == "Phường Phúc Xá"
     assert unit.district_name == "Quận Ba Đình"
-    assert unit.street == "Số 5 Ngõ 10"
+    assert unit.street == "số 5 ngõ 10"  # not recognised, so kept as written
+
+
+def test_the_street_is_kept_as_written_without_commas() -> None:
+    unit = parse("Số 5 - ngõ 10 p.phúc xá q.ba đình hn")
+    assert unit is not None
+    assert unit.ward_code == "00001"
+    assert unit.street == "Số 5 - ngõ 10"
 
 
 def test_district_left_out() -> None:

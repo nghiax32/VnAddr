@@ -61,6 +61,7 @@ class ConversionResult:
     source: str | None  # e.g. "1685/NQ-UBTVQH15, Điều 1, khoản 2"
     village_history: tuple[str, ...]  # village names passed through, old -> new, with sources
     parsed_legacy: AdminUnit | None  # the input as read in the system before 1 July 2025
+    notes: tuple[str, ...] = ()  # parts of the input that could not be checked, and why
 
     def formatted(self, short: bool = False) -> str:
         """The converted address as one line ("" when nothing was found)."""

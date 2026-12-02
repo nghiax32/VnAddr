@@ -1,7 +1,8 @@
 """Conversion of a column of addresses in a Polars or pandas DataFrame.
 
-Distinct addresses are converted once: rows are grouped by the normalised text of the address,
-so "Phường Phúc Xá, Ba Đình" and "phường phúc xá , ba đình" share one conversion."""
+Distinct addresses are converted once: rows with the same text share one conversion. Only
+identical texts are grouped, since the text that is not recognised (a street, a village not in
+the data) is kept as written in new_address and new_notes."""
 
 from __future__ import annotations
 
@@ -11,7 +12,6 @@ from typing import Any
 from vn_addr.converter import convert
 from vn_addr.matcher import FUZZY_CUTOFF
 from vn_addr.models import ConversionResult
-from vn_addr.normalize import normalize
 
 NEW_COLUMNS = (
     "new_status",
@@ -23,12 +23,14 @@ NEW_COLUMNS = (
     "new_village_name",
     "new_candidates",
     "new_source",
+    "new_notes",
 )
 
 
 def columns_of(result: ConversionResult) -> dict[str, str | None]:
     """The new_* columns of one result. new_candidates lists the ward codes considered
-    (province codes when no ward was found), separated by ";"."""
+    (province codes when no ward was found), separated by ";"; new_notes are the notes of the
+    result (parts of the address that could not be checked), separated by " | "."""
     best = result.best
     return {
         "new_status": result.status.value,
@@ -43,33 +45,22 @@ def columns_of(result: ConversionResult) -> dict[str, str | None]:
         )
         or None,
         "new_source": result.source,
+        "new_notes": " | ".join(result.notes) or None,
     }
-
-
-def batch_key(address: object) -> str:
-    """The text two addresses must share to share a conversion."""
-    if not isinstance(address, str):
-        return ""
-    return ",".join(normalize(part) for part in address.split(","))
 
 
 def convert_values(
     values: Iterable[object], fuzzy_cutoff: float = FUZZY_CUTOFF
 ) -> list[dict[str, str | None]]:
-    """The new_* columns for each value, converting each distinct address once."""
-    by_key: dict[str, dict[str, str | None]] = {}
-    by_value: dict[object, dict[str, str | None]] = {}  # identical values: no normalising
+    """The new_* columns for each value, converting each distinct address once. A value that
+    is not text (None, NaN) is read as an empty address."""
+    by_text: dict[str, dict[str, str | None]] = {}
     out = []
     for value in values:
-        hit = by_value.get(value) if isinstance(value, str) or value is None else None
+        text = value if isinstance(value, str) else ""
+        hit = by_text.get(text)
         if hit is None:
-            k = batch_key(value)
-            hit = by_key.get(k)
-            if hit is None:
-                text = value if isinstance(value, str) else ""
-                hit = by_key[k] = columns_of(convert(text, fuzzy_cutoff))
-            if isinstance(value, str) or value is None:
-                by_value[value] = hit
+            hit = by_text[text] = columns_of(convert(text, fuzzy_cutoff))
         out.append(hit)
     return out
 
