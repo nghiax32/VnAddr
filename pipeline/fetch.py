@@ -35,14 +35,19 @@ from pipeline.sources import Source, all_sources
 
 RAW_DIR = Path("data/raw")
 MANIFEST = RAW_DIR / "manifest.json"
-INTERMEDIATES = Path(__file__).parent / "certs" / "globalsign-rsa-ov-ssl-ca-2018.pem"
+# Intermediate certificates that some official servers do not send with their own, each one
+# downloaded from the address its issuer publishes (Authority Information Access), as a
+# browser does; verification is not weakened. globalsign-rsa-ov-ssl-ca-2018: Công báo.
+# The others: commune portals of Gia Lai, Đồng Tháp, Phú Thọ and Điện Biên (2026-12-02).
+INTERMEDIATES = sorted((Path(__file__).parent / "certs").glob("*.pem"))
 USER_AGENT = "vn-addr-pipeline/0.0 (+research; legal documents only)"
 GAZETTE_DOWNLOAD = re.compile(r"/api/download/stream\?")
 
 
 def ssl_context() -> ssl.SSLContext:
     context = ssl.create_default_context(cafile=certifi.where())
-    context.load_verify_locations(cafile=INTERMEDIATES)
+    for path in INTERMEDIATES:
+        context.load_verify_locations(cafile=path)
     return context
 
 
