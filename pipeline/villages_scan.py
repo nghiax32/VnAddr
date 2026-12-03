@@ -51,19 +51,21 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import urljoin
 
 import httpx
 from bs4 import BeautifulSoup
 
 from pipeline.fetch import USER_AGENT, ssl_context
 from pipeline.villages_ninh_binh import (
+    SEARCH_TERMS,
     attachments,
-    platform,
     search_van_ban_dieu_hanh,
     search_vanban,
     search_vnpt,
     slugify,
 )
+from pipeline.villages_ninh_binh import platform as pilot_platform
 
 PORTALS = Path("pipeline/village_portals.csv")
 ROOT = Path("data/raw/villages")
@@ -75,10 +77,218 @@ PROBE_SAMPLE = 3
 # or spaces ("phuvinh"); {kind}: "xa", "phuong" or "dackhu".
 HOST_PATTERNS = ("{slug}.{domain}", "{kind}{slug}.{domain}", "{kind}-{slug}.{domain}")
 KINDS = {"xa": "xa", "phuong": "phuong", "dac_khu": "dackhu"}
+
+
+def platform(html: str) -> str:
+    """The pilot's platforms, and "desktopmodule": the CMS of the Hà Nội commune portals
+    (paths under /DesktopModule/)."""
+    kind = pilot_platform(html)
+    if kind == "unknown" and "/DesktopModule/" in html:
+        return "desktopmodule"
+    return kind
+
+
+def search_desktopmodule(client: Any, base: str) -> dict[str, str]:
+    """Two searches: the site search (GET /tim-kiem?query=…, news and notices included), and
+    the document page /he-thong-van-ban where a portal has one."""
+    found: dict[str, str] = {}
+    for term in SCAN_TERMS:
+        soup = BeautifulSoup(
+            client.page(urljoin(base, "tim-kiem"), {"query": term, "clear": "1"}), "html.parser"
+        )
+        for link in soup.find_all("a", href=True):
+            title = " ".join(link.get_text().split())[:300]
+            if len(title) > 20 and TITLE_MATCH.search(title):
+                found.setdefault(urljoin(base, str(link["href"])), title)
+    found.update({u: t for u, t in _search_document_page(client, base).items() if u not in found})
+    return found
+
+
+def _search_document_page(client: Any, base: str) -> dict[str, str]:
+    """The document page /he-thong-van-ban is an ASP.NET form; each search is posted with its
+    hidden fields, as a browser submits it. A result row holds the number, date and summary
+    of a document and a link to its page. A portal without the page serves its home page
+    there, which has no such form."""
+    index = base.rstrip("/") + "/he-thong-van-ban"
+    found: dict[str, str] = {}
+    for term in SEARCH_TERMS:
+        form = BeautifulSoup(client.page(index), "html.parser").find("form")
+        if form is None:
+            return found
+        data = {
+            str(i["name"]): str(i.get("value", ""))
+            for i in form.find_all("input")
+            if i.get("name") and i.get("type") not in ("submit", "button")
+        }
+        box = next((k for k in data if k.endswith("txtkeysearch")), None)
+        button = next(
+            (
+                str(i["name"])
+                for i in form.find_all("input")
+                if str(i.get("name", "")).endswith("btnSearch")
+            ),
+            None,
+        )
+        if not box or not button:
+            return found
+        for select in form.find_all("select"):
+            option = select.find("option", selected=True) or select.find("option")
+            data[str(select["name"])] = str(option.get("value", "")) if option else ""
+        data[box], data[button] = term, "Tìm kiếm"
+        result = BeautifulSoup(client.post(index, data), "html.parser")
+        for row in result.find_all("tr"):
+            link = row.find("a", href=True)
+            title = " ".join(row.get_text().split()).replace("Xem chi tiết", "").strip()
+            if link and "Xem chi tiết" in row.get_text() and TITLE_MATCH.search(title):
+                found.setdefault(urljoin(base, str(link["href"])), title)
+    return found
+
+
+# The pilot's terms name thôn, xóm and tổ dân phố (Ninh Bình). Elsewhere the units below the
+# commune are also bản (north-west), khối (Nghệ An), ấp, khóm, khu vực, khu phố (south), buôn,
+# plei, làng (Central Highlands).
+UNIT_WORDS = (
+    r"thôn|xóm|bản|làng|ấp|khóm|khối|buôn|plei|tổ dân phố|khu phố|khu vực|khu dân cư|tổ dân cư"
+)
+TITLE_MATCH = re.compile(
+    rf"(sắp xếp|tổ chức lại|sáp nhập|hợp nhất|kết thúc hoạt động|thành lập)"
+    rf".*\b({UNIT_WORDS})\b",
+    re.IGNORECASE,
+)
+SCAN_TERMS = (
+    *SEARCH_TERMS,
+    "sắp xếp ấp",
+    "sắp xếp khu phố",
+    "sắp xếp khóm",
+    "sắp xếp khu vực",
+    "sắp xếp bản",
+    "sắp xếp khối",
+    "sắp xếp buôn",
+    "tổ chức lại ấp",
+    "tổ chức lại khu phố",
+)
+DOCUMENT_SECTION = re.compile(r"/van-?ban(?:[-/.]|$)|/vbpq|/VAN_BAN", re.IGNORECASE)
+MAX_SECTIONS = 4
+
+
+def search_generic(client: Any, base: str) -> dict[str, str]:
+    """Portals on a platform without its own adapter. Two ways, as a reader of the site would:
+    - the site's search form, when it is submitted with GET (action?name=term): each term of
+      SCAN_TERMS is searched;
+    - the document sections linked from the home page (paths with "van-ban", "vbpq"): the
+      first page of each is read.
+    Every link whose text matches a village rearrangement is kept."""
+    home = BeautifulSoup(client.page(base), "html.parser")
+    pages: list[tuple[str, dict[str, str] | None]] = []
+    # The site search of the VNPT and Hà Nội portals: a text box that a script turns into
+    # GET <link>?keyword=…&clear=1 (data-link on the box) or <link>?query=…&clear=1 (a hidden
+    # …$hdfLink field).
+    box = home.find("input", attrs={"data-link": True})
+    hidden_link = home.find("input", attrs={"name": re.compile(r"hdfLink$")})
+    if box is not None:
+        link, key = str(box["data-link"]), "keyword"
+    elif hidden_link is not None and hidden_link.get("value"):
+        link, key = str(hidden_link["value"]), "query"
+    else:
+        link = key = ""
+    found: dict[str, str] = {}
+    postback = _postback_search(home)
+    if not link and postback:
+        # A search box submitted by an ASP.NET postback (__doPostBack('…$lnkSearch')): the page
+        # form is posted with the box filled in, as the browser does on a click.
+        form_url, data, box = postback
+        for term in SCAN_TERMS:
+            _collect(
+                BeautifulSoup(
+                    client.post(urljoin(base, form_url), {**data, box: term}), "html.parser"
+                ),
+                base,
+                found,
+            )
+    if link:
+        for term in SCAN_TERMS:
+            pages.append((urljoin(base, link), {key: term, "clear": "1"}))
+    for form in home.find_all("form"):
+        if str(form.get("method", "get")).lower() != "get":
+            continue
+        action = str(form.get("action") or "")
+        if action.startswith("javascript"):
+            continue
+        fields = [
+            i
+            for i in form.find_all("input")
+            if i.get("name") and str(i.get("type", "text")).lower() in ("text", "search")
+        ]
+        if len(fields) != 1:
+            continue
+        hidden = {
+            str(i["name"]): str(i.get("value", ""))
+            for i in form.find_all("input", type="hidden")
+            if i.get("name")
+        }
+        url = urljoin(base, action or base)
+        for term in SCAN_TERMS:
+            pages.append((url, {**hidden, str(fields[0]["name"]): term}))
+        break
+    sections = []
+    for link in home.find_all("a", href=True):
+        href = urljoin(base, str(link["href"]))
+        if href.startswith(base) and DOCUMENT_SECTION.search(href) and href not in sections:
+            sections.append(href)
+    pages += [(url, None) for url in sections[:MAX_SECTIONS]]
+    for url, params in pages:
+        _collect(BeautifulSoup(client.page(url, params), "html.parser"), url, found)
+    return found
+
+
+def _collect(soup: BeautifulSoup, url: str, found: dict[str, str]) -> None:
+    """Links whose text matches a village rearrangement, added to found."""
+    for link in soup.find_all("a", href=True):
+        title = " ".join(link.get_text().split())[:300]
+        href = urljoin(url, str(link["href"]))
+        # The search page links to itself ("Kết quả tìm kiếm: …"): not a document.
+        if href.split("?")[0] == url.split("?")[0]:
+            continue
+        if len(title) > 20 and TITLE_MATCH.search(title):
+            found.setdefault(href, title)
+
+
+def _postback_search(home: BeautifulSoup) -> tuple[str, dict[str, str], str] | None:
+    """(form action, form fields, name of the search box) of an ASP.NET search box whose
+    button posts the page back, or None."""
+    box = home.find("input", attrs={"name": re.compile(r"\$txtSearch$")})
+    button = home.find("a", href=re.compile(r"__doPostBack\('[^']*\$(lnk|btn)Search'"))
+    form = home.find("form")
+    if box is None or button is None or form is None:
+        return None
+    target = re.search(r"__doPostBack\('([^']+)'", str(button["href"]))
+    data = {
+        str(i["name"]): str(i.get("value", ""))
+        for i in form.find_all("input", type="hidden")
+        if i.get("name")
+    }
+    data.update({"__EVENTTARGET": target.group(1) if target else "", "__EVENTARGUMENT": ""})
+    return str(form.get("action") or "/"), data, str(box["name"])
+
+
+def search_vnpt_portal(client: Any, base: str) -> dict[str, str]:
+    """The pilot's search on the document page (found on part of the VNPT portals), then the
+    site search and the document sections (search_generic)."""
+    found = search_vnpt(client, base)
+    found.update({u: t for u, t in search_generic(client, base).items() if u not in found})
+    return found
+
+
+# A commune searched with an older version of its platform's searcher is searched again; the
+# documents already found (and their files) are kept.
+SEARCH_VERSION = {"vnpt": 3, "unknown": 3, "desktopmodule": 3}
+
 SEARCHERS = {
+    "unknown": search_generic,
     "van-ban-dieu-hanh": search_van_ban_dieu_hanh,
     "vanban": search_vanban,
-    "vnpt": search_vnpt,
+    "vnpt": search_vnpt_portal,
+    "desktopmodule": search_desktopmodule,
 }
 
 Entry = dict[str, Any]
@@ -145,13 +355,19 @@ def portals() -> list[dict[str, str]]:
 
 
 def refuse(rows: list[dict[str, str]], row: dict[str, str], exc: Blocked) -> None:
+    """Mark the province refused. The file is read again and only this row changed, since runs
+    on other provinces may have written it meanwhile."""
     row["refused"] = f"{_now()[:10]}: {exc}"
-    save_portals(rows)
+    current = portals()
+    for other in current:
+        if other["province_code"] == row["province_code"]:
+            other["refused"] = row["refused"]
+    save_portals(current)
     print(f"{row['province_code']} {row['province']}: REFUSED ({exc}); no more requests to it")
 
 
 def save_portals(rows: list[dict[str, str]]) -> None:
-    tmp = PORTALS.with_suffix(".tmp")
+    tmp = PORTALS.with_suffix(f".{os.getpid()}.tmp")
     with tmp.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
         writer.writeheader()
@@ -285,6 +501,12 @@ def _probe_one(row: dict[str, str]) -> None:
 def discover(client: Client, state: State, row: dict[str, str], retry: bool) -> None:
     for commune in communes(row["province_code"]):
         entry = state.entries.setdefault(commune["code"], dict(commune))
+        if entry.get("platform") == "unknown" and "documents" not in entry:
+            # A platform recognised since: classified again from the cached page.
+            entry["platform"] = platform(client.page(str(entry["base"])))
+            if entry["platform"] != "unknown":
+                entry.pop("title", None)
+                state.save()
         if "platform" in entry or _skip_failed(entry, retry):
             continue
         base = f"https://{host(row['host_pattern'], commune, row['domain'])}/"
@@ -306,8 +528,11 @@ def discover(client: Client, state: State, row: dict[str, str], retry: bool) -> 
 
 def search(client: Client, state: State, retry: bool) -> None:
     for code, entry in sorted(state.entries.items()):
-        searcher = SEARCHERS.get(str(entry.get("platform")))
-        if searcher is None or "documents" in entry or _skip_failed(entry, retry):
+        kind = str(entry.get("platform"))
+        searcher = SEARCHERS.get(kind)
+        version = SEARCH_VERSION.get(kind, 1)
+        done = "documents" in entry and int(entry.get("search_version", 1)) >= version
+        if searcher is None or done or _skip_failed(entry, retry):
             continue
         try:
             docs = searcher(client, str(entry["base"]))
@@ -315,13 +540,26 @@ def search(client: Client, state: State, retry: bool) -> None:
             _fail(entry, exc)
         else:
             _ok(entry)
-            entry["documents"] = [{"url": u, "title": t} for u, t in sorted(docs.items())]
+            kept = {d["url"]: d for d in entry.get("documents", [])}
+            for url, title in docs.items():
+                kept.setdefault(url, {"url": url, "title": title})
+            entry["documents"] = [kept[u] for u in sorted(kept)]
+            entry["search_version"] = version
             entry["searched_at"] = _now()
         state.save()
         print(f"  {code} {entry['name']:<22} {len(entry.get('documents', []))} documents")
 
 
-def download(client: Client, state: State, retry: bool) -> None:
+def _outside(url: str, domain: str) -> bool:
+    """Whether url is on a host outside the province's domain (a file host a page links to)."""
+    host = httpx.URL(url).host
+    return host != domain and not host.endswith("." + domain)
+
+
+def download(client: Client, state: State, retry: bool, domain: str) -> None:
+    """A refusal by a host outside the province's domain (a file host a page links to) skips
+    that file only, recorded on the document; a refusal by the province's own servers stops
+    the province (Blocked)."""
     for code, entry in sorted(state.entries.items()):
         if _skip_failed(entry, retry):
             continue
@@ -335,7 +573,13 @@ def download(client: Client, state: State, retry: bool) -> None:
                     name = re.sub(r"[^\w.\-]+", "_", Path(httpx.URL(url).path).name)
                     path = state.folder / code / name
                     if not path.exists():
-                        response = client.get(url)
+                        try:
+                            response = client.get(url)
+                        except Blocked as exc:
+                            if not _outside(url, domain):
+                                raise
+                            doc.setdefault("refused_files", []).append(f"{url} ({exc})")
+                            continue
                         if response.status_code != 200:
                             continue
                         path.parent.mkdir(parents=True, exist_ok=True)
@@ -397,6 +641,7 @@ def status(rows: list[dict[str, str]]) -> str:
 
 
 def main(argv: list[str] | None = None) -> int:
+    global DELAY
     parser = argparse.ArgumentParser(prog="villages_scan")
     parser.add_argument(
         "step", choices=("probe", "discover", "search", "download", "all", "status")
@@ -404,7 +649,15 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--province", action="append", default=[], help="province code, e.g. 46")
     parser.add_argument("--retry-failed", action="store_true")
     parser.add_argument("--probe-again", action="store_true", help="probe provinces already done")
+    parser.add_argument(
+        "--delay",
+        type=float,
+        default=DELAY,
+        help="seconds between two requests (default %(default)s); larger for a server that "
+        "answered 429 (too many requests)",
+    )
     args = parser.parse_args(argv)
+    DELAY = max(args.delay, 1.0)
     rows = portals()
     only = set(args.province)
     if args.step == "status":
@@ -433,7 +686,7 @@ def main(argv: list[str] | None = None) -> int:
                     if args.step in ("search", "all"):
                         search(client, state, args.retry_failed)
                     if args.step in ("download", "all"):
-                        download(client, state, args.retry_failed)
+                        download(client, state, args.retry_failed, row["domain"])
             except Blocked as exc:
                 refuse(rows, row, exc)
     except KeyboardInterrupt:

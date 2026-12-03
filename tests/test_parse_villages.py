@@ -1,6 +1,9 @@
 """Village parser tests on text copied from the Resolution of the People's Council of Liên Minh
 commune (Ninh Bình) on rearranging villages in 2026, adopted on 23 June 2026."""
 
+import zipfile
+from pathlib import Path
+
 from pipeline.parse_villages import (
     COUNTS,
     FOUND,
@@ -10,6 +13,7 @@ from pipeline.parse_villages import (
     RENAME,
     first_sentence,
     parse_document,
+    read_text,
     unit,
     units,
 )
@@ -158,3 +162,17 @@ def test_clusters_of_a_village_and_renames_from_a_number() -> None:
         ("thôn", "26"),
         ("thôn", "Liêu Đông 1"),
     )
+
+
+def test_a_docx_is_read_one_line_per_paragraph(tmp_path: Path) -> None:
+    # A made-up document (test data): the clause text is that of LIEN_MINH above.
+    body = "".join(
+        f'<w:p><w:r><w:t>{part}</w:t></w:r><w:r><w:t xml:space="preserve">{rest}</w:t></w:r></w:p>'
+        for part, rest in (("Điều 1. ", "Sắp xếp thôn"), ("13. ", "Giữ nguyên thôn Đại Lại."))
+    )
+    path = tmp_path / "nghi-quyet.docx"
+    with zipfile.ZipFile(path, "w") as docx:
+        docx.writestr("word/document.xml", f"<w:document><w:body>{body}</w:body></w:document>")
+    text, from_ocr = read_text(path)
+    assert text == "Điều 1. Sắp xếp thôn\n13. Giữ nguyên thôn Đại Lại."
+    assert not from_ocr

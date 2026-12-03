@@ -117,3 +117,39 @@ def test_a_refused_province_is_left_and_the_next_one_scanned(
     # The refused province is not asked again by a later run.
     assert villages_scan.main(["discover"]) == 0
     assert villages_scan.portals()[0]["refused"] == rows[0]["refused"]
+
+
+def test_a_refused_file_outside_the_province_is_skipped(tmp_path: Path) -> None:
+    class Files(FakeClient):
+        def page(self, url: str, params: dict[str, str] | None = None) -> str:
+            return (
+                '<a href="https://files.example.com/a.pdf">a</a>'
+                '<a href="https://thu0.example.gov.vn/b.pdf">b</a>'
+            )
+
+        def get(self, url: str) -> httpx.Response:
+            if "files.example.com" in url:
+                raise villages_scan.Blocked(f"403 on {url}")
+            return httpx.Response(200, content=b"%PDF-1.4")
+
+    with State(tmp_path) as state:
+        state.entries["99900"] = {
+            "name": "Thử 0",
+            "documents": [{"url": "https://thu0.example.gov.vn/vb", "title": "t"}],
+        }
+        villages_scan.download(Files(), state, False, "example.gov.vn")  # type: ignore[arg-type]
+        doc = state.entries["99900"]["documents"][0]
+        assert [f["url"] for f in doc["files"]] == ["https://thu0.example.gov.vn/b.pdf"]
+        assert doc["refused_files"][0].startswith("https://files.example.com/a.pdf")
+
+    class OwnServer(Files):
+        def get(self, url: str) -> httpx.Response:
+            raise villages_scan.Blocked(f"403 on {url}")
+
+    with State(tmp_path / "own") as state:
+        state.entries["99900"] = {
+            "name": "Thử 0",
+            "documents": [{"url": "https://thu0.example.gov.vn/vb", "title": "t"}],
+        }
+        with pytest.raises(villages_scan.Blocked):
+            villages_scan.download(OwnServer(), state, False, "example.gov.vn")  # type: ignore[arg-type]

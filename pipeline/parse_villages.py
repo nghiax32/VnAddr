@@ -1,10 +1,11 @@
 """Parse village rearrangement documents into raw old → new village rows.
 
-Run with: uv run python -m pipeline.parse_villages
+Run with: uv run python -m pipeline.parse_villages [--province FOLDER]
 
-Input:  data/raw/villages/ninh-binh/state.json and the files it lists
-Output: data/interim/parsed/villages-ninh-binh.csv
-        data/reports/villages-ninh-binh.json   coverage per commune
+Input:  data/raw/villages/<FOLDER>/state.json and the files it lists (PDF, DOCX); FOLDER is a
+        province folder of pipeline.villages_scan, "ninh-binh" by default
+Output: data/interim/parsed/villages-<FOLDER>.csv
+        data/reports/villages-<FOLDER>.json   coverage per commune
 
 Two kinds of document are read:
 
@@ -19,6 +20,7 @@ Two kinds of document are read:
 
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import re
@@ -26,6 +28,7 @@ import subprocess
 import sys
 import tempfile
 import unicodedata
+import zipfile
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
@@ -34,7 +37,7 @@ import pdfplumber
 from pipeline.extract import SCAN_THRESHOLD
 from pipeline.parse_resolutions import PARSED_DIR, REPORTS_DIR
 
-STATE = Path("data/raw/villages/ninh-binh/state.json")
+VILLAGES_DIR = Path("data/raw/villages")
 
 # "t[ổôo] d[âa]n ph[ốôóo]" also accepts OCR misreadings of "tổ dân phố" ("tô dân phó").
 VILLAGE_TYPES = r"thôn|xóm|làng|t[ổôo] d[âa]n ph[ốôóo]|TDP|khu phố|khu dân cư|khu|đội|tổ|ấp|bản"
@@ -163,7 +166,16 @@ def ocr_pdf(path: Path) -> str:
 
 
 def read_text(path: Path, ocr: bool = True) -> tuple[str, bool]:
-    """Text of a document and whether it came from OCR."""
+    """Text of a document and whether it came from OCR. A .docx is read from its XML, one line
+    per paragraph; other formats (.doc) are not read."""
+    if path.suffix.lower() == ".docx":
+        with zipfile.ZipFile(path) as docx:
+            xml = docx.read("word/document.xml").decode("utf-8")
+        paragraphs = [
+            "".join(re.findall(r"<w:t(?:\s[^>]*)?>([^<]*)</w:t>", p))
+            for p in re.findall(r"<w:p[\s>].*?</w:p>", xml, re.DOTALL)
+        ]
+        return unicodedata.normalize("NFC", "\n".join(paragraphs)), False
     if path.suffix.lower() != ".pdf":
         return "", False
     with pdfplumber.open(path) as pdf:
@@ -309,8 +321,11 @@ def parse_document(text: str, base: dict[str, str]) -> tuple[list[Row], list[str
     return rows, unread
 
 
-def main() -> int:
-    state = json.loads(STATE.read_text(encoding="utf-8"))
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="parse_villages")
+    parser.add_argument("--province", default="ninh-binh", help="province folder")
+    folder = parser.parse_args(argv).province
+    state = json.loads((VILLAGES_DIR / folder / "state.json").read_text(encoding="utf-8"))
     rows: list[Row] = []
     report: dict[str, dict[str, object]] = {}
     for code, entry in sorted(state.items()):
@@ -349,11 +364,11 @@ def main() -> int:
         report[code] = info
     PARSED_DIR.mkdir(parents=True, exist_ok=True)
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
-    with (PARSED_DIR / "villages-ninh-binh.csv").open("w", encoding="utf-8", newline="") as h:
+    with (PARSED_DIR / f"villages-{folder}.csv").open("w", encoding="utf-8", newline="") as h:
         writer = csv.DictWriter(h, fieldnames=list(Row.__dataclass_fields__))
         writer.writeheader()
         writer.writerows(asdict(r) for r in rows)
-    (REPORTS_DIR / "villages-ninh-binh.json").write_text(
+    (REPORTS_DIR / f"villages-{folder}.json").write_text(
         json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     total = len(report)

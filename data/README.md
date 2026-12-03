@@ -19,7 +19,7 @@ flowchart TD
     lib["src/vn_addr/data/<br/>tables the library ships"]
     sites -->|scan_unit_changes| index
     index -.->|new resolutions, added to pipeline/sources.py| raw
-    sites -->|fetch, villages_ninh_binh| raw
+    sites -->|fetch, villages_ninh_binh, villages_scan| raw
     raw -->|extract, ocr_scans| text
     raw -->|ocr_tables, ocr_second_pass| ocr
     raw -->|build_crosswalk, parse_villages| out
@@ -147,7 +147,7 @@ flowchart TD
     lib["src/vn_addr/data/<br/>các bảng thư viện ship"]
     sites -->|scan_unit_changes| index
     index -.->|nghị quyết mới, thêm vào pipeline/sources.py| raw
-    sites -->|fetch, villages_ninh_binh| raw
+    sites -->|fetch, villages_ninh_binh, villages_scan| raw
     raw -->|extract, ocr_scans| text
     raw -->|ocr_tables, ocr_second_pass| ocr
     raw -->|build_crosswalk, parse_villages| out
