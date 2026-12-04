@@ -151,6 +151,41 @@ def test_a_village_missing_from_the_village_data_is_noted() -> None:
     assert new.notes[0].startswith("the village data of Xã Liên Minh does not list this")
 
 
+@pytest.mark.parametrize("village", ["Khối 8", "khu vực 2", "khóm 3", "Buôn Ea Kao", "Plei 1"])
+def test_the_unit_words_of_other_provinces_are_villages(village: str) -> None:
+    # Made-up villages (test data) of a commune without village data.
+    result = convert(f"{village}, phường Ba Đình, Hà Nội")
+    assert result.notes == (
+        f'the village data does not cover Phường Ba Đình yet: "{village}" is kept as written, '
+        "not checked",
+    )
+
+
+def test_a_split_village_is_not_chosen_and_says_so() -> None:
+    # Hải Phòng, phường Thạch Khôi, resolution, clauses 1 and 2: Tổ dân phố Số 1 is split
+    # between Phú Quý and Phú Tảo. https://cdn.haiphong.gov.vn/gov-hpg/6853/tintuc/2026/6/_4_-nq-ve-thanh-lap-to-chuc-lai-cac-to-dan-pho.signed639179075064146707.pdf
+    result = convert("tổ dân phố Số 1, Phường Thạch Khôi, Thành phố Hải Phòng")
+    assert result.best is not None and result.best.village_name is None
+    assert result.notes == (
+        'the village "tổ dân phố Số 1" was split between Tổ dân phố Phú Tảo, Tổ dân phố Phú Quý:'
+        " the village is not chosen",
+    )
+
+
+def test_a_numbered_village_of_another_type_is_not_taken() -> None:
+    # "Xóm Số 1" (test data) is not Tổ dân phố Số 1 of the same ward.
+    result = convert("xóm Số 1, Phường Thạch Khôi, Thành phố Hải Phòng")
+    assert result.village_history == ()
+    assert result.notes[0].startswith("the village data of Phường Thạch Khôi does not list")
+
+
+def test_the_end_of_a_2025_ward_name_is_not_an_old_district() -> None:
+    # "Đông Hà" is also the former thành phố Đông Hà, which Phường Nam Đông Hà is in.
+    result = convert("Phường Nam Đông Hà, Tỉnh Quảng Trị")
+    assert result.status is Status.UNCHANGED
+    assert result.formatted() == "Phường Nam Đông Hà, Tỉnh Quảng Trị"
+
+
 def test_a_known_village_or_a_street_gives_no_note() -> None:
     assert convert("An Lễ, xã Liên Minh, huyện Vụ Bản, Nam Định").notes == ()
     assert convert("số 5 ngõ 10, Phường Phúc Xá, Quận Ba Đình, Hà Nội").notes == ()

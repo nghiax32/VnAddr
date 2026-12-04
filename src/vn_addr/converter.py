@@ -140,6 +140,19 @@ def _village_and_street(
     return reached, steps, rest or None
 
 
+def _split_note(parsed: Parsed, reached: list[villages.Village]) -> tuple[str, ...]:
+    """A note when the village of the address was split: its new village is not chosen."""
+    by_ward: dict[str, list[str]] = defaultdict(list)
+    for v in reached:
+        by_ward[v.ward_code].append(v.name)
+    split = [names for names in by_ward.values() if len(names) > 1]
+    if not split:
+        return ()
+    written = parsed.street.rsplit(", ", 1)[-1]
+    names = ", ".join(n for names in split for n in names)
+    return (f'the village "{written}" was split between {names}: the village is not chosen',)
+
+
 def _village_note(
     parsed: Parsed,
     code: str,
@@ -178,11 +191,16 @@ def _from_old_communes(parsed: Parsed, original: str) -> ConversionResult:
         parsed, old_codes[0], district_name, str(old["name"]), targets
     )
     notes = (
-        ()
+        _split_note(parsed, reached)
         if reached
         else _village_note(parsed, old_codes[0], district_name, str(old["name"]), targets)
     )
-    village_names = {v.ward_code: v.name for v in reached if v.ward_system == "2025"}
+    per_ward: dict[str, list[str]] = defaultdict(list)
+    for v in reached:
+        if v.ward_system == "2025":
+            per_ward[v.ward_code].append(v.name)
+    # A ward listed with no single village still decides a split between communes.
+    village_names = {w: names[0] if len(names) == 1 else None for w, names in per_ward.items()}
     final_village = reached[0].name if len(reached) == 1 else None
     candidates: list[Candidate] = []
     rows_by_old = {c: _ward_mapping().get(c, []) for c in old_codes}
@@ -289,7 +307,7 @@ def _already_new(parsed: Parsed, original: str) -> ConversionResult:
             reached, steps = villages.follow(found[0])
             rest = parsed.street.rsplit(", ", 1)[0] if ", " in parsed.street else ""
             street = rest or None
-    notes = () if reached else _village_note(parsed, code)
+    notes = _split_note(parsed, reached) if reached else _village_note(parsed, code)
     village = reached[0].name if len(reached) == 1 else None
     reason = f"{_how(parsed.ward)} (province, ward) in the 2025 units"
     change = _entity_changes().get(code)
@@ -404,6 +422,14 @@ def _best_score(matches: list[Match]) -> float:
 def _convert_in_order(address: str, fuzzy: float) -> ConversionResult:
     legacy = read(address, "legacy", fuzzy)
     new = read(address, "2025", fuzzy)
+    if (
+        new.ward
+        and not legacy.ward
+        and legacy.district_text
+        and key(new.ward_text) == key(f"{legacy.ward_text} {legacy.district_text}")
+    ):
+        # "Phường Nam Đông Hà": the end of a 2025 commune name read as an old district.
+        return _already_new(new, address)
     if new.ward and not legacy.district and not legacy.district_text:
         # No district: the address may already be in the 2025 units. The better match wins;
         # equally good matches leading to different communes are both given (AMBIGUOUS).

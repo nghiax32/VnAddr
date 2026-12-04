@@ -13,10 +13,10 @@
   },
   "duplicates_2021": 12,
   "chain_2021_2026": {
-    "linked": 67,
-    "near_miss": 0,
-    "missing": 0,
-    "communes_with_2026_resolution": 15
+    "linked": 93,
+    "near_miss": 2,
+    "missing": 9,
+    "communes_with_2026_resolution": 20
   },
   "low_confidence_2021": 0
 }

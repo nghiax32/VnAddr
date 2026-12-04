@@ -11,6 +11,12 @@ round,check,district,commune,name,detail
 2021,duplicate,Xuân Trường,xuân ninh,2,old village merged twice
 2021,duplicate,Giao Thuỷ,giao hải,16,old village merged twice
 2021,duplicate,Giao Thuỷ,giao hải,17,old village merged twice
+2021,chain_missing,Mỹ Lộc,Thị trấn Mỹ Lộc,Thịnh Mỹ,not found among the old villages of the 2026 resolution; page 10
+2021,chain_missing,Mỹ Lộc,Thị trấn Mỹ Lộc,Lê Xá,not found among the old villages of the 2026 resolution; page 10
+2021,chain_missing,Mỹ Lộc,Xã Mỹ Tiến,Lang Xá,not found among the old villages of the 2026 resolution; page 10
+2021,chain_missing,Mỹ Lộc,Xã Mỹ Hưng,Đoàn Kết,not found among the old villages of the 2026 resolution; page 11
+2021,chain_near_miss,Mỹ Lộc,Xã Mỹ Thành,Phấn Đài,2026 resolution has 'phần đài' (88%); page 11
+2021,chain_near_miss,Mỹ Lộc,Xã Mỹ Thành,Đa Mễ,2026 resolution has 'đa mê' (80%); page 11
 2021,commune_unknown,Vụ Bản,"""",Đắc Lực Bến Trại,old commune not found in the official conversion table
 2021,commune_unknown,Vụ Bản,"""",Đắc Lực Đa Gạo,old commune not found in the official conversion table
 2021,commune_unknown,Vụ Bản,"""",Trung Phu,old commune not found in the official conversion table
@@ -18,3 +24,8 @@ round,check,district,commune,name,detail
 2021,commune_unknown,Vụ Bản,"""",Tổ Cầu,old commune not found in the official conversion table
 2021,commune_unknown,Vụ Bản,"""",Định Trạch,old commune not found in the official conversion table
 2021,commune_unknown,Vụ Bản,"""",Cao Phương,old commune not found in the official conversion table
+2021,chain_missing,Nghĩa Hưng,Xã Nghĩa Minh,6,not found among the old villages of the 2026 resolution; page 24
+2021,chain_missing,Nghĩa Hưng,Xã Nghĩa Minh,7,not found among the old villages of the 2026 resolution; page 24
+2021,chain_missing,Nghĩa Hưng,Xã Hoàng Nam,Phù Sa Hạ,not found among the old villages of the 2026 resolution; page 24
+2021,chain_missing,Nghĩa Hưng,Xã Hoàng Nam,Châu Thành,not found among the old villages of the 2026 resolution; page 24
+2021,chain_missing,Nghĩa Hưng,Xã Hoàng Nam,Bình Thịnh,not found among the old villages of the 2026 resolution; page 24

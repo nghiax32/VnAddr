@@ -85,6 +85,13 @@ _TYPE_WORDS = (
     "bản",
     "tổ dân phố",
     "khu phố",
+    "khu vực",
+    "tiểu khu",
+    "tổ dân cư",
+    "khóm",
+    "khối",
+    "buôn",
+    "plei",
 )
 
 

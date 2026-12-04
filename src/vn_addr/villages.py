@@ -6,6 +6,7 @@ is kept as written."""
 
 from __future__ import annotations
 
+import re
 from collections import defaultdict
 from dataclasses import dataclass
 from functools import cache
@@ -14,6 +15,8 @@ from typing import Any
 from vn_addr._data import table
 from vn_addr.matcher import VILLAGE_TYPES, WARD_TYPES, key, label, loose, split_type
 from vn_addr.normalize import normalize
+
+NUMBERED = re.compile(r"(?:số\s*)?(?:\d+\s*[a-z]?|[ivxl]+)", re.IGNORECASE)
 
 
 @dataclass(frozen=True, slots=True)
@@ -48,6 +51,17 @@ def _edges() -> dict[str, list[dict[str, Any]]]:
 
 
 @cache
+def _formed() -> frozenset[str]:
+    """Villages formed by a rearrangement (the new side of a mapping). A link to the same
+    village after the communes were rearranged in 2025 does not form one."""
+    return frozenset(
+        m["new_village_id"]
+        for m in table("village_mapping")
+        if m["evidence"] != "commune_rearranged"
+    )
+
+
+@cache
 def _rows() -> dict[str, dict[str, Any]]:
     return {r["id"]: r for r in table("village")}
 
@@ -69,9 +83,14 @@ def find(
     if not found:
         found = [r for r in rows if loose(r["name"]) == loose(name)]
     if kind:
-        found = [r for r in found if r["type"] == kind] or found
-    # The oldest reading first: a village of the round's old state, not one formed in it.
-    found.sort(key=lambda r: (r["valid_from"] != "", r["valid_from"]))
+        # A numbered village ("Thôn 1", "Tổ 5", "Khối II") exists under several types in one
+        # commune, so its type must match; a named one is often written with another type word.
+        same = [r for r in found if r["type"] == kind]
+        found = same if same or NUMBERED.fullmatch(name) else found
+    # The oldest reading first: a village of the round's old state, not one formed in it
+    # (the date it was formed is not always known: "thôn 7" became "thôn 6" while the old
+    # "thôn 6" became "thôn 2").
+    found.sort(key=lambda r: (r["id"] in _formed(), r["valid_from"] != "", r["valid_from"]))
     return [_village(r) for r in found]
 
 

@@ -38,37 +38,37 @@ Communes: in `ward_new.csv`, and as stated by the 2025 resolution. Reached: comm
 
 | Code | Province | Communes | Stated | Reached | Old communes | Communes of 2019 | Villages |
 |---|---|---:|---:|---:|---:|---:|---|
-| 01 | Hà Nội | 126 | 126 | 126 | 526 | 583 | none |
-| 04 | Cao Bằng | 56 | 56 | 56 | 161 | 210 | none |
+| 01 | Hà Nội | 126 | 126 | 126 | 526 | 583 | 2026 round: 1 communes with a resolution, 5 more with a plan or another document only |
+| 04 | Cao Bằng | 56 | 56 | 56 | 161 | 210 | 2026 round: 6 communes with a resolution, 1 more with a plan or another document only |
 | 08 | Tuyên Quang | 124 | 124 | 124 | 330 | 336 | none |
 | 11 | Điện Biên | 45 | 45 | 45 | 129 | 131 | none |
 | 12 | Lai Châu | 38 | 38 | 38 | 106 | 107 | none |
-| 14 | Sơn La | 75 | 75 | 75 | 200 | 203 | none |
+| 14 | Sơn La | 75 | 75 | 75 | 200 | 203 | 2026 round: 3 communes with a resolution, 0 more with a plan or another document only |
 | 15 | Lào Cai | 99 | 99 | 99 | 319 | 341 | none |
-| 19 | Thái Nguyên | 92 | 92 | 92 | 280 | 301 | none |
-| 20 | Lạng Sơn | 65 | 65 | 65 | 194 | 223 | none |
+| 19 | Thái Nguyên | 92 | 92 | 92 | 280 | 301 | 2026 round: 9 communes with a resolution, 4 more with a plan or another document only |
+| 20 | Lạng Sơn | 65 | 65 | 65 | 194 | 223 | 2026 round: 11 communes with a resolution, 0 more with a plan or another document only |
 | 22 | Quảng Ninh | 54 | 54 | 54 | 171 | 185 | none |
 | 24 | Bắc Ninh | 99 | 99 | 99 | 313 | 354 | none |
-| 25 | Phú Thọ | 148 | 148 | 148 | 479 | 623 | none |
-| 31 | Hải Phòng | 114 | 114 | 113 | 374 | 487 | none |
-| 33 | Hưng Yên | 104 | 104 | 104 | 381 | 447 | none |
-| 37 | Ninh Bình | 129 | 129 | 129 | 399 | 490 | 2021 round (Nam Định): 195 old communes of 10 districts; 2026 round: 15 communes with a resolution, 4 more with a plan or another document only |
-| 38 | Thanh Hóa | 166 | 166 | 166 | 547 | 636 | none |
-| 40 | Nghệ An | 130 | 130 | 130 | 412 | 480 | none |
-| 42 | Hà Tĩnh | 69 | 69 | 69 | 209 | 264 | none |
-| 44 | Quảng Trị | 78 | 78 | 77 | 264 | 300 | none |
+| 25 | Phú Thọ | 148 | 148 | 148 | 479 | 623 | 2026 round: 0 communes with a resolution, 1 more with a plan or another document only |
+| 31 | Hải Phòng | 114 | 114 | 113 | 374 | 487 | 2026 round: 14 communes with a resolution, 24 more with a plan or another document only |
+| 33 | Hưng Yên | 104 | 104 | 104 | 381 | 447 | 2026 round: 3 communes with a resolution, 17 more with a plan or another document only |
+| 37 | Ninh Bình | 129 | 129 | 129 | 399 | 490 | 2021 round (Nam Định): 195 old communes of 10 districts; 2026 round: 20 communes with a resolution, 8 more with a plan or another document only |
+| 38 | Thanh Hóa | 166 | 166 | 166 | 547 | 636 | 2026 round: 8 communes with a resolution, 0 more with a plan or another document only |
+| 40 | Nghệ An | 130 | 130 | 130 | 412 | 480 | 2026 round: 1 communes with a resolution, 0 more with a plan or another document only |
+| 42 | Hà Tĩnh | 69 | 69 | 69 | 209 | 264 | 2026 round: 3 communes with a resolution, 7 more with a plan or another document only |
+| 44 | Quảng Trị | 78 | 78 | 77 | 264 | 300 | 2026 round: 1 communes with a resolution, 0 more with a plan or another document only |
 | 46 | Huế | 40 | 40 | 40 | 133 | 153 | none |
-| 48 | Đà Nẵng | 94 | 94 | 93 | 280 | 301 | none |
-| 51 | Quảng Ngãi | 96 | 96 | 95 | 272 | 283 | none |
-| 52 | Gia Lai | 135 | 135 | 135 | 373 | 381 | none |
+| 48 | Đà Nẵng | 94 | 94 | 93 | 280 | 301 | 2026 round: 1 communes with a resolution, 0 more with a plan or another document only |
+| 51 | Quảng Ngãi | 96 | 96 | 95 | 272 | 283 | 2026 round: 4 communes with a resolution, 1 more with a plan or another document only |
+| 52 | Gia Lai | 135 | 135 | 135 | 373 | 381 | 2026 round: 5 communes with a resolution, 1 more with a plan or another document only |
 | 56 | Khánh Hòa | 65 | 65 | 65 | 194 | 205 | none |
-| 66 | Đắk Lắk | 102 | 102 | 102 | 286 | 296 | none |
-| 68 | Lâm Đồng | 124 | 124 | 124 | 329 | 344 | none |
+| 66 | Đắk Lắk | 102 | 102 | 102 | 286 | 296 | 2026 round: 1 communes with a resolution, 1 more with a plan or another document only |
+| 68 | Lâm Đồng | 124 | 124 | 124 | 329 | 344 | 2026 round: 0 communes with a resolution, 1 more with a plan or another document only |
 | 75 | Đồng Nai | 95 | 95 | 95 | 270 | 281 | none |
 | 79 | Hồ Chí Minh | 168 | 168 | 167 | 441 | 495 | none |
-| 80 | Tây Ninh | 96 | 96 | 96 | 280 | 286 | none |
+| 80 | Tây Ninh | 96 | 96 | 96 | 280 | 286 | 2026 round: 3 communes with a resolution, 2 more with a plan or another document only |
 | 82 | Đồng Tháp | 102 | 102 | 102 | 305 | 314 | none |
 | 86 | Vĩnh Long | 124 | 124 | 124 | 354 | 378 | none |
-| 91 | An Giang | 102 | 102 | 102 | 298 | 300 | none |
-| 92 | Cần Thơ | 103 | 103 | 103 | 263 | 267 | none |
-| 96 | Cà Mau | 64 | 64 | 64 | 164 | 162 | none |
+| 91 | An Giang | 102 | 102 | 102 | 298 | 300 | 2026 round: 2 communes with a resolution, 2 more with a plan or another document only |
+| 92 | Cần Thơ | 103 | 103 | 103 | 263 | 267 | 2026 round: 6 communes with a resolution, 78 more with a plan or another document only |
+| 96 | Cà Mau | 64 | 64 | 64 | 164 | 162 | 2026 round: 0 communes with a resolution, 1 more with a plan or another document only |
