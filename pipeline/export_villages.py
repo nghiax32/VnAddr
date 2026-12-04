@@ -2,8 +2,9 @@
 
 Inputs:  data/interim/parsed/villages-nam-dinh-2021.csv   2021 round of Nam Định (Resolution
                                                           63/2021/NQ-HĐND, read by OCR)
-         data/interim/parsed/villages-ninh-binh.csv        2026 round, resolutions of the
+         data/interim/parsed/villages-<province>.csv       2026 round, resolutions of the
                                                           commune People's Councils
+         data/interim/parsed/ward_new.csv                  province of each 2025 commune
          data/interim/parsed/commune_lookup.csv            2020 commune -> 2025 commune
          data/interim/parsed/*-2024.csv                    districts merged in 2023-2025
 
@@ -35,12 +36,20 @@ from datetime import date, timedelta
 from rapidfuzz import fuzz, process
 
 from pipeline.parse_resolutions import PARSED_DIR
-from pipeline.validate_villages import OLD_PROVINCE, VILLAGE_ROUND_AS_OF, key, read
+from pipeline.validate_villages import (
+    OLD_PROVINCE,
+    VILLAGE_ROUND_AS_OF,
+    key,
+    province_of,
+    read,
+    rounds_2026,
+)
 
 ROUND_2021 = PARSED_DIR / "villages-nam-dinh-2021.csv"
-ROUND_2026 = PARSED_DIR / "villages-ninh-binh.csv"
-NEW_PROVINCE = "37"  # Ninh Bình, which took in Nam Định in 2025
 REARRANGED = "2025-07-01"
+# Villages formed in the 2026 round without a known date are told from the older villages of the
+# same name by the round; one resolution posted as two files gives the same village.
+ROUND_2026_NAME = "the 2026 round"
 TABLE = "Bảng chuyển đổi ĐVHC mới - cũ (Cục Thống kê)"
 
 Row = dict[str, str]
@@ -56,9 +65,16 @@ VILLAGE_TYPES = {
     "tổ dân phố": "to_dan_pho",
     "khu phố": "khu_pho",
     "khu dân cư": "khu_dan_cu",
+    "khu vực": "khu_vuc",
+    "tiểu khu": "tieu_khu",
     "khu": "khu",
     "đội": "doi",
     "tổ": "to",
+    "tổ dân cư": "to_dan_cu",
+    "khóm": "khom",
+    "khối": "khoi",
+    "buôn": "buon",
+    "plei": "plei",
     "": "",
 }
 MAPPING_TYPES = {
@@ -115,12 +131,17 @@ class Villages:
         name: str,
         valid_from: str,
         valid_to: str,
+        formed_by: str = "",
     ) -> str:
-        """ward: (code, province, district, commune); returns the village id."""
+        """ward: (code, province, district, commune); returns the village id. formed_by: the
+        round that formed the village, which tells it from an older village of the same name
+        when the date it was formed is not known ("thôn 7" renamed "thôn 2" while "thôn 2"
+        becomes "thôn 1")."""
         code, province, district, commune = ward
         commune_ref = code or f"{province}/{key(district)}/{key(commune)}"
         kind = VILLAGE_TYPES[kind.lower()]
-        vid = village_id(system, commune_ref, kind, name, valid_from)
+        formed = valid_from or (f"formed by {formed_by}" if formed_by else "")
+        vid = village_id(system, commune_ref, kind, name, formed)
         row: list[object] = [vid, kind, name, system, code, province, district, commune]
         old = self.rows.get(vid)
         if old is None:
@@ -149,8 +170,10 @@ def legacy_codes(ward_old: Table) -> dict[tuple[str, str], str]:
 
 def village_tables(ward_old: Table, district_old: Table) -> tuple[Table, Table, dict[str, int]]:
     villages = Villages()
-    rows21, rows26 = read(ROUND_2021), read(ROUND_2026)
-    rows26 = [r for r in rows26 if r["evidence"].startswith("resolution")]
+    rows21 = read(ROUND_2021)
+    read_26 = [r for path in rounds_2026() for r in read(path)]
+    rows26 = [r for r in read_26 if r["evidence"].startswith("resolution")]
+    province = province_of()
 
     columns, districts = district_old
     district_code = {
@@ -188,11 +211,13 @@ def village_tables(ward_old: Table, district_old: Table) -> tuple[Table, Table, 
 
     olds_2026: dict[str, dict[str, str]] = defaultdict(dict)  # commune code -> name -> id
     for r in rows26:
-        ward = (r["commune_code"], NEW_PROVINCE, "", r["commune_name"])
+        ward = (r["commune_code"], province[r["commune_code"]], "", r["commune_name"])
         old = villages.add(
             "2025", ward, r["old_type"], r["old_name"], "", day_before(r["effective"])
         )
-        new = villages.add("2025", ward, r["new_type"], r["new_name"], r["effective"], "")
+        new = villages.add(
+            "2025", ward, r["new_type"], r["new_name"], r["effective"], "", ROUND_2026_NAME
+        )
         olds_2026[r["commune_code"]][key(r["old_name"])] = old
         villages.mappings.append(
             [
@@ -215,7 +240,7 @@ def village_tables(ward_old: Table, district_old: Table) -> tuple[Table, Table, 
         "mappings": len(mapping[1]),
         "linked_2021_2026": linked,
         "communes_2026": len(olds_2026),
-        "rows_2026_left_out": len(read(ROUND_2026)) - len(rows26),
+        "rows_2026_left_out": len(read_26) - len(rows26),
     }
     return village, mapping, stats
 

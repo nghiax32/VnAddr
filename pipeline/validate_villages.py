@@ -83,6 +83,16 @@ def read(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(handle))
 
 
+def rounds_2026() -> list[Path]:
+    """The 2026 rows of every province read by pipeline.parse_villages."""
+    return sorted(p for p in PARSED_DIR.glob("villages-*.csv") if p.name != ROUND_2021.name)
+
+
+def province_of() -> dict[str, str]:
+    """2025 commune code -> province code."""
+    return {r["code"]: r["province_code"] for r in read(PARSED_DIR / "ward_new.csv")}
+
+
 def main() -> int:
     rows21, rows26 = read(ROUND_2021), read(ROUND_2026)
     review: list[dict[str, object]] = []

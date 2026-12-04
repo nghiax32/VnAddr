@@ -6,7 +6,7 @@ Inputs:  data/interim/parsed/province_new.csv, ward_new.csv     pipeline.build_e
          data/interim/parsed/crosswalk.csv                      pipeline.build_crosswalk
          data/interim/parsed/commune_history.csv                pipeline.commune_history
          data/interim/parsed/villages-nam-dinh-2021.csv,
-         villages-ninh-binh.csv                                 the village rounds
+         villages-<province>.csv                                the village rounds
          data/reports/parse_summary.json                        pipeline.parse_resolutions
          data/reports/crosscheck_crosswalk.csv                  pipeline.crosscheck_crosswalk
          pipeline/sources.csv, pipeline/accepted_discrepancies.csv
@@ -37,13 +37,13 @@ from pathlib import Path
 
 from pipeline.crosscheck_crosswalk import norm
 from pipeline.parse_resolutions import PARSED_DIR, REPORTS_DIR
+from pipeline.validate_villages import province_of, rounds_2026
 
 PROVINCES = PARSED_DIR / "province_new.csv"
 WARDS = PARSED_DIR / "ward_new.csv"
 CROSSWALK = PARSED_DIR / "crosswalk.csv"
 HISTORY = PARSED_DIR / "commune_history.csv"
 VILLAGES_2021 = PARSED_DIR / "villages-nam-dinh-2021.csv"
-VILLAGES_2026 = PARSED_DIR / "villages-ninh-binh.csv"
 VILLAGES_PROVINCE = "37"  # Ninh Bình, which took in Nam Định in 2025
 PARSE_SUMMARY = REPORTS_DIR / "parse_summary.json"
 CROSSCHECK = REPORTS_DIR / "crosscheck_crosswalk.csv"
@@ -231,15 +231,18 @@ def villages() -> dict[str, str]:
         districts = len({r["district"] for r in rows})
         communes = len({(r["district"], r["commune"]) for r in rows})
         held.append(f"2021 round (Nam Định): {communes} old communes of {districts} districts")
-    if VILLAGES_2026.exists():
-        rows = read(VILLAGES_2026)
+    by_province = {VILLAGES_PROVINCE: held} if held else {}
+    province = province_of()
+    rows26 = [r for path in rounds_2026() for r in read(path)]
+    for code in sorted({province[r["commune_code"]] for r in rows26}):
+        rows = [r for r in rows26 if province[r["commune_code"]] == code]
         resolved = {r["commune_code"] for r in rows if r["evidence"].startswith("resolution")}
         other = {r["commune_code"] for r in rows} - resolved
-        held.append(
+        by_province.setdefault(code, []).append(
             f"2026 round: {len(resolved)} communes with a resolution, {len(other)} more with "
             "a plan or another document only"
         )
-    return {VILLAGES_PROVINCE: "; ".join(held)} if held else {}
+    return {code: "; ".join(held) for code, held in by_province.items()}
 
 
 def report(
