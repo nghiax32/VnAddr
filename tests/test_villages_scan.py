@@ -153,3 +153,34 @@ def test_a_refused_file_outside_the_province_is_skipped(tmp_path: Path) -> None:
         }
         with pytest.raises(villages_scan.Blocked):
             villages_scan.download(OwnServer(), state, False, "example.gov.vn")  # type: ignore[arg-type]
+
+
+def test_search_again_finds_documents_published_since(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    published = {"https://thu0.example.gov.vn/vb/1": "Nghị quyết 1"}
+    monkeypatch.setitem(villages_scan.SEARCHERS, "thu", lambda client, base: dict(published))
+    with State(tmp_path) as state:
+        state.entries["99900"] = {"name": "Thử 0", "platform": "thu", "base": "x"}
+        villages_scan.search(FakeClient(), state, False)  # type: ignore[arg-type]
+        first = state.entries["99900"]["searched_at"]
+        published["https://thu0.example.gov.vn/vb/2"] = "Nghị quyết 2"
+        villages_scan.search(FakeClient(), state, False)  # type: ignore[arg-type]
+        assert len(state.entries["99900"]["documents"]) == 1  # searched already
+        villages_scan.search(FakeClient(), state, False, "9999-01-01T00:00:00+00:00")  # type: ignore[arg-type]
+        assert len(state.entries["99900"]["documents"]) == 2
+        assert state.entries["99900"]["searched_at"] >= first
+
+
+def test_a_page_cached_before_the_mark_is_fetched_again(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    client = villages_scan.Client(tmp_path)
+    answers = iter(["old", "new"])
+    monkeypatch.setattr(
+        client, "get", lambda url, params=None: httpx.Response(200, text=next(answers))
+    )
+    assert client.page("https://thu0.example.gov.vn/") == "old"
+    assert client.page("https://thu0.example.gov.vn/") == "old"  # from the cache
+    client.stale_before = 4102444800.0  # 2100-01-01
+    assert client.page("https://thu0.example.gov.vn/") == "new"

@@ -13,6 +13,10 @@ Steps:
   all       discover, search and download
   status    prints the progress of every province and writes data/reports/villages_scan.md
 
+--search-again SINCE (an ISO date or time, UTC) searches again the communes last searched before
+SINCE, fetching again the pages cached before it, to find documents published since; a run
+stopped part way is resumed by the same command.
+
 The communes are the 3,321 of Decision 19/2025 (src/vn_addr/data/ward_new.json). The search
 code for the three portal platforms met so far (van-ban-dieu-hanh, vanban, vnpt) is that of
 pipeline.villages_ninh_binh; a portal on another platform is recorded as "unknown", with its
@@ -310,6 +314,7 @@ class Client:
             verify=ssl_context(),
         )
         self.last = 0.0
+        self.stale_before: float | None = None  # pages cached before this are fetched again
 
     def _wait(self) -> None:
         wait = DELAY - (time.monotonic() - self.last)
@@ -334,7 +339,9 @@ class Client:
     def page(self, url: str, params: dict[str, str] | None = None) -> str:
         key = hashlib.sha256(f"{url}?{json.dumps(params, sort_keys=True)}".encode()).hexdigest()
         path = self.cache / "html" / f"{key[:20]}.html"
-        if path.exists():
+        if path.exists() and (
+            self.stale_before is None or path.stat().st_mtime >= self.stale_before
+        ):
             return path.read_text(encoding="utf-8")
         response = self.get(url, params)
         text = response.text if response.status_code == 200 else ""
@@ -526,12 +533,14 @@ def discover(client: Client, state: State, row: dict[str, str], retry: bool) -> 
         )
 
 
-def search(client: Client, state: State, retry: bool) -> None:
+def search(client: Client, state: State, retry: bool, again: str = "") -> None:
     for code, entry in sorted(state.entries.items()):
         kind = str(entry.get("platform"))
         searcher = SEARCHERS.get(kind)
         version = SEARCH_VERSION.get(kind, 1)
         done = "documents" in entry and int(entry.get("search_version", 1)) >= version
+        if again and str(entry.get("searched_at", "")) < again:
+            done = False
         if searcher is None or done or _skip_failed(entry, retry):
             continue
         try:
@@ -650,6 +659,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--retry-failed", action="store_true")
     parser.add_argument("--probe-again", action="store_true", help="probe provinces already done")
     parser.add_argument(
+        "--search-again",
+        metavar="SINCE",
+        default="",
+        help="search again the communes last searched before SINCE (ISO date or time, UTC)",
+    )
+    parser.add_argument(
         "--delay",
         type=float,
         default=DELAY,
@@ -660,6 +675,10 @@ def main(argv: list[str] | None = None) -> int:
     DELAY = max(args.delay, 1.0)
     rows = portals()
     only = set(args.province)
+    since = datetime.fromisoformat(args.search_again or "1970-01-01")
+    if since.tzinfo is None:
+        since = since.replace(tzinfo=timezone.utc)
+    args.search_again = since.isoformat(timespec="seconds") if args.search_again else ""
     if args.step == "status":
         report = status(rows)
         REPORT.write_text(report, encoding="utf-8")
@@ -684,7 +703,10 @@ def main(argv: list[str] | None = None) -> int:
                     if args.step in ("discover", "all"):
                         discover(client, state, row, args.retry_failed)
                     if args.step in ("search", "all"):
-                        search(client, state, args.retry_failed)
+                        if args.search_again:
+                            client.stale_before = since.timestamp()
+                        search(client, state, args.retry_failed, args.search_again)
+                        client.stale_before = None
                     if args.step in ("download", "all"):
                         download(client, state, args.retry_failed, row["domain"])
             except Blocked as exc:
