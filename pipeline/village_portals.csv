@@ -19,7 +19,7 @@ province_code,province,folder,domain,host_pattern,probe,refused
 42,Hà Tĩnh,ha-tinh,hatinh.gov.vn,{slug}.{domain},2026-12-02: {slug}.{domain} ok,
 44,Quảng Trị,quang-tri,quangtri.gov.vn,{slug}.{domain},2026-12-02: {slug}.{domain} ok,
 46,Huế,hue,hue.gov.vn,{slug}.{domain},2026-12-02: {slug}.{domain} ok,
-48,Đà Nẵng,da-nang,danang.gov.vn,{slug}.{domain},2026-12-02: {slug}.{domain} ok,
+48,Đà Nẵng,da-nang,danang.gov.vn,{slug}.{domain},2026-12-02: {slug}.{domain} ok,2026-12-04: 429 on https://hoavang.danang.gov.vn/web/hoavang/search?type=com.liferay.journal.model.JournalArticle&q=t%E1%BB%95+ch%E1%BB%A9c+l%E1%BA%A1i+x%C3%B3m
 51,Quảng Ngãi,quang-ngai,quangngai.gov.vn,{slug}.{domain},2026-12-02: {slug}.{domain} ok,
 52,Gia Lai,gia-lai,gialai.gov.vn,{slug}.{domain},2026-12-02: {slug}.{domain} ok,
 56,Khánh Hòa,khanh-hoa,khanhhoa.gov.vn,{slug}.{domain},2026-12-02: {slug}.{domain} ok,

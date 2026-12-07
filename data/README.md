@@ -105,6 +105,7 @@ An address still written "xã Yên Mật, huyện Kim Sơn" finds both rows in `
 | `parse_2024_summary.json` | For the 2019–2025 rounds: do the commune counts per district and per province match what each resolution states? (96 of 104 folders match every check) |
 | `unparsed.csv` | Which sentences could not be read (none at present) |
 | `villages-*.json`, `villages-review.csv` | Checks on the village data, and the rows to read again |
+| `villages_scan.md` | How far the scan of the commune portals has gone, by province: communes reached and searched, documents found and downloaded, and the provinces whose portals refused automated requests (`pipeline.villages_scan status`) |
 
 ## Decision files (pipeline/)
 
@@ -117,6 +118,7 @@ Reviewed decisions, kept next to the code that reads them:
 | `crosswalk_corrections.csv` | Errors in the Statistics Office table, corrected field by field with the document that shows the right value; a correction applies only while the table still holds the wrong value (13 fields of 11 rows) |
 | `districts_without_communes.csv` | The five island districts without communes, with their code from the Statistics Office list, used for `district_mapping` |
 | `accepted_discrepancies.csv` | Count mismatches reviewed and accepted, with the reason (2 rows: the commune total of Thái Nguyên 2020, the 4 communes of Tân Uyên) |
+| `village_portals.csv` | The commune portals of each province scanned by `pipeline.villages_scan`: domain, host pattern, the result of the probe, and the date and response of a refusal (403 or 429), after which the province is not scanned again (Tuyên Quang, Đà Nẵng, Hồ Chí Minh, Vĩnh Long) |
 
 ## Known limits
 
@@ -233,6 +235,7 @@ Một địa chỉ còn ghi "xã Yên Mật, huyện Kim Sơn" tìm thấy cả 
 | `parse_2024_summary.json` | Với các đợt 2019–2025: số xã từng huyện và từng tỉnh có khớp số mỗi nghị quyết ghi không? (96/104 thư mục khớp mọi kiểm tra) |
 | `unparsed.csv` | Câu nào chưa đọc được (hiện không còn) |
 | `villages-*.json`, `villages-review.csv` | Kiểm tra dữ liệu thôn và các dòng cần đọc lại |
+| `villages_scan.md` | Tiến độ quét cổng thông tin xã theo tỉnh: số xã truy cập được và đã tìm, số văn bản tìm thấy và đã tải, các tỉnh có cổng từ chối truy cập tự động (`pipeline.villages_scan status`) |
 
 ## File quyết định (pipeline/)
 
@@ -245,6 +248,7 @@ Các quyết định đã duyệt, đặt cạnh code đọc chúng:
 | `crosswalk_corrections.csv` | Lỗi trong bảng Cục Thống kê, đính chính theo từng trường kèm văn bản chứng minh giá trị đúng; một đính chính chỉ áp khi bảng vẫn còn giá trị sai đã ghi (13 trường của 11 dòng) |
 | `districts_without_communes.csv` | 5 huyện đảo không có cấp xã, kèm mã theo danh mục của Cục Thống kê, dùng cho `district_mapping` |
 | `accepted_discrepancies.csv` | Chỗ lệch số lượng đã duyệt và chấp nhận, kèm lý do (2 dòng: tổng số xã Thái Nguyên 2020, 4 xã của Tân Uyên) |
+| `village_portals.csv` | Cổng thông tin xã của từng tỉnh mà `pipeline.villages_scan` quét: tên miền, mẫu host, kết quả probe, ngày và mã phản hồi khi bị từ chối (403 hoặc 429); tỉnh bị từ chối không được quét lại (Tuyên Quang, Đà Nẵng, Hồ Chí Minh, Vĩnh Long) |
 
 ## Giới hạn đã biết
 
