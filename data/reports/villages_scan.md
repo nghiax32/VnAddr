@@ -16,18 +16,18 @@ village rearrangement.
 | 19 | Thái Nguyên | {slug}.{domain} | 92 | 92 | vnpt 90, unknown 2 | 92 | 74 | 379 | 379 | 0 |
 | 20 | Lạng Sơn | {slug}.{domain} | 65 | 65 | unknown 65 | 65 | 32 | 69 | 69 | 0 |
 | 22 | Quảng Ninh | {slug}.{domain} | 54 | 1 | unreachable 10, unknown 1 | 1 | 0 | 0 | 0 | 43 |
-| 24 | Bắc Ninh | {slug}.{domain} | 99 | 99 | unknown 99 | 99 | 24 | 57 | 57 | 4 |
-| 25 | Phú Thọ | {slug}.{domain} | 148 | 146 | unknown 142, vnpt 4 | 146 | 44 | 353 | 343 | 2 |
+| 24 | Bắc Ninh | {slug}.{domain} | 99 | 99 | unknown 99 | 99 | 24 | 57 | 57 | 0 |
+| 25 | Phú Thọ | {slug}.{domain} | 148 | 146 | unknown 142, vnpt 4 | 146 | 44 | 353 | 347 | 4 |
 | 31 | Hải Phòng | {slug}.{domain} | 114 | 113 | vnpt 113 | 113 | 103 | 816 | 816 | 1 |
-| 33 | Hưng Yên | {slug}.{domain} | 104 | 104 | unknown 104 | 104 | 96 | 485 | 485 | 19 |
+| 33 | Hưng Yên | {slug}.{domain} | 104 | 104 | unknown 104 | 104 | 96 | 488 | 488 | 0 |
 | 37 | Ninh Bình | {slug}.{domain} | 129 | 129 | van-ban-dieu-hanh 52, vnpt 31, vanban 30, unknown 16 | 129 | 73 | 436 | 436 | 0 |
 | 38 | Thanh Hóa | {slug}.{domain} | 166 | 166 | vnpt 165, unknown 1 | 166 | 65 | 273 | 273 | 0 |
 | 40 | Nghệ An | {slug}.{domain} | 130 | 130 | desktopmodule 67, vnpt 63 | 130 | 18 | 69 | 69 | 0 |
-| 42 | Hà Tĩnh | {slug}.{domain} | 69 | 69 | unknown 69 | 69 | 57 | 256 | 256 | 0 |
+| 42 | Hà Tĩnh | {slug}.{domain} | 69 | 69 | unknown 69 | 69 | 57 | 257 | 257 | 0 |
 | 44 | Quảng Trị | {slug}.{domain} | 78 | 77 | unknown 77 | 77 | 4 | 17 | 17 | 1 |
 | 46 | Huế | {slug}.{domain} | 40 | 40 | unknown 40 | 40 | 0 | 0 | 0 | 0 |
 | 48 | Đà Nẵng | refused | 94 | 92 | unknown 64, vnpt 28, unreachable 2 | 92 | 24 | 112 | 104 | 0 |
-| 51 | Quảng Ngãi | {slug}.{domain} | 96 | 96 | unknown 96 | 96 | 45 | 196 | 196 | 1 |
+| 51 | Quảng Ngãi | {slug}.{domain} | 96 | 96 | unknown 96 | 96 | 45 | 196 | 196 | 0 |
 | 52 | Gia Lai | {slug}.{domain} | 135 | 135 | unknown 134, vnpt 1 | 135 | 24 | 53 | 53 | 0 |
 | 56 | Khánh Hòa | {slug}.{domain} | 65 | 65 | unknown 65 | 65 | 4 | 4 | 4 | 0 |
 | 66 | Đắk Lắk | {slug}.{domain} | 102 | 99 | unknown 94, vnpt 5, unreachable 1 | 99 | 53 | 158 | 158 | 2 |
@@ -37,6 +37,6 @@ village rearrangement.
 | 80 | Tây Ninh | {slug}.{domain} | 96 | 96 | vnpt 96 | 96 | 53 | 139 | 139 | 0 |
 | 82 | Đồng Tháp | {slug}.{domain} | 102 | 102 | unknown 102 | 102 | 54 | 917 | 917 | 0 |
 | 86 | Vĩnh Long | refused | 124 | 124 | unknown 124 | 124 | 1 | 1 | 1 | 0 |
-| 91 | An Giang | {slug}.{domain} | 102 | 102 | unknown 102 | 102 | 40 | 74 | 74 | 0 |
+| 91 | An Giang | {slug}.{domain} | 102 | 102 | unknown 102 | 102 | 40 | 91 | 91 | 0 |
 | 92 | Cần Thơ | {slug}.{domain} | 103 | 103 | vnpt 103 | 103 | 52 | 107 | 107 | 0 |
-| 96 | Cà Mau | {slug}.{domain} | 64 | 64 | vnpt 64 | 64 | 11 | 19 | 19 | 0 |
+| 96 | Cà Mau | {slug}.{domain} | 64 | 64 | vnpt 64 | 64 | 12 | 23 | 23 | 0 |

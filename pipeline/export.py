@@ -59,7 +59,7 @@ from pipeline.parse_resolutions import PARSED_DIR
 OUT = Path("src/vn_addr/data")
 NSO_MANIFEST = Path("data/raw/national/nso_chuyen_doi_moi_cu.manifest.json")
 DISTRICTS_WITHOUT_COMMUNES = Path(__file__).parent / "districts_without_communes.csv"
-REVISION = 2
+REVISION = 3
 DECISION = "19/2025/QĐ-TTg"
 TABLE = "Bảng chuyển đổi ĐVHC mới - cũ (Cục Thống kê)"
 PROVINCE_COUNT = 34
