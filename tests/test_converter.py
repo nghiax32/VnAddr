@@ -96,6 +96,42 @@ def test_a_commune_split_in_an_earlier_round() -> None:
     ]
 
 
+def test_the_village_of_a_commune_of_an_earlier_round() -> None:
+    # xã Cổ Am joined xã Vĩnh Am in 2024 (1232/NQ-UBTVQH15); thôn Cổ Am 5 of xã Vĩnh Am was
+    # renamed thôn Cổ Am 3 in 2026 (resolution 15/NQ-HĐND of xã Vĩnh Am, Điều 2).
+    result = convert("Thôn Cổ Am 5, xã Cổ Am, huyện Vĩnh Bảo, Hải Phòng")
+    assert result.status is Status.MERGED_FULL
+    assert result.formatted() == "Thôn Cổ Am 3, Xã Vĩnh Am, Thành phố Hải Phòng"
+    assert len(result.village_history) == 1
+
+
+def test_the_village_chooses_between_the_parts_of_an_earlier_round(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    # Made-up village data: a village of xã Yên Mật (split in 2019 between Phát Diệm and Quang
+    # Thiện) is made to lead to a village of Quang Thiện.
+    parts = {
+        c.unit.ward_name: c.unit.ward_code
+        for c in convert("xã Yên Mật, huyện Kim Sơn, Ninh Bình").candidates
+    }
+    code = parts["Xã Quang Thiện"] or ""
+    new = Village("v-new", "Xóm 1", "2025", code)
+    monkeypatch.setattr(
+        villages,
+        "find",
+        lambda text, system, commune_code, *a, **k: [new] if commune_code == code else [],
+    )
+    monkeypatch.setattr(villages, "follow", lambda village: ([new], ()))
+    result = convert("Xóm 1, xã Yên Mật, huyện Kim Sơn, Ninh Bình")
+    assert result.status is Status.SPLIT_PARTIAL
+    assert result.best is not None and result.best.ward_name == "Xã Quang Thiện"
+    assert result.best.village_name == "Xóm 1"
+    assert {c.unit.ward_name: c.unit.village_name for c in result.candidates} == {
+        "Xã Phát Diệm": None,
+        "Xã Quang Thiện": "Xóm 1",
+    }
+
+
 def test_a_commune_moved_in_part_only_once() -> None:
     result = convert("xã Bình Long, huyện Hòa An, Cao Bằng")
     assert result.status is Status.SPLIT_PARTIAL
@@ -198,6 +234,37 @@ def test_a_village_of_the_2025_units_with_the_old_commune() -> None:
     assert result.formatted() == "Thôn Hào Kiệt, Xã Liên Minh, Tỉnh Ninh Bình"
     assert result.best is not None and result.best.street is None
     assert result.notes == ()
+
+
+def test_the_village_chooses_the_commune_of_the_same_name() -> None:
+    # Thôn 5 of the 2025 Kiến Hưng commune (Hải Phòng) became thôn Ngọc Liễn (resolution of
+    # the commune council, Điều 1, khoản 2). The old Kiến Hưng commune of Kiến Thụy district
+    # was split between Kiến Thụy and Kiến Hưng; without a district both readings stand.
+    assert convert("Xã Kiến Hưng, Thành phố Hải Phòng").status is Status.AMBIGUOUS
+    result = convert("Thôn 5, Xã Kiến Hưng, Thành phố Hải Phòng")
+    assert result.formatted() == "Thôn Ngọc Liễn, Xã Kiến Hưng, Thành phố Hải Phòng"
+    with_district = convert("Thôn 5, Xã Kiến Hưng, Huyện Kiến Thụy, Thành phố Hải Phòng")
+    assert with_district.status is Status.SPLIT_PARTIAL
+    assert with_district.best is not None and with_district.best.ward_name == "Xã Kiến Hưng"
+    # the village is of Kiến Hưng only: the other part, Kiến Thụy, is given no village
+    assert {c.unit.ward_name: c.unit.village_name for c in with_district.candidates} == {
+        "Xã Kiến Thụy": None,
+        "Xã Kiến Hưng": "Thôn Ngọc Liễn",
+    }
+
+
+def test_villages_of_the_same_name_are_told_apart_by_the_old_commune() -> None:
+    # The 2026 resolution of Xuân Du (Thanh Hóa) writes "thôn 2, Xuân Du cũ" (khoản 12) and
+    # "thôn 2, Cán Khê cũ" (khoản 5): two villages of the old communes merged into Xuân Du.
+    xuan_du = convert("thôn 2, xã Xuân Du, huyện Như Thanh, Thanh Hóa")
+    assert xuan_du.formatted() == "Thôn Xuân Thành, Xã Xuân Du, Tỉnh Thanh Hóa"
+    can_khe = convert("thôn 2, xã Cán Khê, huyện Như Thanh, Thanh Hóa")
+    assert can_khe.formatted() == "Thôn Xuân Hòa, Xã Xuân Du, Tỉnh Thanh Hóa"
+    # written with the 2025 commune, "thôn 2" may be either: it is kept as written
+    kept = convert("thôn 2, xã Xuân Du, Thanh Hóa")
+    assert kept.best is not None and kept.best.village_name is None
+    assert kept.best.street == "thôn 2"
+    assert kept.village_history == ()
 
 
 def test_the_village_chooses_between_the_parts(monkeypatch: pytest.MonkeyPatch) -> None:

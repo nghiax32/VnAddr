@@ -201,7 +201,8 @@ def _from_old_communes(parsed: Parsed, original: str) -> ConversionResult:
             per_ward[v.ward_code].append(v.name)
     # A ward listed with no single village still decides a split between communes.
     village_names = {w: names[0] if len(names) == 1 else None for w, names in per_ward.items()}
-    final_village = reached[0].name if len(reached) == 1 else None
+    # A village reached in a 2025 commune is not given to the other communes of a split.
+    final_village = reached[0].name if len(reached) == 1 and not per_ward else None
     candidates: list[Candidate] = []
     rows_by_old = {c: _ward_mapping().get(c, []) for c in old_codes}
     for code in old_codes:
@@ -279,21 +280,54 @@ def _from_history(parsed: Parsed, original: str) -> ConversionResult | None:
         or None
     )
     as_of = sorted({r["as_of"] for r in rows})
+    codes = tuple(dict.fromkeys(r["new_ward_code"] for r in rows))
+    # The village is the last part before the commune: "Thôn Cổ Am 5, xã Cổ Am, huyện Vĩnh Bảo"
+    # is a village of the 2025 commune that xã Cổ Am joined in 2024.
+    written = replace(
+        parsed, village_text=street.rsplit(", ", 1)[-1] if street else "", street=street or ""
+    )
+    reached, village_steps, rest = _village_and_street(written, None, district or "", name, codes)
+    if reached:
+        street = rest
+    per_ward: dict[str, list[str]] = defaultdict(list)
+    for v in reached:
+        per_ward[v.ward_code].append(v.name)
+    village_names = {w: names[0] if len(names) == 1 else None for w, names in per_ward.items()}
+    notes = _split_note(written, reached) if reached else ()
     candidates = []
-    for code in dict.fromkeys(r["new_ward_code"] for r in rows):
+    for code in codes:
         partial = any(r["partial"] for r in rows if r["new_ward_code"] == code)
         reason = f"commune as of {'/'.join(as_of)} followed to 2025" + (
             " (part)" if partial else ""
         )
         if elsewhere:
             reason += f"; listed under another district than {district}"
-        candidates.append(Candidate(_new_unit(code, None, street), 0.9, reason, source))
+        unit = _new_unit(code, village_names.get(code), street)
+        candidates.append(Candidate(unit, 0.9, reason, source))
     legacy_unit = unit_of(parsed, None, street)
     if len(candidates) > 1:
-        return _result(original, Status.AMBIGUOUS, None, candidates, None, (), legacy_unit)
+        # Split between new communes: the village decides when it leads to one of them.
+        chosen = [c for c in candidates if c.unit.ward_code in village_names]
+        if len(chosen) == 1:
+            best = replace(chosen[0], reason=chosen[0].reason + "; chosen by the village")
+            return _result(
+                original,
+                Status.SPLIT_PARTIAL,
+                best,
+                candidates,
+                source,
+                village_steps,
+                legacy_unit,
+                notes,
+            )
+        return _result(
+            original, Status.AMBIGUOUS, None, candidates, None, village_steps, legacy_unit, notes
+        )
     partial = any(r["partial"] for r in rows)
     status = Status.SPLIT_PARTIAL if partial else Status.MERGED_FULL
-    return _result(original, status, candidates[0], candidates, source, (), legacy_unit)
+    return _result(
+        original, status, candidates[0], candidates, source, village_steps, legacy_unit, notes
+    )
 
 
 def _already_new(parsed: Parsed, original: str) -> ConversionResult:
@@ -442,6 +476,18 @@ def _convert_in_order(address: str, fuzzy: float) -> ConversionResult:
         targets = {c.unit.ward_code for c in old.candidates}
         if targets <= {c.unit.ward_code for c in current.candidates}:
             return current
+        # The village decides: "Thôn 5, xã Kiến Hưng" names a village listed in the 2025
+        # commune, and the old commune of the same name leads there by the village too (or
+        # does not know the village); a village found only through the old commune decides
+        # for it.
+        by_village = current.best.ward_code if current.best and current.best.village_name else None
+        if by_village and (
+            (old.best and old.best.ward_code == by_village)
+            or not any(c.unit.village_name for c in old.candidates)
+        ):
+            return current
+        if not by_village and old.best and old.best.village_name:
+            return old
         both = list({c.unit.ward_code: c for c in (*current.candidates, *old.candidates)}.values())
         notes = tuple(dict.fromkeys((*current.notes, *old.notes)))
         return _result(address, Status.AMBIGUOUS, None, both, None, (), old.parsed_legacy, notes)
