@@ -59,7 +59,7 @@ from pipeline.parse_resolutions import PARSED_DIR
 OUT = Path("src/vn_addr/data")
 NSO_MANIFEST = Path("data/raw/national/nso_chuyen_doi_moi_cu.manifest.json")
 DISTRICTS_WITHOUT_COMMUNES = Path(__file__).parent / "districts_without_communes.csv"
-REVISION = 3
+REVISION = 4
 DECISION = "19/2025/QĐ-TTg"
 TABLE = "Bảng chuyển đổi ĐVHC mới - cũ (Cục Thống kê)"
 PROVINCE_COUNT = 34
@@ -317,7 +317,7 @@ def main() -> int:
     )
     ward_new = read(PARSED_DIR / "ward_new.csv")
     district_mapping = island_districts(district_old, ward_new, texts)
-    village, village_mapping, village_stats = village_tables(ward_old, district_old)
+    village, village_mapping, village_stats = village_tables(ward_old, district_old, ward_mapping)
     tables: dict[str, Table] = {
         "province_new": from_csv(read(PARSED_DIR / "province_new.csv"), ["code", "name", "type"]),
         "ward_new": from_csv(ward_new, ["code", "name", "type", "province_code"]),

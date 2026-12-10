@@ -168,11 +168,66 @@ def legacy_codes(ward_old: Table) -> dict[tuple[str, str], str]:
     }
 
 
-def village_tables(ward_old: Table, district_old: Table) -> tuple[Table, Table, dict[str, int]]:
+def unique_rows(rows: list[Row]) -> list[Row]:
+    """One row per change of a commune: a resolution posted twice (a PDF and a Word file, or
+    again under another title) gives the same rows. The row kept is the one with an effective
+    date, then read from a text layer rather than OCR, then from a document titled as a
+    resolution."""
+
+    def rank(r: Row) -> tuple[bool, bool, bool, str]:
+        titled = key(r["document"]).startswith("nghị quyết")
+        return (not r["effective"], r["evidence"] != "resolution", not titled, r["document_url"])
+
+    seen: set[tuple[str, ...]] = set()
+    out: list[Row] = []
+    for r in sorted(rows, key=rank):
+        change = (
+            r["commune_code"],
+            r["clause"],
+            r["action"],
+            r["old_type"].lower(),
+            key(r["old_name"]),
+            r["new_type"].lower(),
+            key(r["new_name"]),
+        )
+        if change not in seen:
+            seen.add(change)
+            out.append(r)
+    return out
+
+
+def former_communes(
+    ward_old: Table, district_old: Table, ward_mapping: Table
+) -> dict[tuple[str, str], tuple[str, str, str, str]]:
+    """(2025 commune code, name of an old commune merged into it) -> (old code, old province,
+    district, commune): the commune a 2026 resolution writes after an old village ("thôn 2,
+    Xuân Du cũ")."""
+    columns, rows = district_old
+    district = {str(d[columns.index("code")]): str(d[columns.index("name")]) for d in rows}
+    columns, rows = ward_old
+    old = {str(w[columns.index("code")]): w for w in rows}
+    i = {c: columns.index(c) for c in ("name", "district_code", "province_code")}
+    m_columns, m_rows = ward_mapping
+    out: dict[tuple[str, str], tuple[str, str, str, str]] = {}
+    for m in m_rows:
+        code, new = (
+            str(m[m_columns.index("old_ward_code")]),
+            str(m[m_columns.index("new_ward_code")]),
+        )
+        if w := old.get(code):
+            name = str(w[i["name"]])
+            ward = (code, str(w[i["province_code"]]), district[str(w[i["district_code"]])], name)
+            out[(new, key(name))] = ward
+    return out
+
+
+def village_tables(
+    ward_old: Table, district_old: Table, ward_mapping: Table
+) -> tuple[Table, Table, dict[str, int]]:
     villages = Villages()
     rows21 = read(ROUND_2021)
     read_26 = [r for path in rounds_2026() for r in read(path)]
-    rows26 = [r for r in read_26 if r["evidence"].startswith("resolution")]
+    rows26 = unique_rows([r for r in read_26 if r["evidence"].startswith("resolution")])
     province = province_of()
 
     columns, districts = district_old
@@ -209,16 +264,29 @@ def village_tables(ward_old: Table, district_old: Table) -> tuple[Table, Table, 
             ]
         )
 
+    former = former_communes(ward_old, district_old, ward_mapping)
+    unresolved = 0
     olds_2026: dict[str, dict[str, str]] = defaultdict(dict)  # commune code -> name -> id
     for r in rows26:
         ward = (r["commune_code"], province[r["commune_code"]], "", r["commune_name"])
-        old = villages.add(
-            "2025", ward, r["old_type"], r["old_name"], "", day_before(r["effective"])
-        )
+        if r.get("old_commune"):
+            # "thôn 2, Xuân Du cũ": a village of the old commune, told from "thôn 2" of another
+            # old commune merged into the same 2025 commune
+            old_ward = former.get((r["commune_code"], key(r["old_commune"])))
+            if old_ward is None:
+                unresolved += 1
+                continue
+            old = villages.add(
+                "legacy", old_ward, r["old_type"], r["old_name"], "", day_before(r["effective"])
+            )
+        else:
+            old = villages.add(
+                "2025", ward, r["old_type"], r["old_name"], "", day_before(r["effective"])
+            )
+            olds_2026[r["commune_code"]][key(r["old_name"])] = old
         new = villages.add(
             "2025", ward, r["new_type"], r["new_name"], r["effective"], "", ROUND_2026_NAME
         )
-        olds_2026[r["commune_code"]][key(r["old_name"])] = old
         villages.mappings.append(
             [
                 old,
@@ -227,7 +295,13 @@ def village_tables(ward_old: Table, district_old: Table) -> tuple[Table, Table, 
                 r["effective"],
                 r["document"],
                 r["document_url"],
-                f"Điều 1, khoản {r['clause']}",
+                f"Điều 1, khoản {r['clause']}"
+                if r["clause"][:1].isdigit()
+                else r["clause"].replace("phụ lục", "Phụ lục", 1)
+                if r["clause"].startswith("phụ lục")
+                else r["clause"]
+                if r["clause"].startswith("Điều")
+                else f"Điều 1, {r['clause']}",
                 r["source_text"],
                 r["evidence"],
             ]
@@ -241,6 +315,7 @@ def village_tables(ward_old: Table, district_old: Table) -> tuple[Table, Table, 
         "linked_2021_2026": linked,
         "communes_2026": len(olds_2026),
         "rows_2026_left_out": len(read_26) - len(rows26),
+        "rows_2026_former_commune_not_found": unresolved,
     }
     return village, mapping, stats
 
