@@ -35,6 +35,23 @@ def _ward_mapping() -> dict[str, list[dict[str, Any]]]:
 
 
 @cache
+def _old_communes() -> dict[str, set[str]]:
+    """2025 commune code -> the old communes it was formed from."""
+    out: dict[str, set[str]] = defaultdict(set)
+    for r in table("ward_mapping"):
+        out[r["new_ward_code"]].add(r["old_ward_code"])
+    return dict(out)
+
+
+def _numbered_in_joined(text: str, target: str) -> bool:
+    """Whether a numbered village ("Thôn 1", "Xóm 3") is looked for in a 2025 commune formed
+    from several old communes: each old commune may have had its own, so the one the 2025
+    commune lists is not known to be the one of the address."""
+    name = split_type(normalize(text), VILLAGE_TYPES)[1]
+    return bool(villages.NUMBERED.fullmatch(name)) and len(_old_communes().get(target, ())) > 1
+
+
+@cache
 def _province_mapping() -> dict[str, str]:
     return {r["old_province_code"]: r["new_province_code"] for r in table("province_mapping")}
 
@@ -128,6 +145,8 @@ def _village_and_street(
         reached = []
         all_steps: list[str] = []
         for target in targets:
+            if _numbered_in_joined(text, target):
+                continue
             current = villages.find(text, "2025", target)
             if current:
                 more, more_steps = villages.follow(current[0])
@@ -167,6 +186,13 @@ def _village_note(
         return ()
     written = parsed.street.rsplit(", ", 1)[-1]
     name = matcher.ward_label(code, parsed.system)
+    joined = [t for t in targets if _numbered_in_joined(text, t) and villages.find(text, "2025", t)]
+    if joined:
+        return (
+            f'{matcher.ward_label(joined[0], "2025")} lists a "{written}" but was formed from'
+            " several old communes, each of which may have had one: the village is kept as"
+            " written, not followed",
+        )
     if villages.known(parsed.system, code, district, commune) or any(
         villages.known("2025", t) for t in targets
     ):

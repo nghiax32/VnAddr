@@ -109,26 +109,27 @@ def test_the_village_chooses_between_the_parts_of_an_earlier_round(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     # Made-up village data: a village of xã Yên Mật (split in 2019 between Phát Diệm and Quang
-    # Thiện) is made to lead to a village of Quang Thiện.
+    # Thiện) is made to lead to a village of Quang Thiện. The village has a name, not a number:
+    # a numbered village is not looked for in a 2025 commune formed from several old ones.
     parts = {
         c.unit.ward_name: c.unit.ward_code
         for c in convert("xã Yên Mật, huyện Kim Sơn, Ninh Bình").candidates
     }
     code = parts["Xã Quang Thiện"] or ""
-    new = Village("v-new", "Xóm 1", "2025", code)
+    new = Village("v-new", "Xóm Đông", "2025", code)
     monkeypatch.setattr(
         villages,
         "find",
         lambda text, system, commune_code, *a, **k: [new] if commune_code == code else [],
     )
     monkeypatch.setattr(villages, "follow", lambda village: ([new], ()))
-    result = convert("Xóm 1, xã Yên Mật, huyện Kim Sơn, Ninh Bình")
+    result = convert("Xóm Đông, xã Yên Mật, huyện Kim Sơn, Ninh Bình")
     assert result.status is Status.SPLIT_PARTIAL
     assert result.best is not None and result.best.ward_name == "Xã Quang Thiện"
-    assert result.best.village_name == "Xóm 1"
+    assert result.best.village_name == "Xóm Đông"
     assert {c.unit.ward_name: c.unit.village_name for c in result.candidates} == {
         "Xã Phát Diệm": None,
-        "Xã Quang Thiện": "Xóm 1",
+        "Xã Quang Thiện": "Xóm Đông",
     }
 
 
@@ -243,14 +244,29 @@ def test_the_village_chooses_the_commune_of_the_same_name() -> None:
     assert convert("Xã Kiến Hưng, Thành phố Hải Phòng").status is Status.AMBIGUOUS
     result = convert("Thôn 5, Xã Kiến Hưng, Thành phố Hải Phòng")
     assert result.formatted() == "Thôn Ngọc Liễn, Xã Kiến Hưng, Thành phố Hải Phòng"
+    # The 2025 Kiến Hưng commune was formed from Kiến Hưng, Tân Trào and Đoàn Xá, and the
+    # resolution does not say which of them "thôn 5" was of: written with the old commune, the
+    # numbered village does not choose the commune.
     with_district = convert("Thôn 5, Xã Kiến Hưng, Huyện Kiến Thụy, Thành phố Hải Phòng")
-    assert with_district.status is Status.SPLIT_PARTIAL
-    assert with_district.best is not None and with_district.best.ward_name == "Xã Kiến Hưng"
-    # the village is of Kiến Hưng only: the other part, Kiến Thụy, is given no village
+    assert with_district.status is Status.AMBIGUOUS
     assert {c.unit.ward_name: c.unit.village_name for c in with_district.candidates} == {
         "Xã Kiến Thụy": None,
-        "Xã Kiến Hưng": "Thôn Ngọc Liễn",
+        "Xã Kiến Hưng": None,
     }
+
+
+def test_a_numbered_village_is_not_looked_for_in_a_commune_formed_from_several() -> None:
+    # "thôn 5" of the 2025 Kiến Hưng commune (Hải Phòng) became thôn Ngọc Liễn, but the
+    # commune was formed from Kiến Hưng, Tân Trào and Đoàn Xá: the old Tân Trào commune is not
+    # known to have been the one with that "thôn 5".
+    result = convert("Thôn 5, Xã Tân Trào, Huyện Kiến Thụy, Thành phố Hải Phòng")
+    assert result.formatted() == "Thôn 5, Xã Kiến Hưng, Thành phố Hải Phòng"
+    assert result.best is not None and result.best.village_name is None
+    assert result.village_history == ()
+    assert result.notes == (
+        'Xã Kiến Hưng lists a "Thôn 5" but was formed from several old communes, each of which'
+        " may have had one: the village is kept as written, not followed",
+    )
 
 
 def test_villages_of_the_same_name_are_told_apart_by_the_old_commune() -> None:
