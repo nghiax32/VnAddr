@@ -45,13 +45,29 @@ OCR_FIXES = Path("data/audit/villages-2026-ocr.csv")
 # "t[ổôo] d[âa]n ph[ốôóo]" also accepts OCR misreadings of "tổ dân phố" ("tô dân phó"). Longer
 # words come first ("khu vực" before "khu").
 VILLAGE_TYPES = (
-    r"thôn|xóm|làng|t[ổôo] d[âa]n ph[ốôóo]|TDP|t[ổôo] d[âa]n cư|khu phố|khu dân cư|khu vực|"
+    r"th[ôo]n|xóm|làng|t[ổôo] d[âa]n ph[ốôóo]|TDP|t[ổôo] d[âa]n cư|khu phố|khu dân cư|khu vực|"
     r"khu ph[ôóế]|tiểu khu|khu|đội|tổ|ấp|bản|khóm|khối|buôn|plei"
 )
 TYPE_WORD = re.compile(rf"^(?P<type>{VILLAGE_TYPES})\s+(?P<name>.+)$", re.IGNORECASE)
-# OCR sometimes drops the full stop or reads it as a comma ("1 Thành lập", "7, Thành lập").
+# OCR sometimes drops the full stop or reads it as a comma ("1 Thành lập", "7, Thành lập"); a
+# line "4, phường Đông Lễ cũ" is the end of a village name broken over two lines.
 CLAUSE = re.compile(
-    r"^(?P<num>\d+(?:\.\d+)*)(?:[.,]\s+|\s+(?=Thành lập|Giữ nguyên|Đổi tên))(?P<text>.*)$"
+    r"^(?P<num>\d+(?:\.\d+)*)(?:\.\s+|,\s+(?!(?i:phường|xã|thị trấn)(?!\w))|"
+    r"\s+(?=Thành lập|Giữ nguyên|Đổi tên))(?P<text>.*)$"
+)
+# A point under a clause: "(1) Thành lập ấp Trường Khánh trên cơ sở ...".
+POINT = re.compile(r"^\((?P<num>\d+)\)\s*(?P<text>\S.*)$")
+# A lettered point that rearranges villages: "a) Sắp xếp ấp Tân Dân, thôn Văn Trạch, thôn Anh
+# Nhuệ thành thôn Anh Nhuệ".
+LETTER = re.compile(
+    r"^(?P<letter>[a-zđ])\)\s*(?P<text>(?:Sắp xếp|Sáp nhập|Nhập|Hợp nhất|Thành lập|Đổi tên|"
+    r"Tổ chức lại|Giữ nguyên)\s.*)$",
+    re.IGNORECASE,
+)
+# A list line that changes villages: "- Sáp nhập Tổ dân phố 1 và Tổ dân phố 2 để thành lập ...".
+LIST_LINE = re.compile(
+    r"^[-\u2013]\s*(?P<text>(?:Sắp xếp|Sáp nhập|Nhập|Hợp nhất|Thành lập|Đổi tên|Tổ chức lại)\s.*)$",
+    re.IGNORECASE,
 )
 FOUND = re.compile(
     rf"^Thành lập\s+(?P<new>(?:{VILLAGE_TYPES})\s+.+?)\s+trên cơ sở\s+"
@@ -107,6 +123,31 @@ class Row:
     old_type: str
     old_name: str
     source_text: str
+    old_commune: str = ""  # the commune before 2025 written with the old village ("Xuân Du")
+
+
+# The commune before 2025 written after a village: "Khu phố 1, phường Đông Lương cũ" (also with
+# no comma: "Khu phố 4 Phường 5 cũ"), or without its type after a numbered village and a comma:
+# "thôn 2, Xuân Du cũ". It is moved into the
+# name behind a mark while the clause is read, and taken out of the name after.
+FORMER_AFTER = re.compile(
+    r"(?<=\w)\s*,?\s*(?:phường|xã|thị trấn)\s+(?P<typed>[^,;()]{1,25}?)\s+(?:cũ|trước đây)(?!\w)|"
+    r"(?<=\d)\s*,\s*(?!(?:thôn|xóm|làng|ấp|bản|tổ|khu|cụm|thuộc)\b)"
+    r"(?P<bare>[^\s,;()][^,;()]{0,24}?)\s+(?:cũ|trước đây)(?!\w)",
+    re.IGNORECASE,
+)
+FORMER_MARK = " Xxcuxx "
+
+
+def tag_former(clause: str) -> str:
+    return FORMER_AFTER.sub(lambda m: FORMER_MARK + (m["typed"] or m["bare"]).strip(), clause)
+
+
+def untag_former(rows: list[Row]) -> None:
+    for r in rows:
+        if FORMER_MARK in r.old_name:
+            r.old_name, r.old_commune = (x.strip() for x in r.old_name.split(FORMER_MARK, 1))
+        r.new_name = r.new_name.split(FORMER_MARK, 1)[0].strip()
 
 
 def unit(text: str, inherited: str = "") -> tuple[str, str]:
@@ -121,6 +162,8 @@ def unit(text: str, inherited: str = "") -> tuple[str, str]:
         kind = "tổ dân cư"
     elif kind.startswith("khu ph"):  # OCR: "Khu phô 9", "Khu phế 3"
         kind = "khu phố"
+    elif kind == "thon":  # "thon Giáp Thượng", written without the accent
+        kind = "thôn"
     doubled = TYPE_WORD.match(name)  # "thôn thôn Mỹ Côi": the type word is repeated
     if doubled and doubled.group("type").lower() == kind:
         name = doubled.group("name").strip()
@@ -164,16 +207,22 @@ def units(text: str) -> list[tuple[str, str]]:
 #   "Thành lập khu vực 2 trên cơ sở điều chỉnh một phần diện tích tự nhiên và 100 hộ gia đình của
 #    khu vực 1; toàn bộ ... của khu vực 2; ... thành khu vực mới có tên gọi là khu vực 2."
 # A clause is read whole or not at all: when one name fails plausible_name, no row is written.
-_AMOUNT = r"[\d.,]+\s*(?:hộ gia đình|hộ dân|hộ|nhân kh[ẩâấa]u|khẩu|người|ha|km[2²°]?|%)(?!\w)"
+# "48, 67ha": a decimal comma followed by a space
+_AMOUNT = (
+    r"(?:\d+,\s)?[\d.,]+\s*"
+    r"(?:hộ gia đình|hộ dân|hộ|nhân kh[ẩâấa]u|khẩu|người|hecta|ha|km[2²°]?|%)(?!\w)"
+)
 _MEASURE_WORD = (
-    r"(?:có\s+)?(?:(?:t[ổôo]ng\s+)?số\s+(?:hộ(?:\s+gia đình)?|nhân kh[ẩâấa]u|dân)|"
+    r"(?:có\s+)?(?:(?:t[ổôo]ng\s+)?s[ốôo]\s+(?:hộ(?:\s+gia đình)?|nhân kh[ẩâấa]u|dân)|"
     r"diện tích(?:\s+đất)?(?:\s+tự nhiên)?|"
     r"quy mô(?:\s+dân số|\s+số hộ gia đình)?|dân số|hộ gia đình|nhân khẩu|vị trí địa lý)"
     r"(?:\s+là|\s*:)?"
 )
+# "thôn Tuyển Cử gồm 236 hộ, 850 nhân khẩu": "gồm" or "có" before an amount is part of it.
+_COUNTED = rf"(?:(?:gồm|có)\s+)?{_AMOUNT}"
 MEASURE = re.compile(
-    rf"(?:\s+với)?\s*(?:{_MEASURE_WORD}|{_AMOUNT})"
-    rf"(?:[\s,;:]+(?:và\s+)?(?:{_MEASURE_WORD}|{_AMOUNT}))*(?:\s+của(?!\w))?",
+    rf"(?:\s+với)?\s*(?:{_MEASURE_WORD}|{_COUNTED})"
+    rf"(?:[\s,;:]+(?:và\s+)?(?:{_MEASURE_WORD}|{_COUNTED}))*(?:\s+của(?!\w))?",
     re.IGNORECASE,
 )
 NAME_AT = re.compile(
@@ -183,19 +232,41 @@ NAME_AT = re.compile(
     r"\s*:?\s*(?P<name>.+)$",
     re.IGNORECASE,
 )
-_VERB = r"(?:sắp xếp,?\s+)?(?:sáp nhập|nhập|hợp nhất|sắp xếp)"
+_VERB = r"(?:sắp xếp,?\s+)?(?:t[ổô] chức lại|sáp nhập|nhập|hợp nhất|sắp xếp)"
 GENERAL_FOUND = re.compile(r"^Thành lập\s+(?P<new>.+?)\s+trên cơ sở\s+(?P<old>.+)$", re.I)
 GENERAL_INTO = re.compile(
-    rf"^{_VERB}\s+(?P<old>.+?)\s+vào\s+(?P<into>.+?)(?:\s+thành\s+(?P<new>.+))?$", re.I
+    rf"^{_VERB}\s+(?P<old>.+?)\s+(?:nhập\s+)?vào\s+(?P<into>.+?)(?:\s+thành\s+(?P<new>.+))?$",
+    re.I,
 )
+# OCR also reads "để" as "đề" or "đê" ("thôn Ngọc Liễn đề thành lập thôn mới"), in lower case
+# only: "thôn Mạn Đê để thành lập" keeps its name. "thành" is a verb in lower case only: "thôn
+# Cộng Thành ... để thành lập thôn mới".
 GENERAL_MERGE = re.compile(
-    rf"^{_VERB}\s+(?P<old>.+?)\s+(?:để\s+)?(?:thành lập|thành)\s+(?P<new>.+)$", re.I
+    rf"^{_VERB}\s+(?P<old>.+?)\s+(?:(?-i:đ[ểềê])\s+)?(?:hình\s+)?(?-i:thành lập|thành)\s+"
+    r"(?P<new>.+)$",
+    re.I,
 )
 GENERAL_RENAME = re.compile(
     rf"^Đổi tên\s+(?:(?:{VILLAGE_TYPES})\s+)?(?:từ\s+)?(?P<old>.+?)\s+thành\s*:?\s+(?P<new>.+)$",
     re.I,
 )
 GENERAL_NAMED = re.compile(rf"^{_VERB}\s+(?P<old>.+)$", re.I)
+# A clause headed by the new village: "Thôn Lạng Côn Gồm toàn bộ diện tích tự nhiên, số hộ gia
+# đình của thôn Lạng Côn Hà và thôn Lạng Côn Hải."
+GENERAL_HEADED = re.compile(
+    rf"^(?P<new>(?:{VILLAGE_TYPES})\s+.+?)\s+gồm\s*:?\s+"
+    r"(?P<old>(?:toàn bộ|nguyên trạng|một phần|phần còn lại)\s.+)$",
+    re.I,
+)
+# "thành lập thôn mới là thôn Tân Hồng": the name follows "mới là".
+NEW_IS = re.compile(rf"^(?P<type>{VILLAGE_TYPES})\s+mới,?\s+(?:là|:)\s*(?P<name>.+)$", re.I)
+# A clause that rearranges villages, reported when it is not read.
+UNREAD = re.compile(
+    r"^(?:Thành lập|Sắp xếp,? (?:hợp nhất|sáp nhập|nhập|t[ổô] chức lại)|Tổ chức lại|Giữ nguyên|"
+    rf"Đổi tên|Nhập|Sáp nhập|Hợp nhất|Sắp xếp(?=\s+(?:toàn bộ\s+)?(?:{VILLAGE_TYPES})\s))\s|"
+    rf"^(?:{VILLAGE_TYPES})\s[^.]{{1,40}}?\sgồm\s+(?:toàn bộ|nguyên trạng|một phần)\s",
+    re.IGNORECASE,
+)
 # "Giữ nguyên xóm 1 (gồm 460 hộ và 1.732 nhân khẩu), nhưng đổi tên xóm thành thôn theo quy định
 # Tên gọi mới: thôn Lục Thuỷ."
 KEEP_RENAMED = re.compile(
@@ -211,7 +282,7 @@ GENERAL_KEEP = re.compile(
 NOT_NAME = re.compile(
     r"(?<!\w)(?:đã|được|theo|gồm|thuộc|của|là|có|khi|hộ|khẩu|người|ha|và|với|"
     r"diện tích|dân số|quy mô|sắp xếp|thành lập|tiêu chuẩn|quy định|lý do|đảm bảo|bảo đảm|"
-    r"t[ổô] chức|trong đó)(?!\w)|^(?:phường|xã|thị trấn)(?!\w)",
+    r"t[ổô] chức|trong đó|vào)(?!\w)|^(?:phường|xã|thị trấn)(?!\w)",
     re.IGNORECASE,
 )
 # Clauses that found a body other than a village: "Thành lập Chi bộ thôn ...", "Thành lập Tổ
@@ -224,18 +295,27 @@ NOT_VILLAGE = re.compile(
 TYPE_ONLY = re.compile(rf"^(?:(?:01|một)\s+)?(?P<type>{VILLAGE_TYPES})(?:\s+mới)?$", re.I)
 
 
+HEADING = re.compile(
+    rf"^(?:{VILLAGE_TYPES})\s+[^:.;]{{1,40}}:\s*(?=(?:Sắp xếp|Sáp nhập|Nhập|Hợp nhất|Thành lập|"
+    r"Đổi tên|Tổ chức lại|Giữ nguyên)\s)",
+    re.IGNORECASE,
+)
+
+
 def general_sentence(clause: str) -> str:
     """The clause up to its first sub-point ("a) Về đặc điểm"), "Sau sắp xếp", a list line
     ("- Ranh giới") or a full stop before a capitalised word, keeping "Tên gọi ..." that follows
-    a full stop."""
+    a full stop. A heading of the new village before the verb ("Thôn Chè Cọ: Sáp nhập ...") is
+    left out."""
+    clause = HEADING.sub("", clause)
     cuts = [len(clause)]
     for pattern in (
         r"\s+(?:[a-zđ]|\d)\)\s",
         r"\s+[a-zđ],\s+(?=[A-ZĐ])",
-        r"[.,]?\s+Sau (?:khi )?sắp xếp",
+        r"[.,]?\s+Sau (?:khi )?(?:sắp xếp|sáp nhập)",
         r"\s+Trong đó\b",
         r"\s+Số lượng cử tri",
-        r"\s+-\s+(?:Ranh giới|Địa điểm|Phía|Vị trí|Quy mô|Diện tích|Số hộ|Nhà)",
+        r"\s+-\s+(?:Ranh giới|Địa điểm|Phía|Vị trí|Quy mô|Diện tích|Số hộ|Nhà|Tên gọi|Nơi)",
         r"\s+(?:Số hộ|Số lượng|Tổng số hộ)\s",
     ):
         if match := re.search(pattern, clause):
@@ -246,9 +326,16 @@ def general_sentence(clause: str) -> str:
             break
     sentence = clause[: min(cuts)]
     # A name given in a sub-point: "... thành thôn mới a, Về đặc điểm ...: - Tên gọi của thôn sau
-    # khi sáp nhập là: Thôn An Tập."
-    later = re.search(r"Tên gọi[^.:;]{0,60}?(?:\slà|:)\s*:?\s*[^.;]+", clause[len(sentence) :])
-    if later and re.search(r"\smới\W*$", sentence) and not NAME_AT.search(sentence):
+    # khi sáp nhập là: Thôn An Tập.", or after a sentence without "thành": "Sáp nhập Thôn 9 và Thôn
+    # 10 Sau sáp nhập có 431 hộ dân, diện tích 368,62 ha. Lấy tên thôn mới là Thôn Phúc Thuận"
+    later = re.search(
+        r"(?:Tên gọi|Lấy tên)[^.:;]{0,60}?(?:\slà|:)\s*:?\s*[^.;]+", clause[len(sentence) :]
+    )
+    open_end = re.search(r"\smới\W*$", sentence) or (
+        re.match(r"(?:Sáp nhập|Nhập|Hợp nhất|Sắp xếp)\s", sentence)
+        and not re.search(r"\sthành\s", sentence)
+    )
+    if later and open_end and not NAME_AT.search(sentence):
         sentence += ", " + later.group()
     return sentence
 
@@ -262,12 +349,73 @@ def clean_name(text: str) -> str:
 def general_name(text: str) -> bool:
     words = len(text.split())
     odd = re.search(r"[^\w\s'\u2013-]", text)  # ":", "%", "|", "°" and other marks of a sentence
-    return 0 < words <= 6 and not NOT_NAME.search(text) and not odd
+    # OCR debris after a number: "Khu phố 8 Œ", "Khu phố 9 ạ"
+    odd = odd or re.search(r"\d\s+(?![A-Z]\b)\w$", text)
+    # a name starts with a capital letter or a number ("Thôn 3", "tổ dân phố số 2"): "đổi", "bộ",
+    # "lấy tên thôn Phượng Khê" are words of a sentence or of an OCR error; OCR also reads a
+    # capital as a small letter in a name of two words ("tổ dân phố lạc Tiền")
+    two_words = (
+        words == 2
+        and text.split()[1][:1].isupper()
+        and not re.search(rf"(?<!\w)(?:{VILLAGE_TYPES})(?!\w)", text, re.IGNORECASE)
+    )
+    lower = text[:1].islower() and not re.match(r"số\s*\d", text) and not two_words
+    return 0 < words <= 6 and not NOT_NAME.search(text) and not odd and not lower
 
 
-# A village named with the commune it belonged to before 2025: "Khu phố 3, Phường 5 cũ".
+# Households of a village are a part of it: "77 hộ gia đình của thôn Tổng Ngay", "86 hộ thôn Nà
+# Cốc"; not after "toàn bộ (một phần) diện tích ..." ("toàn bộ diện tích tự nhiên và 559 hộ gia
+# đình của ấp Thị Tứ") nor in "cụm dân cư gồm 267 hộ gia đình thuộc Khối 2", which is read as a
+# part already.
+HOUSEHOLDS_OF = re.compile(
+    r"(?<![\w.,/])(?<!gồm )[\d.,]+\s*hộ(?:\s+gia đình|\s+dân)?\s+(?:(?:của|thuộc)\s+)?"
+    rf"(?=(?:một phần\s+)?(?:{VILLAGE_TYPES})\s)",
+    re.IGNORECASE,
+)
+
+
+SUBDIVISION = re.compile(
+    rf"(?<!\w)(?:{VILLAGE_TYPES})\s+(?:(?!\s(?:và|với|cùng)\s)[^,;()])+?\s*"
+    rf"\(\s*(?P<of>(?:{VILLAGE_TYPES})\s+[^()]+?)\s*\)",
+    re.IGNORECASE,
+)
+
+
+def households_as_part(text: str) -> str:
+    def part(match: re.Match[str]) -> str:
+        before = text[: match.start()]
+        lead = list(re.finditer(r"toàn bộ|một phần|phần còn lại|phần lớn", before, re.I))
+        since = before[lead[-1].start() :] if lead else ""
+        if (
+            lead
+            and ";" not in since
+            and not re.search(rf"(?<!\w)(?:{VILLAGE_TYPES})\s", since, re.I)
+        ):
+            return match.group()
+        return "một phần "
+
+    def within(match: re.Match[str]) -> str:
+        if re.search(r"(?<!\w)cũ(?!\w)", match.group("of")):  # a former name
+            return match.group()
+        return f"một phần {match.group('of')}"
+
+    # "xóm Chằm Rọn (thôn Việt An)": a hamlet of a village is a part of the village; "29 hộ chòm
+    # xóm Lũng Mò (xóm Mò Nhàn)": "chòm xóm" is a hamlet
+    text = re.sub(r"(?<!\w)chòm\s+(?=xóm(?!\w))", "", text, flags=re.IGNORECASE)
+    text = SUBDIVISION.sub(within, text)
+    return HOUSEHOLDS_OF.sub(part, text)
+
+
+# A village named with the commune it belonged to before 2025: "Khu phố 3, Phường 5 cũ", also
+# a numbered village without the type of the commune ("thôn 2, Xuân Du cũ", "khu phố 1 và khu
+# phố 3 (Vĩnh Lợi cũ)", where OCR reads "cũ" as "cð", "cỡ", "cñ" or "cØ"). "(thuộc thôn Bản
+# Chang cũ)" names a former village and stays readable.
 FORMER_COMMUNE = re.compile(
-    r"[,(]\s*(?:phường|xã|thị trấn)\s+[^,;()]{1,25}?\s+(?:cũ|trước đây)(?!\w)", re.IGNORECASE
+    r"[,(]\s*(?:phường|xã|thị trấn)\s+[^,;()]{1,25}?\s+(?:cũ|trước đây)(?!\w)|"
+    r"(?<!\w)(?:thôn|xóm|tổ(?: dân phố)?|khu phố|khu|ấp|bản)\s+(?:số\s*)?\d+\s*[,(]\s*"
+    r"(?!(?:thôn|xóm|làng|ấp|bản|tổ|khu|cụm|thuộc)\b)[^\s,;()][^,;()]{0,24}?\s+"
+    r"(?:cũ|c[ðỡñØ]|trước đây)(?!\w)",
+    re.IGNORECASE,
 )
 
 
@@ -290,11 +438,27 @@ def old_units(text: str) -> list[tuple[str, str, str]] | None:
     )
     out: list[tuple[str, str, str]] = []
     current = ""
-    for item in re.split(r"\s*;\s*|,?\s+(?:với|và)\s+|,\s*", text):
+    # "một phần ... của tổ 3, tổ 5, toàn bộ ... của tổ 7": whether "một phần" also covers the
+    # next village after a comma is not certain, so such a list is not read; after "một phần ...
+    # của các thôn: Ái Quốc, Quang Trung" it covers every village of the list.
+    after_part, spread, separator = False, False, ""
+    # "Khu phố 5, Phường 2 cũ (295 hộ) một phần Khu phố 3": a list item without a separator
+    # before its lead, after the end of a name (a number or a capitalised word)
+    text = re.sub(
+        r"(\w+)\s+(?=(?:toàn bộ|một phần|phần còn lại|phần lớn)\s)",
+        lambda m: m[1] + ("; " if m[1][0].isdigit() or m[1][0].isupper() else " "),
+        text,
+    )
+    pieces = re.split(r"(\s*;\s*|,?\s+(?:với|và|cùng)\s+|,\s*)", text)
+    for index, item in enumerate(pieces):
+        if index % 2:
+            separator = item
+            continue
         item = item.strip(" .:-")
         if not item:
             continue
         action = "merged"
+        led = plural = False
         while True:
             lead = re.match(
                 r"^(?:(?P<whole>toàn bộ|nguyên trạng|toàn)|"
@@ -306,11 +470,22 @@ def old_units(text: str) -> list[tuple[str, str, str]] | None:
             )
             if not lead:
                 break
-            if lead.group("part"):
+            # "toàn bộ hộ gia đình, nhân khẩu thuộc xóm Túng Kít": "thuộc" after "toàn bộ" is whole
+            whole_before = led and action == "merged"
+            if lead.group("part") and not (whole_before and lead.group("part") == "thuộc"):
                 action = "split_partial"
+            led = led or bool(lead.group("part") or lead.group("whole"))
+            plural = plural or lead.group().strip().lower() in ("các", "những")
             item = item[lead.end() :]
         if re.match(r"^(?:phường|xã|thị trấn)(?!\w)", item, re.I):
             continue  # "Khu phố 1, Phường 5 cũ": the former commune of the village before
+        if spread and not led:
+            action = "split_partial"
+        elif after_part and not led and separator.strip() == ",":
+            return None
+        if led:
+            spread = action == "split_partial" and plural
+        after_part = action == "split_partial" and led
         part = re.match(r"^(?:cụm|khu) dân cư\b.*?(?<!\w)(?:thuộc|của)\s+(?P<u>.+)$", item, re.I)
         if part:
             action, item = "split_partial", part.group("u")
@@ -326,8 +501,16 @@ def old_units(text: str) -> list[tuple[str, str, str]] | None:
 def read_general(sentence: str) -> list[tuple[str, str, str, str, str]] | None:
     """(action, new_type, new_name, old_type, old_name) rows of a clause read with the general
     grammar, or None when it does not read."""
-    text = NOTE.sub(" ", MEASURE.sub(" ", sentence))
+    text = NOTE.sub(" ", MEASURE.sub(" ", households_as_part(sentence)))
     text = re.sub(r"\s+", " ", text).strip(" .;,")
+    # "phần còn lại của thôn Quyết Thắng sau khi sắp xếp theo quy định tại khoản 5 Điều này thành
+    # thôn mới": the reference names no village
+    text = re.sub(
+        r"\s+sau khi sắp xếp theo quy định(?:\s+tại\s+khoản\s+\S+(?:\s+Điều này)?)?", "", text
+    )
+    # "Sáp nhập thôn Lân Pán, thôn Nà Yêu, thôn Mỏ Pia, đổi tên thành thôn mới là thôn Tân Lập"
+    if not text.startswith("Đổi tên"):
+        text = re.sub(r",?\s+đổi tên\s+thành\s+", " thành ", text)
     if match := GENERAL_RENAME.match(text):
         (old_type, old_name), (new_type, new_name) = (
             unit(match.group("old")),
@@ -346,7 +529,8 @@ def read_general(sentence: str) -> list[tuple[str, str, str, str, str]] | None:
         return [("renamed", new_type, new_name, olds[0][0], olds[0][1])]
     if match := GENERAL_KEEP.match(text):
         kept = re.sub(
-            r",?\s*(?:(?:giữ nguyên\s+|đặt\s+)?tên(?: gọi)?|do\s+(?:đã|đạt|chưa))\b.*$",
+            r",?\s*(?:(?:giữ nguyên\s+|đặt\s+)?tên(?: gọi)?|"
+            r"do\s+(?:đã|đạt|chưa|bảo đảm|đảm bảo))\b.*$",
             "",
             match.group("list"),
         )
@@ -365,14 +549,19 @@ def read_general(sentence: str) -> list[tuple[str, str, str, str, str]] | None:
             match.group("old"),
         )
         old = re.sub(rf",?\s*(?:thành\s+)?(?:{VILLAGE_TYPES})\s+mới$", "", old, flags=re.I)
+        # "Thành lập trên cơ sở sáp nhập toàn bộ thôn Vũ Ngoại vào thôn Vũ Nội"
+        if joined := re.match(r"^(?P<old>.+?)\s+(?:nhập\s+)?vào\s+(?P<into>.+)$", old, re.I):
+            old, into = joined.group("old"), joined.group("into")
     elif match := GENERAL_INTO.match(text):
         new, old, into = match.group("new") or "", match.group("old"), match.group("into")
-    elif match := GENERAL_MERGE.match(text):
+    elif (match := GENERAL_MERGE.match(text)) or (match := GENERAL_HEADED.match(text)):
         new, old = match.group("new"), match.group("old")
     elif named and (match := GENERAL_NAMED.match(text)):
         new, old = "", match.group("old")
     else:
         return None
+    if not named and (match := NEW_IS.match(clean_name(new))):
+        named, new = clean_name(match.group("name")), match.group("type")
     olds = old_units(old + (f", toàn bộ {into}" if into else ""))
     if olds is None:
         return None
@@ -422,6 +611,11 @@ def ocr_pdf(path: Path) -> str:
     return text
 
 
+# Pages larger than A2 (in points) are drawings, such as an A0 map of the villages drawn in
+# AutoCAD; laying one out takes several GB of memory and gives no text of a resolution.
+DRAWING_AREA = 1191 * 1684
+
+
 def read_text(path: Path, ocr: bool = True) -> tuple[str, bool]:
     """Text of a document and whether it came from OCR. A .docx is read from its XML and a .doc
     with antiword, one line per paragraph; a table row gives one line per cell."""
@@ -455,8 +649,13 @@ def read_text(path: Path, ocr: bool = True) -> tuple[str, bool]:
     if path.suffix.lower() != ".pdf":
         return "", False
     try:
+        pages: list[str] = []
         with pdfplumber.open(path) as pdf:
-            pages = [page.extract_text() or "" for page in pdf.pages]
+            for page in pdf.pages:
+                if page.width * page.height > DRAWING_AREA:  # a map, not text: GBs to lay out
+                    continue
+                pages.append(page.extract_text() or "")
+                page.close()  # frees the parsed layout of the page, kept until then
     except PdfminerException:  # not a PDF despite the name
         return "", False
     if sum(len(p.strip()) for p in pages) >= SCAN_THRESHOLD * len(pages):
@@ -464,20 +663,35 @@ def read_text(path: Path, ocr: bool = True) -> tuple[str, bool]:
     return (ocr_pdf(path), True) if ocr else ("", True)
 
 
-def clauses(text: str) -> list[tuple[str, str]]:
+def clauses(text: str) -> list[tuple[str, str, str]]:
+    """(number, marker, text) of each clause. Besides numbered clauses, a point "(1) Thành lập
+    ..." and a list line that starts with a rearranging verb ("- Sáp nhập Tổ dân phố 1 và ...")
+    are clauses of their own, numbered under the clause they follow."""
     found: list[list[str]] = []
+    parent, lines = "", 0
     for line in text.splitlines():
         line = line.strip()
         if line.isdigit():  # page number
             continue
-        match = CLAUSE.match(line)
-        if match:
-            found.append([match.group("num"), match.group("text")])
+        if match := CLAUSE.match(line):
+            parent, lines = match.group("num"), 0
+            found.append([parent, f"{parent}.", match.group("text")])
+        elif match := POINT.match(line):
+            number = f"{parent} ({match.group('num')})".strip()
+            found.append([number, f"({match.group('num')})", match.group("text")])
+        elif parent and (match := LETTER.match(line)):
+            number = f"{parent}, điểm {match.group('letter').lower()}"
+            found.append([number, f"{match.group('letter')})", match.group("text")])
+        elif match := LIST_LINE.match(line):
+            lines += 1
+            number = f"{parent}, gạch đầu dòng {lines}" if parent else f"gạch đầu dòng {lines}"
+            found.append([number, "-", match.group("text")])
         elif found and line and not re.match(r"^(Điều \d+|[IVX]+\.|-(?!\s*Tên gọi)|\+)", line):
-            found[-1][1] += " " + line
+            found[-1][2] += " " + line
         elif found and re.match(r"^(Điều \d+|[IVX]+\.)", line):
-            found.append(["", ""])
-    return [(n, re.sub(r"\s+", " ", t)) for n, t in found if n]
+            parent, lines = "", 0
+            found.append(["", "", ""])
+    return [(n, m, re.sub(r"\s+", " ", t)) for n, m, t in found if n]
 
 
 def plain(text: str) -> str:
@@ -499,6 +713,10 @@ def kind_of(text: str) -> str:
     plan_title = re.search(r"^\W*(?:PHUONG AN|DE AN|TO TRINH)\b", head, re.MULTILINE)
     if plan_title and (not titled or plan_title.start() < titled.start()):
         titled = None
+    # A draft resolution ("DỰ THẢO" above "NGHỊ QUYẾT", "Số: _/NQ-HĐND") is not adopted yet.
+    draft = re.search(r"^\W*DU THAO\W*$", head, re.MULTILINE)
+    if titled and draft:
+        return "plan"
     if titled and ("HOI DONG NHAN DAN" in head or "HDND" in head) and "QUYET NGHI" in body:
         return "resolution"
     if any(word in head for word in ("PHUONG AN", "DE AN", "TO TRINH")):
@@ -535,16 +753,50 @@ def article_1(text: str) -> str:
     return text[start.start() : start.end() + end.start() if end else len(text)]
 
 
+# An article after Điều 1 that rearranges villages itself: "Điều 2. Đổi tên Khu phố 11, phường
+# Nam Đông Hà thành Tổ dân phố 5, phường Nam Đông Hà (896 hộ).", "Điều 2. Quyết định đổi tên thôn
+# ...", "Điều 2. Thông qua việc đổi tên 04 tổ dân phố ..., cụ thể như sau: 1. Đổi tên ...".
+LATER_ARTICLE = re.compile(
+    r"^(?:Quyết định\s+|Thông qua việc\s+)?"
+    r"(?P<text>(?:đổi tên|thành lập|sáp nhập|giữ nguyên)\s.*)$",
+    re.IGNORECASE | re.DOTALL,
+)
+
+
+def later_articles(text: str) -> list[tuple[str, str]]:
+    """(number, text) of the articles after Điều 1 that rearrange villages, the text without the
+    "Điều N." heading and its "Quyết định" or "Thông qua việc"."""
+    flat = plain(text)
+    heads = list(re.finditer(r"(?m)^\s*DIEU\s*(\d+)\s*\.?\s*", flat))
+    found = []
+    for head, after in zip(heads, [*heads[1:], None], strict=False):
+        if head.group(1) == "1":
+            continue
+        body = text[head.end() : after.start() if after else len(text)].strip()
+        if match := LATER_ARTICLE.match(body):
+            found.append((head.group(1), match.group("text")))
+    return found
+
+
 def parse_document(text: str, base: dict[str, str], kind: str = "") -> tuple[list[Row], list[str]]:
     kind = kind or kind_of(text)
     adopted, effective = dates(text)
     rows: list[Row] = []
     unread: list[str] = []
     body = article_1(text) if kind == "resolution" else text
-    for number, clause in clauses(body):
+    items = clauses(body)
+    for article, rest in later_articles(text) if kind == "resolution" else []:
+        # the commune itself written after a village: "Khu phố 11, phường Nam Đông Hà"
+        if name := base.get("commune_name", ""):
+            here = rf",\s*(?:phường|xã|thị trấn)\s+{re.escape(name)}(?!\s+cũ)(?!\w)"
+            rest = re.sub(here, "", rest, flags=re.IGNORECASE)
+        numbered = [(f"Điều {article}, khoản {n}", m, c) for n, m, c in clauses(rest)]
+        items += numbered or [(f"Điều {article}", f"Điều {article}.", re.sub(r"\s+", " ", rest))]
+    for number, marker, clause in items:
         common = dict(base, evidence=kind, adopted=adopted, effective=effective, clause=number)
-        source = f"{number}. {clause}"
-        sentence = NOTE.sub("", COUNTS.sub("", first_sentence(clause)))
+        source = f"{marker} {clause}"
+        clause = tag_former(clause)
+        sentence = NOTE.sub("", COUNTS.sub("", households_as_part(first_sentence(clause))))
         start = len(rows)
         if match := FOUND.match(sentence):
             new_type, new_name = unit(match.group("new"))
@@ -604,9 +856,9 @@ def parse_document(text: str, base: dict[str, str], kind: str = "") -> tuple[lis
                         source_text=source,
                     )
                 )
-        if FORMER_COMMUNE.search(clause):
-            # "Khu phố 3, Phường 5 cũ" and "Khu phố 3, phường Đông Lương cũ" are two villages;
-            # the village data has no former commune of a village to tell them apart.
+        if FORMER_COMMUNE.search(clause) or any(FORMER_MARK in r.new_name for r in rows[start:]):
+            # "khu phố 1 và khu phố 3 (Vĩnh Lợi cũ)": which villages the former commune is of
+            # is not certain; a new village is of the 2025 commune.
             del rows[start:]
             unread.append(source)
             continue
@@ -628,14 +880,181 @@ def parse_document(text: str, base: dict[str, str], kind: str = "") -> tuple[lis
                         source_text=source,
                     )
                 )
-        elif re.match(
-            r"^(Thành lập|Sắp xếp,? (hợp nhất|sáp nhập|nhập)|Giữ nguyên|Đổi tên|Nhập|Sáp nhập|"
-            r"Hợp nhất)\s",
-            clause,
-            re.IGNORECASE,
-        ) and not NOT_VILLAGE.match(clause):
+        elif UNREAD.match(HEADING.sub("", clause)) and not NOT_VILLAGE.match(clause):
             unread.append(source)
+    untag_former(rows)
     return rows, unread
+
+
+def split_repeated(rows: list[Row]) -> None:
+    """A village merged whole into two new villages of one document is a part of each: "3. Sáp
+    nhập thôn Cầu Hin và thôn Đon Úy (42 hộ gia đình) ...", "4. Sáp nhập thôn Nam Hương I, thôn
+    Nam Hương II và thôn Đon Úy (96 hộ gia đình) ..."."""
+    new_of: dict[tuple[str, str, str], set[tuple[str, str]]] = {}
+    for r in rows:
+        if r.action == "merged":
+            old = (r.evidence, r.old_type, r.old_name.lower(), r.old_commune.lower())
+            new_of.setdefault(old, set()).add((r.new_type, r.new_name.lower()))
+    for r in rows:
+        # "nhập toàn bộ xóm Trong" in two clauses names two villages of the same name
+        if (
+            r.action == "merged"
+            and len(new_of[(r.evidence, r.old_type, r.old_name.lower(), r.old_commune.lower())]) > 1
+            and not re.search(r"toàn\s+bộ", r.source_text, re.I)
+        ):
+            r.action = "split_partial"
+
+
+# Appendix of a resolution whose Điều 1 refers to it: "(Chi tiết tại Phụ lục kèm theo Nghị quyết
+# này)", "(có danh sách cụ thể kèm theo)".
+APPENDIX_REF = re.compile(r"phụ lục|kèm theo", re.IGNORECASE)
+# A table cell that says how a new village is formed.
+VERB_CELL = re.compile(
+    r"^(?:Sắp xếp|Sáp nhập|Nhập|Hợp nhất|Thành lập|Hình thành|Tổ chức lại|Giữ nguyên|Đổi tên)"
+    r"(?!\w)",
+    re.IGNORECASE,
+)
+
+
+def pdf_tables(path: Path) -> list[list[list[str]]]:
+    """Tables of a PDF with text, each cell on one line ("" for an empty or merged cell)."""
+    if path.suffix.lower() != ".pdf":
+        return []
+    tables: list[list[list[str]]] = []
+    try:
+        with pdfplumber.open(path) as pdf:
+            for page in pdf.pages:
+                if page.width * page.height > DRAWING_AREA:
+                    continue
+                for table in page.extract_tables():
+                    tables.append(
+                        [
+                            [
+                                unicodedata.normalize("NFC", re.sub(r"\s+", " ", c or "")).strip()
+                                for c in row
+                            ]
+                            for row in table
+                        ]
+                    )
+                page.close()
+    except PdfminerException:
+        return []
+    return tables
+
+
+def table_clauses(tables: list[list[list[str]]]) -> list[tuple[str, str, str, str]]:
+    """(number, description, new village, label of the new village column) of each row of the
+    appendix tables that give a new village with how it is formed. Two layouts are read:
+      | STT | Nội dung sắp xếp, tổ chức lại tổ dân phố | Tên tổ dân phố mới | ... |
+      | STT | Tên thôn sau sắp xếp | Cơ sở hình thành | ... |
+    A table without a header row continues the previous one when it has as many columns."""
+    out: list[list[str]] = []
+    columns: tuple[int, int, int, str] | None = None
+    for table in tables:
+        head = 0
+        while head < len(table) and not any(re.fullmatch(r"\d+", c) for c in table[head][:3]):
+            head += 1
+        if head == len(table):  # no numbered row: not a list of villages
+            continue
+        width = len(table[0])
+        if head:
+            labels = [" ".join(row[c] for row in table[:head]).lower() for c in range(width)]
+            desc = next(
+                (c for c, label in enumerate(labels) if "nội dung" in label or "cơ sở" in label),
+                None,
+            )
+            new = None
+            if desc is not None:
+                after = range(desc) if "cơ sở" in labels[desc] else range(desc + 1, width)
+                new = next((c for c in after if "tên" in labels[c]), None)
+            columns = None
+            if desc is not None and new is not None:
+                label = labels[new][labels[new].find("tên") :]
+                columns = (width, desc, new, label)
+        if not columns or width != columns[0]:
+            continue
+        _, desc, new, label = columns
+        for row in table[head:]:
+            number = next((c for c in row[:3] if re.fullmatch(r"\d+", c)), "")
+            if number and row[desc] and row[new]:
+                out.append([number, row[desc], row[new], label])
+            elif not number and row[desc] and out and not row[new]:
+                out[-1][1] += " " + row[desc]  # a cell continued on the next page
+    return [(n, d, w, label) for n, d, w, label in out if VERB_CELL.match(d)]
+
+
+def table_sentence(desc: str, new: str, label: str) -> tuple[str, str]:
+    """A sentence of the general grammar for one appendix row, and the name of the new village
+    it must give."""
+    desc = desc.strip(" .;")
+    typed = new
+    if not TYPE_WORD.match(new):  # "Thiên Đông" under "Tên tổ dân phố mới"
+        found = re.findall(rf"(?<!\w)(?:{VILLAGE_TYPES})(?!\w)", label, re.I)
+        kinds = {unit(f"{m} X")[0] for m in found}
+        if len(kinds) == 1:
+            typed = f"{kinds.pop()} {new}"
+    name = clean_name(unit(new)[1])
+    if re.match(r"Giữ nguyên(?!\w)", desc, re.I):
+        named = name.lower() in desc.lower() or desc.lower() == "giữ nguyên"
+        if "đổi tên" not in desc.lower() and named:
+            return f"Giữ nguyên {typed}", name
+        return desc, name
+    if match := re.match(r"(?:Thành lập|Hình thành)\s+trên cơ sở\s+", desc, re.I):
+        return f"Thành lập {typed} trên cơ sở {desc[match.end() :]}", name
+    desc = re.sub(
+        rf"\s+(?:để\s+)?thành(?:\s+lập)?(?:\s+(?:một|01))?(?:\s+(?:{VILLAGE_TYPES}))?(?:\s+mới)?"
+        r"(?:\s+(?:có\s+)?(?:tên\s+)?gọi(?:\s+là)?)?$",
+        "",
+        desc,
+        flags=re.I,
+    )
+    if re.search(r"\s(?:thành|tên)\s", desc, re.I):  # the cell names a new village itself
+        return desc, name
+    return f"{desc}, tên gọi là {typed}", name
+
+
+def parse_tables(
+    tables: list[list[list[str]]], text: str, base: dict[str, str]
+) -> tuple[list[Row], list[str]]:
+    """Rows of the appendix tables of a resolution; a row is read only when the grammar gives
+    the new village of its own column."""
+    adopted, effective = dates(text)
+    rows: list[Row] = []
+    unread: list[str] = []
+    for number, desc, new, label in table_clauses(tables):
+        sentence, name = table_sentence(desc, new, label)
+        source = f"{desc} | {new}"
+        general = read_general(sentence)
+        if not general or any(g[2].lower() != name.lower() for g in general):
+            unread.append(source)
+            continue
+        for action, new_type, new_name, old_type, old_name in general:
+            rows.append(
+                Row(
+                    **base,
+                    evidence="resolution",
+                    adopted=adopted,
+                    effective=effective,
+                    clause=f"phụ lục, số thứ tự {number}",
+                    action=action,
+                    new_type=new_type,
+                    new_name=new_name,
+                    old_type=old_type,
+                    old_name=old_name,
+                    source_text=source,
+                )
+            )
+    return rows, unread
+
+
+def appendix(text: str) -> str:
+    """Text of the appendix that follows Điều 1 ("Phụ lục" heading), or ""."""
+    flat = plain(text)
+    start = re.search(r"DIEU\s*1\b", flat)
+    found = re.search(r"^\W*PHU LUC\b", flat[start.end() if start else 0 :], re.MULTILINE)
+    if not found:
+        return ""
+    return text[(start.end() if start else 0) + found.start() :]
 
 
 # A heading of one commune in a document of several: "53. Phường Long Bình", "27. Xã Thới
@@ -724,6 +1143,19 @@ def main(argv: list[str] | None = None) -> int:
                     name = str(state[part_code]["name"])
                     part_base = dict(base, commune_code=part_code, commune_name=name)
                     found, unread = parse_document(part, part_base, kind)
+                    if (
+                        kind == "resolution"
+                        and not parts
+                        and not found
+                        and APPENDIX_REF.search(article_1(text))
+                    ):
+                        found, more = parse_tables(pdf_tables(Path(file["path"])), text, part_base)
+                        if not found and (rest := appendix(text)):
+                            found, more = parse_document(rest, part_base, kind)
+                            for row in found:
+                                row.clause = f"phụ lục, {row.clause}"
+                        unread += more
+                    split_repeated(found)
                     if from_ocr:
                         for row in found:
                             row.evidence += "_ocr"

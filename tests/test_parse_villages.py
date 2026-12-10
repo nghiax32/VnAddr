@@ -344,6 +344,210 @@ GENERAL = [
             ("merged", "tổ dân phố", "số 3", "tổ", "8"),
         ],
     ),
+    (
+        # Hải Phòng, xã Đường An, resolution, Điều 1, khoản 1: "gồm 236 hộ" and "thôn mới là":
+        # https://cdn.haiphong.gov.vn/gov-hpg/6760/tintuc/2026/6/nq-hdnd-xa-ve-sap-xep-thon-29.6.signed639183445112435359.pdf
+        "Sắp xếp thôn Tuyển Cử gồm 236 hộ, 850 nhân khẩu và Trạch Xá gồm 290 hộ, 1034 nhân khẩu, "
+        "thành lập thôn mới là thôn Tân Hồng có 526 hộ, 1.884 nhân khẩu, diện tích 187,28 ha;",
+        [
+            ("merged", "thôn", "Tân Hồng", "thôn", "Tuyển Cử"),
+            ("merged", "thôn", "Tân Hồng", "thôn", "Trạch Xá"),
+        ],
+    ),
+    (
+        # Hải Phòng, xã Phú Thái, resolution, Điều 1, khoản 1: "Tổ chức lại":
+        # https://cdn.haiphong.gov.vn/gov-hpg/6847/tintuc/2026/6/16.-nghi-quyet-sap-xep-lai-thon.signed639183548178680096.pdf
+        "Tổ chức lại thôn Cống Khê, thôn Vân Dương và thôn Phương Tân để thành lập thôn Kim Khê. "
+        "Sau sắp xếp, thôn Kim Khê có diện tích 313 ha, tổng số 1.206 hộ dân với 3.907 nhân khẩu.",
+        [
+            ("merged", "thôn", "Kim Khê", "thôn", "Cống Khê"),
+            ("merged", "thôn", "Kim Khê", "thôn", "Vân Dương"),
+            ("merged", "thôn", "Kim Khê", "thôn", "Phương Tân"),
+        ],
+    ),
+    (
+        # Hải Phòng, xã Bình Giang, resolution, Điều 1, khoản 1.1: "Sắp xếp, tổ chức lại":
+        # https://cdn.haiphong.gov.vn/gov-hpg/6783/tintuc/2026/10/nq-hdnd-xa-sap-sep-sap-nhap-thon.-chuan.signed639287799645046351.pdf
+        "Sắp xếp, tổ chức lại thôn An Dật có diện tích tự nhiên 53,3 ha; 224 hộ gia đình, 762 nhân "
+        "khẩu và thôn Phú Bùi có diện tích tự nhiên 97,8 ha; 285 hộ gia đình, 939 nhân khẩu thành "
+        "thôn An Phú có diện tích tự nhiên 151,1 ha; 509 hộ gia đình, 1.701 nhân khẩu. Thôn An Phú "
+        "có vị trí địa lý, ranh giới như sau: phía Đông giáp Lôi Trì;",
+        [
+            ("merged", "thôn", "An Phú", "thôn", "An Dật"),
+            ("merged", "thôn", "An Phú", "thôn", "Phú Bùi"),
+        ],
+    ),
+    (
+        # Hải Phòng, xã Kiến Minh, resolution, Điều 1, khoản 1: the clause is headed by the new
+        # village, and the next line starts "Gồm":
+        # https://cdn.haiphong.gov.vn/gov-hpg/6818/tintuc/2026/9/nghi-quyet-ve-sap-xep-to-chuc-lai-cac-thon-_oke__-ban-sua.signed639247144317564500.pdf
+        "Thôn Lạng Côn Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của thôn Lạng Côn Hà và "
+        "thôn Lạng Côn Hải. Sau khi sắp xếp thôn Lạng Côn có diện tích 138 ha, 840 hộ gia đình.",
+        [
+            ("merged", "thôn", "Lạng Côn", "thôn", "Lạng Côn Hà"),
+            ("merged", "thôn", "Lạng Côn", "thôn", "Lạng Côn Hải"),
+        ],
+    ),
+    (
+        # Hải Phòng, xã Tiên Minh, resolution 08, Điều 1, khoản 14 (OCR text of a scan, "để" read
+        # as "đề"):
+        # https://cdn.haiphong.gov.vn/gov-hpg/6862/tintuc/2026/11/nghi-quyet-so-08_0001639308695339753910.pdf
+        "Sắp xếp, tổ chức lại thôn 6 và thôn 7 đề thành lập thôn mới có tên gọi là thôn Lộc Trù.",
+        [
+            ("merged", "thôn", "Lộc Trù", "thôn", "6"),
+            ("merged", "thôn", "Lộc Trù", "thôn", "7"),
+        ],
+    ),
+    (
+        # Cần Thơ, xã Thạnh Hòa, resolution 21, Điều 1, khoản 1, point (1): "cùng":
+        # https://storage-vnportal.vnpt.vn/cto-chinhquyen/5238/NQ%20HĐND/2026/21.%20NQ%20sap%20xep-%20to%20chuc%20lai%20cac%20ap%20tren%20dia%20ban%20xa.pdf
+        "Thành lập ấp Trường Khánh trên cơ sở sáp nhập toàn bộ diện tích tự nhiên và 631 hộ gia "
+        "đình của ấp Trường Khánh 1 cùng toàn bộ diện tích tự nhiên và 394 hộ gia đình của ấp "
+        "Trường Khánh 2. Sau thành lập, ấp Trường Khánh có diện tích tự nhiên là 333,73 ha và "
+        "1.025 hộ gia đình.",
+        [
+            ("merged", "ấp", "Trường Khánh", "ấp", "Trường Khánh 1"),
+            ("merged", "ấp", "Trường Khánh", "ấp", "Trường Khánh 2"),
+        ],
+    ),
+    (
+        # Thái Nguyên, xã Bạch Thông, resolution, Điều 1, khoản 5: households of a village are a
+        # part of it:
+        # https://storage-vnportal.vnpt.vn/gov-tnn/10087/FileQuanTriTinTuc/document%20(3)-947110.pdf
+        "Sắp xếp toàn bộ thôn Nà Coọng và 77 hộ gia đình của thôn Tổng Ngay để thành lập 01 thôn "
+        "mới với tên gọi thôn Dương Phong.",
+        [
+            ("merged", "thôn", "Dương Phong", "thôn", "Nà Coọng"),
+            ("split_partial", "thôn", "Dương Phong", "thôn", "Tổng Ngay"),
+        ],
+    ),
+    (
+        # Lạng Sơn, xã Bình Gia, resolution 20, Điều 1, khoản 8: "nhập vào":
+        # https://binhgia.langson.gov.vn/upload/105420/20261025/20_Nghi_quyet_sap_xep_thon_xa_Binh_Gia_nam_2026_22da8.pdf
+        "Sắp xếp 11 hộ thôn Nà Cốc, 03 hộ thôn Thuần Như 2 nhập vào thôn Thẳm Sáng (136 hộ) thành "
+        "thôn mới đặt tên là thôn Thẳm Sáng (150 hộ).",
+        [
+            ("split_partial", "thôn", "Thẳm Sáng", "thôn", "Nà Cốc"),
+            ("split_partial", "thôn", "Thẳm Sáng", "thôn", "Thuần Như 2"),
+            ("merged", "thôn", "Thẳm Sáng", "thôn", "Thẳm Sáng"),
+        ],
+    ),
+    (
+        # Thanh Hóa, xã Ngọc Liên, resolution 254, Điều 1, khoản 3 (up to the name): the name
+        # follows "Sau sáp nhập ...":
+        # https://storage-vnportal.vnpt.vn/gov-tha/7457/FileVanBanChiDao/254.%20Nghị%20quyết%20sắp%20xếp%20thôn-%20làng%20thuộc%20xã%20Ngọc%20Liên639183256717508116.pdf
+        "Sáp nhập Thôn 9 và Thôn 10 Sau sáp nhập có 431 hộ dân, diện tích 368,62 ha. Lấy tên "
+        "thôn mới là Thôn Phúc Thuận;",
+        [
+            ("merged", "thôn", "Phúc Thuận", "thôn", "9"),
+            ("merged", "thôn", "Phúc Thuận", "thôn", "10"),
+        ],
+    ),
+    (
+        # Thái Nguyên, xã Côn Minh, resolution, Điều 1, khoản 4: headed by the new village:
+        # https://storage-vnportal.vnpt.vn/gov-tnn/10089/FileQuanTriTinTuc/23c.%20NQ%20HĐND%20xã%20thông%20qua%20Đề%20án%20sáp%20nhập%20thôn%20năm%202026%20-%20Bản%20chuẩn.signed%20(5).pdf
+        "Thôn Chè Cọ: Sáp nhập thôn Chè Cọ và thôn Lùng Pảng thành thôn Chè Cọ. Sau sắp xếp thôn "
+        "Chè Cọ có 173 hộ gia đình, 736 nhân khẩu.",
+        [
+            ("merged", "thôn", "Chè Cọ", "thôn", "Chè Cọ"),
+            ("merged", "thôn", "Chè Cọ", "thôn", "Lùng Pảng"),
+        ],
+    ),
+    (
+        # Hải Phòng, xã Vĩnh Bảo, resolution 15, Điều 1, point (12): "một phần ... của các thôn"
+        # covers every village of the list:
+        # https://cdn.haiphong.gov.vn/gov-hpg/6874/tintuc/2026/6/-23-6-nq15-nghi-quyet-sap-xep-to-chuc-lai-thon.signed-1-639179988313308003.pdf
+        "Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của thôn Tân Hòa với một phần diện "
+        "tích tự nhiên, quy mô dân số của các thôn: Ái Quốc, Quang Trung để thành lập thôn mới "
+        "có tên gọi là thôn Tân Hòa;",
+        [
+            ("merged", "thôn", "Tân Hòa", "thôn", "Tân Hòa"),
+            ("split_partial", "thôn", "Tân Hòa", "thôn", "Ái Quốc"),
+            ("split_partial", "thôn", "Tân Hòa", "thôn", "Quang Trung"),
+        ],
+    ),
+    (
+        # Hải Phòng, xã Trần Phú, resolution 20 (OCR text), Điều 1, khoản 5: "Đê" in a name is
+        # not the OCR misreading of "để":
+        # https://cdn.haiphong.gov.vn/gov-hpg/6866/tintuc/2026/6/nq-20-sap-xep-to-chuc-lai-cac-thon-tren-dia-ban-xa-tran-phu.signed639184287493162439.pdf
+        "Sắp xếp thôn Thuy Trà và thôn Mạn Đê thành thôn mới có tên gọi là thôn Mạn Trà; số hộ "
+        "gia đình: 1.443 hộ; số nhân khâu: 5.022 người; diện tích tự nhiên là 293,82 ha.",
+        [
+            ("merged", "thôn", "Mạn Trà", "thôn", "Thuy Trà"),
+            ("merged", "thôn", "Mạn Trà", "thôn", "Mạn Đê"),
+        ],
+    ),
+    (
+        # Ninh Bình, phường Hồng Quang, resolution (OCR text), Điều 1, khoản 6: OCR reads "Lạc"
+        # as "lạc":
+        # https://s3-cdn.ninhbinh.gov.vn/nbportalcdn/tenant-hongquang1/hoi-dong-1/9240-nghi-quyet-sap-xep-tdp-1782299939-843311.pdf
+        "Thành lập tổ dân phố Hồng Tiến trên cơ sở nhập toàn bộ tổ dân phố Dứa Thự với tổ dân "
+        "phố lạc Tiền và tổ dân phó Hậu Phú.",
+        [
+            ("merged", "tổ dân phố", "Hồng Tiến", "tổ dân phố", "Dứa Thự"),
+            ("merged", "tổ dân phố", "Hồng Tiến", "tổ dân phố", "lạc Tiền"),
+            ("merged", "tổ dân phố", "Hồng Tiến", "tổ dân phố", "Hậu Phú"),
+        ],
+    ),
+    (
+        # Cần Thơ, xã Nhơn Ái, resolution 8 (OCR text), Điều 1, khoản 6: a reference to the
+        # clauses before, and "Thành" in a name is not the verb:
+        # https://storage-vnportal.vnpt.vn/cto-chinhquyen/5049/H%C4%90ND/8.%20Ngh%E1%BB%8B%20quy%E1%BA%BFt%20th%C3%B4ng%20qua%20%C4%91%E1%BB%81%20%C3%A1n%20s%E1%BA%AFp%20x%E1%BA%BFp%20%E1%BA%A5p.pdf
+        "Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của ấp Nhơn Thuận, ấp Tân Thuận và "
+        "một phần diện tích tự nhiên, quy mô dân số của ấp Nhơn Phú 1, một phần diện tích tự "
+        "nhiên, quy mô dân số của ấp Nhơn Thành sau khi sắp xếp theo quy định thành lập ấp mới "
+        "có tên gọi là ấp Nhơn Thuận.",
+        [
+            ("merged", "ấp", "Nhơn Thuận", "ấp", "Nhơn Thuận"),
+            ("merged", "ấp", "Nhơn Thuận", "ấp", "Tân Thuận"),
+            ("split_partial", "ấp", "Nhơn Thuận", "ấp", "Nhơn Phú 1"),
+            ("split_partial", "ấp", "Nhơn Thuận", "ấp", "Nhơn Thành"),
+        ],
+    ),
+    (
+        # Hà Tĩnh, xã Lộc Hà, resolution 12 (OCR text, "§" for the number), Điều 1, khoản 9:
+        # https://locha.hatinh.gov.vn/locha/Others/0de29d77-b173-4646-8716-10e85f5c5421/12NQstnhpthn.pdf
+        "Sắp xếp nguyên trạng thôn Bình Nguyên, thôn Chân Thành và phần còn lại của thôn Quyết "
+        "Thắng sau khi sắp xếp theo quy định tại khoản § Điều này thành thôn mới có tên gọi là "
+        "thôn An Lộc.",
+        [
+            ("merged", "thôn", "An Lộc", "thôn", "Bình Nguyên"),
+            ("merged", "thôn", "An Lộc", "thôn", "Chân Thành"),
+            ("split_partial", "thôn", "An Lộc", "thôn", "Quyết Thắng"),
+        ],
+    ),
+    (
+        # Cao Bằng, xã Vinh Quý, resolution, Điều 1, khoản 5: "29 hộ chòm xóm Lũng Mò (xóm Mò
+        # Nhàn)" is a part of xóm Mò Nhàn; xóm Túng Kít stays whole:
+        # https://storage-vnportal.vnpt.vn/cbg-ubnd/5357/%E1%BA%A2NH%20TIN%20T%E1%BB%A8C/Ngh%E1%BB%8B%20quy%E1%BA%BFt%20s%E1%BA%AFp%20x%E1%BA%BFp%20c%C3%A1c%20x%C3%B3m%20tr%C3%AAn%20%C4%91%E1%BB%8Ba%20b%C3%A0n%20x%C3%A3%20Vinh%20Qu%C3%BD%20(%C4%91%C3%A3%20BS)%20(1).pdf
+        "Sắp xếp toàn bộ hộ gia đình, nhân khẩu thuộc xóm Túng Kít và 29 hộ chòm xóm Lũng Mò "
+        "(xóm Mò Nhàn) thành thôn mới có tên gọi là thôn Kim Loan.",
+        [
+            ("merged", "thôn", "Kim Loan", "xóm", "Túng Kít"),
+            ("split_partial", "thôn", "Kim Loan", "xóm", "Mò Nhàn"),
+        ],
+    ),
+    (
+        # Cao Bằng, xã Thạch An, resolution 16, Điều 1, khoản 1: "thuộc" after "toàn bộ":
+        # https://storage-vnportal.vnpt.vn/cbg-ubnd/5233/thongbao/16-Nghi%20quyet%20sap%20xep%20thon%20tren%20dia%20ban%20xa%20Thach%20An.pdf
+        "Sắp xếp toàn bộ hộ gia đình, nhân khẩu thuộc thôn Lũng Xỏm, thôn Lũng Mằn, thôn Phạc "
+        "Sliến thành thôn mới có tên gọi là thôn Phạc Sliến.",
+        [
+            ("merged", "thôn", "Phạc Sliến", "thôn", n)
+            for n in ("Lũng Xỏm", "Lũng Mằn", "Phạc Sliến")
+        ],
+    ),
+    (
+        # Lạng Sơn, xã Vạn Linh, resolution, Điều 1, khoản 11: "thon" without the accent:
+        # https://vanlinh.langson.gov.vn/upload/105837/20260625/T6__Nghi_quyet_ve_sap_xep_thon_tren_dia_ban_xa_Van_Linh_nam_2026_trinh_KH__1_7f405.pdf
+        "Giữ nguyên trạng không sắp xếp đối với 05 thôn gồm: thôn Mỏ Rọ, thôn Xa Đán, thôn Đông "
+        "Thành, thon Giáp Thượng và thôn Thần Lãng. Sau khi thực hiện sắp xếp, tổ chức lại thôn, "
+        "xã Vạn Linh có tổng số 15 thôn.",
+        [
+            ("unchanged", "thôn", n, "thôn", n)
+            for n in ("Mỏ Rọ", "Xa Đán", "Đông Thành", "Giáp Thượng", "Thần Lãng")
+        ],
+    ),
 ]
 
 
@@ -361,7 +565,7 @@ def test_a_clause_without_names_gives_no_row() -> None:
     assert rows == [] and unread == ["2.2. " + clause]
 
 
-def test_a_village_named_with_its_former_commune_is_not_read() -> None:
+def test_a_village_named_with_its_former_commune_keeps_the_commune() -> None:
     # Quảng Trị, phường Nam Đông Hà, resolution (OCR text), Điều 1, khoản 9: "Khu phố 1" of two
     # former wards. https://namdongha.quangtri.gov.vn/documents/d/ubnd-phuong-nam-dong-ha/2026-hd2631-nq-18.pdf
     clause = (
@@ -371,7 +575,23 @@ def test_a_village_named_with_its_former_commune_is_not_read() -> None:
         "dân phố mới có tên gọi là Tổ dân phố 10 (1.099 hộ)."
     )
     rows, unread = parse_document(f"9. {clause}\n", BASE)
-    assert rows == [] and unread == ["9. " + clause]
+    assert unread == []
+    assert [(r.action, r.old_name, r.old_commune, r.new_name) for r in rows] == [
+        ("split_partial", "1", "Đông Lễ", "10"),
+        ("split_partial", "1", "Đông Lương", "10"),
+        ("split_partial", "Đại Áng", "", "10"),
+        ("split_partial", "2", "Đông Lương", "10"),
+        ("split_partial", "3", "Đông Lương", "10"),
+    ]
+
+
+def test_a_former_commune_of_a_list_is_not_read() -> None:
+    # An Giang, phường Rạch Giá, resolution 19 (OCR text), Điều 1, khoản 1, first dash: which
+    # villages "(Vĩnh Lợi cũ)" is of is not certain:
+    # https://rachgia.angiang.gov.vn/sites/default/files/2026/07/filedinhkembaiviet/nghi-quyet-19-hdnd-phuong-ve-viec-sap-xep.pdf
+    clause = "Sắp xếp toàn bộ khu phố 1 và khu phố 3 (VJ Lợi cð), thành khu phế Vĩnh Lợi Ì;"
+    rows, unread = parse_document(f"1. {clause}\n", BASE, "resolution")
+    assert rows == [] and unread == ["1. " + clause]
 
 
 def test_a_name_line_under_the_clause_is_joined_to_it() -> None:
@@ -386,6 +606,260 @@ def test_a_name_line_under_the_clause_is_joined_to_it() -> None:
     rows, unread = parse_document(text, BASE)
     assert unread == []
     assert [(r.old_name, r.new_name) for r in rows] == [("3", "số 3"), ("7", "số 3"), ("8", "số 3")]
+
+
+def test_list_lines_and_points_are_clauses_of_their_own() -> None:
+    # Hải Phòng, phường Nam Triệu, resolution 24, Điều 1, the first and the last two list lines:
+    # https://cdn.haiphong.gov.vn/gov-hpg/6835/tintuc/2026/7/24.-nghi-quyet-sap-nhap-tdp.signed639185218381861189.pdf
+    nam_trieu = (
+        "Điều 1. Sắp xếp, tổ chức lại 23 tổ dân phố trên địa bàn phường Nam Triệu\n"
+        "thành 12 tổ dân phố, cụ thể:\n"
+        "2\n"
+        "- Sáp nhập Tổ dân phố 1 và Tổ dân phố 2 để thành lập Tổ dân phố mới, tên\n"
+        "gọi Tổ dân phố Do Lễ.\n"
+        "- Sáp nhập Tổ dân phố Tân Lập và một phần Tổ dân phố Bảo Kiếm để\n"
+        "thành lập Tổ dân phố mới, tên gọi Tổ dân phố Bảo Kiếm.\n"
+        "- Sáp nhập một phần diện tích của tổ dân phố Bảo Kiếm và toàn bộ diện\n"
+        "tích của tổ dân phố Đường Hương để thành lập tổ dân phố mới, tên gọi Tổ dân\n"
+        "phố Đường Hương.\n"
+    )
+    rows, unread = parse_document(nam_trieu, BASE, "resolution")
+    assert unread == []
+    assert [(r.clause, r.action, r.old_name, r.new_name) for r in rows] == [
+        ("gạch đầu dòng 1", "merged", "1", "Do Lễ"),
+        ("gạch đầu dòng 1", "merged", "2", "Do Lễ"),
+        ("gạch đầu dòng 2", "merged", "Tân Lập", "Bảo Kiếm"),
+        ("gạch đầu dòng 2", "split_partial", "Bảo Kiếm", "Bảo Kiếm"),
+        ("gạch đầu dòng 3", "split_partial", "Bảo Kiếm", "Đường Hương"),
+        ("gạch đầu dòng 3", "merged", "Đường Hương", "Đường Hương"),
+    ]
+    assert rows[0].source_text.startswith("- Sáp nhập Tổ dân phố 1 và")
+    # Cần Thơ, xã Đại Hải, resolution, Điều 1: a list line that changes no village is not read.
+    # https://storage-vnportal.vnpt.vn/cto-chinhquyen/5118/văn%20ban/Nghị%20quyết%20sap%20xep%20ap%20thuoc%20xa%20Dai%20Hai.signed.signed.pdf
+    dai_hai = (
+        "Điều 1. Sắp xếp, tổ chức lại 02 ấp trên địa bàn xã Đại Hải để thành lập 01\n"
+        "ấp mới, cụ thể như sau:\n"
+        "- Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của ấp Trung Hải và ấp\n"
+        "Đông Hải thành ấp mới, có tên gọi là ấp Đông Hải.\n"
+        "- Nơi đặt trụ sở làm việc: Tại Nhà sinh hoạt cộng đồng ấp Đông Hải (Điểm\n"
+        "Trường Mẫu giáo Đại Hải ấp Đông Hải).\n"
+    )
+    rows, unread = parse_document(dai_hai, BASE, "resolution")
+    assert unread == []
+    assert [(r.old_name, r.new_name) for r in rows] == [
+        ("Trung Hải", "Đông Hải"),
+        ("Đông Hải", "Đông Hải"),
+    ]
+    # Cần Thơ, xã Thạnh Hòa (as above): a point "(1)" under clause 1.
+    thanh_hoa = (
+        "Điều 1. Sắp xếp, tổ chức lại ấp trên địa bàn xã Thạnh Hòa, thành phố Cần\n"
+        "Thơ, cụ thể như sau:\n"
+        "1. Các ấp thực hiện sắp xếp, tổ chức lại\n"
+        "(1) Thành lập ấp Trường Khánh trên cơ sở sáp nhập toàn bộ diện tích tự\n"
+        "nhiên và 631 hộ gia đình của ấp Trường Khánh 1 cùng toàn bộ diện tích tự nhiên\n"
+        "và 394 hộ gia đình của ấp Trường Khánh 2. Sau thành lập, ấp Trường Khánh có\n"
+        "diện tích tự nhiên là 333,73 ha và 1.025 hộ gia đình.\n"
+    )
+    rows, unread = parse_document(thanh_hoa, BASE, "resolution")
+    assert unread == []
+    assert {r.clause for r in rows} == {"1 (1)"}
+    assert [r.old_name for r in rows] == ["Trường Khánh 1", "Trường Khánh 2"]
+
+
+def test_lettered_points_are_clauses_of_their_own() -> None:
+    # Hưng Yên, xã Nguyễn Trãi, resolution, Điều 1, khoản 1, points a and n:
+    # https://nguyentrai.hungyen.gov.vn/updload_ubt/userfiles/files/N%C4%83m%202026/Th%C3%A1ng%206/NQ%20sap%20xep%20thon%281%29.pdf
+    text = (
+        "Điều 1. Sắp xếp, tổ chức lại các thôn trên địa bàn xã Nguyễn Trãi\n"
+        "1. Hội đồng nhân dân xã thống nhất sắp xếp, tổ chức lại 30 thôn, ấp hiện có\n"
+        "thành 13 thôn mới trên địa bàn xã Nguyễn Trãi trên cơ sở đề nghị của UBND xã\n"
+        "tại Tờ trình số 76/TTr-UBND ngày 28/6/2026 như sau:\n"
+        "a) Sắp xếp ấp Tân Dân, thôn Văn Trạch, thôn Anh Nhuệ thành thôn Anh Nhuệ\n"
+        "- Tên gọi của thôn sau khi sắp xếp là: thôn Anh Nhuệ\n"
+        "2\n"
+        "- Quy mô dân số của thôn sau khi sắp xếp gồm: 925 hộ gia đình với 3.129\n"
+        "nhân khẩu, trong đó: 121 đảng viên.\n"
+        "n) Giữ nguyên hiện trạng thôn Mão Xuyên\n"
+        "- Tên gọi của thôn là: thôn Mão Xuyên\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    assert [(r.clause, r.action, r.old_type, r.old_name, r.new_name) for r in rows] == [
+        ("1, điểm a", "merged", "ấp", "Tân Dân", "Anh Nhuệ"),
+        ("1, điểm a", "merged", "thôn", "Văn Trạch", "Anh Nhuệ"),
+        ("1, điểm a", "merged", "thôn", "Anh Nhuệ", "Anh Nhuệ"),
+        ("1, điểm n", "unchanged", "thôn", "Mão Xuyên", "Mão Xuyên"),
+    ]
+
+
+def test_appendix_tables() -> None:
+    # Hải Phòng, phường Lưu Kiếm, resolution, Phụ lục, rows 1, 2 and 5 (cells as extracted, with
+    # the columns of area and households left out):
+    # https://cdn.haiphong.gov.vn/gov-hpg/6828/tintuc/2026/6/nq-hdnd-ve-viec-sap-xep-to-chuc-lai-cac-to-dan-pho-tren-dia-ban-phuong.signed639183179007480981.pdf
+    luu_kiem = [
+        [
+            ["STT", "Nội dung sắp xếp, tổ chức lại tổ dân phố", "Sau khi sắp xếp, tổ chức lại"],
+            ["", "", "Tên tổ dân phố mới"],
+            ["1", "Sáp nhập tổ dân phố 1 với tổ dân phố 2", "Thiên Đông"],
+            [
+                "2",
+                "Sáp nhập tổ dân phố 3 với tổ dân phố 4 và một phần Tổ dân phố Chu Vườn",
+                "Đông Sơn",
+            ],
+        ],
+        [  # the next page, without a header row
+            [
+                "5",
+                "Sáp nhập tổ dân phố Đình Vàn, tổ dân phố Trại Trên - Đồng Phản với tổ dân phố "
+                "Trại Dưới - Xóm Ngói",
+                "Kênh Giang",
+            ]
+        ],
+    ]
+    rows, unread = parse_villages.parse_tables(luu_kiem, "", BASE)
+    assert unread == []
+    assert {(r.clause, r.new_type, r.new_name) for r in rows if r.clause.endswith("1")} == {
+        ("phụ lục, số thứ tự 1", "tổ dân phố", "Thiên Đông")
+    }
+    assert [(r.action, r.old_name) for r in rows] == [
+        ("merged", "1"),
+        ("merged", "2"),
+        ("merged", "3"),
+        ("merged", "4"),
+        ("split_partial", "Chu Vườn"),
+        ("merged", "Đình Vàn"),
+        ("merged", "Trại Trên - Đồng Phản"),
+        ("merged", "Trại Dưới - Xóm Ngói"),
+    ]
+    # Hà Nội, xã Ứng Thiên, resolution, Phụ lục, rows 6 and 7 (the new village first):
+    # https://sqhx-hanoi.mediacdn.vn/91579363132710912/2026/6/26/document-3-1782473778120970168990.pdf
+    ung_thien = [
+        [
+            ["STT", "Tên thôn sau sắp xếp", "Cơ sở hình thành", "Loại hình"],
+            [
+                "6",
+                "Thôn Liên Bạt",
+                "Thành lập trên cơ sở sáp nhập toàn bộ thôn Bặt Ngõ, thôn Bặt Chùa và thôn Bặt "
+                "Trung",
+                "Thôn",
+            ],
+            [
+                "7",
+                "Thôn Song Vũ",
+                "Thành lập trên cơ sở sáp nhập toàn bộ thôn Vũ Ngoại vào thôn Vũ Nội",
+                "Thôn",
+            ],
+        ]
+    ]
+    rows, unread = parse_villages.parse_tables(ung_thien, "", BASE)
+    assert unread == []
+    assert [(r.old_name, r.new_name) for r in rows] == [
+        ("Bặt Ngõ", "Liên Bạt"),
+        ("Bặt Chùa", "Liên Bạt"),
+        ("Bặt Trung", "Liên Bạt"),
+        ("Vũ Ngoại", "Song Vũ"),
+        ("Vũ Nội", "Song Vũ"),
+    ]
+    # A row whose grammar gives another village than its own column is not read (test data).
+    other = [[["STT", "Nội dung", "Tên thôn mới"], ["1", "Sáp nhập thôn A thành thôn B", "C"]]]
+    assert parse_villages.parse_tables(other, "", BASE)[0] == []
+
+
+def test_an_appendix_of_list_lines() -> None:
+    # Lâm Đồng, phường Phước Hội, resolution, Điều 1 and the first list line of the Phụ lục:
+    # https://storage-vnportal.vnpt.vn/btn-ubnd/6653/quantritintuc20266/2026%20Nghị%20quyết%20cua%20HDND%20phuong%20ve%20sap%20xep%20khu%20pho.pdf
+    text = (
+        "QUYẾT NGHỊ:\n"
+        "Điều 1. Sắp xếp 24 khu phố trên địa bàn phường Phước Hội để thành lập mới\n"
+        "12 tổ dân phố trên địa bàn phường Phước Hội (có danh sách cụ thể kèm theo).\n"
+        "Điều 2. Giao Ủy ban nhân dân phường triển khai thực hiện Nghị quyết này.\n"
+        "Phụ lục\n"
+        "DANH SÁCH TỔ DÂN PHỐ SAU SẮP XẾP\n"
+        "- Thành lập Tổ dân phố 1 (774 hộ gia đình, 3.715 nhân khẩu) trên cơ sở sắp\n"
+        "xếp Khu phố 1 (358 hộ gia đình, 1.776 nhân khẩu) và Khu phố 10 (416 hộ gia\n"
+        "đình, 1.939 nhân khẩu).\n"
+    )
+    assert parse_document(text, BASE, "resolution") == ([], [])
+    rest = parse_villages.appendix(text)
+    assert rest.startswith("Phụ lục")
+    rows, unread = parse_document(rest, BASE, "resolution")
+    assert unread == []
+    assert [(r.clause, r.old_type, r.old_name, r.new_type, r.new_name) for r in rows] == [
+        ("gạch đầu dòng 1", "khu phố", "1", "tổ dân phố", "1"),
+        ("gạch đầu dòng 1", "khu phố", "10", "tổ dân phố", "1"),
+    ]
+
+
+def test_a_village_merged_into_two_new_villages_is_a_part_of_each() -> None:
+    # Lạng Sơn, xã Vũ Lăng, resolution, Điều 1, khoản 3 and 4:
+    # https://vulang.langson.gov.vn/upload/105807/20260622/Nghi_quyet_HDND_xa_ve_sap_nhap_thon_nam_2026_139f2.pdf
+    text = (
+        "Điều 1. Sắp xếp\n"
+        "3. Sáp nhập thôn Cầu Hin và thôn Đon Úy (42 hộ gia đình), đổi tên thành thôn mới là "
+        "thôn Cầu Hin.\n"
+        "4. Sáp nhập thôn Nam Hương I, thôn Nam Hương II và thôn Đon Úy (96 hộ gia đình), đổi "
+        "tên thành thôn mới là thôn Nam Hương.\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    parse_villages.split_repeated(rows)
+    assert [(r.action, r.old_name, r.new_name) for r in rows] == [
+        ("merged", "Cầu Hin", "Cầu Hin"),
+        ("split_partial", "Đon Úy", "Cầu Hin"),
+        ("merged", "Nam Hương I", "Nam Hương"),
+        ("merged", "Nam Hương II", "Nam Hương"),
+        ("split_partial", "Đon Úy", "Nam Hương"),
+    ]
+
+
+def test_whole_villages_of_the_same_name_stay_whole() -> None:
+    # Ninh Bình, xã Yên Từ, resolution 20, Điều 1, khoản 2 and 10: two villages named "xóm
+    # Trong", each merged whole:
+    # https://yentu.ninhbinh.gov.vn/uploads/images/%C4%91%E1%BB%91i_tho%E1%BA%A1i_2024/1/1/1/1/ngh%E1%BB%8B_quy%E1%BA%BFt_20-_h%C4%91nd.pdf
+    text = (
+        "Điều 1. Sắp xếp\n"
+        "2. Thành lập thôn Khương Dụ trên cơ sở nhập toàn bộ xóm Quán với xóm Trong và xóm Ngoài\n"
+        "10. Thành lập thôn Liên Phương trên cơ sở nhập toàn bộ thôn Trung Đồng với xóm Trong.\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    parse_villages.split_repeated(rows)
+    assert {r.action for r in rows} == {"merged"}
+
+
+def test_a_former_commune_without_its_type() -> None:
+    # Thanh Hóa, xã Xuân Du, resolution, Điều 1, khoản 12 (abridged at "Sau khi sắp xếp"):
+    # https://storage-vnportal.vnpt.vn/gov-tha/7511/FileQuanTriTinTuc/NQ%20S%E1%BA%AFp%20x%E1%BA%BFp%20th%C3%B4n%20thu%E1%BB%99c%20x%C3%A3%20Xu%C3%A2n%20Du639174551292679389.pdf
+    text = (
+        "Điều 1. Sắp xếp\n"
+        "12. Sắp xếp toàn bộ diện tích và quy mô số hộ của thôn 2, Xuân Du cũ (121 hộ, 530 "
+        "người, diện tích 197,20 ha) và thôn 3, Xuân Du cũ (162 hộ, 716 người, diện tích 173,11) "
+        "và thôn 4, Xuân Du cũ (116 hộ, 544 người, diện tích 107,77) để thành lập thôn mới lấy "
+        "tên là thôn Xuân Thành.\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    assert [(r.action, r.old_name, r.old_commune, r.new_name) for r in rows] == [
+        ("merged", n, "Xuân Du", "Xuân Thành") for n in ("2", "3", "4")
+    ]
+    # khoản 3: "Thành" in the name "Cộng Thành" is not the verb
+    rows, unread = parse_document(
+        "3. Sắp xếp toàn bộ diện tích và quy mô số hộ của thôn Cộng Thành (204 hộ, 945 người, "
+        "diện tích 584,08 ha) và thôn 1, Xuân Du cũ (76 hộ, 366 người, diện tích 378,09 ha) để "
+        "thành lập thôn mới lấy tên là thôn Cộng Thành.\n",
+        BASE,
+        "resolution",
+    )
+    assert [(r.action, r.old_name, r.old_commune, r.new_name) for r in rows] == [
+        ("merged", "Cộng Thành", "", "Cộng Thành"),
+        ("merged", "1", "Xuân Du", "Cộng Thành"),
+    ]
+
+
+def test_a_sentence_word_is_not_a_name() -> None:
+    # Made-up clauses (test data): a name starts with a capital letter or a number.
+    assert read_general("Sáp nhập thôn Đông và thôn bộ thành thôn Tây") is None
+    assert read_general("Sáp nhập tổ dân phố số 1 và tổ dân phố số 2 thành tổ dân phố Tây")
 
 
 def test_a_body_other_than_a_village_is_not_reported_unread() -> None:
@@ -429,3 +903,106 @@ def test_a_line_read_from_the_page_image_replaces_the_ocr(
     assert fix_ocr("9. Giữ nguyên xóm Ì.", "https://x/b.pdf") == "9. Giữ nguyên xóm Ì."
     with pytest.raises(ValueError):
         fix_ocr("9. Giữ nguyên xóm 1.", "https://x/a.pdf")
+
+
+def test_a_draft_resolution_is_not_a_resolution() -> None:
+    # Ninh Bình, xã Hải Quang, "Dự thảo NQ sắp xếp, tổ chức lại thôn (xóm)" (OCR text, head):
+    # https://storage-vnportal.vnpt.vn/ndh-ubnd/5778/2026/Thang%206/21/D%E1%BB%B1%20th%E1%BA%A3o%20NQ%20s%E1%BA%AFp%20x%E1%BA%BFp.%20t%E1%BB%95%20ch%E1%BB%A9c%20l%E1%BA%A1i%20th%C3%B4n%20(x%C3%B3m)%20tr%C3%AAn%20%C4%91%E1%BB%8Ba%20b%C3%A0n%20x%C3%A3%20H%E1%BA%A3i%20Quang%20n%C4%83m%202026_0001.pdf
+    head = (
+        "HỘI ĐÒNG NHÂN DÂN CỘNG HOÀ XÃ HỌI CHỦ NGHĨA VIỆT NAM\n"
+        "XÃ HẢI QUANG Độc lập - Tự do - Hạnh phúc\n"
+        "Số: _/NQ-HĐND Hải Quang, ngày tháng 6 năm 2026\n"
+        "DỰ THẢO\n"
+        "NGHỊ QUYẾT\n"
+        "Về việc sắp xếp, tô chức lại thôn (xóm) trên địa bàn xã Hải Quang năm 2026\n"
+    )
+    assert parse_villages.kind_of(head + "QUYẾT NGHỊ:\n") == "plan"
+    assert parse_villages.kind_of(head.replace("DỰ THẢO\n", "") + "QUYẾT NGHỊ:\n") == "resolution"
+
+
+def test_a_former_commune_broken_over_two_lines_and_an_item_without_a_separator() -> None:
+    # Quảng Trị, phường Nam Đông Hà, resolution 18, Điều 1, khoản 1 and 10, as on the page image
+    # (page 1 and 2; khoản 10 has no ";" before "một phần Khu phố 3"):
+    # https://namdongha.quangtri.gov.vn/documents/d/ubnd-phuong-nam-dong-ha/2026-hd2631-nq-18.pdf
+    text = (
+        "Điều 1. Sắp xếp, tổ chức lại 31 khu phố trên địa bàn phường Nam Đông Hà thành\n"
+        "1. Sáp nhập toàn bộ Khu phố 1, Phường 5 cũ (731 hộ) và một phần Khu phố\n"
+        "4, phường Đông Lễ cũ (17 hộ) thành Tổ dân phố mới có tên gọi là Tổ dân phố 1\n"
+        "(748 hộ).\n"
+        "10. Sáp nhập toàn bộ Khu phố 1, Phường 2 cũ (218 hộ); toàn bộ Khu phố 2,\n"
+        "Phường 2 cũ (276 hộ); toàn bộ Khu phố 4, Phường 2 cũ (221 hộ); toàn bộ Khu\n"
+        "phố 5, Phường 2 cũ (295 hộ) một phần Khu phố 3, Phường 2 cũ (315 hộ) thành\n"
+        "Tổ dân phố mới có tên gọi là Tổ dân phố Điếu Ngao (1.325 hộ).\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    assert [(r.clause, r.action, r.old_name, r.old_commune, r.new_name) for r in rows] == [
+        ("1", "merged", "1", "5", "1"),
+        ("1", "split_partial", "4", "Đông Lễ", "1"),
+        ("10", "merged", "1", "2", "Điếu Ngao"),
+        ("10", "merged", "2", "2", "Điếu Ngao"),
+        ("10", "merged", "4", "2", "Điếu Ngao"),
+        ("10", "merged", "5", "2", "Điếu Ngao"),
+        ("10", "split_partial", "3", "2", "Điếu Ngao"),
+    ]
+
+
+def test_an_article_after_article_1_that_renames_a_village() -> None:
+    # Quảng Trị, phường Nam Đông Hà, resolution 18, Điều 2 (OCR text, page 3):
+    # https://namdongha.quangtri.gov.vn/documents/d/ubnd-phuong-nam-dong-ha/2026-hd2631-nq-18.pdf
+    text = (
+        "Điều 1. Sắp xếp, tổ chức lại 31 khu phố trên địa bàn phường Nam Đông Hà thành\n"
+        "Điều 2. Đổi tên Khu phố 11, phường Nam Đông Hà thành Tổ dân phố 5,\n"
+        "phường Nam Đông Hà (896 hộ).\n"
+        "Điều 3. Tổ chức thực hiện\n"
+        "1. Giao Ủy ban nhân dân phường Nam Đông Hà triển khai thực hiện Nghị\n"
+        "quyết này.\n"
+    )
+    base = dict(BASE, commune_name="Nam Đông Hà")
+    rows, unread = parse_document(text, base, "resolution")
+    assert unread == []
+    assert [(r.clause, r.action, r.old_type, r.old_name, r.new_type, r.new_name) for r in rows] == [
+        ("Điều 2", "renamed", "khu phố", "11", "tổ dân phố", "5")
+    ]
+
+
+def test_the_clauses_of_an_article_after_article_1_are_numbered_under_it() -> None:
+    # Hải Phòng, phường Tân Hưng, resolution 16/NQ-HĐND of 26 June 2026, Điều 2:
+    # https://cdn.haiphong.gov.vn/gov-hpg/6850/tintuc/2026/7/16.-nghi-quyet-sap-xep-to-chuc-lai-to-dan-pho-_ban-hanh_.signed639186112857182498.pdf
+    text = (
+        "Điều 2. Thông qua việc đổi tên 04 tổ dân phố trên địa bàn phường, cụ thể\n"
+        "như sau:\n"
+        "1. Đổi tên Tổ dân phố số 15 thành Tổ dân phố số 5;\n"
+        "4\n"
+        "2. Đổi tên Tổ dân phố số 11 thành Tổ dân phố số 7;\n"
+        "3. Đổi tên Tổ dân phố số 12 thành Tổ dân phố số 8;\n"
+        "4. Đổi tên Tổ dân phố số 16 thành Tổ dân phố số 9.\n"
+        "Sau khi sắp xếp, tổ chức lại để thành lập tổ dân phố mới, đổi tên tổ dân\n"
+        "phố, phường Tân Hưng có 15 tổ dân phố, gồm: Tổ dân phố số 1, Tổ dân phố số\n"
+        "Điều 3. Giao Ủy b\n"
+    )
+    rows, unread = parse_document("Điều 1. \n" + text, BASE, "resolution")
+    assert unread == []
+    assert [(r.clause, r.action, r.old_name, r.new_name) for r in rows] == [
+        ("Điều 2, khoản 1", "renamed", "số 15", "số 5"),
+        ("Điều 2, khoản 2", "renamed", "số 11", "số 7"),
+        ("Điều 2, khoản 3", "renamed", "số 12", "số 8"),
+        ("Điều 2, khoản 4", "renamed", "số 16", "số 9"),
+    ]
+
+
+def test_an_area_with_a_space_after_the_decimal_comma() -> None:
+    # Hải Phòng, xã Vĩnh Am, resolution 15/NQ-HĐND of 26 June 2026, Điều 1, khoản 3, as on the
+    # page image (page 2):
+    # https://cdn.haiphong.gov.vn/gov-hpg/6873/tintuc/2026/6/1.-nghi-quyet-so-15-sap-xep-to-chuc-lai-thon-tren-dia-ban-xa-vinh-am.signed639181471128393174.pdf
+    text = (
+        "3. Thành lập thôn Đông Am 1 trên cơ sở sắp xếp, tổ chức lại thôn Tam\n"
+        "Cường 4 có diện tích tự nhiên 69,49 ha; 271 hộ gia đình; 911 nhân khẩu và thôn\n"
+        "Tam Cường 5 có diện tích tự nhiên 48, 67ha; 199 hộ gia đình; 784 nhân khẩu.\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    assert [(r.old_name, r.new_name) for r in rows] == [
+        ("Tam Cường 4", "Đông Am 1"),
+        ("Tam Cường 5", "Đông Am 1"),
+    ]
