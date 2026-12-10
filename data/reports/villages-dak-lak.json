@@ -1,0 +1,1033 @@
+{
+  "22015": {
+    "name": "Tuy Hòa",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22045": {
+    "name": "Bình Kiến",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22051": {
+    "name": "Sông Cầu",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22057": {
+    "name": "Xuân Lộc",
+    "platform": null,
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22060": {
+    "name": "Xuân Cảnh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22075": {
+    "name": "Xuân Thọ",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22076": {
+    "name": "Xuân Đài",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22081": {
+    "name": "Đồng Xuân",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22090": {
+    "name": "Xuân Lãnh",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22096": {
+    "name": "Phú Mỡ",
+    "platform": "unreachable",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22111": {
+    "name": "Xuân Phước",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22114": {
+    "name": "Tuy An Bắc",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 20,
+    "unread_clauses": []
+  },
+  "22120": {
+    "name": "Tuy An Đông",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22132": {
+    "name": "Tuy An Tây",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22147": {
+    "name": "Ô Loan",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22153": {
+    "name": "Tuy An Nam",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22165": {
+    "name": "Sơn Hòa",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22171": {
+    "name": "Tây Sơn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22177": {
+    "name": "Vân Hòa",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22192": {
+    "name": "Suối Trai",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22207": {
+    "name": "Sông Hinh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22222": {
+    "name": "Đức Bình",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22225": {
+    "name": "Ea Bá",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22237": {
+    "name": "Ea Ly",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22240": {
+    "name": "Phú Yên",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22250": {
+    "name": "Sơn Thành",
+    "platform": "unknown",
+    "documents": 6,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22255": {
+    "name": "Tây Hòa",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22258": {
+    "name": "Đông Hòa",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22261": {
+    "name": "Hòa Hiệp",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22276": {
+    "name": "Hòa Thịnh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22285": {
+    "name": "Hòa Mỹ",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22291": {
+    "name": "Hòa Xuân",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22303": {
+    "name": "Phú Hòa 2",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "22319": {
+    "name": "Phú Hòa 1",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24121": {
+    "name": "Tân Lập",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24133": {
+    "name": "Buôn Ma Thuột",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24154": {
+    "name": "Thành Nhất",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24163": {
+    "name": "Tân An",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24169": {
+    "name": "Ea Kao",
+    "platform": "unknown",
+    "documents": 13,
+    "files": 12,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24175": {
+    "name": "Hòa Phú",
+    "platform": "unknown",
+    "documents": 5,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24181": {
+    "name": "Ea Drăng",
+    "platform": "unknown",
+    "documents": 5,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24184": {
+    "name": "Ea H’Leo",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24187": {
+    "name": "Ea Hiao",
+    "platform": "unknown",
+    "documents": 5,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24193": {
+    "name": "Ea Wy",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24208": {
+    "name": "Ea Khăl",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24211": {
+    "name": "Ea Súp",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24214": {
+    "name": "Ia Lốp",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24217": {
+    "name": "Ea Rốk",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24221": {
+    "name": "Ia Rvê",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24229": {
+    "name": "Ea Bung",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24235": {
+    "name": "Buôn Đôn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24241": {
+    "name": "Ea Wer",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24250": {
+    "name": "Ea Nuôl",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24259": {
+    "name": "Quảng Phú",
+    "platform": "unknown",
+    "documents": 5,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24265": {
+    "name": "Ea Kiết",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24277": {
+    "name": "Ea Tul",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24280": {
+    "name": "Cư M’gar",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24286": {
+    "name": "Ea M’Droh",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24301": {
+    "name": "Cuôr Đăng",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24305": {
+    "name": "Buôn Hồ",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24310": {
+    "name": "Krông Búk",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24313": {
+    "name": "Cư Pơng",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24316": {
+    "name": "Pơng Drang",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24328": {
+    "name": "Ea Drông",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24340": {
+    "name": "Cư Bao",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24343": {
+    "name": "Krông Năng",
+    "platform": "unknown",
+    "documents": 5,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24346": {
+    "name": "Dliê Ya",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24352": {
+    "name": "Tam Giang",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24364": {
+    "name": "Phú Xuân",
+    "platform": "unknown",
+    "documents": 7,
+    "files": 7,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24373": {
+    "name": "Ea Kar",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24376": {
+    "name": "Ea Knốp",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24400": {
+    "name": "Ea Păl",
+    "platform": "unknown",
+    "documents": 7,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24403": {
+    "name": "Ea Ô",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24406": {
+    "name": "Cư Yang",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24412": {
+    "name": "M’Drắk",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24415": {
+    "name": "Cư Prao",
+    "platform": "unknown",
+    "documents": 7,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 40,
+    "unread_clauses": [
+      "2.1. Thành lập Thôn 1 đình của Thôn 1 và Thôn 12 để hình thành Thôn 1 mới. 2.068,8 ha. - Tên gọi và ý nghĩa: Giữ tên Thôn 1 nhằm bảo đảm tính kế thừa lịch sử hành chính, dễ nhận diện, thuận tiện quản lý và ổn định tâm lý cộng đồng dân cư. Phương án đạt sự đồng thuận của Nhân dân hai thôn, bảo đảm không trùng lặp và phù hợp thuần phong mỹ tục. hoạt cộng đồng, bảo đảm vị trí trung tâm, thuận lợi giao thông và đáp ứng nhu cầu sinh hoạt của đơn vị dân cư trên 300 hộ. hành tại khu vực Duyên hải Nam Trung Bộ và Tây Nguyên. theo tiêu chí quy định. phù hợp, tăng hiệu quả quản lý. 02 cấp và nâng cao hiệu quả đầu tư hạ tầng.",
+      "2.2. Thành lập Thôn 2 đình của Thôn 5 và Thôn 6 để thành lập Thôn 2 mới. nhiên 1.281,9 ha. - Tên gọi và ý nghĩa: Tên gọi Thôn 2 sau sáp nhập được xác định theo thứ tự đánh số các thôn trên địa bàn xã nhằm bảo đảm tính đơn giản, dễ nhận diện và thuận tiện trong công tác quản lý, điều hành. Phương án đặt tên nhận được sự thống nhất và đồng thuận cao của Nhân dân hai thôn trước sáp nhập, bảo đảm phù hợp thuần phong mỹ tục, không trùng lặp và đáp ứng yêu cầu quản lý hành chính trên địa bàn. sinh hoạt cộng đồng, bảo đảm thuận tiện tiếp cận cho người dân và đáp ứng nhu cầu sinh hoạt tập trung của đơn vị thôn mới. hành tại khu vực Duyên hải Nam Trung Bộ và Tây Nguyên. khai nhiệm vụ phát triển kinh tế – xã hội.",
+      "2.3. Thành lập thôn 3 đình của Thôn 7, Thôn 13 và Thôn 14 để thành lập Thôn 3 mới. nhiên 2.189,3 ha. - Tên gọi và ý nghĩa: Tên gọi Thôn 3 sau sáp nhập được xác định theo trình tự đánh số thôn trên địa bàn xã, bảo đảm tính đơn giản, dễ quản lý và thuận tiện trong điều hành hành chính. Phương án đặt tên nhận được sự thống nhất và đồng thuận của Nhân dân ba thôn, bảo đảm phù hợp thuần phong mỹ tục, không trùng lặp và thuận lợi trong thực hiện các giao dịch hành chính. cộng đồng của thôn mới. Vị trí hội trường được xác định tương đối trung tâm trong cụm dân cư sau sáp nhập, bảo đảm thuận lợi cho việc tiếp cận của Nhân dân từ các khu vực thuộc Thôn 13 và Thôn 14, giảm chênh lệch về khoảng cách di chuyển và tạo điều kiện tổ chức các hoạt động cộng đồng được thống nhất, thuận tiện. hành tại khu vực Duyên hải Nam Trung Bộ và Tây Nguyên. 150 hộ; Thôn 14: 59 hộ), đều chưa đạt ngưỡng 300 hộ, cho thấy yêu cầu sắp xếp là khách quan, cần thiết. chức, nâng cao hiệu quả quản lý, tạo điều kiện tập trung nguồn lực đầu tư hạ tầng và phù hợp với mô hình chính quyền địa phương 02 cấp.lợi cho triển khai các chương trình phát triển kinh tế – xã hội tại địa phương.",
+      "2.4. Thành lập Thôn 4 đình của Thôn 4 và Thôn 10 để thành lập Thôn 4 mới. nhiên 917,3 ha. - Tên gọi và ý nghĩa: Tên gọi Thôn 4 sau sắp xếp được xác định theo trình tự đánh số thôn trên địa bàn xã, bảo đảm tính đơn giản, dễ quản lý và thuận tiện trong điều hành hành chính. Phương án đặt tên nhận được sự đồng thuận của Nhân dân hai thôn, bảo đảm phù hợp thuần phong mỹ tục, không trùng lặp và thuận lợi trong công tác quản lý nhà nước tại cơ sở. hoạt cộng đồng của thôn mới. Vị trí hội trường thôn 4 rộng, đảm bảo cơ sở vật chất, thuận lợi về giao thông, bảo đảm điều kiện tiếp cận cho Nhân dân trong toàn thôn, đáp ứng yêu cầu tổ chức sinh hoạt cộng đồng quy mô trên 400 hộ, đồng thời bảo đảm khai thác hiệu quả cơ sở vật chất hiện có. hành tại khu vực Duyên hải Nam Trung Bộ và Tây Nguyên. cho thấy yêu cầu sắp xếp là khách quan, cần thiết. lý, tạo điều kiện tập trung nguồn lực đầu tư hạ tầng và phù hợp mô hình chính quyền địa phương 02 cấp.",
+      "2.5. Thành lập Thôn 5 đình của Thôn 2 và Thôn 3 để thành lập Thôn 5 mới. nhiên 2.652,6 ha. - Tên gọi và ý nghĩa: Tên gọi Thôn 5 sau sáp nhập được xác định theo trình tự đánh số thôn trên địa bàn xã, bảo đảm tính đơn giản, dễ nhận diện và thuận tiện trong công tác quản lý hành chính. Phương án đặt tên nhận được sự thống nhất của Nhân dân hai thôn, bảo đảm phù hợp thuần phong mỹ tục, không trùng lặp và thuận lợi trong tổ chức thực hiện nhiệm vụ ở cơ sở. hoạt cộng đồng của thôn mới. Vị trí hội trường nằm trên trục Quốc lộ 26, thuận lợi về giao thông, bảo đảm phục vụ tốt nhu cầu sinh hoạt cộng đồng của Nhân dân trong toàn thôn, đáp ứng quy mô trên 500 hộ và phát huy hiệu quả cơ sở vật chất hiện có. hành tại khu vực Duyên hải Nam Trung Bộ và Tây Nguyên. quy định, cho thấy yêu cầu sắp xếp là cần thiết, khách quan. quản lý, nâng cao hiệu quả điều hành, đồng thời tạo điều kiện tập trung nguồn lực đầu tư hạ tầng và phù hợp mô hình chính quyền địa phương 02 cấp.",
+      "2.6. Thành lập Thôn 6 đình của Thôn 8 và Thôn 11 để thành lập Thôn 6 mới. nhiên khoảng 1.335,6 ha. - Tên gọi và ý nghĩa: Tên gọi Thôn 6 sau sắp xếp được xác định theo trình tự đánh số thôn trên địa bàn xã, bảo đảm tính dễ nhận diện, dễ quản lý và thuận tiện trong công tác điều hành hành chính. Phương án đặt tên nhận được sự thống nhất cao của Nhân dân hai thôn, bảo đảm phù hợp thuần phong mỹ tục, không trùng lặp và thuận lợi trong tổ chức thực hiện nhiệm vụ tại cơ sở. hoạt cộng đồng của thôn mới. Vị trí hội trường nằm trên trục đường liên thôn, có vai trò trung tâm kết nối giữa các khu dân cư trước sáp nhập, bảo đảm thuận tiện cho việc đi lại của Nhân dân, đáp ứng nhu cầu sinh hoạt tập trung của cộng đồng dân cư quy mô trên 400 hộ, đồng thời khai thác hiệu quả cơ sở vật chất sẵn có. khu vực Duyên hải Nam Trung Bộ và Tây Nguyên. hộ, cho thấy yêu cầu sắp xếp là khách quan, cần thiết. gọn đầu mối quản lý, nâng cao hiệu quả điều hành, đồng thời tạo điều kiện tập trung nguồn lực đầu tư phát triển hạ tầng và phù hợp mô hình chính quyền địa phương 02 cấp.",
+      "2.7. Thành lập Thôn Ea Pil đình của Thôn Ea Pil và Thôn 9 để thành lập Thôn Ea Pil mới. tích tự nhiên khoảng 3.362,5 ha. - Tên gọi và ý nghĩa: Tên gọi Thôn Ea Pil sau sắp xếp được giữ nguyên nhằm bảo tồn giá trị lịch sử, gắn với địa danh cũ của xã Ea Pil trước đây (trước khi sáp nhập thành xã Cư Prao từ ngày 01/7/2025). Việc giữ nguyên tên gọi Ea Pil xuất phát từ mong muốn vànhận được sự đồng thuận cao của Nhân dân xã Ea Pil (trước đây), bảo đảm tính ổn định, kế thừa truyền thống, phù hợp thuần phong mỹ tục và thuận lợi trong quản lý hành chính. sinh hoạt cộng đồng của thôn mới. Vị trí hội trường nằm trên trục Quốc lộ 26, có vai trò trung tâm kết nối khu vực, thuận lợi cho giao thông đi lại và tổ chức sinh hoạt cộng đồng, đồng thời đáp ứng yêu cầu phục vụ Nhân dân trên quy mô dân cư sau sáp nhập. vực Duyên hải Nam Trung Bộ và Tây Nguyên. hộ, việc sáp nhập là cần thiết và phù hợp yêu cầu thực tiễn quản lý. nhà nước ở cơ sở, đồng thời tạo điều kiện tập trung nguồn lực đầu tư hạ tầng và phù hợp mô hình chính quyền địa phương 02 cấp.",
+      "2.8. Thành lập Buôn Pa đình của Thôn Đắk Phú, Buôn Pa, Buôn Năng, Buôn Zô và Buôn Hoang để thành lập Buôn Pa mới. tự nhiên khoảng 6.699,2 ha. - Tên gọi và ý nghĩa: Tên gọi Buôn Pa sau sắp xếp được giữ nguyên nhằm kế thừa giá trị lịch sử và truyền thống của khu dân cư, gắn với địa danh buôn cách mạng và không gian văn hóa buôn làng lâu đời của địa phương. Việc lựa chọn tên gọi này xuất phát từ mong muốn để lại của bà con Nhân dân 04 buôn (Buôn Pa, Buôn Năng, Buôn Zô, Buôn Hoang) và nhận được sự thống nhất cao của Nhân dân các đơn vị liên quan, bảo đảm phù hợp thuần phong mỹ tục, không trùng lặp và thuận tiện trong công tác quản lý hành chính. làm nơi sinh hoạt cộng đồng của đơn vị mới. Vị trí công trình nằm ở khu vực trung tâm tương đối của cụm dân cư sau sáp nhập, bảo đảm thuận lợi kết nối giao thông giữa các buôn, phù hợp điều kiện đi lại của Nhân dân và đáp ứng yêu cầu tổ chức sinh hoạt cộng đồng quy mô lớn trên 500 hộ. hiện hành tại khu vực Duyên hải Nam Trung Bộ và Tây Nguyên. chuẩn quy mô 300 hộ, cho thấy yêu cầu sắp xếp là khách quan, cần thiết. đầu mối tổ chức, nâng cao hiệu quả quản lý nhà nước ở cơ sở, đồng thời tạo điều kiện tập trung nguồn lực đầu tư cơ sở hạ tầng và phù hợp mô hình chính quyền địa phương 02 cấp."
+    ]
+  },
+  "24433": {
+    "name": "Ea Riêng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24436": {
+    "name": "Cư M’ta",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24444": {
+    "name": "Krông Á",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24445": {
+    "name": "Ea Trang",
+    "platform": "unknown",
+    "documents": 6,
+    "files": 3,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Sáp nhập đơn vị sự nghiệp công lập Giáo dục 405 5.003909 vào trường trung cấp, trường trung học nghề nghề công lập nghiệp Giải thể, cho phép giải thể trường trung cấp, trường trung học nghề, phân hiệu của trường Giáo dục 406 2.002936 trung cấp, trường trung học nghề theo đề nghề nghị của cơ quan, tổ chức, cá nhân đề nghị nghiệp thành lập Giáo dục Sáp nhập, chia, tách trường trung cấp, 407 2.002935 nghề trường trung học nghề nghiệp Giáo dục Thành lập, cho phép thành lập phân hiệu của 408 2.002934 nghề trường trung cấp, trường trung học nghề nghiệp Cấp phép hoạt động giáo dục nghề nghiệp đối với trường trung cấp, trường trung học Giáo dục 409 2.002933 nghề (bao gồm trường trung cấp quy định nghề tại khoản 4 Điều 4 Nghị định số nghiệp 361/2026/NĐ-CP) Giáo dục Thành lập, cho phép thành lập trường trung 410 2.002932 nghề cấp, trường trung học nghề nghiệp BỘ GIÁO DỤC VÀ ĐÀO TẠO (122 TTHC) Trang 61 / 341 Mã STT Tên Thủ tục hành chính Lĩnh vực Mã QR TTHC Giáo dục Thay đổi địa điểm trụ sở chính và phân hiệu 411 2.002924 nghề của trường trung học nghề, trường trung cấp nghiệp Giáo dục Đổi tên trường trung cấp, trường trung học 412 2.002889 nghề nghề nghiệp"
+    ]
+  },
+  "24448": {
+    "name": "Krông Bông",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24454": {
+    "name": "Dang Kang",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24472": {
+    "name": "Hòa Sơn",
+    "platform": null,
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24478": {
+    "name": "Cư Pui",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24484": {
+    "name": "Yang Mao",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24490": {
+    "name": "Krông Pắc",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24496": {
+    "name": "Ea Kly",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24502": {
+    "name": "Ea Phê",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24505": {
+    "name": "Ea Knuếc",
+    "platform": "unknown",
+    "documents": 11,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24526": {
+    "name": "Tân Tiến",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24529": {
+    "name": "Vụ Bổn",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24538": {
+    "name": "Krông Ana",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24540": {
+    "name": "Ea Ning",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24544": {
+    "name": "Ea Ktur",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24559": {
+    "name": "Ea Na",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24561": {
+    "name": "Dray Bhăng",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24568": {
+    "name": "Dur Kmăl",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24580": {
+    "name": "Liên Sơn Lắk",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24595": {
+    "name": "Đắk Liêng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24598": {
+    "name": "Đắk Phơi",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24604": {
+    "name": "Krông Nô",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "24607": {
+    "name": "Nam Ka",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  }
+}

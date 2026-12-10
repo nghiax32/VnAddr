@@ -1,0 +1,1022 @@
+{
+  "28249": {
+    "name": "Đạo Thạnh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28261": {
+    "name": "Mỹ Tho",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28270": {
+    "name": "Thới Sơn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28273": {
+    "name": "Mỹ Phong",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28285": {
+    "name": "Trung An",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28297": {
+    "name": "Long Thuận",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28306": {
+    "name": "Gò Công",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28315": {
+    "name": "Bình Xuân",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28321": {
+    "name": "Tân Phước 1",
+    "platform": "unknown",
+    "documents": 41,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28327": {
+    "name": "Tân Phước 2",
+    "platform": "unknown",
+    "documents": 48,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28336": {
+    "name": "Hưng Thạnh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28345": {
+    "name": "Tân Phước 3",
+    "platform": "unknown",
+    "documents": 14,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28360": {
+    "name": "Cái Bè",
+    "platform": "unknown",
+    "documents": 19,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28366": {
+    "name": "Hậu Mỹ",
+    "platform": "unknown",
+    "documents": 12,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28378": {
+    "name": "Mỹ Thiện",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28393": {
+    "name": "Hội Cư",
+    "platform": "unknown",
+    "documents": 13,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28405": {
+    "name": "Mỹ Đức Tây",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28414": {
+    "name": "Mỹ Lợi",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28426": {
+    "name": "Thanh Hưng",
+    "platform": "unknown",
+    "documents": 9,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28429": {
+    "name": "An Hữu",
+    "platform": "unknown",
+    "documents": 15,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28435": {
+    "name": "Mỹ Phước Tây",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28436": {
+    "name": "Thanh Hòa",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28439": {
+    "name": "Cai Lậy",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28444": {
+    "name": "Thạnh Phú",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28456": {
+    "name": "Mỹ Thành",
+    "platform": "unknown",
+    "documents": 19,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28468": {
+    "name": "Tân Phú",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28471": {
+    "name": "Bình Phú",
+    "platform": "unknown",
+    "documents": 12,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28477": {
+    "name": "Nhị Quý",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28501": {
+    "name": "Hiệp Đức",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28504": {
+    "name": "Long Tiên",
+    "platform": "unknown",
+    "documents": 17,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28516": {
+    "name": "Ngũ Hiệp",
+    "platform": "unknown",
+    "documents": 10,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28519": {
+    "name": "Châu Thành",
+    "platform": "unknown",
+    "documents": 9,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28525": {
+    "name": "Tân Hương",
+    "platform": "unknown",
+    "documents": 8,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28537": {
+    "name": "Long Hưng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28543": {
+    "name": "Long Định",
+    "platform": "unknown",
+    "documents": 14,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28564": {
+    "name": "Bình Trưng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28576": {
+    "name": "Vĩnh Kim",
+    "platform": "unknown",
+    "documents": 25,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28582": {
+    "name": "Kim Sơn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28594": {
+    "name": "Chợ Gạo",
+    "platform": "unknown",
+    "documents": 13,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28603": {
+    "name": "Mỹ Tịnh An",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28615": {
+    "name": "Lương Hòa Lạc",
+    "platform": "unknown",
+    "documents": 20,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28627": {
+    "name": "Tân Thuận Bình",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28633": {
+    "name": "An Thạnh Thủy",
+    "platform": "unknown",
+    "documents": 32,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28648": {
+    "name": "Bình Ninh",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28651": {
+    "name": "Vĩnh Bình",
+    "platform": "unknown",
+    "documents": 28,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28660": {
+    "name": "Đồng Sơn",
+    "platform": "unknown",
+    "documents": 23,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28663": {
+    "name": "Phú Thành",
+    "platform": "unknown",
+    "documents": 18,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28678": {
+    "name": "Vĩnh Hựu",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28687": {
+    "name": "Long Bình",
+    "platform": "unknown",
+    "documents": 29,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28693": {
+    "name": "Tân Thới",
+    "platform": "unknown",
+    "documents": 29,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28696": {
+    "name": "Tân Phú Đông",
+    "platform": "unknown",
+    "documents": 47,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28702": {
+    "name": "Tân Hòa",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28720": {
+    "name": "Gia Thuận",
+    "platform": "unknown",
+    "documents": 10,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28723": {
+    "name": "Tân Đông",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28729": {
+    "name": "Sơn Qui",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28738": {
+    "name": "Tân Điền",
+    "platform": "unknown",
+    "documents": 9,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "28747": {
+    "name": "Gò Công Đông",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29869": {
+    "name": "Cao Lãnh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29884": {
+    "name": "Mỹ Ngãi",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29888": {
+    "name": "Mỹ Trà",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29905": {
+    "name": "Sa Đéc",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29926": {
+    "name": "Tân Hồng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29929": {
+    "name": "Tân Hộ Cơ",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29938": {
+    "name": "Tân Thành",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29944": {
+    "name": "An Phước",
+    "platform": "unknown",
+    "documents": 10,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29954": {
+    "name": "An Bình",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29955": {
+    "name": "Hồng Ngự",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29971": {
+    "name": "Thường Phước",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29978": {
+    "name": "Thường Lạc",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29983": {
+    "name": "Long Khánh",
+    "platform": "unknown",
+    "documents": 9,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "29992": {
+    "name": "Long Phú Thuận",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30001": {
+    "name": "Tràm Chim",
+    "platform": "unknown",
+    "documents": 29,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30010": {
+    "name": "Tam Nông",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30019": {
+    "name": "An Hòa",
+    "platform": "unknown",
+    "documents": 18,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30025": {
+    "name": "Phú Cường",
+    "platform": "unknown",
+    "documents": 25,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30028": {
+    "name": "An Long",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30034": {
+    "name": "Phú Thọ",
+    "platform": "unknown",
+    "documents": 19,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30037": {
+    "name": "Tháp Mười",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30043": {
+    "name": "Phương Thịnh",
+    "platform": "unknown",
+    "documents": 33,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30046": {
+    "name": "Trường Xuân",
+    "platform": "unknown",
+    "documents": 18,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30055": {
+    "name": "Mỹ Quí",
+    "platform": "unknown",
+    "documents": 57,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30061": {
+    "name": "Đốc Binh Kiều",
+    "platform": "unknown",
+    "documents": 8,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30073": {
+    "name": "Thanh Mỹ",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30076": {
+    "name": "Mỹ Thọ",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30085": {
+    "name": "Ba Sao",
+    "platform": "unknown",
+    "documents": 27,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30088": {
+    "name": "Phong Mỹ",
+    "platform": "unknown",
+    "documents": 13,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30112": {
+    "name": "Mỹ Hiệp",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30118": {
+    "name": "Bình Hàng Trung",
+    "platform": "unknown",
+    "documents": 30,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30130": {
+    "name": "Thanh Bình",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30154": {
+    "name": "Tân Long",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30157": {
+    "name": "Tân Thạnh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30163": {
+    "name": "Bình Thành",
+    "platform": "unknown",
+    "documents": 10,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30169": {
+    "name": "Lấp Vò",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30178": {
+    "name": "Mỹ An Hưng",
+    "platform": "unknown",
+    "documents": 16,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30184": {
+    "name": "Tân Khánh Trung",
+    "platform": "unknown",
+    "documents": 23,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30208": {
+    "name": "Hòa Long",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30214": {
+    "name": "Tân Dương",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30226": {
+    "name": "Lai Vung",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30235": {
+    "name": "Phong Hòa",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30244": {
+    "name": "Phú Hựu",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30253": {
+    "name": "Tân Nhuận Đông",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30259": {
+    "name": "Tân Phú Trung",
+    "platform": "unknown",
+    "documents": 10,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  }
+}

@@ -1,0 +1,1408 @@
+{
+  "10507": {
+    "name": "Thành Đông",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10525": {
+    "name": "Hải Dương",
+    "platform": "vnpt",
+    "documents": 18,
+    "files": 9,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10532": {
+    "name": "Lê Thanh Nghị",
+    "platform": "vnpt",
+    "documents": 14,
+    "files": 7,
+    "scanned_files": 2,
+    "best_evidence": "plan",
+    "rows": 140,
+    "unread_clauses": [
+      "(1) Tổ dân phố Kim Chi Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của tổ dân phố số 20 và 01 phần tổ dân phố số 30. Sau khi hình thành Tổ dân phố Kim Chi gồm địa bàn cụ thể như sau: tim đường thanh Bình đến hết phố Phạm Hùng); Dãy chẵn từ số nhà 366 đến số nhà 448. Thanh bình đến hết phố Phạm Hùng) nhà 78 ( Đoạn từ đầu phố đến nút giao Nguyễn Văn Linh) Nguyễn Văn Linh đến Nguyễn Lương Bằng) đến số nhà 90 (Đoạn từ nút giao Nguyễn Văn Linh ra Thanh Bình) đến số nhà 78 ( Đoạn từ đầu phố đến nút giao Nguyễn Văn Linh) sinh hoạt.",
+      "(2) Tổ dân phố Trường An Gồm toàn bộ diện tích tự nhiên, số hộ gia đình, của tổ dân phố số 31 và phần còn lại tổ dân phố số 30. Sau khi hình thành Tổ dân phố Trường An gồm địa bàn cụ thể như sau: Đường Hoàng Quốc Việt) Nguyễn Văn Linh) Nguyễn Văn Linh; dãy lẻ (Đoạn từ Trường Chinh đến nút giao Nguyễn Văn Linh) Quốc Việt); dãy lẻ (Đoạn từ nút giao Thanh Bình đến Ngô Văn Sở) Thanh Bình đến Ngô Văn Sở) Trường Chinh) Phụng Hiểu; Lê Ngọc Hân; Hồ Đắc Di. * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 31 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(3) Tổ dân phố Nam Thanh Cương Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của tổ dân phố số 23 và một phần tổ dân phố 21, 22. Sau khi hình thành Tổ dân phố Nam Thanh Cương quản lý địa bàn cụ thể như sau: Đường Thanh Bình) với Ngõ 160 Vũ Hựu) * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 05 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(4) Tổ dân phố Bắc Thanh Cương Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của tổ dân phố số 29 và một phần tổ dân phố số 21, 22, 25, 27. Sau khi hình thành Tổ dân phố Bắc Thanh Cương quản lý địa bàn cụ thể như sau: đến nút giao Đường Thanh Bình) giao Ngõ 160 Vũ Hựu) Nguyễn Lương Bằng); dãy chẵn (Đoạn từ nút giao ngõ 160 đến nút giao Đường Nguyễn Lương Bằng) nút giao Nguyễn Văn Linh). Đường Thanh Bình); dãy lẻ (Đoạn nút giao Huỳnh Thúc Kháng đến nút giao đường Thanh Bình). * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 22 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(5) Tổ dân phố Chợ Mát Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố số 24, 26, 28 và một phần của Tổ dân phố số 11, 27. Sau khi hình thành Tổ dân phố Chợ Mát gồm địa bàn cụ thể như sau: (Đoạn nút giao Trần Nguyễn Hãn đến nút giao lối vào công ty cao su Hoàn cầu) Bằng đến Đoàn Đình Duyệt) tiếp giáp với Trần Nguyên Hãn đến tiếp giáp Ngô Quyền) với phố Thuần Mỹ đến Nguyễn Lương Bằng); dãy lẻ (Đoạn từ nút giao Đoàn Đình Duyệt đến Nguyễn Lương Bằng) Nguyễn Lương Bằng (Đoạn đường Nguyễn Lương Bằng đến Nguyễn Thị Duệ) đến số nhà 251 (Đoạn tiếp giáp từ Nguyễn Lương Bằng đến Vũ Hựu) * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 26 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(6) Tổ dân phố Đức Minh Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố số 24, phần còn lại của tổ dân phố số 25, 27 và một phần của Tổ dân phố 32, 35. Sau khi hình thành Tổ dân phố Đức Minh gồm địa bàn cụ thể như sau: Thúc Kháng) Nguyễn Văn Linh) Đường Trường Chinh) * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 24 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(8) Tổ dân phố Đàm Lộc Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của tổ dân phố số 39 và phần còn lại của tổ dân phố số 37, 38, 40. Sau khi hình thành Tổ dân phố Đàm Lộc gồm địa bàn cụ thể như sau: giao Phố Đàm lộc) (Đoạn từ nút giao ngõ 370 Bình Lộc đến Bình lộc) Phú Tảo) Quyền) Quyền) Cù Chính Lan, Kim Đồng, Nguyễn Viết Xuân, Võ Văn Tần. sinh hoạt.",
+      "(9) Tổ dân phố Kim Sơn Gồm toàn bộ diện tích tự nhiên, số hộ gia đình tổ dân phố số 42 và một phần của tổ dân phố số 36, 41. Sau khi hình thành Tổ dân phố 9 gồm địa bàn cụ thể như sau: Văn Thanh; Đặng Văn Ngữ * Nhà văn hóa: Lấy vị trí phố Bình Lộc để làm nhà văn hóa.",
+      "(12) Tổ dân phố Ngô Quyền Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của tổ dân phố số 10, phần còn lại của tổ dân phố số 11, 32. Sau khi hình thành Tổ dân phố Ngô Quyền gồm địa bàn cụ thể như sau: Thanh Nghị) Nguyễn Văn Linh) Văn Linh) * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 10 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(17) Tổ dân phố Chợ Lớn Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố số 43, thêm một phần diện tích tự nhiên, số hộ gia đình của Tổ dân phố 44, 45 (Tách một phần diện tích tự nhiên, số hộ gia đình của số nhà dãy chẵn của phố Chương Mỹ; phố Mạc Thị Bưởi về TDP 16 mới). Sau khi hình thành Tổ dân phố số Chợ Lớn gồm địa bàn cụ thể như sau: Quốc Toản, Trần Thủ Độ, Trần Khánh Dư. * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 43 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(20) Tổ dân phố Hà Hải Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố 3, 4 (Nhận thêm 1 phần diện tích tự nhiên và số hộ gia đình của Tổ dân phố 1 (cũ). Sau khi hình thành Tổ dân phố Hà Hải gồm địa bàn cụ thể như sau: nhà 293 đến số nhà 395. Châu, Phạm Tu, Thánh Thiên, Nguyễn Thời Trung, Nguyễn Danh Nho, Phạm Trấn, Nguyễn An. Nguyễn Danh Nho). hết siêu thị điện máy HC) * Nhà văn hóa: Lấy nhà văn hóa khu 4 cũ là Trung tâm hội họp, sinh hoạt.",
+      "(1) Tổ dân phố Kim Chi Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố số 20 và 01 phần tổ dân phố số 30. Sau khi hình thành Tổ dân phố Kim Chi gồm địa bàn cụ thể như sau:",
+      "(2) Tổ dân phố Trường An Gồm toàn bộ diện tích tự nhiên, số hộ gia đình, của Tổ dân phố số 31 và phần còn lại Tổ dân phố số 30. Sau khi hình thành Tổ dân phố Trường An gồm địa bàn cụ thể như sau: * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 31 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(3) Tổ dân phố Nam Thanh Cương Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố số 23 và một phần Tổ dân phố 21, 22. Sau khi hình thành Tổ dân phố Nam Thanh Cương quản lý địa bàn cụ thể như sau: * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 23 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(17) Tổ dân phố Chợ Lớn Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố số 43, thêm một phần diện tích tự nhiên, số hộ gia đình của các Tổ dân phố số 44, 45 (Tách một phần diện tích tự nhiên, số hộ gia đình của số nhà dãy chẵn của phố Chương Mỹ; phố Mạc Thị Bưởi về Tổ dân phố 16 mới). Sau khi hình thành Tổ dân phố số Chợ Lớn gồm địa bàn cụ thể như sau: * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 43 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(20) Tổ dân phố Hà Hải Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của các Tổ dân phố số 3, 4 (Nhận thêm 1 phần diện tích tự nhiên và số hộ gia đình của Tổ dân phố số 1 (cũ). Sau khi hình thành Tổ dân phố Hà Hải gồm địa bàn cụ thể như sau: * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố số 4 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(1) Tổ dân phố Kim Chi Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của tổ dân phố số 20 và 01 phần tổ dân phố số 30. Sau khi hình thành Tổ dân phố Kim Chi gồm địa bàn cụ thể như sau: tim đường thanh Bình đến hết phố Phạm Hùng); Dãy chẵn từ số nhà 366 đến số nhà 448. Thanh bình đến hết phố Phạm Hùng) nhà 78 ( Đoạn từ đầu phố đến nút giao Nguyễn Văn Linh) Nguyễn Văn Linh đến Nguyễn Lương Bằng) đến số nhà 90 (Đoạn từ nút giao Nguyễn Văn Linh ra Thanh Bình) đến số nhà 78 ( Đoạn từ đầu phố đến nút giao Nguyễn Văn Linh) sinh hoạt.",
+      "(2) Tổ dân phố Trường An Gồm toàn bộ diện tích tự nhiên, số hộ gia đình, của tổ dân phố số 31 và phần còn lại tổ dân phố số 30. Sau khi hình thành Tổ dân phố Trường An gồm địa bàn cụ thể như sau: Đường Hoàng Quốc Việt) Nguyễn Văn Linh) Nguyễn Văn Linh; dãy lẻ (Đoạn từ Trường Chinh đến nút giao Nguyễn Văn Linh) Quốc Việt); dãy lẻ (Đoạn từ nút giao Thanh Bình đến Ngô Văn Sở) Thanh Bình đến Ngô Văn Sở) Trường Chinh) Phụng Hiểu; Lê Ngọc Hân; Hồ Đắc Di. * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 31 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(3) Tổ dân phố Nam Thanh Cương Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của tổ dân phố số 23 và một phần tổ dân phố 21, 22. Sau khi hình thành Tổ dân phố Nam Thanh Cương quản lý địa bàn cụ thể như sau: Đường Thanh Bình) với Ngõ 160 Vũ Hựu) * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 05 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(4) Tổ dân phố Bắc Thanh Cương Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của tổ dân phố số 29 và một phần tổ dân phố số 21, 22, 25, 27. Sau khi hình thành Tổ dân phố Bắc Thanh Cương quản lý địa bàn cụ thể như sau: đến nút giao Đường Thanh Bình) giao Ngõ 160 Vũ Hựu) Nguyễn Lương Bằng); dãy chẵn (Đoạn từ nút giao ngõ 160 đến nút giao Đường Nguyễn Lương Bằng) nút giao Nguyễn Văn Linh). Đường Thanh Bình); dãy lẻ (Đoạn nút giao Huỳnh Thúc Kháng đến nút giao đường Thanh Bình). * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 22 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(5) Tổ dân phố Chợ Mát Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố số 24, 26, 28 và một phần của Tổ dân phố số 11, 27. Sau khi hình thành Tổ dân phố Chợ Mát gồm địa bàn cụ thể như sau: (Đoạn nút giao Trần Nguyễn Hãn đến nút giao lối vào công ty cao su Hoàn cầu) Bằng đến Đoàn Đình Duyệt) tiếp giáp với Trần Nguyên Hãn đến tiếp giáp Ngô Quyền) với phố Thuần Mỹ đến Nguyễn Lương Bằng); dãy lẻ (Đoạn từ nút giao Đoàn Đình Duyệt đến Nguyễn Lương Bằng) Nguyễn Lương Bằng (Đoạn đường Nguyễn Lương Bằng đến Nguyễn Thị Duệ) đến số nhà 251 (Đoạn tiếp giáp từ Nguyễn Lương Bằng đến Vũ Hựu) * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 26 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(6) Tổ dân phố Đức Minh Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố số 24, phần còn lại của tổ dân phố số 25, 27 và một phần của Tổ dân phố 32, 35. Sau khi hình thành Tổ dân phố Đức Minh gồm địa bàn cụ thể như sau: Thúc Kháng) Nguyễn Văn Linh) Đường Trường Chinh) * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 24 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(8) Tổ dân phố Đàm Lộc Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của tổ dân phố số 39 và phần còn lại của tổ dân phố số 37, 38, 40. Sau khi hình thành Tổ dân phố Đàm Lộc gồm địa bàn cụ thể như sau: giao Phố Đàm lộc) (Đoạn từ nút giao ngõ 370 Bình Lộc đến Bình lộc) Phú Tảo) Quyền) Quyền) Cù Chính Lan, Kim Đồng, Nguyễn Viết Xuân, Võ Văn Tần. sinh hoạt.",
+      "(9) Tổ dân phố Kim Sơn Gồm toàn bộ diện tích tự nhiên, số hộ gia đình tổ dân phố số 42 và một phần của tổ dân phố số 36, 41. Sau khi hình thành Tổ dân phố 9 gồm địa bàn cụ thể như sau: Văn Thanh; Đặng Văn Ngữ * Nhà văn hóa: Lấy vị trí phố Bình Lộc để làm nhà văn hóa.",
+      "(12) Tổ dân phố Ngô Quyền Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của tổ dân phố số 10, phần còn lại của tổ dân phố số 11, 32. Sau khi hình thành Tổ dân phố Ngô Quyền gồm địa bàn cụ thể như sau: Thanh Nghị) Nguyễn Văn Linh) Văn Linh) * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 10 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(17) Tổ dân phố Chợ Lớn Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố số 43, thêm một phần diện tích tự nhiên, số hộ gia đình của Tổ dân phố 44, 45 (Tách một phần diện tích tự nhiên, số hộ gia đình của số nhà dãy chẵn của phố Chương Mỹ; phố Mạc Thị Bưởi về TDP 16 mới). Sau khi hình thành Tổ dân phố số Chợ Lớn gồm địa bàn cụ thể như sau: Quốc Toản, Trần Thủ Độ, Trần Khánh Dư. * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 43 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(20) Tổ dân phố Hà Hải Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố 3, 4 (Nhận thêm 1 phần diện tích tự nhiên và số hộ gia đình của Tổ dân phố 1 (cũ). Sau khi hình thành Tổ dân phố Hà Hải gồm địa bàn cụ thể như sau: nhà 293 đến số nhà 395. Châu, Phạm Tu, Thánh Thiên, Nguyễn Thời Trung, Nguyễn Danh Nho, Phạm Trấn, Nguyễn An. Nguyễn Danh Nho). hết siêu thị điện máy HC) * Nhà văn hóa: Lấy nhà văn hóa khu 4 cũ là Trung tâm hội họp, sinh hoạt.",
+      "(1) Tổ dân phố Kim Chi Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố số 20 và 01 phần tổ dân phố số 30. Sau khi hình thành Tổ dân phố Kim Chi gồm địa bàn cụ thể như sau:",
+      "(2) Tổ dân phố Trường An Gồm toàn bộ diện tích tự nhiên, số hộ gia đình, của Tổ dân phố số 31 và phần còn lại Tổ dân phố số 30. Sau khi hình thành Tổ dân phố Trường An gồm địa bàn cụ thể như sau: * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 31 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(3) Tổ dân phố Nam Thanh Cương Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố số 23 và một phần Tổ dân phố 21, 22. Sau khi hình thành Tổ dân phố Nam Thanh Cương quản lý địa bàn cụ thể như sau: * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 23 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(17) Tổ dân phố Chợ Lớn Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của Tổ dân phố số 43, thêm một phần diện tích tự nhiên, số hộ gia đình của các Tổ dân phố số 44, 45 (Tách một phần diện tích tự nhiên, số hộ gia đình của số nhà dãy chẵn của phố Chương Mỹ; phố Mạc Thị Bưởi về Tổ dân phố 16 mới). Sau khi hình thành Tổ dân phố số Chợ Lớn gồm địa bàn cụ thể như sau: * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố 43 (cũ) là Trung tâm hội họp, sinh hoạt.",
+      "(20) Tổ dân phố Hà Hải Gồm toàn bộ diện tích tự nhiên, số hộ gia đình của các Tổ dân phố số 3, 4 (Nhận thêm 1 phần diện tích tự nhiên và số hộ gia đình của Tổ dân phố số 1 (cũ). Sau khi hình thành Tổ dân phố Hà Hải gồm địa bàn cụ thể như sau: * Nhà văn hóa: Lấy nhà văn hóa Tổ dân phố số 4 (cũ) là Trung tâm hội họp, sinh hoạt."
+    ]
+  },
+  "10537": {
+    "name": "Tân Hưng",
+    "platform": "vnpt",
+    "documents": 7,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 23,
+    "unread_clauses": [
+      "- Thành lập Tổ soạn thảo bảo đảm thành phần theo Điều 8 Nghị định số 61/2023/NĐ-CP; chỉ đạo xây dựng dự thảo, kế thừa có chọn lọc nội dung phù hợp của các quy ước cũ. họp cộng đồng dân cư hoặc phát phiếu để thông qua bảo đảm tỷ lệ theo quy định. 05 ngày làm việc kể từ ngày thông qua. chủ trì rà soát, đánh giá hằng năm. khi có vướng mắc. Trên đây là Kế hoạch triển khai xây dựng, chỉnh sửa và công nhận quy ước của cộng đồng dân cư (Tổ dân phố) trên địa bàn phường Tân Hưng sau sắp xếp, tổ chức lại Tổ dân phố năm 2026. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, các cơ quan, đơn vị, Tổ trưởng các Tổ dân phố kịp thời phản ánh về phòng Văn hóa - Xã hội để tổng hợp, báo cáo Ủy ban nhân dân phường xem xét, giải quyết./. Nơi nhận: TM. ỦY BAN NHÂN DÂN Vũ Công Thản PHỤ LỤC I DANH SÁCH 15 TỔ DÂN PHỐ SAU SẮP XẾP (Kèm theo Kế hoạch số /KH-UBND ngày /8/2026 của UBND phường Tân Hưng) STT Tên TDP mới Hình thành từ Nhiệm vụ 1 Tổ dân phố số 1 TDP số 1 + 2 + 3 + 4 Xây dựng mới 2 Tổ dân phố số 2 TDP số 5 + 7 Xây dựng mới 3 Tổ dân phố số 3 TDP số 8 + 9 Xây dựng mới 4 Tổ dân phố số 4 TDP số 6 + 13 Xây dựng mới Rà soát, sửa 5 Tổ dân phố số 5 Giữ nguyên quy mô và đổi tên từ TDP số 15 đổi, bổ sung 6 Tổ dân phố số 6 TDP số 10 + 14 Xây dựng mới Rà soát, sửa 7 Tổ dân phố số 7 Giữ nguyên quy mô và đổi tên từ TDP số 11 đổi, bổ sung Rà soát, sửa 8 Tổ dân phố số 8 Giữ nguyên quy mô và đổi tên từ TDP số 12 đổi, bổ sung Rà soát, sửa 9 Tổ dân phố số 9 Giữ nguyên quy mô và đổi tên từ TDP số 16 đổi, bổ sung 10 Tổ dân phố Đông Liễu TDP Đông Quan + Bảo Thái + Cương Xá Xây dựng mới 11 Tổ dân phố Khuê Liễu TDP Khuê Liễu + Khuê Chiền Xây dựng mới 12 Tổ dân phố Hồng Liễu TDP Thanh Liễu + Liễu Tràng Xây dựng mới Rà soát, sửa 13 Tổ dân phố Mỹ Xá Giữ nguyên quy mô và tên gọi đổi, bổ sung Rà soát, sửa 14 Tổ dân phố Phạm Xá Giữ nguyên quy mô và tên gọi đổi, bổ sung Rà soát, sửa 15 Tổ dân phố Ngọc Lặc Giữ nguyên quy mô và tên gọi đổi, bổ sung PHỤ LỤC II KHUNG KẾT CẤU QUY ƯỚC MẪU (Để các Tổ dân phố tham khảo, vận dụng phù hợp thực tế) Tên gọi: Quy ước Tổ dân phố ......................., phường Tân Hưng Lời nói đầu: Nêu khái quát truyền thống, đặc điểm cộng đồng và mục đích ban hành. Chương I. Những quy định chung (phạm vi, đối tượng, mục đích, nguyên tắc). Chương II. Xây dựng cộng đồng đoàn kết, gia đình văn hóa. Chương III. Nếp sống văn minh trong việc cưới, việc tang, lễ hội, mừng thọ. Chương IV. Bảo tồn, phát huy văn hóa truyền thống, di tích, lễ hội, thiết chế văn hóa của các Tổ dân phố cũ. Chương V. An ninh, trật tự, phòng cháy chữa cháy, hòa giải ở cơ sở. Chương VI. Bảo vệ môi trường, cảnh quan, vệ sinh, xây dựng đời sống văn hóa cơ sở. Chương VII. Phát triển kinh tế, tương trợ cộng đồng, khuyến học khuyến tài. Chương VIII. Khen thưởng kỷ luật. Chương IX. Tổ chức thực hiện (thông qua; sửa đổi, bổ sung, thay thế; hiệu lực thi hành). PHỤ LỤC III BIỂU MẪU (Theo Phụ lục ban hành kèm Nghị định số 61/2023/NĐ-CP) Mẫu số 01 CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc …..(1)……, ngày……….tháng………năm ……. VĂN BẢN ĐỀ NGHỊ CÔNG NHẬN QUY ƯỚC Kính gửi: Ủy ban nhân dân phường ….(2)….. Căn cứ Luật Thực hiện dân chủ ở cơ sở ngày 10 tháng 11 năm 2022; Căn cứ Nghị định số .../2023/NĐ-CP ngày ... tháng... năm 2023 của Chính phủ về xây dụng và thực hiện hương ước, quy ước của cộng đồng dân cư; Trên cơ sở quyết định của cộng đồng dân cư... (1) họp/lấy ý kiến ngày...tháng....năm... về việc bàn thông qua hương ước/quy ước. Cộng đồng dân cư... (1) ... thống nhất đề nghị Ủy ban nhân dân .... (2) .... công nhận hương ước/quy ước... (1) ... (Hồ sơ đề nghị công nhận hương ước/quy ước gửi kèm). Chúng tôi cam kết tuân thủ nguyên tắc quy định tại Điều 4 Nghị định số .../2023/NĐ-CP ngày... tháng... năm 2023 của Chính phủ về xây dựng và thực hiện hương ước, quy ước của cộng đồng dân cư. Kính đề nghị Ủy ban nhân dân.... (2) ....xem xét, công nhận. Nơi nhận: TM. CỘNG ĐỒNG DÂN CƯ ……(1)……. TRƯỞNG THÔN (Ký, ghi rõ họ tên) Họ và tên"
+    ]
+  },
+  "10543": {
+    "name": "Việt Hòa",
+    "platform": "vnpt",
+    "documents": 6,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 18,
+    "unread_clauses": []
+  },
+  "10546": {
+    "name": "Chí Linh",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10549": {
+    "name": "Chu Văn An",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10552": {
+    "name": "Nguyễn Trãi",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 5,
+    "scanned_files": 2,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10570": {
+    "name": "Trần Hưng Đạo",
+    "platform": "vnpt",
+    "documents": 24,
+    "files": 26,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10573": {
+    "name": "Trần Nhân Tông",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 2,
+    "scanned_files": 2,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10603": {
+    "name": "Lê Đại Hành",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "(6) Sáp nhập tổ dân phố - Tinh gọn bộ máy, nâng cao hiệu quả quản lý và phục vụ Nhân dân tốt hơn!"
+    ]
+  },
+  "10606": {
+    "name": "Nam Sách",
+    "platform": "vnpt",
+    "documents": 22,
+    "files": 5,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 23,
+    "unread_clauses": [
+      "- Thành lập 01 chi bộ đảng, trong đó có 138 đảng viên b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 90% đến trên 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn 1 Nghị quyết số 15/2023/NQ-HĐND và Nghị quyết số 09/2024/NQ-HĐND của HĐND thành phố Hải Phòng; Nghị quyết số 26/2023/NQ-HĐND của HĐND tỉnh Hải Dương. Chi bộ kiêm Trưởng thôn; 01 Trưởng thôn, 02 Trưởng ban Công tác mặt trận. Trưởng thôn, 01 Trưởng ban công tác mặt trận), dôi dư 03 người, Theo quy định tại Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương thôn đội trưởng), dôi dư 01 người.",
+      "- Thành lập 01 chi bộ đảng, trong đó có 59 đảng viên b) Lý do sắp xếp, tổ chức lại: 02 thôn liền kề nhau, có quy mô từ 60% đến trên 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 02 Trưởng ban Công tác mặt trận. Trưởng thôn, 01 Trưởng ban công tác mặt trận), dôi dư 01 người. Theo quy định tại Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương thôn đội trưởng), dôi dư: không.",
+      "- Thành lập 01 chi bộ đảng, trong đó có 130 đảng viên b) Lý do sắp xếp, tổ chức lại: 02 thôn liền kề nhau, có quy mô từ 98% đến trên 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 02 Trưởng ban Công tác mặt trận. Trưởng thôn, 01 Trưởng ban công tác mặt trận), dôi dư 01 người. Theo quy định tại Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương trưởng, 01 thôn đội trưởng) thôn đội trưởng), dôi dư: 01 người.",
+      "- Thành lập 01 chi bộ đảng, trong đó có 143 đảng viên b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 90% đến trên 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 03 Trưởng ban Công tác mặt trận. Trưởng thôn, 01 Trưởng ban công tác mặt trận), dôi dư 03 người. Theo quy định tại Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương thôn đội trưởng), dôi dư: 04 người.",
+      "- Thành lập 01 chi bộ đảng, trong đó có 148 đảng viên b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 91% đến trên 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 03 Trưởng ban Công tác mặt trận. Trưởng thôn, 01 Trưởng ban công tác mặt trận), dôi dư 03 người. Theo quy định tại Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương trưởng, 02 thôn đội trưởng) thôn đội trưởng), dôi dư: 03 người.",
+      "- Thành lập 01 chi bộ đảng, trong đó có 155 đảng viên b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 63% đến trên 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 03 Trưởng ban Công tác mặt trận. Trưởng thôn, 01 Trưởng ban công tác mặt trận), dôi dư 03 người. Theo quy định tại Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương thôn đội trưởng), dôi dư: 03 người.",
+      "- Thành lập 01 chi bộ đảng, trong đó có 89 đảng viên b) Lý do sắp xếp, tổ chức lại: 05 thôn liền kề nhau, có quy mô từ 54% đến trên 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 05 Trưởng ban Công tác mặt trận. Trưởng thôn, 01 Trưởng ban công tác mặt trận), dôi dư 07 người. Theo quy định tại Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương thôn đội trưởng), dôi dư: 03 người.",
+      "- Thành lập 01 chi bộ đảng, trong đó có 92 đảng viên b) Lý do sắp xếp, tổ chức lại: 02 thôn liền kề nhau, có quy mô trên 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 02 Trưởng ban Công tác mặt trận. Trưởng thôn, 01 Trưởng ban công tác mặt trận), dôi dư 01 người. Theo quy định tại Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương thôn đội trưởng), dôi dư: 02 người. (Phương án cụ thể kèm theo Phụ lục 4 kèm theo)."
+    ]
+  },
+  "10615": {
+    "name": "Hợp Tiến",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10633": {
+    "name": "Trần Phú",
+    "platform": "vnpt",
+    "documents": 14,
+    "files": 5,
+    "scanned_files": 2,
+    "best_evidence": "resolution_ocr",
+    "rows": 27,
+    "unread_clauses": [
+      "1. Sắp xếp thôn Tổng Xá, thôn Tông Phó và thôn Lê Hà thành thôn mới có tên gọi là thôn Thanh Quang, số hộ gia đình: I.133 hộ; số nhân khẩu: 4.239 người; diện tích tự nhiên là 279,3 ha. IL Giữ ổn định 05 thôn, gồm:"
+    ]
+  },
+  "10642": {
+    "name": "Thái Tân",
+    "platform": "vnpt",
+    "documents": 8,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10645": {
+    "name": "An Phú",
+    "platform": "vnpt",
+    "documents": 8,
+    "files": 3,
+    "scanned_files": 1,
+    "best_evidence": "plan",
+    "rows": 22,
+    "unread_clauses": [
+      "- Thành lập tổ phục vụ, giúp việc tại thôn. phát - thu phiếu; chủ trì hội nghị cử tri lấy ý kiến cử tri đại diện hộ gia đình; hội) trước 17 giờ ngày 18/6/2026. phát phiếu đến từng hộ, hướng dẫn ghi phiếu, thu phiếu đúng thời gian quy định. Ủy ban nhân dân xã yêu cầu các cơ quan, đơn vị liên quan căn cứ chức năng nhiệm vụ tổ chức triển khai thực hiện đảm bảo đúng nội dung, mục đích, yêu cầu và tiến độ đề ra. Trong quá trình triển khai thực hiện, nếu có vướng mắc kịp thời phản ánh về Ủy ban nhân dân xã (qua Phòng Văn hóa - Xã hội) để được hướng đẫn, giải quyết./. Nơi nhận: TM. ỦY BAN NHÂN DÂN hội xã;"
+    ]
+  },
+  "10660": {
+    "name": "Ái Quốc",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10675": {
+    "name": "Kinh Môn",
+    "platform": "vnpt",
+    "documents": 11,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10678": {
+    "name": "Bắc An Phụ",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10705": {
+    "name": "Nam An Phụ",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10714": {
+    "name": "Nhị Chiểu",
+    "platform": "vnpt",
+    "documents": 8,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 52,
+    "unread_clauses": []
+  },
+  "10726": {
+    "name": "Phạm Sư Mạnh",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10729": {
+    "name": "Trần Liễu",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10744": {
+    "name": "Nguyễn Đại Năng",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 10,
+    "unread_clauses": []
+  },
+  "10750": {
+    "name": "Phú Thái",
+    "platform": "vnpt",
+    "documents": 11,
+    "files": 5,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 20,
+    "unread_clauses": []
+  },
+  "10756": {
+    "name": "Lai Khê",
+    "platform": "vnpt",
+    "documents": 7,
+    "files": 7,
+    "scanned_files": 1,
+    "best_evidence": "plan",
+    "rows": 25,
+    "unread_clauses": [
+      "4.3. Sắp xếp, sáp nhập một phần diện tích còn lại của thôn Tân Hưng (1,1 ha, 27 hộ gia đình, 56 nhân khẩu) với thôn Phạm Xá 1 và thôn Phạm Xá 2, để thành lập Thôn mới với tên gọi thôn Phạm Xá (Tổng số hộ gia đình sau sáp nhập 972 hộ; 3.113 nhân khẩu, diện tích 257 ha ).",
+      "4.7. Sắp xếp, sáp nhập một phần diện tích, dân số còn lại của thôn Thượng Đỗ 1 vào thôn Vũ Xá để thành lập thôn Vũ Xá (Tổng số hộ gia đình sau sáp nhập 536 hộ; 1.736 nhân khẩu, diện tích 122 ha). (Chi tiết có phụ lục 02 gửi kèm)",
+      "1. Thành lập thôn Việt Hưng trên cơ sở sắp xếp, sáp nhập toàn bộ diện tích tự nhiên (103 ha), quy mô hộ gia đình (295 hộ, 934 nhân khẩu) của thôn Phương Khê với toàn bộ diện tích tự nhiên (135 ha), quy mô hộ gia đình (524 hộ, 1.596 nhân khẩu) của thôn Cam Đông (Tổng sô hộ gia đình sau sáp nhập 819 hộ; 2.530 nhân khẩu, diện tích 238 ha). Nhà Văn hóa thôn Cam Đông (cãi). Tây giáp thôn Cam Thượng; phía Bắc giáp sông Kinh Môn, phía Nam giáp thôn Phương Duệ (xã Phú Thái).",
+      "2. Thành lập thôn Vang Phan trên cơ sở sắp xếp, sáp nhập một phần diện tích tự nhiên của thôn Tân Hưng (điện tích 25,9 ha, 159 hộ gia đình, 642 nhân Si khẩu) với toàn bộ diện tích tự nhiên (96 ha), quy mô hộ gia đình (403 hộ, 1.313 +} ? kẻ , “ x“ nhân khẩu) của thôn Vang Phan (Tông số hộ gia đình sau sáp nhập 562 hộ; 1.955 ý nhân khẩu, diện tích 122 ha). Nhà Văn hóa thôn Vang Phan (cũ). phía Tây giáp thôn Xuân Mang, phía Nam giáp Quôc lộ 5A; phía Bắc giáp thôn Tuân Hưng (sau sắp xêp).",
+      "3. Thành lập thôn Phạm Xá trên cơ sở sắp xếp, sáp nhập một phần diện tích tự nhiên (01 ha), quy mô hộ gia đình (27 hộ, 56 nhân khẩu) của thôn Tân Hưng với toàn bộ diện tích tự nhiên (130,6 ha), quy mô hộ gia đình (474 hộ, 1.513 nhân khẩu) của thôn Phạm Xá I1 và toàn bộ diện tích tự nhiên (126 ha), quy mô hộ gia đình (471 hộ, 1.544 nhân khẩu) của thôn Phạm Xá 2 (Tổng số hộ gia đình sau sáp nhập 972 hộ; 3.1 13 nhân khẩu, điện tích 257 ha). Nhà Văn hóa thôn Phạm Xá 2 (cũ). thôn Xuân Mang, phía Bắc giáp Vang Phan, phía Nam giáp Sông Rạng.",
+      "4. Thành lập thôn Tuấn Hưng trên cơ sở sắp xếp, sáp nhập toàn bộ diện tích tự nhiên (90 ha), quy mô hộ gia đình (423 hộ, 1.357 nhán kháu) của thôn An Bình với toàn bộ diện tích tự nhiên (97 ha), quy mô hộ gia đình (477 hộ, 1.458 nhân khẩu) thôn Bùng Dựa (Tông số hộ gia đình sau sáp nhập 900 hộ; 2.815 nhân khẩu, diện tích 187 ha). Nhà Văn hóa thôn An Bình (cũ). thôn Xuân Mang, phía Bắc giáp Khu Công nghiệp Kim Thành; phía Nam giáp thôn Vang Phan.",
+      "5. Thành lập thôn Thượng Đỗ trên cơ sở sắp xếp, sáp nhập phần lớn diện tích tự nhiên (93 ha), quy mô hộ gia đình (461 hộ, 1.537 nhân khẩu, của thôn Thượng Đỗ 1 với toàn bộ diện tích tự nhiên (106,27 ha), quy mô hộ gia đình (554 hộ, nhân khẩu 1.745 nhân khẩu) của thôn Thượng Đỗ 2 (Tổng số hộ gia đình sau sáp nhập 1.015 hộ; 3.282 nhân khẩu, diện tích 199,27 ha). Nhà Văn hóa thôn Thượng Đồ 1 (cñ). phía Tây giáp thôn Giữa, thôn Bắc; phía Bắc giáp đê sông Kinh Môn, phía Nam giáp thôn Lai Khê, thôn Thanh Liên, thôn Vũ Xá.",
+      "6. Thành lập thôn Thượng Vũ trên cơ sở sắp xếp, sáp nhập toàn bộ diện tích tự nhiên (105 ha), quy mô hộ gia đình (257 hộ, 893 nhân khẩu) của thôn Bộ Hỗ với toàn bộ diện tích tự nhiên (98 ha), quy mô hộ gia đình (506 hộ, 1.6861 nhân khẩu) của thôn Thắng Yên (Tổng sô hộ gia đình sau sáp nhập 765 hộ; 2.754 nhân khẩu, diện tích 203 ha). Nhà Văn hóa thôn Thăng Yên (cũ). thôn Giữa, thôn Đông, phía Bắc giáp thôn Thượng Đỗ (sau sắp xếp) và đê sông Kinh Môn, phía Nam giáp KCN Kim Thành.",
+      "7. Thành lập thôn Vũ Xá trên cơ sở sắp xếp, sáp nhập phần còn lại diện tích tự nhiên (13 ha), quy mô hộ gia đình (64 hộ, 154 nhân khẩu) của thôn Thượng Đỗ 1 với toàn bộ diện tích tự nhiên q09 ha), quy mô hộ gia đình (472 hộ, 1.582 nhân khẩu) của thôn Vũ Xá ( Tổng số hộ gia đình sau sắp xếp 536 hộ; 1.736 nhân khẩu, diện tích 122 ha). Nhà Văn hóa thôn Vũ Xá (cũ). đê sông Kinh Môn; phía Bắc giáp đê sông Kinh Môn; phía Nam giáp thôn Thanh Liên. (Có phụ lục 01 kèm theo) Sau khi sắp xếp, tô chức lại các thôn, xã Lai Khê có 18 thôn (giảm 06 thôn), trong đó 07 thôn hình thành sau sắp xếp theo quy định tại Điều này và 11 thôn không thực hiện sắp xếp là: thôn Quyết Tâm, thôn Hợp Nhất, thôn Minh Thành, thôn Thanh Liên, thôn Lai Khê, thôn Tường Vu, thôn Bắc, thôn Giữa, thôn Đông, thôn Xuân Mang và thôn Cam Thượng (có phụ lục 2 kèm theo)."
+    ]
+  },
+  "10792": {
+    "name": "An Thành",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10804": {
+    "name": "Kim Thành",
+    "platform": "vnpt",
+    "documents": 8,
+    "files": 18,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10813": {
+    "name": "Thanh Hà",
+    "platform": "vnpt",
+    "documents": 7,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10816": {
+    "name": "Hà Bắc",
+    "platform": "vnpt",
+    "documents": 16,
+    "files": 12,
+    "scanned_files": 2,
+    "best_evidence": "resolution",
+    "rows": 36,
+    "unread_clauses": [
+      "2. Sáp nhập toàn bộ diện tích tự nhiên, quy mô dân số của thôn Đồng Hởi và toàn bộ diện tích tự nhiên, quy mô dân số của thôn Hải Hộ; thành lập thôn mới có tên gọi là thôn Đồng Hải.",
+      "2. Sắp xếp, tổ chức lại thôn Đồng Hởi (có diện tích tự nhiên 6,40 ha; 387 hộ gia đình, 1.269 nhân khẩu) và thôn Hải Hộ (có diện tích tự nhiên 4,18 ha; 234 hộ gia đình, 762 nhân khẩu) thành thôn mới có tên gọi là thôn Đồng Hải. Sau sắp xếp, tổ chức lại, thôn Đồng Hải có diện tích tự nhiên 10,58 ha; 621 hộ gia đình, 2.031 nhân khẩu. Vị trí địa lý, ranh giới: phía Đông giáp với thôn Nam Vang, phía Tây giáp Phường Ái Quốc, phía Nam giáp với thôn Hải Yến và thôn Cam Lộ, phía Bắc giáp với thôn Đoài.",
+      "1.2. Sáp nhập thôn Đồng Hởi với thôn Hải Hộ để thành lập thôn mới, dự kiến tên gọi là thôn Đồng Hải. Sau sắp xếp, Thôn Đồng Hải đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp Đống Cá vào đến nhà ông Bùi Văn Số. Chạy dọc theo rìa làng sau Nhà Văn hóa thôn Hải Hộ đến Đống Chào đi tiếp men theo sông Hởi rẽ trái dọc kênh T4 đến cầu ông Đôn. Dọc theo bờ kênh T4 đi đến bãi Táo rẽ trái sang nhà ông Phạm Văn Cách dênd trường Mầm Non Hải Hộ khu B, ngược hướng Tây Bắc đến Khu dân cư Số 4 nối tiếp đến nhà ông Bùi Như Kiều, đến cầu mới giáp thôn Nam Vang chạy men theo ½ bãi Dộc đến vườn nhà ông Bùi Như Thắm. Từ vườn nhà ông Bùi Như Thắm đến giáp vườn nhà ông Lê Văn Ninh thôn Đoài (Bãi Dộc). Từ nhà bà Đoàn Thị Hoa nối ra nhà ông Bùi Đức Hà. Quốc, phía Nam giáp với thôn Hải Yến và thôn Cam Lộ, phía Bắc giáp với thôn Đoài. làng với 5 thôn : Nam, Bắc, Đông, Đoài, Đồng Vang của xã Hồng Lạc cũ) b) Lý do sắp xếp, tổ chức lại: có 01 thôn quy mô từ 59%, có 01 thôn quy mô dân số 97% số hộ gia đình; sau sáp nhập quy mô dân số của thôn Đồng Hải đạt 155% so với quy mô số hộ gia đình theo quy định. 2 thôn Đồng Hởi và thôn Hải Hộ có vị trí địa lý liền kề nhau. Sau khi sáp nhập quy mô dân số không quá lớn, thuận tiện cho việc quản lý và điều hành. Người dân 2 thôn cùng tiếp giáp trên tuyến đường Hồng Lạc Sau sáp nhập phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Trưởng ban Công tác mặt trận; 01 Bí thư chi bộ kiêm Trưởng thôn, 01 Trưởng thôn và 01 Trưởng ban Công tác mặt trận. trong đó: 01 Bí thư Chi bộ, 01 Trưởng thôn; 01 Trưởng ban Công tác mặt trận. Xã Hà Bắc là địa bàn thuộc tỉnh Hải Dương, theo quy định tại Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương số người hoạt động trực tiếp tại thôn Đồng Hởi và thôn Hải Hộ cụ thể: Thôn đội trưởng: 01 người danh, dôi dư 0 người, trong đó: 01 Phó Trưởng thôn, 01 Thôn đội trưởng.",
+      "- Sáp nhập toàn bộ diện tích, quy mô dân số của thôn Đồng Hởi và thôn Hải Hộ để thành lập thôn mới có tên gọi là Đồng Hải. Diện tích tự nhiên 10,58ha; có 621 hộ với 2.031 nhân khẩu. 3,47% không đồng ý. Không có ý kiến khác.",
+      "1.2. Sáp nhập thôn Đồng Hởi với thôn Hải Hộ để thành lập thôn mới, dự kiến tên gọi là thôn Đồng Hải. Sau sắp xếp, Thôn Đồng Hải đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: có 01 thôn quy mô từ 59%, có 01 thôn quy mô dân số 97% số hộ gia đình; sau sáp nhập quy mô dân số của thôn Đồng Hải đạt 155% so với quy mô số hộ gia đình theo quy định. 2 thôn Đồng Hởi và thôn Hải Hộ có vị trí địa lý liền kề nhau. Sau khi sáp nhập quy mô dân số không quá lớn, thuận tiện cho việc quản lý và điều hành. Người dân 2 thôn cùng tiếp giáp trên tuyến đường Hồng Lạc - Tân Việt khá thuận tiện cho phát triển Kinh tế - xã hội tại địa phương. Sau sáp nhập phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Xã Hà Bắc là địa bàn thuộc tỉnh Hải Dương, theo quy định tại Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương số người hoạt động trực tiếp tại thôn Đồng Hởi và thôn Hải Hộ cụ thể:",
+      "1.2. Sáp nhập thôn Đồng Hởi với thôn Hải Hộ để thành lập thôn mới, dự kiến tên gọi là thôn Đồng Hải. Sau sắp xếp, Thôn Đồng Hải đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp Đống Cá vào đến nhà ông Bùi Văn Số. Chạy dọc theo rìa làng sau Nhà Văn hóa thôn Hải Hộ đến Đống Chào đi tiếp men theo sông Hởi rẽ trái dọc kênh T4 đến cầu ông Đôn. Dọc theo bờ kênh T4 đi đến bãi Táo rẽ trái sang nhà ông Phạm Văn Cách dênd trường Mầm Non Hải Hộ khu B, ngược hướng Tây Bắc đến Khu dân cư Số 4 nối tiếp đến nhà ông Bùi Như Kiều, đến cầu mới giáp thôn Nam Vang chạy men theo ½ bãi Dộc đến vườn nhà ông Bùi Như Thắm. Từ vườn nhà ông Bùi Như Thắm đến giáp vườn nhà ông Lê Văn Ninh thôn Đoài (Bãi Dộc). Từ nhà bà Đoàn Thị Hoa nối ra nhà ông Bùi Đức Hà. Quốc, phía Nam giáp với thôn Hải Yến và thôn Cam Lộ, phía Bắc giáp với thôn Đoài. làng với 5 thôn : Nam, Bắc, Đông, Đoài, Đồng Vang của xã Hồng Lạc cũ) b) Lý do sắp xếp, tổ chức lại: có 01 thôn quy mô từ 59%, có 01 thôn quy mô dân số 97% số hộ gia đình; sau sáp nhập quy mô dân số của thôn Đồng Hải đạt 155% so với quy mô số hộ gia đình theo quy định. 2 thôn Đồng Hởi và thôn Hải Hộ có vị trí địa lý liền kề nhau. Sau khi sáp nhập quy mô dân số không quá lớn, thuận tiện cho việc quản lý và điều hành. Người dân 2 thôn cùng tiếp giáp trên tuyến đường Hồng Lạc Sau sáp nhập phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Trưởng ban Công tác mặt trận; 01 Bí thư chi bộ kiêm Trưởng thôn, 01 Trưởng thôn và 01 Trưởng ban Công tác mặt trận. trong đó: 01 Bí thư Chi bộ, 01 Trưởng thôn; 01 Trưởng ban Công tác mặt trận. Xã Hà Bắc là địa bàn thuộc tỉnh Hải Dương, theo quy định tại Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương số người hoạt động trực tiếp tại thôn Đồng Hởi và thôn Hải Hộ cụ thể: Thôn đội trưởng: 01 người danh, dôi dư 0 người, trong đó: 01 Phó Trưởng thôn, 01 Thôn đội trưởng."
+    ]
+  },
+  "10837": {
+    "name": "Nam Đồng",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10843": {
+    "name": "Hà Nam",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10846": {
+    "name": "Hà Tây",
+    "platform": "vnpt",
+    "documents": 6,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10882": {
+    "name": "Hà Đông",
+    "platform": "vnpt",
+    "documents": 8,
+    "files": 6,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 32,
+    "unread_clauses": [
+      "1. Sắp xếp, tổ chức lại 16 thôn trên địa bàn xã Hà Đông thành 08 thôn, cụ thể:"
+    ]
+  },
+  "10888": {
+    "name": "Cẩm Giang",
+    "platform": "vnpt",
+    "documents": 12,
+    "files": 17,
+    "scanned_files": 1,
+    "best_evidence": "resolution",
+    "rows": 28,
+    "unread_clauses": [
+      "4.1.1. Sáp nhập các thôn Chợ Giằng (336 hộ), thôn Thạch Lam (184 hộ), thôn Cẩm Giàng Ga (235 hộ) để thành lập thôn mới, dự kiến tên gọi là thôn Cẩm Giàng Ga đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp 1 Nghị quyết số 15/2023/NQ-HĐND và Nghị quyết số 09/2024/NQ-HĐND của HĐND thành phố Hải Phòng; Nghị quyết số 26/2023/NQ-HĐND của HĐND tỉnh Hải Dương. b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 46% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn. thôn (có 02 Bí thư chi bộ kiêm trưởng thôn); 03 Trưởng ban Công tác mặt trận (có 01 Trưởng Ban công tác mặt trận thôn thôn Thạch Lam kiêm nhiệm). người; Trưởng thôn: 01 người; Trưởng ban CTMT thôn: 01 người; dôi dư 03 người (do có 01 Trưởng Ban công tác mặt trận thôn thôn Thạch Lam kiêm nhiệm là Công chức Trung tâm phục vụ hành chính công không thuộc diện giải quyết chế độ sau sắp xếp), trong đó: 02 Bí thư Chi bộ; 02 Trưởng ban Công tác mặt trận. không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. chí thôn đội trưởng thôn Chợ Giàng do đồng chí Bí thư chi bộ kiêm nhiệm). trưởng, dôi dư 0 người.",
+      "4.1.2. Sáp nhập thôn Kim Quan (236 hộ), thôn Nguyên Khê (218 hộ) để hình thành thôn mới, dự kiến tên gọi là thôn Kim Giang đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: 02 thôn liền kề nhau, có quy mô từ 45% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn chi bộ thôn Nguyên Khê đang là Công chức Văn phòng Đảng ủy), 02 Trưởng thôn; 02 Trưởng ban Công tác mặt trận. 01 người, Trưởng thôn 01 người, Trưởng ban CTMT thôn 01 người; dôi dư 02 người (do có 01 Bí thư chi bộ thôn Nguyên Khê đang là Công chức Văn phòng Đảng ủy không thuộc diện giải quyết chế độ sau sắp xếp), trong đó: 01 Bí thư Chi bộ, 01 Trưởng thôn; 01 Trưởng ban Công tác mặt trận. không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng (đảm bảo số lượng quy định).",
+      "4.1.3. Sáp nhập thôn La A (378 hộ), La B (251 hộ), Tú La (185 hộ) để hình thành thôn mới, dự kiến tên gọi là thôn Trữ La đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 46% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn, thôn; 03 Trưởng ban Công tác mặt trận. người. Trưởng thôn: 01 người, Trưởng ban CTMT thôn: 01 người; dôi dư 04 người. không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng; dôi dư 02 người. công tác đối với 02 người trực tiếp tham gia hoạt động ở thôn dôi dư do sắp xếp thôn.",
+      "4.1.4. Sáp nhập các thôn Thích Lỗi (187 hộ), thôn Lũng (195 hộ), thôn Kinh Nguyên (193 hộ) để hình thành thôn mới, dự kiến tên gọi là thôn Nam Thạch đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 46% đến dưới 50% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn, Trưởng ban Công tác mặt trận), 03 Trưởng thôn (01Trưởng thôn là Công chức Trung tâm phục vụ hành chính công). người; Trưởng thôn 01 người, Trưởng ban CTMT thôn 01 người; dôi dư 02 người (do có 01 Trưởng thôn Thích Lỗi đang là Công chức Trung tâm phục vụ hành chính công không thuộc diện giải quyết chế độ sau sắp xếp). không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng; dôi dư 01 người. công tác đối với 01 người trực tiếp tham gia hoạt động ở thôn dôi dư do sắp xếp thôn.",
+      "4.1.5. Sáp nhập các thôn 1 (318 hộ), thôn 2 (290 hộ), thôn 3 (313 hộ) để hình thành thôn mới, dự kiến tên gọi là thôn Cẩm Sơn đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 72% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn thư chi bộ kiêm trưởng ban CTMT thôn), 03 Trưởng thôn; 02 Trưởng ban Công tác mặt trận. người, Trưởng thôn 01 người, Trưởng ban CTMT thôn 01 người; dôi dư 05 người. không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng, dôi dư 01 người. công tác đối với 01 người trực tiếp tham gia hoạt động ở thôn dôi dư do sắp xếp thôn.",
+      "4.1.6. Sáp nhập các thôn An Điềm A (329 hộ), thôn Tân An (246 hộ), thôn An Điềm B (207 hộ), để hình thành thôn mới, dự kiến tên gọi là thôn An Điềm đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp nghiệp thôn Bằng Quân. b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 51% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn. thôn Bí thư chi bộ kiêm Trưởng ban CTMT), 03 Trưởng thôn; 01 Trưởng ban Công tác mặt trận. người; Trưởng thôn 01 người, Trưởng ban CTMT thôn 01 người; dôi dư 04 người. không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng. dư 01 người. tác đối với 01 người trực tiếp tham gia hoạt động ở thôn dôi dư do sắp xếp thôn.",
+      "4.1.7. Sáp nhập các thôn An Tân (166 hộ), thôn Đức Trạch (294 hộ) để hình thành thôn mới, dự kiến tên gọi là thôn Đức An đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: 02 thôn liền kề nhau, có quy mô từ 41% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn. Trưởng ban công tác mặt trận; 01 Bí thôn An Tân đang là Công chức phòng Văn hóa - Xã hội), 02 Trưởng thôn; 01 Trưởng ban Công tác mặt trận. người; Trưởng thôn 01 người, Trưởng ban CTMT thôn 01 người; dôi dư 01 người (do có 01 Bí thư thôn An Tân đang là Công chức phòng Văn hóa - Xã hội không thuộc diện giải quyết chế độ sau sắp xếp). không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng (không có dôi dư).",
+      "4.1.8. Sáp nhập các thôn Ngọc Lâu (333 hộ), thôn Quý Khê (276 hộ), thôn Phí Xá (316 hộ) để hình thành thôn mới, dự kiến tên gọi là thôn Cẩm Hoàng đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 69% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn. thư chi bộ kiêm trưởng ban CTMT thôn, 01 Bí thư chi bộ kiêm trưởng thôn); 02 Trưởng thôn, 01 Trưởng ban Công tác mặt trận. người; Trưởng thôn 01 người, Trưởng ban CTMT thôn 01 người; dôi dư 03 người. không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng 03 người). trưởng, dôi dư 03 người. công tác đối với 03 người trực tiếp tham gia hoạt động ở thôn dôi dư do sắp xếp thôn. (Phương án cụ thể kèm theo Phụ lục 4 kèm theo).",
+      "2.1. Thành lập 08 thôn mới trên cơ sở sáp nhập, tổ chức lại, gồm: Thôn Cẩm Giàng Ga, thôn Kim Giang, thôn Trữ La, thôn Nam Thạch, thôn Cẩm Sơn, thôn An Điềm, thôn Đức Tân và thôn Cẩm Hoàng."
+    ]
+  },
+  "10891": {
+    "name": "Tứ Minh",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10903": {
+    "name": "Cẩm Giàng",
+    "platform": "vnpt",
+    "documents": 12,
+    "files": 17,
+    "scanned_files": 1,
+    "best_evidence": "resolution",
+    "rows": 28,
+    "unread_clauses": [
+      "4.1.1. Sáp nhập các thôn Chợ Giằng (336 hộ), thôn Thạch Lam (184 hộ), thôn Cẩm Giàng Ga (235 hộ) để thành lập thôn mới, dự kiến tên gọi là thôn Cẩm Giàng Ga đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp 1 Nghị quyết số 15/2023/NQ-HĐND và Nghị quyết số 09/2024/NQ-HĐND của HĐND thành phố Hải Phòng; Nghị quyết số 26/2023/NQ-HĐND của HĐND tỉnh Hải Dương. b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 46% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn. thôn (có 02 Bí thư chi bộ kiêm trưởng thôn); 03 Trưởng ban Công tác mặt trận (có 01 Trưởng Ban công tác mặt trận thôn thôn Thạch Lam kiêm nhiệm). người; Trưởng thôn: 01 người; Trưởng ban CTMT thôn: 01 người; dôi dư 03 người (do có 01 Trưởng Ban công tác mặt trận thôn thôn Thạch Lam kiêm nhiệm là Công chức Trung tâm phục vụ hành chính công không thuộc diện giải quyết chế độ sau sắp xếp), trong đó: 02 Bí thư Chi bộ; 02 Trưởng ban Công tác mặt trận. không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. chí thôn đội trưởng thôn Chợ Giàng do đồng chí Bí thư chi bộ kiêm nhiệm). trưởng, dôi dư 0 người.",
+      "4.1.2. Sáp nhập thôn Kim Quan (236 hộ), thôn Nguyên Khê (218 hộ) để hình thành thôn mới, dự kiến tên gọi là thôn Kim Giang đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: 02 thôn liền kề nhau, có quy mô từ 45% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn chi bộ thôn Nguyên Khê đang là Công chức Văn phòng Đảng ủy), 02 Trưởng thôn; 02 Trưởng ban Công tác mặt trận. 01 người, Trưởng thôn 01 người, Trưởng ban CTMT thôn 01 người; dôi dư 02 người (do có 01 Bí thư chi bộ thôn Nguyên Khê đang là Công chức Văn phòng Đảng ủy không thuộc diện giải quyết chế độ sau sắp xếp), trong đó: 01 Bí thư Chi bộ, 01 Trưởng thôn; 01 Trưởng ban Công tác mặt trận. không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng (đảm bảo số lượng quy định).",
+      "4.1.3. Sáp nhập thôn La A (378 hộ), La B (251 hộ), Tú La (185 hộ) để hình thành thôn mới, dự kiến tên gọi là thôn Trữ La đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 46% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn, thôn; 03 Trưởng ban Công tác mặt trận. người. Trưởng thôn: 01 người, Trưởng ban CTMT thôn: 01 người; dôi dư 04 người. không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng; dôi dư 02 người. công tác đối với 02 người trực tiếp tham gia hoạt động ở thôn dôi dư do sắp xếp thôn.",
+      "4.1.4. Sáp nhập các thôn Thích Lỗi (187 hộ), thôn Lũng (195 hộ), thôn Kinh Nguyên (193 hộ) để hình thành thôn mới, dự kiến tên gọi là thôn Nam Thạch đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 46% đến dưới 50% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn, Trưởng ban Công tác mặt trận), 03 Trưởng thôn (01Trưởng thôn là Công chức Trung tâm phục vụ hành chính công). người; Trưởng thôn 01 người, Trưởng ban CTMT thôn 01 người; dôi dư 02 người (do có 01 Trưởng thôn Thích Lỗi đang là Công chức Trung tâm phục vụ hành chính công không thuộc diện giải quyết chế độ sau sắp xếp). không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng; dôi dư 01 người. công tác đối với 01 người trực tiếp tham gia hoạt động ở thôn dôi dư do sắp xếp thôn.",
+      "4.1.5. Sáp nhập các thôn 1 (318 hộ), thôn 2 (290 hộ), thôn 3 (313 hộ) để hình thành thôn mới, dự kiến tên gọi là thôn Cẩm Sơn đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 72% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn thư chi bộ kiêm trưởng ban CTMT thôn), 03 Trưởng thôn; 02 Trưởng ban Công tác mặt trận. người, Trưởng thôn 01 người, Trưởng ban CTMT thôn 01 người; dôi dư 05 người. không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng, dôi dư 01 người. công tác đối với 01 người trực tiếp tham gia hoạt động ở thôn dôi dư do sắp xếp thôn.",
+      "4.1.6. Sáp nhập các thôn An Điềm A (329 hộ), thôn Tân An (246 hộ), thôn An Điềm B (207 hộ), để hình thành thôn mới, dự kiến tên gọi là thôn An Điềm đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp nghiệp thôn Bằng Quân. b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 51% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn. thôn Bí thư chi bộ kiêm Trưởng ban CTMT), 03 Trưởng thôn; 01 Trưởng ban Công tác mặt trận. người; Trưởng thôn 01 người, Trưởng ban CTMT thôn 01 người; dôi dư 04 người. không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng. dư 01 người. tác đối với 01 người trực tiếp tham gia hoạt động ở thôn dôi dư do sắp xếp thôn.",
+      "4.1.7. Sáp nhập các thôn An Tân (166 hộ), thôn Đức Trạch (294 hộ) để hình thành thôn mới, dự kiến tên gọi là thôn Đức An đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: 02 thôn liền kề nhau, có quy mô từ 41% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn. Trưởng ban công tác mặt trận; 01 Bí thôn An Tân đang là Công chức phòng Văn hóa - Xã hội), 02 Trưởng thôn; 01 Trưởng ban Công tác mặt trận. người; Trưởng thôn 01 người, Trưởng ban CTMT thôn 01 người; dôi dư 01 người (do có 01 Bí thư thôn An Tân đang là Công chức phòng Văn hóa - Xã hội không thuộc diện giải quyết chế độ sau sắp xếp). không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng (không có dôi dư).",
+      "4.1.8. Sáp nhập các thôn Ngọc Lâu (333 hộ), thôn Quý Khê (276 hộ), thôn Phí Xá (316 hộ) để hình thành thôn mới, dự kiến tên gọi là thôn Cẩm Hoàng đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: 03 thôn liền kề nhau, có quy mô từ 69% đến dưới 100% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn. thư chi bộ kiêm trưởng ban CTMT thôn, 01 Bí thư chi bộ kiêm trưởng thôn); 02 Trưởng thôn, 01 Trưởng ban Công tác mặt trận. người; Trưởng thôn 01 người, Trưởng ban CTMT thôn 01 người; dôi dư 03 người. không chuyên trách dôi dư sau sắp xếp thôn, thực hiện giải quyết chế độ, chính sách theo quy định tại Nghị định số 154/2025/NĐ-CP của Chính phủ về tinh giản biên chế và các quy định pháp luật có liên quan. trưởng 03 người). trưởng, dôi dư 03 người. công tác đối với 03 người trực tiếp tham gia hoạt động ở thôn dôi dư do sắp xếp thôn. (Phương án cụ thể kèm theo Phụ lục 4 kèm theo).",
+      "2.1. Thành lập 08 thôn mới trên cơ sở sáp nhập, tổ chức lại, gồm: Thôn Cẩm Giàng Ga, thôn Kim Giang, thôn Trữ La, thôn Nam Thạch, thôn Cẩm Sơn, thôn An Điềm, thôn Đức Tân và thôn Cẩm Hoàng."
+    ]
+  },
+  "10909": {
+    "name": "Tuệ Tĩnh",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 3,
+    "scanned_files": 1,
+    "best_evidence": "plan",
+    "rows": 8,
+    "unread_clauses": []
+  },
+  "10930": {
+    "name": "Mao Điền",
+    "platform": "vnpt",
+    "documents": 18,
+    "files": 10,
+    "scanned_files": 4,
+    "best_evidence": "resolution_ocr",
+    "rows": 2,
+    "unread_clauses": [
+      "1.1. Sáp nhập thôn Phúc B gồm 406 hộ gia đình, 1469 nhân khẩu và Phúc A gồm 599 hộ gia đình, 2156 nhân khẩu hình thành thôn mới, dự kiến như sau: a) Tên gọi của thôn mới: Thôn Câm Phúc. Chùa, 02 sân thê thao. b) Lý do sắp xếp, tổ chức lại: hộ (149,75% quy mô) đều đạt quy mô theo quy định, tuy nhiên để có quy mô tầm cỡ và phát triển trong tương lai, lịch sử hai thôn trước đây là một thôn, hiện tại hai thôn ` liền kề, phù hợp về nhiêu mặt chung phong tục truyền thống, chung tín ngưỡng thờ cúng nhân vật lịch sử Việt Nam là: Hưng Đạo Đại Vương Trân Quôc Tuân, hàng năm tổ chức Lễ hội truyền thống đều tổ chức Lễ rước, Lễ Tế giữa hai làng. Có nhiều người dân Phúc B kết hôn và sinh sống tại thôn Phúc A và ngược lại. địa lý gần nhau thuận tiện giao lưu kinh tế, văn hoá. văn hoá, sân vận động, điện, đường. ›.# — 2è hệ thống đường, điện và các công trình xây dựng của thôn cũ thì khu HârÈcđ đó tiếp tục sử dụng đồng thời thanh quyết toán (nếu như chưa trả hết nợ). toàn thôn thì cả thôn bàn bạc thực hiện. Đôi với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thông đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện. ©) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tô phố và người tham gia hoại động trực tiếp ở thôn Trưởng thôn; 01 Trưởng ban Công tác mặt trận. Sau sắp xếp dự kiến bế trí 03 chức danh: Bí thư chỉ bộ, Trưởng thôn, Trưởng ban Công tác Mặt trận; Dôi dư 01 người, trong đó: 01 Trưởng ban Công tác mặt trận đã hết tuôi bố trí, đề xuất giải quyết chế độ theo Nghị định 154/2025 của Chính Phủ. xếp theo quy định hiện hành, bảo đảm tinh gọn, hiệu quả.",
+      "1.2. Sáp nhập thôn Vũ Xá gồm 251 hộ gia đình, 964 nhân khẩu với thôn Lê Xá gồm 545 hộ gia đình 2016 nhân khẩu, hình thành thôn mới, dự kiến như sau: a) Tên gọi của thôn mới: Thôn Lê Vũ. Chùa, 02 sân thể thao. b) Lý do sắp xếp, tổ chức lại: với thôn Lê Xá 545 hộ (đạt 136,25% quy mô), hai thôn liền kê, phù hợp vê nhiêu mặt chung phong tục truyền thống, chung tín ngưỡng thờ cúng nhân vật lịch sử Việt Nam là: Đông Lâm Thái uý và Ngọc Hoa Công chúa, hàng năm tô chức Lê hội truyền thống đều tổ chức Lễ rước, Lễ Tế giữa hai làng. Có nhiều người dân Vũ Xá kết hôn và sinh sống tại thôn Lê Xá và ngược lại. văn hoá, sân vận động, điện, đường, ...: trình công cộng như nhà bà PŠi với nhà văn hóa, sân vận động của thôn cũ vẫn sử dụng sinh hoạt của rờ/dân khu dân cư cũ. s¿^ 4©Vê hệ thống đường, điện và các công trình xây dựng của thôn cũ thì khu ⁄áo tiếp tục sử dụng đông thời thanh quyết toán (nêu như chưa trả hêt nợ). Chăm, trang bị hệ thống đèn đường; xây dựng kế hoạch quy hoạch đất dãn dân nhằm sớm nối liền 02 thôn. toàn thôn thì cả thôn bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện. c) Thực trạng và phương án bồ trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoại động trực tiếp ở thôn Trưởng thôn; 01 Trưởng ban Công tác mặt trận. Sau sắp xếp dự kiến bố trí 03 chức danh: Bí thư chi bộ, Trưởng thôn, Trưởng ban Công tác Mặt trận; Dôi dư 01 người, trong đó: 01 Trưởng ban Công tác mặt trận đã hết tuổi bố trí, đề xuất giải quyết chế độ theo Nghị định 154/2025 của Chính Phủ hoặc xem xét phương án nêu nhân sự có nguyện vọng tiếp tục công tác. xếp theo quy định hiện hành, bảo đảm tinh gọn, hiệu quả.",
+      "1.3. Sáp nhập thôn thôn Tân Cờ gồm 444 hộ gia đình, 1562 nhân khẩu và Phúc Cầu gồm 435 hộ gia đình, 1577 nhân khẩu hình thành thôn mới, dự kiến như sau: a) Tên gọi của thôn mới: thôn Phúc Cầu: Tên có lâu đời, 2 thôn trước đây là tách ra từ 1 thôn (Phúc Cầu — Tân Hoà), hiện nay địa bàn thôn Tân Cờ vẫn còn nhà thờ mang tên Giáo họ Phúc Cầu (thuộc Tổng Phúc Cầu, huyện Đường An, Phủ Thượng Hồng, Trấn Hải Dương) là vùng đất có lịch sử văn hoá lâu đời được sử sách ghi lại. (theo sách Làng xã Việt Nam thế kỷ XXI Chùa, 01 nhà thờ giáo họ thiên chúa giáo, 01 sân thê thao. ý do sắp xếp, tổ chức lại: ÿ ôn Phúc Câu có 435 hộ (108,75% quy mô), thôn Tân Cờ 444 hộ ( đạt 111% 18 , đều đạt tiêu chuân về quy mô, tuy nhiên hai thôn liên kê, lịch sử trước đây thöấ Tân Hoà cũ tách ra từ thôn Phúc Cầu, phù hợp về nhiêu mặt chung phong tục truyền thống, chung tín ngưỡng thờ cúng nhân vật lịch sử Việt Nam là vua An Dương Vương Thục Phán, hàng năm tổ chức Lễ hội truyền thống đều tổ chức Lễ rước, Lê Tê giữa hai làng, người dân 2 thôn có chung nhiều dòng họ và sinh sống thường trú hoà đồng, các vị trí đất đã được quy hoạch khu dân cư cạnh các thôn tăng sự liên kết. văn hoá, sân vận động, điện, đường, ...: người dân khu dân cư cũ. dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán (nếu như chưa trả hết nợ). con cá, trang bị hệ thống đèn đường; xây dựng kế hoạch triển khai thực hiện quy hoạch, đấu giá đất dãn dân nhằm sớm nỗi liên 02 thôn. toàn thôn thì cả thôn bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện. c) Thực trạng và phương án bồ trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 01 Trưởng ban Công tác mặt trận. Sau sắp xếp dự kiến bố trí 03 chức danh: Bí thư chỉ bộ, Trưởng thôn, Trưởng ban Công tác Mặt trận; Dôi dư 01 người, đề xuất giải quyết chế độ theo Nghị định 154/2025 của Chính Phủ hoặc xem xét phương án nếu nhân sự có nguyện vọng tiêp tục công tác. xếp theo quy định hiện hành, bảo đảm tinh gọn, hiệu quả.",
+      "1.4. Sáp nhập thôn Tân Kỳ gồm 170 hộ gia đình, 624 nhân khẩu vào thôn Phú Xá gồm 370 hộ gia đình 1376 nhân khẩu, cộng với diện tích và sô hộ khu đô thị Star Tân Trường hình thành thôn mới, dự kiến như sau: a) Tên gọi của thôn mới: Thôn Tân Phú. lãi Phía Tây giáp thôn Tân Phúc. Chùa, 02 sân thể thao. b) Lý do sắp xốp, tổ chức lại: mô), đều không đạt tiêu chuẩn về quy mô, hai thôn liền kề nhau, nhân dân chung sống cạnh nhau và phù hợp về nhiều mặt chung phong tục truyền thống, các khu dân cư đô thị có người dân 2 thôn xây dựng nhà cửa sống cạnh nhau hoà đồng. văn hoá, sân vận động, điện, đường, ...: người dân khu dân cư cũ. dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán (nếu như chưa trả hết nợ). trang bị hệ thống đèn đường; xây dựng kế hoạch triển khai thực hiện quy hoạch. toàn thôn thì cả thôn bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện. c) Thực trạng và phương án bồ trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phô và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 01 Trưởng ban Công tác mặt trận. Sau sắp xếp dự kiến bố trí 03 chức danh: Bí thư chi bộ, Trưởng thôn, Trưởng ban Công tác Mặt trận; Dôi dư 01 người, đề xuất giải quyết chế độ theo Nghị định 154/2025 của Chính Phủ hoặc xem xét phương án nếu nhân sự có nguyện vọng tiếp tục công tác. \"“.. Đối với người tham gia hoạt động trực tiếp ở thôn thực hiện rà soát, sắp xếp theo quy định hiện hành, bảo đảm tinh gọn, hiệu quả. -",
+      "1.5. Sáp nhập thôn Chỉ Mai gồm 342 hộ gia đình, 1240 nhân khâu và thôn Mai Trung gồm 265 hộ gia đình 950 nhân khẩu với thôn Chỉ Thành 494 hộ gia đình 1828 nhân khẩu hình thành thôn mới, dự kiến như sau: a) Tên gọi của thôn mới: Thôn Tân Trường. àWPhía Đông giáp xã Cẩm Giang. \"hía Bắc giáp xã Cẩm Giang. suxà ⁄ Phía Tây giáp xã Cẩm Giang. 2 ƒ Phía Nam giáp thôn Tràng Kỹ. Chùa, 04 sân thê thao. b) Lý do sắp xếp, tổ chức lại: thống Công giáo, vị trí địa lý gần nhau thuận tiện giao lưu kinh tế, văn hoá. văn hoá, sân vận động, điện, đường, ... người dân khu dân cư cũ. dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán (nêu như chưa trả hết nợ). _ Khi thôn mới đi vào hoạt động việc kiến thiết những vấn đề chung trong toàn thôn thì cả thôn bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện. c) Thực trạng và phương án bồ trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn Trưởng ban Công tác mặt trận. Sau sắp xếp dự kiến bố trí 03 c Trưởng ban Công tác Mặt trận; Dôi dư 03 người, đề xuất giải quyết chế độ theo Nghị định 154/2025 của Chính Phủ hoặc xem xét phương án nếu nhân sự có nguyện vọng tiếp tục công 05 nhà Văn hoá, 03 Đình, 03 hức danh: Bí thư chi bộ, Trưởng thôn, tác. xếp theo quy định hiện hành, bảo đảm tỉnh gọn, hiệu quả.",
+      "1.6. Sáp nhập thôn Một gồm 234 hộ gia đình, 761 nhân khẩu và thôn Tràng gồm 252 hộ gia đình, 852 nhân khẩu, thôn Chùa gồm 344 hộ gia đình, thôn Thượng 582 hộ 1864 nhân khấu hình thành thôn mới, dự kiến như sau: a) Tên gọi của thôn mới: Thôn Đông Phong. Phía Tây giáp thôn Cẩm Đông Phía Nam giáp Khu công nghiệp Đại An. Nhà Văn hoá đặt tại Nhà văn hoá Chùa (cũ) Chùa, 03 sân thể thao. b) Lý do sắp xếp, tổ chức lại: ¬ ¬ thuận tiện giao lưu kinh tế, văn hoá. văn hoá, sân vận động, điện, đường, ... người dân khu dân cư cũ. dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán (nêu như chưa trả hết nợ). toàn thôn thì cả thôn bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phô và người tham gia hoạt động trực tiếp ở thôn thôn, 02 Trưởng ban Công tác mặt trận. Sau sắp xếp dự kiến bố trí 03 chức danh: Bí thư chi bộ, Trưởng thôn, Trưởng ban Công tác Mặt trận; Dôi dư 05 người, đề xuất giải quyết chế độ theo Nghị định 154/2025 của Chính Phủ hoặc xem xét phương án nếu nhân sự có nguyện vọng tiếp tục công tác. xếp theo quy định hiện hành, bảo đảm tỉnh gọn, hiệu quả.",
+      "1.7. Sáp nhập thôn Trung gồm 220 hộ gia đình 709 nhân khẩu với thôn Vĩnh Lại gồm 323 hộ gia đình 1090 nhân khẩu và thôn Tỉnh Cách gồm 228 hộ gia đình 773 nhân khẩu, thôn An Lại gồm 357 hộ gia đình 1179 nhân khẩu hình thành thôn mới, hình thành thôn mới, dự kiến như sau: a) Tên gọi của thôn mới: Thôn Cẩm Đông. %%S sì \\f Phía Nam giáp xã Bình Giang và Phường Tứ Minh. siiứa v2 / Nhà Văn hoá đặt tại Nhà văn hoá thôn Tỉnh Cách (cũ) ` ST) iện tích tự nhiên của thôn mới là: 3,577 ha. Ú Cơ sở hạ tầng kinh tế - xã hội thiết yêu có: 04 nhà Văn hoá, 04 Đình, 04 Chùa, 03 sân thê thao. b) Lý do sắp xếp, tổ chức lại: giao lưu kinh tế, văn hoá. văn hoá, sân vận động, điện, đường, ...: người dân khu dân cư cũ. dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán (nêu như chưa trả hết nợ). toàn thôn thì cả thôn bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện. c) Thực trạng và phương án bồ trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn thôn, 03 Trưởng ban Công tác mặt trận. Sau sắp xếp dự kiến bố trí 03 chức danh: Bí thư chi bộ, Trưởng thôn, Trưởng ban Công tác Mặt trận; Dôi dư 06 người, đề xuất giải quyết chế độ theo Nghị định 154/2025 của Chính Phủ hoặc xem xét phương án nếu nhân sự có nguyện vọng tiếp tục công tác. xếp theo quy định hiện hành, bảo đảm tỉnh gọn, hiệu quả. (Phương án cụ thể kèm theo Phụ lục 4 kèm theo Đà án).",
+      "1.1. Sáp nhập phần lớn thôn Phúc B gồm 401 hộ gia đình, 1469 nhân khẩu và Phúc A gồm 599 hộ gia đình, 2156 nhân khẩu hình thành thôn mới, dự kiến như sau: a) Tên gọi của thôn mới: Thôn Cẩm Phúc. Chùa, 02 sân thể thao. b) Lý do sắp xếp, tổ chức lại: hộ (149,75% quy mô) đều đạt quy mô theo quy định, tuy nhiên để có quy mô tầm cỡ và phát triển trong tương lai, lịch sử hai thôn trước đây là một thôn, hiện tại hai thôn liền kề, phù hợp về nhiều mặt chung phong tục truyền thống, chung tín ngưỡng thờ cúng nhân vật lịch sử Việt Nam là: Hưng Đạo Đại Vương Trần Quốc Tuấn, hàng năm tổ chức Lễ hội truyền thống đều tổ chức Lễ rước, Lễ Tế giữa hai làng. Có nhiêu người dân Phúc B kết hôn và sinh sông tại thôn Phúc A và ngược lại. địa lý gần nhau thuận tiện giao lưu kinh tế, văn hoá. văn hoá, sân vận động, điện, đường. § à văn hóa, sân vận động của thôn cũ vẫn sử dụng sinh hoạt của cư cũ. Khi thôn mới đi vào hoạt động việc kiến thiết những vấn đề nh trong toàn thôn thì cả thôn bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 01 Trưởng ban Công tác mặt trận. Sau sắp xếp dự kiến bố trí 03 chức danh: Bí thư chỉ bộ, Trưởng thôn, Trưởng ban Công tác Mặt trận; Dôi dư 01 người, trong đó: 01 Trưởng ban Công tác mặt trận đã hết tuổi bố trí, đề xuất giải quyết chế độ theo Nehị định 154/2025 của Chính Phủ. xếp theo quy định hiện hành, bảo đảm tinh gọn, hiệu quả.",
+      "1.3. Sáp nhập thôn Tân Cờ gồm 444 hộ gia đình, 1569 nhân khẩu, một phần của thôn Phúc B gồm 05 hộ gia đình, 16 nhân khẩu và diện tích của Khu dân cư đô thị thương Mại Cẩm Phúc (thuộc phía Nam Quốc lộ 5A, nằm giáp thôn Phúc Cầu và thôn Tân Cò) với Phúc Cầu gồm 435 hộ gia đình, 1577 nhân khẩu hình thành thôn mới, dự kiến như sau: a) Tên gọi của thôn mới: thôn Tân Phúc. Chùa, 01 nhà thờ giáo họ Thiên chúa giáo, 01 sân thể thao. b) Lý do sắp xếp, tổ chức lại: dư SN tì ƒ N le) Nền ; \\ >1 Q3 \\ Ÿ) } ( ấn) R Hhủ Cầu có 435 hộ (108,75% quy mô), thôn Tân Cờ 444 hộ ( đạt 1 1 1% ủ êU/ ⁄3 lêu chuẩn về quy mô, tuy nhiên hai thôn liên kê, lịch sử trước đây Dương Vương Thục Phán, hàng năm tổ chức Lễ hội truyền thống đều tô chức Lễ rước, Lễ Tế giữa hai làng, người dân 2 thôn có chung nhiều dòng họ và sinh sống thường trú hoà đồng, các vị trí đất đã được quy hoạch khu dân cư cạnh các thôn tăng sự liên kết.",
+      "- Nhập một phần một phần của thôn Phúc B gồm 05 hộ gia đình, 16 nhân khẩu và diện tích của Khu dân cư đô thị thương Mại Cẩm Phúc (thuộc phía Nam Quốc lộ 5A, nằm giáp thôn Phúc Cầu và thôn Tân Cờ) vào thôn Tân Phúc, lý do: toàn bộ diện tích của Khu Đô thị Câm Phúc (trước dây là đất ruộng của thôn Phúc B) đã được phê duyệt nằm hoàn toàn giáp ranh với thôn Phúc Cầu và thôn Tân Cờ, 05 hộ gia đình nắm trên xóm Chùa Vít tính vào hộ khâu thôn Phúc B, số diện tích đất và 05 hộ gia đình với 16 nhân khẩu này chia tách cách biệt với thôn Phúc B bởi Quốc. lộ 5A, các hộ này cũng có ý kiến và nguyện vọng nhập về thôn mới Tân Phúc để tiện trong sinh hoạt và giao lưu Văn hoá, đồng thời gân gũi, đoàn kết với quần chúng, làng xóm giáp ranh nơi cư trú. văn hoá, sân vận động, điện, đường, ...: người dân khu dân cư cũ. dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán (nêu như chưa trả hết nợ). con cá, trang bị hệ thống đèn đường; xây dựng kế hoạch triển khai thực hiện quy hoạch, đấu giá đất dãn dân nhằm sớm nối liền 02 thôn. toàn thôn thì cả thôn bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tô phô và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 01 Trưởng ban Công tác mặt trận. Sau sắp xếp dự kiến bố trí 03 chức danh: Bí thư chi bộ, Trưởng thôn, Trưởng ban Công tác Mặt trận; Dôi dư 01 người, đề xuất giải quyết chế độ theo Nghị định 154/2025 của Chính Phủ hoặc xem xét phương án nếu nhân sự có nguyện vọng tiếp tục công tác. xếp theo quy định hiện hành, bảo đảm tinh gọn, hiệu quả. I1 ập thôn Tân Kỳ gồm 170 hộ gia đình, 624 nhân khẩu vào 370 hộ gia đình 1376 nhân khẩu, cộng với diện tích và số r Tân | THường hình thành thôn mới, dự kiến như sau: Chùa, 02 sân thê thao. b) Lý do sắp xếp, tổ chức lại: mô), đều không đạt tiêu chuẩn về quy mô, hai thôn liền kề nhau, nhân dân chung sông cạnh nhau và phù hợp về nhiều mặt chung phong tục truyền thống, các khu dân cư đô thị có người dân 2 thôn xây dựng nhà cửa sông cạnh nhau hoà đồng. văn hoá, sân vận động, điện, đường, ...: sẽ Đối với nhà văn hóa, sân vận động của thôn cũ vẫn sử dụng sinh hoạt của người dân khu dân cư cũ. dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán (nếu như chưa trả hết nợ). trang bị hệ thống đèn đường; xây dựng kế hoạch triển khai thực hiện quy hoạch. toàn thôn thì cả thôn bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện. ©) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tô phó và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 01 Trưởng ban Công tác mặt trận. Sau sắp xếp dự kiến bố trí 03 chức danh: Bí thư chỉ bộ, Trưởng thôn, Trưởng ban Công tác Mặt trận; Dôi dư 01 người, đề xuất giải quyết chế độ theo Nghị định 154/2025 của Chính Phủ hoặc xem xét phương án nêu nhân sự có nguyện vọng tiếp tục công tác. hộ gia đình 1828 nhân khẩu hình thành thôn mới, dự kiến như sau: a) Tên gọi của thôn mới: Thôn Tân Trường. Chùa, 04 sân thể thao. b) Lý do sắp xếp, tô chức lại: thống Công giáo, vị trí địa lý gân nhau thuận tiện giao lưu kinh tế, văn hoá. văn hoá, sân vận động, điện, đường, ... La Đối với nhà văn hóa, sân vận động của thôn cũ vẫn sử dụng sinh hoạt của người dân khu dân cư cũ. dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán (nếu như chưa trả hết nợ). toàn thôn thì cả thôn bàn bạc thực hiện. Đối với nâng câp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện. €) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phô và người tham gia hoạt động trực tiếp ở thôn Trưởng ban Công tác mặt trận. Sau sắp xếp dự kiến bố trí 03 chức danh: Bí thư chi bộ, Trưởng thôn, Trưởng ban Công tác Mặt trận; Dôi dư 03 người, đề xuất giải quyết chế độ theo Nghị định 154/2025 của Chính Phủ hoặc xem xét phương án nếu nhân sự có nguyện vọng tiếp tục công tác. xếp theo quy định hiện hành, bảo đảm tỉnh gọn, hiệu quả. Sử 4ì lập thôn Một gồm 234 hộ gia đình, 761 nhân khẩu và thôn s hộ gia đình, 852 nhân khẩu, thôn Chùa gồm 344 hộ gia đình, 352 hộ 1864 nhân khẩu hình thành thôn mới, dự kiến như sau: oi của thôn mới: Thôn Đông Phong. Chùa, 03 sân thể thao. b) Lý do sắp xếp, tổ chức lại: thuận tiện .ølao lưu kinh tế, văn hoá. văn hoá, sân vận động, điện, đường, ... người dân khu dân cư cũ. dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán (nếu như chưa trả hết nợ). toàn thôn thì cả thôn bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện. ©) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn thôn, 02 Trưởng ban Công tác mặt trận. Sau sắp xếp dự kiến bố trí 03 chức danh: Bí thư chỉ bộ, Trưởng thôn, Trưởng ban Công tác Mặt trận; Dôi dư 05 người, đề xuất giải quyết chế độ theo Nghị định 154/2025 của Chính Phủ hoặc xem xét phương án nêu nhân sự có nguyện vọng tiếp tục công tác. xếp theo quy định hiện hành, bảo đảm tinh gọn, hiệu quả. b|nhập thôn Trung gồm 220 hộ gia đình 709 nhân khẩu với thôn 323 \"hộ gia đình 1090 nhân khẩu và. thôn Tỉnh Cách gồm 228 Hiãnh thôn mới, hình thành thôn mới, dự kiến như sau: a) Tên gọi của thôn mới: Thôn Cẩm Đông. Chùa, 03 sân thể thao. b) Lý do sắp xếp, tổ chức lại: giao lưu kinh tế, văn hoá. văn hoá, sân vận động, điện, đường, ...: người dân khu dân cư cũ. dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán (nếu như chưa trả hết nợ). toàn thôn thì cả thôn bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện. ©) Thực trạng và 1 phương á án bồ trí, sắp xếp người hoạt động không chuyên trách ở thôn, tô phố và người tham gia hoạt động trực tiếp ở thôn thôn, 03 Trưởng ban Công tác mặt trận. Sau sắp xếp dự kiến bố trí 03 chức danh: Bí thư chỉ bộ, Trưởng thôn, Trưởng ban Công tác Mặt trận; Dôi dư 06 người, đề xuất giải quyết chế độ theo Nghị định 154/2025 của Chính Phủ hoặc xem xét phương án nếu nhân sự có nguyện vọng tiếp tục công tác. xếp theo quy định hiện hành, bảo đảm tỉnh gọn, hiệu quả. (Phương án cụ thể kèm theo Phụ lục 4 kèm theo Đề án). = 15 A X -. 67117 OI định (04 thôn, gồm: Quý Dương, Tràng Kỹ, Hoàng Hoà, Mậu Tài : 3m t7 jh Quý Dương; »~ S{ 'gia đình: 1274 hộ Nền +sế nhân khẩu: 4644 người bộ. 01 Trưởng ban Công tác Mặt trận. phó thôn. Lý do giữ ôn định, không sắp xếp, sáp nhập: Thôn có diện tích, quy mô lớn, số hộ đạt 318,5% theo quy định. Hệ thống người hoạt động ở thôn ôn định, văn hoá truyền thống và kinh tế phát triển tốt.",
+      "3. Sắp xếp thôn Tân Cờ gồm 444 hộ gia đình, 1569 nhân khẩu, một phần của thôn Phúc B gôm 05 hộ gia đình, 16 nhân khẩu và diện tích của Khu dân cư đô thị Thương mại Câm Phúc (thuộc phía Nam Quốc lộ 5A, nằm giáp thôn Phúc Cầu và thôn Tân Cờ) với Phúc Cầu gồm 435 hộ gia đình, 1577 nhân khẩu hình thành thôn mới - Tên gọi của thôn mới: thôn Tân Phúc.",
+      "4. Sắp xếp thôn Tân Kỳ gồm 170 hộ gia đình, 624 nhân khâu và thôn Phú Xá gồm 370 hộ gia đình 1376 nhân khẩu, cộng với diện tích và số hộ khu đô thị Star Tân Trường hình thành thôn mới - Tên gọi của thôn mới: Thôn Tân Phú. Đ Sắp xếp thôn Chi Mai gồm 342 hộ gia đình, 1240 nhân khâu và thôn Mai Trung gồm 265 hộ gia đình 950 nhân khẩu với thôn Chi Thành 494 hộ gia đình 1828 nhân khẩu hình thành thôn mới - Tên gọi của thôn mới: Thôn Tân Trường.",
+      "6. Sắp xếp thôn Một gồm 234 hộ gia đình, 761 nhân khẩu và thôn Tràng gồm 252 hộ gia đình, 852 nhân khẩu, thôn Chùa gồm 344 hộ gia đình 1111 hộ, thôn Thượng 582 hộ 1864 nhân khẩu hình thành thôn mới, dự kiến như sau: - Tên gọi của thôn mới: Thôn Đông Phong."
+    ]
+  },
+  "10945": {
+    "name": "Kẻ Sặt",
+    "platform": "vnpt",
+    "documents": 14,
+    "files": 13,
+    "scanned_files": 2,
+    "best_evidence": "plan",
+    "rows": 57,
+    "unread_clauses": [
+      "- Thành lập Tổ soạn thảo bảo đảm thành phần theo Điều 8 Nghị định số 61/2023/NĐ-CP; chỉ đạo xây dựng dự thảo, kế thừa có chọn lọc nội dung phù hợp của các hương ước cũ. Nhân dân trong thôn; tổ chức họp cộng đồng dân cư hoặc phát phiếu để thông qua bảo đảm tỷ lệ theo quy định. nhất 05 ngày làm việc kể từ ngày thông qua. ước; chủ trì rà soát, đánh giá hằng năm. khi có vướng mắc."
+    ]
+  },
+  "10966": {
+    "name": "Bình Giang",
+    "platform": "vnpt",
+    "documents": 9,
+    "files": 10,
+    "scanned_files": 6,
+    "best_evidence": "resolution",
+    "rows": 6,
+    "unread_clauses": [
+      "1.1. Thành lập thôn An Phú (trên cơ sở sáp nhập toàn bộ thôn An Dật và thôn Phú Bùi).",
+      "1.2. Thành lập thôn Bến Nứa (trên cơ sở sáp nhập toàn bộ thôn Trinh Nữ và thôn Lôi Khê).",
+      "1.3. Thành lập thôn Bá Hợp mới (trên cơ sở sáp nhập toàn bộ thôn Bá Hợp cũ và thôn Bá Thủy).",
+      "1.4. Giữ nguyên trạng cấu trúc, diện tích, dân số của 11 thôn còn lại. Sau khi sáp nhập, toàn xã duy trì ổn định tổng quy mô dân số 32.507 người, diện tích tự nhiên 26,01 km²."
+    ]
+  },
+  "10972": {
+    "name": "Đường An",
+    "platform": "vnpt",
+    "documents": 12,
+    "files": 11,
+    "scanned_files": 3,
+    "best_evidence": "resolution",
+    "rows": 20,
+    "unread_clauses": [
+      "4.1.1. Sáp nhập thôn Tuyển Cử và thôn Trạch Xá thành thôn mới a) Đặc điểm, tình hình và quy mô sau sắp xếp Tên thôn mới dự kiến: Tân Hồng Rặng Dừa trục xã; phía Nam giáp thôn Nhuận Đông; phía Bắc giáp Ruộng canh tác thôn My Cầu. Hai thôn có vị trí địa lý liền kề ở khu vực phía Đông xã; hệ thống đường giao thông, hạ tầng thủy lợi và đất sản xuất có tính liên kết cao. Khu vực này theo quy hoạch tiếp tục phát triển ổn định dân cư nông thôn và sản xuất nông nghiệp tập trung. Cơ sở hạ tầng kinh tế - xã hội thiết yếu (02 nhà văn hóa, 02 khu thể thao, khu vui chơi) và 02 Đình làng, 02 Chùa. b) Lý do sắp xếp Việc sáp nhập nhằm bảo đảm tiêu chuẩn quy mô hộ gia đình theo quy định; đồng thời tạo thuận lợi trong quản lý dân cư, tổ chức các hoạt động cộng đồng và khai thác hiệu quả cơ sở hạ tầng hiện có. c) Phương án bố trí cán bộ Trưởng thôn; 02 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm). thư Chi bộ; 01 Trưởng thôn; 01 Trưởng ban Công tác Mặt trận thôn. trí theo Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương (cũ), các trường hợp dôi dư thực hiện giải quyết chế độ, chính sách theo quy định hiện hành.",
+      "4.1.2. Sáp nhập thôn Nhuận Đông và thôn Nhuận Tây thành thôn mới a) Quy mô sau sắp xếp Tên thôn mới dự kiến: Nạp Trạch giáp thôn Mộ Trạch; phía Nam giáp đường Cao tốc Hà Nội- Hải Phòng; phía Bắc giáp thôn Quang Tiền và thôn Trạch Xá. Hai thôn có vị trí liền kề, chung hệ thống giao thông dân sinh, công trình thủy lợi và có lịch sử hình thành cộng đồng dân cư gắn bó lâu dài. Cơ sở hạ tầng kinh tế - xã hội thiết yếu (02 nhà văn hóa, 02 khu thể thao, khu vui chơi) và 02 Đình làng, 02 Chùa. b) Lý do sắp xếp Việc sắp xếp nhằm bảo đảm tiêu chuẩn quy mô hộ gia đình theo quy định của Chính phủ; đồng thời phù hợp với định hướng phát triển không gian dân cư tập trung của xã theo quy hoạch sử dụng đất. c) Phương án bố trí cán bộ Trưởng thôn, 01 Bí thư chi bộ kiêm trưởng thôn; 02 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm). thư Chi bộ; 01 Trưởng thôn; 01 Trưởng ban Công tác Mặt trận thôn. trí theo Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương (cũ), các trường hợp dôi dư thực hiện giải quyết chế độ, chính sách theo quy định hiện hành.",
+      "4.1.3. Sáp nhập thôn Quang Tiền và thôn Mỹ Trạch thành thôn mới a) Quy mô sau sắp xếp Tên thôn mới dự kiến: Bình Minh Trạch Xá; phía Nam giáp thôn Phủ Bình và trường PTTH Bình Giang; phía Bắc giáp thôn Ruộng canh tác thôn Bá Đông. Khu vực hai thôn có hệ thống giao thông kết nối thuận lợi, dân cư phân bố tương đối tập trung; có sự tương đồng về đời sống kinh tế, văn hóa và điều kiện sản xuất. Cơ sở hạ tầng kinh tế - xã hội thiết yếu (01 nhà văn hóa, 02 khu thể thao, khu vui chơi) và 02 Đình làng, 02 Chùa. b) Lý do sắp xếp Nhằm bảo đảm tiêu chuẩn quy mô hộ gia đình theo quy định và phát huy hiệu quả đầu tư cơ sở vật chất, thiết chế văn hóa tại địa phương. c) Phương án bố trí cán bộ trưởng thôn kiêm trưởng ban MTTQ, 01 Trưởng thôn; 01 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm). thư Chi bộ; 01 Trưởng thôn; 01 Trưởng ban Công tác Mặt trận thôn. trí theo Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương (cũ), các trường hợp dôi dư thực hiện giải quyết chế độ, chính sách theo quy định hiện hành.",
+      "4.1.4. Sáp nhập thôn Tào Khê, Ngọc Tân và Hoàng Sơn thành thôn mới a) Quy mô sau sắp xếp Tên thôn mới dự kiến: Ngọc Hà giáp sông Cửu An; phía Nam giáp đường Cao tốc Hà Nội-Hải Phòng; phía Bắc giáp thôn Ngọc Cục. Ba thôn nằm liền kề tại khu vực phía Tây Nam xã, có sự liên kết chặt chẽ về sản xuất nông nghiệp, giao thông nội đồng và hệ thống thủy lợi; dân cư có nhiều nét tương đồng về phong tục tập quán và đời sống sinh hoạt cộng đồng. Cơ sở hạ tầng kinh tế - xã hội thiết yếu (03 nhà văn hóa, 03 khu thể thao, khu vui chơi) và 03 Đình làng, 03 Chùa. b) Lý do sắp xếp Các thôn có quy mô hộ gia đình thấp; việc sáp nhập giúp bảo đảm tiêu chuẩn theo quy định, tinh gọn bộ máy và thuận lợi trong đầu tư, quản lý hạ tầng nông thôn. c) Phương án bố trí cán bộ trưởng thôn; 01 Bí thư Chi bộ kiêm trưởng ban công tác MTTQ; 01 Trưởng thôn; 2 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm. thư Chi bộ; 01 Trưởng thôn; 01 Trưởng ban Công tác Mặt trận thôn. trí theo Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương (cũ), các trường hợp dôi dư thực hiện giải quyết chế độ, chính sách theo quy định hiện hành.",
+      "4.1.5. Sáp nhập thôn Thị Tranh và thôn Châu Khê thành thôn mới a) Quy mô sau sắp xếp Tên thôn mới dự kiến: Châu Khê giáp Sông Cửu An; phía Nam giáp thôn Lương Ngọc; phía Bắc giáp thôn Trung xã Kẻ Sặt. Hai thôn có vị trí địa lý tiếp giáp, hạ tầng giao thông kết nối đồng bộ; khu vực dân cư, đất ở và đất sản xuất có tính liên kết cao theo quy hoạch sử dụng đất của xã. Cơ sở hạ tầng kinh tế - xã hội thiết yếu (02 nhà văn hóa, 02 khu thể thao, khu vui chơi) và 03 Đình làng, 03 Chùa. b) Lý do sắp xếp Việc sáp nhập nhằm bảo đảm tiêu chuẩn quy mô hộ gia đình theo quy định; đồng thời phù hợp với định hướng phát triển không gian dân cư, khai thác hiệu quả quỹ đất và hệ thống hạ tầng hiện có. c) Phương án bố trí cán bộ trưởng thôn; 01 Bí thư Chi bộ kiêm trưởng ban CTMTTQ , 01 Trưởng thôn; 01 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm. thư Chi bộ; 01 Trưởng thôn; 01 Trưởng ban Công tác Mặt trận thôn. trí theo Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương (cũ), các trường hợp dôi dư thực hiện giải quyết chế độ, chính sách theo quy định hiện hành.",
+      "- Sáp nhập 03 thôn Tào Khê, Ngọc Tân và Hoàng Sơn thành 01 thôn mới, dự kiến tên thôn mới: Ngọc Hà; * Sau khi sắp xếp thôn, xã dự kiến còn tất cả 15 thôn."
+    ]
+  },
+  "10993": {
+    "name": "Thượng Hồng",
+    "platform": "vnpt",
+    "documents": 9,
+    "files": 8,
+    "scanned_files": 1,
+    "best_evidence": "resolution_ocr",
+    "rows": 11,
+    "unread_clauses": [
+      "1.1. Sáp nhập thôn Kênh, Ngõ, Gòi thành thôn mới a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp phía Tây giáp thôn Bình Cách xã Thượng Hồng, phía Nam giáp với thôn La Xá xã Nguyễn Lương Bằng; phía Bắc giáp thôn Làng Như xã Thượng Hồng. giao thông, hạ tầng thủy lợi và đất sản xuất có tính liên kết cao. thao, khu vui chơi và 01 chùa. b) Lý do sắp xếp, tổ chức lại: Việc sáp nhập nhằm bảo đảm tiêu chuẩn quy mô hộ gia đình theo quy định; đồng thời tạo thuận lợi trong quản lý dân cư, tổ chức các hoạt động cộng đồng và khai thác hiệu quả cơ sở hạ tầng hiện có. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 03 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm. người, trong đó: 01 Bí thư Chi bộ; 01 Trưởng thôn; 01 Trưởng ban Công tác Mặt trận thôn. bố trí theo Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương (cũ), các trường hợp dôi dư thực hiện giải quyết chế độ, chính sách theo quy định hiện hành.",
+      "1.2. Sáp nhập thôn Chương Cầu và thôn Quàn thành thôn mới a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp xã Hải Hưng; phía Bắc giáp thôn Làng Như. 01 đình và 01 nhà thờ Giáo xứ. b) Lý do sắp xếp, tổ chức lại: Việc sáp nhập nhằm bảo đảm tiêu chuẩn quy mô hộ gia đình theo quy định; đồng thời tạo thuận lợi trong quản lý dân cư, tổ chức các hoạt động cộng đồng và khai thác hiệu quả cơ sở hạ tầng hiện có. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 02 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm). người, trong đó: 01 Bí thư Chi bộ; 01 Trưởng thôn; 01 Trưởng ban Công tác Mặt trận thôn. bố trí theo Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương (cũ), các trường hợp dôi dư thực hiện giải quyết chế độ, chính sách theo quy định hiện hành.",
+      "1.3. Sáp nhập thôn Hà Đông và thôn Hà Tiên thành thôn mới a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp giáp tỉnh Hưng Yên, phía Bắc giáp thôn Hoàng Sơn xã Đường An, Phía Nam giáp thôn Thái Dương xã Thượng Hồng. thao, 02 đình, 03 chùa. b) Lý do sắp xếp, tổ chức lại: Các thôn có quy mô hộ gia đình thấp; việc sáp nhập giúp bảo đảm tiêu chuẩn theo quy định, tinh gọn bộ máy và thuận lợi trong đầu tư, quản lý hạ tầng nông thôn. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn đó có 01 Bí thư Chi bộ kiêm Trưởng thôn, 01 Trưởng thôn; 02 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm). người, trong đó: 01 Bí thư Chi bộ, 01 Trưởng thôn; 01 Trưởng ban Công tác mặt trận. bố trí theo Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương (cũ), các trường hợp dôi dư thực hiện giải quyết chế độ, chính sách theo quy định hiện hành.",
+      "1.4. Sáp nhập thôn Thái Khương Kinh Dương và thôn Kinh Trang thành thôn mới a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp giáp tỉnh Hưng Yên, phía Bắc giáp thôn Hà Xá xã Thượng Hồng. thao, 02 Đình làng, 04 chùa, 01 Đền. b) Lý do sắp xếp, tổ chức lại: Các thôn có quy mô hộ gia đình thấp; việc sáp nhập giúp bảo đảm tiêu chuẩn theo quy định, tinh gọn bộ máy và thuận lợi trong đầu tư, quản lý hạ tầng nông thôn. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Trưởng thôn; 03 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm). người, trong đó: 01 Bí thư Chi bộ, 01 Trưởng thôn; 01 Trưởng ban Công tác mặt trận. bố trí theo Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân tỉnh Hải Dương (cũ), các trường hợp dôi dư thực hiện giải quyết chế độ, chính sách theo quy định hiện hành. (Phương án cụ thể kèm theo Phụ lục 4 kèm theo)"
+    ]
+  },
+  "10999": {
+    "name": "Gia Lộc",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 4,
+    "scanned_files": 2,
+    "best_evidence": "plan_ocr",
+    "rows": 10,
+    "unread_clauses": [
+      "1.6. Sáp nhập thôn Cộng Hòa với thôn Thành Lập và thôn Đồng Tâm để thành lập thôn mới, dự kiên tên gọi là thôn Mạnh Tân. Sau sắp xêp, thôn Mạnh Tân đảm bảo quy mô sô hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp giáp thôn Cao Dương; phía Bắc giáp thôn Tân Tiên; phía Nam giáp thôn Bình Đê, thôn Tam Xuân và xã Gia Phúc. 01 thôn Đông Tâm; dự kiến tiếp tục sử dụng 01 nhà văn hóa thôn Cộng Hòa đê làm điêm sinh hoạt văn hóa cộng động của thôn; 02 nhà văn hóa thôn Thành Lập và thôn Đồng Tâm thực hiện theo hướng dân của câp trên. thôn Đồng Tâm; dự kiên tiêp tục sử dụng sân vận động thôn Thành Lập; 02 sân vận động thôn Cộng Hòa và thôn Đông Tâm thực hiện theo hướng dân của câp trên. sáp nhập chi bộ thôn Cộng Hòa (93 đảng viên), chi bộ thôn Thành Lập (44 đảng viên) và chi bộ thôn Đông Tâm (31 đảng viên). b) Lý do sắp xếp, tô chức lại: 03 thôn liền kề nhau, 01 thôn có quy mô hộ gia đình trên 100%; 01 thôn có quy mô từ 70% đến dưới 100% số hộ gia đình theo quy định, 01 thôn có quy mô dưới 50% số hộ gia đình theo quy định; phong tục tập quán, các yếu tố văn hóa tương đồng, thuận lợi cho việc sinh hoạt của Nhân dân. Bên cạnh đó, hệ thống hạ tầng kinh tế - xã hội giữa ba thôn cơ bản đồng bộ; các thiết chế văn hóa như nhà văn hóa, khu thể thao, công trình tín ngưỡng, tâm linh và các hoạt động văn hóa cộng đồng có tính liên kết, phù hợp cho việc tô chức hoạt động sau sắp xếp mà không gây xáo trộn lớn đến đời sống Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tô phô và người tham gia hoạt động trực tiêp ở thôn * Đối với người hoạt động không chuyên trách:. * Đối với người tham gia hoạt động trực tiếp: tham gia hoạt động trực tiếp ở thôn theo quy định tại Nghị quyết số số 26/2023/NQ-HĐND ngày 08/12/2023 của Hội đông nhân dân tỉnh Hải Dương, cụ thể: 01 Phó thôn; 01 Thôn đội trưởng; dôi dư 01 người. (Phương án cụ thể kèm theo Phụ lục 4 kèm theo)."
+    ]
+  },
+  "11002": {
+    "name": "Thạch Khôi",
+    "platform": "vnpt",
+    "documents": 7,
+    "files": 4,
+    "scanned_files": 2,
+    "best_evidence": "resolution",
+    "rows": 42,
+    "unread_clauses": []
+  },
+  "11020": {
+    "name": "Yết Kiêu",
+    "platform": "vnpt",
+    "documents": 10,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 67,
+    "unread_clauses": []
+  },
+  "11050": {
+    "name": "Gia Phúc",
+    "platform": "vnpt",
+    "documents": 11,
+    "files": 5,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 44,
+    "unread_clauses": []
+  },
+  "11065": {
+    "name": "Trường Tân",
+    "platform": "vnpt",
+    "documents": 9,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11074": {
+    "name": "Tứ Kỳ",
+    "platform": "vnpt",
+    "documents": 20,
+    "files": 11,
+    "scanned_files": 2,
+    "best_evidence": "plan_ocr",
+    "rows": 18,
+    "unread_clauses": []
+  },
+  "11086": {
+    "name": "Đại Sơn",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11113": {
+    "name": "Tân Kỳ",
+    "platform": "vnpt",
+    "documents": 14,
+    "files": 10,
+    "scanned_files": 2,
+    "best_evidence": "resolution",
+    "rows": 21,
+    "unread_clauses": [
+      "1. Thành lập thôn Ngọc Sơn trên cơ sở sắp xếp, tổ chức lại thôn Ngọc Chấn có diện tích tự nhiên 61,8 ha, 279 hộ gia đình, 832 nhân khẩu và thôn Trung Sơn có diện tích tự nhiên 98,2 ha, 368 hộ gia đình, 1.134 nhân khẩu. khẩu. Vị trí địa lý, ranh giới: phía Đông giáp xã Tứ Kỳ; phía Tây giáp thôn Ngọc Kỳ; phía Nam giáp thôn Tái Sơn; phía Bắc giáp xã Đại Sơn.",
+      "2. Thành lập thôn Tái Sơn trên cơ sở sắp xếp, tổ chức lại thôn Thượng Sơn có diện tích tự nhiên 95,67 ha, 424 hộ gia đình, 1.297 nhân khẩu và thôn Thiết Tái có diện tích tự nhiên 98,5 ha, 370 hộ gia đình, 1.184 nhân khẩu. khẩu. Vị trí địa lý, ranh giới: phía Đông giáp xã Tứ Kỳ; phía Tây giáp thôn Kim Ngọc, thôn Ngọc Kỳ; phía Nam giáp thôn Ngọc Lâm; phía Bắc giáp thôn Ngọc Sơn, thôn Ngọc Kỳ.",
+      "4. Thành lập thôn Ngọc Kỳ trên cơ sở sắp xếp, tổ chức lại thôn Đại Đình có diện tích tự nhiên 76,73 ha, 354 hộ gia đình, 1.109 nhân khẩu và thôn Tứ Kỳ Thượng có diện tích tự nhiên 121,8 ha, 531 hộ gia đình, 1.662 nhân khẩu và 43 ha diện tích tự nhiên của xã Hưng Đạo - huyện Tứ Kỳ (theo Nghị quyết 1669/NQ-UBTVQH15 ngày 16/6/2025 của Uỷ ban Thường vụ Quốc hội về việc sắp xếp các đơn vị hành chính cấp xã của thành phố Hải Phòng năm 2025). khẩu. Vị trí địa lý, ranh giới: phía Đông giáp thôn Ngọc Sơn, thôn Tái Sơn; phía Tây giáp xã Gia Lộc, xã Gia Phúc; phía Nam giáp thôn Kim Ngọc; phía Bắc giáp xã Đại Sơn, xã Gia Lộc.",
+      "5. Thành lập thôn Đại Hợp trên cơ sở sắp xếp, tổ chức lại thôn Báo Đáp có diện tích tự nhiên 110,1 ha, 486 hộ gia đình, 1.571 nhân khẩu và thôn Độ Trung có diện tích tự nhiên 144,2 ha, 870 hộ gia đình, 2.736 nhân khẩu. khẩu. Vị trí địa lý, ranh giới: phía Đông giáp xã Vĩnh Lại; phía Tây giáp thôn Dân Chủ, thôn Quảng Nghiệp; phía Nam giáp thôn Quảng Giang; phía Bắc giáp thôn Nghi Khê, thôn Ngọc Lâm.",
+      "6. Thành lập thôn Dân Chủ trên cơ sở sắp xếp, tổ chức lại thôn Đồng Bình có diện tích tự nhiên 83,15 ha, 230 hộ gia đình, 721 nhân khẩu và thôn Cao La có diện tích tự nhiên 107,07 ha, 417 hộ gia đình, 1.319 nhân khẩu và thôn La Xá có diện tích tự nhiên 153,24 ha, 493 hộ, 1.536 nhân khẩu. khẩu. Vị trí địa lý, ranh giới: phía Đông giáp thôn Nghi Khê, thôn Đại Hợp; phía Tây giáp xã Gia Phúc; phía Nam giáp thôn An Lại, thôn Quảng Nghiệp; phía Bắc giáp xã Gia Phúc."
+    ]
+  },
+  "11131": {
+    "name": "Chí Minh",
+    "platform": "vnpt",
+    "documents": 30,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11140": {
+    "name": "Lạc Phượng",
+    "platform": "vnpt",
+    "documents": 11,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11146": {
+    "name": "Nguyên Giáp",
+    "platform": "vnpt",
+    "documents": 12,
+    "files": 5,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 9,
+    "unread_clauses": [
+      "5. Giữ nguyên 6 thôn bao gồm:"
+    ]
+  },
+  "11164": {
+    "name": "Vĩnh Lại",
+    "platform": "vnpt",
+    "documents": 10,
+    "files": 3,
+    "scanned_files": 2,
+    "best_evidence": "resolution_ocr",
+    "rows": 28,
+    "unread_clauses": [
+      "- Thành lập Thôn Quyết Thắng trên cơ sở sáp nhập thôn Quảng Nội với thôn Cẩm Bối và thôn Đồng Lại, có quy mô dân số 1.169 hộ, nhân khẩu 3.959."
+    ]
+  },
+  "11167": {
+    "name": "Tân An",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11203": {
+    "name": "Ninh Giang",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 9,
+    "scanned_files": 7,
+    "best_evidence": "resolution",
+    "rows": 18,
+    "unread_clauses": []
+  },
+  "11218": {
+    "name": "Hồng Châu",
+    "platform": "vnpt",
+    "documents": 6,
+    "files": 8,
+    "scanned_files": 3,
+    "best_evidence": "plan",
+    "rows": 9,
+    "unread_clauses": []
+  },
+  "11224": {
+    "name": "Khúc Thừa Dụ",
+    "platform": "vnpt",
+    "documents": 17,
+    "files": 6,
+    "scanned_files": 3,
+    "best_evidence": "resolution_ocr",
+    "rows": 20,
+    "unread_clauses": [
+      "1. Sắp xếp, tổ chức lại 08 thôn thành 04 thôn, gồm:",
+      "1.2. Nhập toàn bộ diện tích tự nhiên 79 hecta, số hộ gia đình 35§ hộ của thôn Đồng Bình và toàn bộ diện tích tự nhiên 145 hecta, số hộ gia đình 478 hộ của thôn Nhân Lý để thành lập thôn Nhân Bình. Sau sáp nhập thôn Nhân Bình có diện tích tự nhiên là 224 hecta, sô hộ gia đình là 836 hộ. (sau sắp xếp, tổ chức lại), phía Đông giáp thôn Bồng Lai và xã Ninh Giang, phía Tây giáp thôn Bắc Sơn (sau sắp xếp, tổ chức lại) và thôn Xuyên Hử.",
+      "2. Giữ nguyên 09 thôn, gồm: 2.1 Thôn Đà Phố. bộ kiêm Trưởng thôn, 01 Trưởng ban công tác Mặt trận thôn; Lý do giữ ôn định, không sắp xếp, sáp nhập: thôn đảm bảo quy định từ 400 hộ gia đình trở lên.",
+      "2. Giữ nguyên 09 thôn, gồm: 2.1 Thôn Đà Phố. Lý do giữ ổn định, không sắp xếp, sáp nhập: thôn đảm bảo quy định từ 400 hộ gia đình trở lên."
+    ]
+  },
+  "11239": {
+    "name": "Thanh Miện",
+    "platform": "vnpt",
+    "documents": 6,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 12,
+    "unread_clauses": []
+  },
+  "11242": {
+    "name": "Nguyễn Lương Bằng",
+    "platform": "vnpt",
+    "documents": 32,
+    "files": 23,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 4,
+    "unread_clauses": []
+  },
+  "11254": {
+    "name": "Bắc Thanh Miện",
+    "platform": "vnpt",
+    "documents": 10,
+    "files": 14,
+    "scanned_files": 6,
+    "best_evidence": "plan",
+    "rows": 52,
+    "unread_clauses": []
+  },
+  "11257": {
+    "name": "Hải Hưng",
+    "platform": "vnpt",
+    "documents": 8,
+    "files": 28,
+    "scanned_files": 18,
+    "best_evidence": "resolution",
+    "rows": 56,
+    "unread_clauses": [
+      "1. Sắp xếp, tổ chức lại 14 thôn trên địa bàn xã Hải Hưng để thành lập mới 07 thôn, cụ thể như sau:"
+    ]
+  },
+  "11284": {
+    "name": "Nam Thanh Miện",
+    "platform": "vnpt",
+    "documents": 18,
+    "files": 9,
+    "scanned_files": 1,
+    "best_evidence": "resolution",
+    "rows": 14,
+    "unread_clauses": []
+  },
+  "11311": {
+    "name": "Hồng Bàng",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11329": {
+    "name": "Ngô Quyền",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11359": {
+    "name": "Gia Viên",
+    "platform": "vnpt",
+    "documents": 8,
+    "files": 6,
+    "scanned_files": 2,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11383": {
+    "name": "Lê Chân",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11407": {
+    "name": "An Biên",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 72,
+    "unread_clauses": [
+      "2.1. Giữ nguyên Tổ dân phố số 58 do đủ quy mô số hộ gia đình, chỉ đổi tên cho thống nhất với các tổ dân phố khác, dự kiến tên gọi là Tổ dân phố số 7 Về đặc điểm, tình hình, quy mô Tổ dân phố sau khi đổi tên Tên tổ dân phố mới: Tổ dân phố số 7. Vị trí địa lý, ranh giới của tổ dân phố số 7: Mô tả cụ thể: Giữ nguyên từ Tổ dân phố số 58 cũ. Vị trí địa lý: Số hộ gia đình, số nhân khẩu của Tổ dân phố số 7: Diện tích tự nhiên của Tổ dân phố số 7: 3,94 ha. Cơ sở hạ tầng kinh tế - xã hội thiết yếu: Trên địa bàn hiện không có nhà văn hóa và không có cơ sở tôn giáo, tín ngưỡng đặc thù. Số Chi bộ đảng dự kiến thành lập tại Tổ dân phố số 07: 01 chi bộ Đảng. Lý do giữ nguyên, đổi tên: Tổ dân phố số 7 giữ nguyên từ Tổ dân phố số 58 do đã đảm bảo quy mô số hộ gia đình theo quy định (đạt tỷ lệ 109,27%), chỉ thực hiện việc đổi tên Tổ dân phố cho thống nhất. Việc giữ nguyên địa giới này đảm bảo sự ổn định, thuận tiện cho công tác quản lý của địa phương, đồng thời không làm xáo trộn các thiết chế văn hóa, truyền thống, phong tục tập quán, thuận lợi cho việc sinh hoạt của Nhân dân. Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở Tổ dân phố và người tham gia hoạt động trực tiếp ở Tổ dân phố",
+      "2.2. Giữ nguyên Tổ dân phố số 1 do đủ quy mô số hộ gia đình, chỉ đổi tên cho thống nhất với các tổ dân phố khác, dự kiến tên gọi là Tổ dân phố số 27 a) Về đặc điểm, tình hình, quy mô tổ dân phố sau khi đổi tên Tên tổ dân phố mới: Tổ dân phố số 27. Vị trí địa lý, ranh giới của tổ dân phố số 27: b) Lý do giữ nguyên, đổi tên: Tổ dân phố số 27 giữ nguyên từ Tổ dân phố số 1 do đã đảm bảo quy mô số hộ gia đình theo quy định (đạt tỷ lệ 120,18%), chỉ thực hiện việc đổi tên Tổ dân phố cho thống nhất. Việc giữ nguyên địa giới này đảm bảo sự ổn định, thuận tiện cho công tác quản lý của địa phương c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tổ dân phố và người tham gia hoạt động trực tiếp ở tổ dân phố",
+      "2.3. Giữ nguyên Tổ dân phố số 4 do đủ quy mô số hộ gia đình, chỉ đổi tên cho thống nhất với các tổ dân phố khác, dự kiến tên gọi là Tổ dân phố số 29 a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau khi đổi tên Tên tổ dân phố mới: Tổ dân phố số 29. Vị trí địa lý, ranh giới của tổ dân phố số 29: b) Lý do giữ nguyên, đổi tên: Tổ dân phố số 29 giữ nguyên từ Tổ dân phố số 4 do đã đảm bảo quy mô số hộ gia đình theo quy định (đạt tỷ lệ 121,82%), chỉ thực hiện việc đổi tên Tổ dân phố cho thống nhất. Việc giữ nguyên địa giới này đảm bảo sự ổn định, thuận tiện cho công tác quản lý của địa phương. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở Tổ dân phố và người tham gia hoạt động trực tiếp ở Tổ dân phố",
+      "2.4. Giữ nguyên Tổ dân phố số 15 do đủ quy mô số hộ gia đình, chỉ đổi tên cho thống nhất với các tổ dân phố khác, dự kiến tên gọi là Tổ dân phố số 34 a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau khi đổi tên Tên tổ dân phố mới: Tổ dân phố số 34. Vị trí địa lý, ranh giới của tổ dân phố số 34: b) Lý do giữ nguyên, đổi tên: Tổ dân phố số 34 giữ nguyên từ Tổ dân phố số 15 do đã đảm bảo quy mô số hộ gia đình theo quy định (đạt tỷ lệ 191,64%), chỉ thực hiện việc đổi tên Tổ dân phố cho thống nhất. Việc giữ nguyên địa giới này đảm bảo sự ổn định, thuận tiện cho công tác quản lý của địa phương. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở Tổ dân phố và người tham gia hoạt động trực tiếp ở Tổ dân phố",
+      "2.5. Giữ nguyên Tổ dân phố số 14 do đủ quy mô số hộ gia đình, chỉ đổi tên cho thống nhất với các tổ dân phố khác, dự kiến tên gọi là Tổ dân phố số 35 a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau khi đổi tên Tên tổ dân phố mới: Tổ dân phố số 35. Vị trí địa lý, ranh giới của tổ dân phố số 35: b) Lý do giữ nguyên, đổi tên: Tổ dân phố số 35 giữ nguyên từ Tổ dân phố số 14 do đã đảm bảo quy mô số hộ gia đình theo quy định (đạt tỷ lệ 135,45%), chỉ thực hiện việc đổi tên Tổ dân phố cho thống nhất. Việc giữ nguyên địa giới này đảm bảo sự ổn định, thuận tiện cho công tác quản lý của địa phương. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở Tổ dân phố và người tham gia hoạt động trực tiếp ở Tổ dân phố",
+      "2.6. Giữ nguyên Tổ dân phố số 20 do đủ quy mô số hộ gia đình, chỉ đổi tên cho thống nhất với các tổ dân phố khác, dự kiến tên gọi là Tổ dân phố số 37 a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau khi đổi tên Tên tổ dân phố mới: Tổ dân phố số 37. Vị trí địa lý, ranh giới của tổ dân phố số 37: b) Lý do giữ nguyên, đổi tên: Tổ dân phố số 37 giữ nguyên từ Tổ dân phố số 20 do đã đảm bảo quy mô số hộ gia đình theo quy định (đạt tỷ lệ 224,55%), chỉ thực hiện việc đổi tên Tổ dân phố cho thống nhất. Việc giữ nguyên địa giới này đảm bảo sự ổn định, thuận tiện cho công tác quản lý của địa phương. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở Tổ dân phố và người tham gia hoạt động trực tiếp ở Tổ dân phố (Chi tiết theo phụ lục 4 kèm theo)",
+      "1.27. Giữ nguyên Tổ dân phố số 1 do đủ quy mô số hộ gia đình, chỉ đổi tên cho thống nhất với các tổ dân phố khác, dự kiến tên gọi là Tổ dân phố số 27 a) Về đặc điểm, tình hình, quy mô tổ dân phố sau sắp xếp Vị trí địa lý, ranh giới của tổ dân phố số 27: b) Lý do sắp xếp, tổ chức lại: Tổ dân phố số 27 giữ nguyên từ Tổ dân phố số 1 do đã đảm bảo quy mô số hộ gia đình theo quy định (đạt tỷ lệ 120,18%), chỉ thực hiện việc đổi tên Tổ dân phố cho thống nhất. Việc giữ nguyên địa giới này đảm bảo sự ổn định, thuận tiện cho công tác quản lý của địa phương",
+      "1.29. Giữ nguyên Tổ dân phố số 4 do đủ quy mô số hộ gia đình, chỉ đổi tên cho thống nhất với các tổ dân phố khác, dự kiến tên gọi là Tổ dân phố số 29 a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau sắp xếp Vị trí địa lý, ranh giới của tổ dân phố số 29: b) Lý do giữ nguyên, đổi tên: Tổ dân phố số 29 giữ nguyên từ Tổ dân phố số 4 do đã đảm bảo quy mô số hộ gia đình theo quy định (đạt tỷ lệ 121,82%), chỉ thực hiện việc đổi tên Tổ dân phố cho thống nhất. Việc giữ nguyên địa giới này đảm bảo sự ổn định, thuận tiện cho công tác quản lý của địa phương.",
+      "1.34. Giữ nguyên Tổ dân phố số 15 do đủ quy mô số hộ gia đình, chỉ đổi tên cho thống nhất với các tổ dân phố khác, dự kiến tên gọi là Tổ dân phố số 34 a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau khi đổi tên Vị trí địa lý, ranh giới của tổ dân phố số 34: b) Lý do giữ nguyên, đổi tên: Tổ dân phố số 34 giữ nguyên từ Tổ dân phố số 15 do đã đảm bảo quy mô số hộ gia đình theo quy định (đạt tỷ lệ 191,64%), chỉ thực hiện việc đổi tên Tổ dân phố cho thống nhất. Việc giữ nguyên địa giới này đảm bảo sự ổn định, thuận tiện cho công tác quản lý của địa phương.",
+      "1.35. Giữ nguyên Tổ dân phố số 14 do đủ quy mô số hộ gia đình, chỉ đổi tên cho thống nhất v ới các tổ dân phố khác, dự kiến tên gọi là Tổ dân phố số 35 a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau khi đổi tên Vị trí địa lý, ranh giới của tổ dân phố số 35: b) Lý do giữ nguyên, đổi tên: Tổ dân phố số 35 giữ nguyên từ Tổ dân phố số 14 do đã đảm bảo quy mô số hộ gia đình theo quy định (đạt tỷ lệ 135,45%), chỉ thực hiện việc đổi tên Tổ dân phố cho thống nhất. Việc giữ nguyên địa giới này đảm bảo sự ổn định, thuận tiện cho công tác quản lý của địa phương.",
+      "1.37. Giữ nguyên Tổ dân phố số 20 do đủ quy mô số hộ gia đình, chỉ đổi tên cho thống nhất với các tổ dân phố khác, dự kiến tên gọi là Tổ dân phố số 37 a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau khi đổi tên Vị trí địa lý, ranh giới của tổ dân phố số 37: b) Lý do giữ nguyên, đổi tên: Tổ dân phố số 37 giữ nguyên từ Tổ dân phố số 20 do đã đảm bảo quy mô số hộ gia đình theo quy định (đạt tỷ lệ 224,55%), chỉ thực hiện việc đổi tên Tổ dân phố cho thống nhất. Việc giữ nguyên địa giới này đảm bảo sự ổn định, thuận tiện cho công tác quản lý của địa phương."
+    ]
+  },
+  "11411": {
+    "name": "Đông Hải",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11413": {
+    "name": "Hải An",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11443": {
+    "name": "Kiến An",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11446": {
+    "name": "Phù Liễn",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11455": {
+    "name": "Đồ Sơn",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 7,
+    "scanned_files": 2,
+    "best_evidence": "plan_ocr",
+    "rows": 2,
+    "unread_clauses": [
+      "1.2. Sáp nhập tổ dân phó 4, tổ dân phố Quyết Tiến, tổ dân phó 7 và tỏ dân phố 8, dự kiến tên gọi là Quyết Tiến. Sau sắp xếp, tổ dân phố Quyết Tiên đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô tổ dân phố sau sắp xếp b) Lý do sắp xếp, tổ chức lại: Bốn tô dân phó liền kề nhau; cả bốn tổ dân phố đều có quy mô số hộ gia đình dưới 50% theo quy định. Các tổ dân phố đều thuộc phường Vạn Hương cũ, đời sống dân cư có sự gắn bó mật thiết, tương đồng. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tô phố và người tham gia hoạt động trực tiếp ở tổ dân phố trưởng tổ dân phố; 04 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm.) đó có 02 người kiêm nhiệm Chi hội trưởng Chi hội Nông dân), 03 Chi hội trưởng Chi hội Cựu chiến binh; 01 Chi hội trưởng Chi hội Nông dân; 03 Chi hội trưởng Chi hội phụ nữ; 03 Bí thư Chi đoàn thanh niên; 04 Cộng tác viên dân số. 1.3 Sáp nhập tổ dân phố 9, tổ dân phố Cẩu Tre và tổ dân phố Cộng Lực dự kiến tên gọi là Cộng Lực. Sau sắp xếp, tổ dân phố Cộng Lực đảm bảo quy mô sỐ hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô tổ dân phố sau sắp xếp b) Lý do sắp xếp, tổ chức lại: Ba tổ dân phó liền kề nhau; cả ba tổ dân phố đều có quy mô số hộ gia đình chưa đảm bảo theo quy định. Các tổ dân phố đều thuộc phường Ngọc Xuyên cũ, dân cư có sự gắn bó mật thiết, tương đồng. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tô phố và người tham gia hoạt động trực tiếp ở tổ dân phố trưởng tô dân phố; 03 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm.) Chi hội trưởng Chi hội Cựu chiến binh; 03 Chi hội trưởng Chỉ hội Nông dân; 03 Chi hội trưởng Chi hội phụ nữ (trong đó có 03 người kiêm nhiệm Cộng tác viên dân số); 03 Bí thư Chỉ đoàn thanh niên. 1.4 Sáp nhập tổ dân phố 6 và tổ dân phố Ngọc Sơn dự kiến tên goi là Ngọc Xuyên. Sau sắp xếp, tô dân phố Ngọc Xuyên đảm bảo quy mô số hộ gia đình theo qwy định. a) Về đặc điểm, tình hình, quy mô tô dân phố sau sắp xếp b) Lý do sắp xếp, tô chức lại: Hai tổ dân phố có vị trí liền kề nhau; cả hai tổ dân phố đều có quy mô số hộ gia đình chưa đảm bảo theo quy định. Các tổ dân phố đều thuộc phường Ngọc Xuyên cũ, dân cư có nhiều yếu tố gắn kết, tương đồng. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tổ phố và người tham gia hoạt động trực tiếp ở tổ dân phố trưởng tô dân phố; 02 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm.) đó có 01 người kiêm nhiệm Chi hội trưởng Chi hội Phụ nữ), 02 Chỉ hội trưởng Chi hội Cựu chiến binh; 02 Chỉ hội trưởng Chỉ hội Nông dân; 01 Chỉ hội trưởng Chỉ hội Phụ nữ; 02 Bí thư Chi đoàn thanh niên; 02 cộng tác viên dân SỐ. 1.5 Sáp nhập tổ dân phố Trung Dũng, tổ dân phố Đoàn Kết và phân còn lại của tô dân phố Quán Ngọc (từ đường bao Khu công nghiệp đến giáp tổ dân phố Trung Dũng) dự kiến tên gọi là Trung Dũng. Sau sắp xếp, tổ dân phố Trung Dũng đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô tô dân phố sau sắp xếp l2 b) Lý do sắp xếp, tổ chức lại: Tổ dân phố Trung Dũng và Đoàn Kết có vị trí liền kề nhau; cả hai tổ dân phố đều có quy mô số hộ gia đình chưa đảm bảo theo quy định. Một phần tổ dân phố Quán Ngọc bị chia cắt bởi tuyến đường Nguyễn Hữu Cầu, sáp nhập về phía tô dân phố Trung Dũng sẽ phù hợp về vị trí địa lý, đồng thời tạo thuận lợi cho công tác quản lý đất đai, dân cư, giảm khó khăn trong công tác quản lý đối với tổ dân phố Vạn Hương mới (diện tích của tổ dân phố Quán Ngọc lớn, bằng 1/4 diện tích toàn phường). c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tổ phố và người tham gia hoạt động trực tiếp ở tổ dân phố trưởng tô dân phố; 02 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm.) đó có 01 người kiêm nhiệm Chi hội trưởng Chi hội Nông dân), 02 Chi hội trưởng Chi hội Cựu chiến binh; 02 Chỉ hội trưởng Chỉ hội Nông dân; 02 Chỉ hội trưởng Chi hội Phụ nữ; 02 Bí thư Chi đoàn thanh niên; 02 cộng tác viên dân sô. 16 Sắp nhập tổ dân phố Nguyễn Hizu Câu, tổ dân phố Chế và một phân tổ dân phố Nam Đoài lo dân phố Đoài thuộc phường Vạn Sơn c8) dự kiến tên gọi là Vạn Sơn. Sau sắp xếp, tổ dân phố Vạn Sơn đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô tổ dân phố sau sắp xếp b) Lý do sắp xếp, tổ chức lại: Ba tổ dân phố liền kề nhau; cả ba tổ dân phó đều có quy mô số hộ gia đình chưa đảm bảo theo quy định. Đồng thời đây là ba tổ dân phố có nguồn gốc từ phường Hải Sơn cũ, đời sống dân cư có sự gắn bó mật thiết, tương đồng. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tô phố và người tham gia hoạt động trực tiếp ở tô dân phó trưởng tổ dân phố; 03 Trưởng ban Công tác Mặt trận (không bao gồm chức danh kiêm nhiệm.) Chi hội trưởng Chi hội Cựu chiến binh; 02 Chỉ hội trưởng Chỉ hội Nông dân; 03 Chi hội trưởng Chi hội Phụ nữ (trong đó có 01 người kiêm Chỉ hội trưởng Chi hội Nông dân); 03 Bí thư Chi đoàn thanh niên; 02 cộng tác viên dân số. 1.7 Sáp nhập tổ dân phố Câu Vông, tổ dân phố Đông Tiến và một phân tổ dân phố Nam Đoài đồ dân phố Nam thuộc phường Vạn Sơn cñ) dự kiến tên gọi là Vừng. Sau sắp xếp, tổ dân phố Vừng đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô tổ dân phố sau sắp xếp b) Lý do sắp xếp, tô chức lại: Ba tổ dân phố liền kề nhau; cả ba tổ dân phó đều có quy mô số hộ gia đình chưa đảm bảo theo quy định. Đồng thời đây là ba tổ dân phố có nguôn gốc từ phường Hải Sơn cũ, đời sống dân cư có sự gắn bó mật thiết, tương đồng. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tô phố và người tham gia hoạt động trực tiếp ở tổ dân phố trưởng tô dân phố; 02 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm.) đó có 02 người kiêm nhiệm Cộng tác viên dân số), 01 Chi hội trưởng Chi hội Cựu chiến binh; 02 Chỉ hội trưởng Chi hội Nông dân; 02 Chi hội trưởng Chỉ hội Phụ nữ; 02 Bí thư Chi đoàn thanh niên; 02 cộng tác viên dân số. 1.8 Sáp nhập tổ dân phố Đông Hải và tổ dân phó số 1 dự kiến tên gọi là Đông Hải. Sau sắp xếp, tổ dân phố Đông Hải đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô tổ dân phố sau sắp xếp b) Lý do sắp xếp, tổ chức lại: Hai tô dân phố liền kề nhau; cả hai tổ dân phố đều chưa đảm bảo quy mô số hộ gia đình theo quy định. Đồng thời đây là hai tổ dân phố có nguồn gốc từ phường Hải Sơn cũ, đời sống dân cư có sự gắn bó mật thiết, tương đồng. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tô phố và người tham gia hoạt động trực tiếp ở tổ dân phố trưởng tô dân phố; 02 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm.) đó có 01 người kiêm nhiệm Chi hội trưởng Chi hội phụ nữ và Cộng tác viên dân số), 02 Chi hội trưởng Chi hội Cựu chiến binh; 02 Chi hội trưởng Chi hội Nông dân; 01 Chi hội trưởng Chi hội Phụ nữ; 02 Bí thư Chi đoàn thanh niên; 01 cộng tác viên dân số. 1.9 Sáp nhập tổ dân phố số 02 và một phân tổ dân phố số 3 đổ dân ' phố Sản Xuất thuộc phường Ngọc Hải cñ), dự kiến tên gọi là Ngọc Hải. Sau sắp xếp, tổ dân phố Ngọc Hải đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô tô dân phố sau sắp xếp b) Lý do sắp xếp, tô chức lại: Hai tổ dân phố liền kề nhau; cả hai tổ dân phố đều chưa đảm bảo quy mô số hộ gia đình theo quy định. Đồng thời đây là hai tổ dân phố có nguồn gốc từ phường Hải Sơn cũ, đời sống dân cư có sự gắn bó mật thiết, tương đồng. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tô phố và người tham gia hoạt động trực tiếp ở tổ dân phố trưởng tổ dân phó; 01 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm.) Chỉ hội trưởng Chỉ hội Cựu chiến binh; 02 Chỉ hội trưởng Chỉ hội Nông dân; 01 Chi hội trưởng Chi hội Phụ nữ; 02 Bí thư Chi đoàn thanh niên; 01 cộng tác viên dân số. L",
+      "1.10. Sáp nhập tổ dân phố Tây Hải và phân còn lại của tổ dân phó số 3 (tổ dân phô Bắc Sơn và Cộng Hòa thuộc phường Ngọc Hải cñ), dự kiến tên gọi là T: ây Hải. Sau sắp xêp, tô dân phô Tây Hải đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô tô dân phố sau sắp xếp b) Lý do sắp xếp, tô chức lại: Hai tổ dân phố liền kề nhau; cả hai tổ dân phố đều chưa đảm bảo quy mô số hộ gia đình theo quy định. Đồng thời đây những tổ dân phố có nguồn gốc từ phường Hải Sơn cũ, đời sống dân cư có sự gắn bó mật thiết, tương đồng. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tô phố và người tham gia hoạt động trực tiếp ở tô dân phố trưởng tổ dân phố; 02 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm.) Chỉ hội trưởng Chỉ hội Cựu chiến binh; 01 Chỉ hội trưởng Chỉ hội Nông dân (trong đó có 01 người kiêm Chi hội trưởng chi hội Phụ nữ); 01 Chị hội trưởng Chi hội Phụ nữ (trong đó có 01 người kiêm cộng tác viên dân số); 01 Bí thư Chi đoàn thanh niên; 01 Cộng tác viên dân só. (Phương án cụ thể kèm theo Phụ lục 4 của Đê án) IH. PHƯƠNG ÁN TỎ CHỨC, SẮP XÉP LẠI CHI BỘ ĐẢNG, ĐOÀN THẺ; VIỆC THỰC HIỆN, CHÉ ĐỘ, CHÍNH SÁCH ĐÓI VỚI NGƯỜI HOẠT ĐỘNG KHÔNG CHUYÊN TRÁCH Ở TỎ DÂN PHÓ"
+    ]
+  },
+  "11473": {
+    "name": "Bạch Đằng",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11488": {
+    "name": "Lưu Kiếm",
+    "platform": "vnpt",
+    "documents": 13,
+    "files": 11,
+    "scanned_files": 3,
+    "best_evidence": "resolution",
+    "rows": 92,
+    "unread_clauses": []
+  },
+  "11503": {
+    "name": "Việt Khê",
+    "platform": "vnpt",
+    "documents": 8,
+    "files": 5,
+    "scanned_files": 1,
+    "best_evidence": "resolution",
+    "rows": 60,
+    "unread_clauses": [
+      "Sắp xếp, tổ chức lại một phần thôn Lại Xuân 9, một phần thôn Lại Xuân 10, phần lớn thôn Lại Xuân 11 và phần diện tích các thôn trên trục đường tỉnh 352 (cùng phía Trụ sở Công an xã, khu vực Lại Xuân cũ). | Thôn Phi Liệt 1",
+      "Sắp xếp, tổ chức lại nguyên trạng thôn An Sơn 5 với thôn An Sơn 6 cùng một phần diện tích mỏ đá, đất công, đất nông nghiệp thôn Lại Xuân 2, Lại Xuân 5. | Thôn Trại Sơn",
+      "1.6. Sắp xếp, tổ chức lại một phần Thôn Lại Xuân 9, 10, phần lớn thôn Lại Xuân 11 và một phần diện tích và dân số các thôn cùng phía trên trục đường tỉnh 352 (phía Trụ sở Công an xã, khu vực Lại Xuân cũ) để thành lập Thôn Phi Liệt 1 a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp Tên thôn mới: Thôn Phi Liệt 1. Thành phần sắp xếp, tổ chức lại: Một phần Thôn Lại Xuân 9 (Trục đường giáp ranh về phía Dự án Công viên nghĩa trang Phi Liệt)), một phần thôn Lại Xuân 10 (phía bên trái trục đường qua chợ Hồ) và phần lớn Thôn Lại Xuân 11 (phần diện tích còn lại sau khi sắp xếp, tổ chức lại với thôn Lại Xuân 3) và một phần diện tích các thôn nằm cùng phía trên trục đường tỉnh 352 (khu vực Lại Xuân cũ). Vị trí địa lý, ranh giới của thôn Phi Liệt 1: được xác định trên cơ sở ranh giới hiện trạng của thôn Lại Xuân 9, Lại Xuân 10, Lại Xuân 11, một phần các thôn cùng phía trên trục đường tỉnh 352 (khu vực Lại Xuân cũ). Trong đó: Phía Đông giáp thôn Phi Liệt 2, phía Tây giáp thôn Pháp Cổ 2, phía Nam giáp thôn Hạ Côi 1, Phía Bắc giáp thôn Dương Xuân (ranh giới cụ thể thể hiện tại hồ sơ, bản đồ kèm theo). Số hộ gia đình: 654 hộ. Số nhân khẩu: 2092 người. Diện tích tự nhiên: 123,8 ha. Cơ sở hạ tầng kinh tế - xã hội thiết yếu: hiện có 02 nhà văn hóa, Đình Phi Liệt (Di tích lịch sử-văn hóa cấp Thành phố). Số Chi bộ Đảng dự kiến thành lập: 01 Chi bộ thôn Phi Liệt 2 trên cơ sở hợp nhất nguyên trạng Chi bộ Thôn Lại Xuân 11, một số Đảng viên chi bộ thôn Lại Xuân 9 và Đảng viên chi bộ thôn khác (nếu phù hợp) b) Lý do sắp xếp, tổ chức lại gia đình, thôn có quy mô từ 70% đến dưới 100%. diện tích các thôn có vị trí liền kề, cùng nằm trên trục giao thông đường tỉnh",
+      "1.9. Sắp xếp, tổ chức lại thôn Kỳ Sơn 4 với Phần lớn Thôn Kỳ Sơn 5 (Toàn bộ trục đường tỉnh 352 về phía giáp ranh thôn Kỳ Sơn 4) để thành lập Thôn Niêm Ngoại. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp Tên thôn mới: Thôn Niêm Ngoại Thành phần sắp xếp, tổ chức lại: Thôn Kỳ Sơn 4 và Phần lớn Thôn Kỳ Sơn 5 (Toàn bộ trục đường tỉnh 352 về phía giáp ranh thôn Kỳ Sơn 4). Vị trí địa lý, ranh giới của thôn Niêm Ngoại: được xác định trên cơ sở ranh giới hiện trạng của thôn Kỳ Sơn 4 và Phần lớn Thôn Kỳ Sơn 5 (Toàn bộ trục đường tỉnh 352 về phía giáp ranh thôn Kỳ Sơn 4, bắt đầu từ Cầu Găng giáp phường Lê Ích Mộc qua chùa Niêm Ngoại tới nhà ông Nguyễn Văn Hệ). Trong đó: Phía Đông giáp thôn Niêm Nội 1, phía Tây giáp trục đường tỉnh 352 sang thôn Vũ Lao, phía Nam giáp phường Lê Ích Mộc, Phía Bắc giáp thôn Hạ Côi 2 (ranh giới cụ thể thể hiện tại hồ sơ, bản đồ kèm theo). Số hộ gia đình: 718 hộ Số nhân khẩu: 2376 người Diện tích tự nhiên: 78 ha Cơ sở hạ tầng kinh tế: hiện có 02 Nhà văn hóa, Đình Niêm Sơn Ngoại (di tích lịch sử văn hóa cấp Thành phố), chùa Linh Tiên (chùa Niêm Sơn Ngoại) Số Chi bộ Đảng dự kiến thành lập: 01 Chi bộ thôn Niêm Ngoại trên cơ sở hợp nhất Chi bộ thôn Kỳ Sơn 4, Kỳ Sơn 5. b) Lý do sắp xếp, tổ chức lại có vị trí địa lý liên thông, thuận lợi trong công tác quản lý nhà nước, tổ chức các hoạt động cộng đồng và phát triển kinh tế - xã hội. Trong đó, thôn Kỳ Sơn 4 có quy mô từ 70% đến dưới 100% số hộ gia đình theo quy định; phần diện tích, dân cư của thôn Kỳ Sơn 5 dự kiến sắp xếp thuộc khu vực có mối liên hệ chặt chẽ với thôn Kỳ Sơn 4 về không gian cư trú và sinh hoạt cộng đồng. Sơn Ngoại trước đây, có lịch sử hình thành và phát triển lâu đời; Nhân dân có chung phong tục, tập quán, tín ngưỡng và đời sống văn hóa cộng đồng. Người dân thường xuyên tham gia các hoạt động sinh hoạt văn hóa, lễ hội truyền thống tại Đình Niêm Sơn Ngoại (Di tích lịch sử văn hóa cấp thành phố) và Chùa Linh Tiên (Chùa Niêm Sơn Ngoại), tạo nên sự gắn kết bền chặt trong cộng đồng dân cư. nghiệp, nếp sống sinh hoạt và các mối quan hệ dòng họ, thân tộc; việc giao lưu, đi lại, tổ chức các hoạt động cộng đồng diễn ra thường xuyên, thuận lợi. Đồng thời, khu vực dự kiến sắp xếp nằm dọc tuyến tỉnh lộ 352 - trục giao thông quan trọng của địa phương, có nhiều điều kiện thuận lợi cho phát triển thương mại, dịch vụ, chỉnh trang khu dân cư và thực hiện các định hướng quy hoạch trong tương lai. Do đó, việc sắp xếp, tổ chức lại thôn Kỳ Sơn 4 và phần lớn thôn Kỳ Sơn 5 để thành lập thôn Niêm Ngoại vừa bảo đảm tiêu chuẩn về quy mô dân cư theo quy định, vừa kế thừa và phát huy các giá trị lịch sử, văn hóa truyền thống của cộng đồng dân cư làng Niêm Sơn Ngoại; góp phần tinh gọn tổ chức ở cơ sở, nâng cao hiệu lực, hiệu quả quản lý nhà nước, sử dụng hiệu quả cơ sở vật chất hiện có, tạo điều kiện thuận lợi cho phát triển kinh tế - xã hội, chỉnh trang đô thị và thực hiện quy hoạch phát triển địa phương trong giai đoạn tới. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách và người tham gia hoạt động trực tiếp ở thôn Đối với người hoạt động không chuyên trách ở thôn, hiện có 06 người, gồm 02 Bí thư Chi bộ, 02 Trưởng thôn, 02 Trưởng ban Công tác Mặt trận. Sau sắp xếp, dự kiến bố trí 03 chức danh, gồm 01 Bí thư Chi bộ, 01 Trưởng thôn, 01 Trưởng ban Công tác Mặt trận; dôi dư 03 người. Đối với người tham gia hoạt động trực tiếp ở thôn, thực hiện rà soát thực trạng và xây dựng phương án sắp xếp, bố trí các chức danh người tham gia hoạt động trực tiếp ở tổ dân phố theo quy định Nghị quyết số 09/2024/NQ-HĐND ngày 19/7/2024 của Hội đồng nhân dân thành phố Hải Phòng sửa đổi, bổ sung một số điều của Nghị quyết số 15/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân thành phố Hải Phòng.",
+      "1.10. Sắp xếp, tổ chức lại thôn Kỳ Sơn 6, Một phần thôn Kỳ Sơn 5 (trừ phần sắp xếp, tổ chức lại với thôn Kỳ Sơn 4) và Một phần thôn Kỳ Sơn 9 (toàn bộ diện tích Trục đường 352 phía giáp Kỳ Sơn 6 từ Lò Vôi tới điểm giáp khu vực Lại Xuân cũ) thành lập thôn Vũ Lao. a. Về đặc điểm, tình hình, quy mô thôn sau sắp xếp Tên thôn mới: Thôn Vũ Lao Thành phần sắp xếp, tổ chức lại: thôn Kỳ Sơn 6, Một phần thôn Kỳ Sơn 5 (trừ phần sắp xếp, tổ chức lại với thôn Kỳ Sơn 4) và một phần thôn Kỳ Sơn 9 (toàn bộ diện tích Trục đường 352 phía giáp Kỳ Sơn 6 từ Lò Vôi tới điểm giáp khu vực Lại Xuân cũ, chủ yếu là đất nông nghiệp) Vị trí địa lý, ranh giới của thôn Vũ Lao: được xác định trên cơ sở ranh giới hiện trạng của thôn Kỳ Sơn 6, một phần thôn Kỳ Sơn 5 (trừ phần sắp xếp, tổ chức lại với thôn Kỳ Sơn 4) và một phần thôn Kỳ Sơn 9 (toàn bộ diện tích Trục đường 352 phía giáp Kỳ Sơn 6 từ Lò Vôi tới điểm giáp khu vựa Lại Xuân cũ). Thôn Vũ Lao nằm trải dài về một phía trục đường tỉnh 352, khu vực Kỳ Sơn cũ, điểm bắt đầu từ cầu Găng giáp phường Lê Ích Mộc, qua cổng chợ Kỳ Sơn, qua trụ sở Đảng ủy – MTTQ Việt Nam xã kéo dài tới điểm tiếp giáp khu vực Lại Xuân cũ (kho xăng dầu Xí nghiệp K131). Trong đó: Phía Đông giáp trục đường tỉnh 352 giáp thôn Niêm Ngoại và thôn Hạ Côi 1, phía Tây giáp thôn Pháp Cổ 2, phía Nam giáp thôn Phù Lưu qua sông Hòn Ngọc, Phía Bắc giáp thôn Hạ Côi 1 (ranh giới cụ thể thể hiện tại hồ sơ, bản đồ kèm theo). Số hộ gia đình: 482 hộ Số nhân khẩu: 1.485 người Diện tích tự nhiên: 157,4 ha Cơ sở hạ tầng kinh tế - xã hội thiết yếu: 01 Nhà văn hóa, đình Vũ Lao, chùa Long Vân Tự (chùa Vũ Lao) Số Chi bộ Đảng dự kiến thành lập: 01 Chi bộ thôn Vũ Lao trên cơ sở nguyên trạng của Chi bộ thôn Kỳ Sơn 6 và một số Đảng viên chi bộ thôn Kỳ Sơn 5 (nếu phù hợp). b. Lý do sắp xếp, tổ chức lại Kỳ Sơn 9 là các khu dân cư liền kề, có vị trí địa lý liên thông và cùng nằm về một phía của tuyến tỉnh lộ 352 thuộc khu vực Kỳ Sơn cũ. Trong đó, thôn Kỳ Sơn 6 có quy mô từ 70% đến dưới 100% số hộ gia đình theo quy định; phần diện tích, dân cư dự kiến sắp xếp của thôn Kỳ Sơn 5 thuộc trường hợp có quy mô dưới 50% số hộ gia đình theo quy định, phần diện tích dự kiến sắp xếp của thôn Kỳ Sơn 9 toàn bộ là đất công và đất nông nghiệp (không có dân cư sinh sống). quán và quan hệ cộng đồng dân cư gắn bó mật thiết với nhau; có sự tương đồng về điều kiện kinh tế - xã hội, nghề nghiệp, tập quán sinh hoạt và các mối quan hệ dòng họ, thân tộc lâu đời. Việc giao lưu, đi lại và tổ chức các hoạt động cộng đồng giữa Nhân dân các khu vực diễn ra thường xuyên, thuận lợi. huyết mạch kết nối trung tâm xã với các khu vực lân cận, đồng thời là nơi đặt trụ sở Đảng ủy - UBMTTQ Việt Nam xã Việt Khê và nhiều công trình hạ tầng, dịch vụ quan trọng của địa phương. Đây là khu vực có điều kiện thuận lợi để phát triển thương mại, dịch vụ, chỉnh trang khu dân cư và triển khai các định hướng quy hoạch phát triển đô thị trong tương lai. thống gắn với Đình Vũ Lao và Chùa Long Vân Tự (Chùa Vũ Lao), phần còn lại Nhân dân tham gia sinh hoạt văn hóa tại Đình và chùa làng văn hóa Niêm Sơn Ngoại (cùng thuộc khu vực Kỳ Sơn cũ, có vị trí giáp ranh). Việc sắp xếp, tổ chức lại thôn chỉ nhằm đáp ứng yêu cầu về tổ chức hành chính và quản lý nhà nước ở cơ sở, không làm thay đổi các giá trị văn hóa truyền thống, phong tục, tập quán và nhu cầu sinh hoạt tín ngưỡng của Nhân dân. Sau khi sắp xếp, người dân vẫn được duy trì và tự do lựa chọn địa điểm tham gia các hoạt động tín ngưỡng, lễ hội, sinh hoạt văn hóa cộng đồng theo phong tục, tập quán và nguyện vọng cá nhân như trước đây. kề còn tạo dư địa phát triển lâu dài về quy mô dân số, quỹ đất và không gian đô thị; bảo đảm phù hợp với định hướng phát triển của xã Việt Khê trong giai đoạn tới. Quy mô dân cư sau sắp xếp không chỉ đáp ứng tiêu chuẩn thôn theo quy định hiện hành mà còn từng bước tiệm cận tiêu chuẩn quy mô Tổ dân phố (550 hộ gia đình) theo quy định, tạo nền tảng thuận lợi cho quá trình chuyển đổi mô hình quản lý từ xã lên phường trong tương lai, đồng thời giảm áp lực phải tiếp tục sắp xếp đơn vị dân cư khi địa phương phát triển đô thị. Do đó, việc sắp xếp, tổ chức lại thôn Kỳ Sơn 6, một phần thôn Kỳ Sơn 5 và một phần thôn Kỳ Sơn 9 để thành lập thôn Vũ Lao vừa bảo đảm tiêu chuẩn về quy mô dân cư theo quy định, vừa kế thừa và phát huy các giá trị lịch sử, văn hóa truyền thống của cộng đồng dân cư địa phương; góp phần tinh gọn tổ chức ở cơ sở, nâng cao hiệu lực, hiệu quả quản lý nhà nước, sử dụng hiệu quả cơ sở vật chất hiện có, đồng thời tạo điều kiện thuận lợi cho công tác quy hoạch, phát triển kinh tế - xã hội và xây dựng khu dân cư văn minh trong giai đoạn tới. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách và người tham gia hoạt động trực tiếp ở thôn Đối với người hoạt động không chuyên trách ở thôn, hiện có 03 người, gồm 01 Bí thư Chi bộ, 01 Trưởng thôn, 01 Trưởng ban Công tác Mặt trận. Sau sắp xếp, dự kiến bố trí 03 chức danh, gồm 01 Bí thư Chi bộ, 01 Trưởng thôn, 01 Trưởng ban Công tác Mặt trận; dôi dư 03 người. Đối với người tham gia hoạt động trực tiếp ở thôn, thực hiện rà soát thực trạng và xây dựng phương án sắp xếp, bố trí các chức danh người tham gia hoạt động trực tiếp ở tổ dân phố theo quy định Nghị quyết số 09/2024/NQ-HĐND ngày 19/7/2024 của Hội đồng nhân dân thành phố Hải Phòng sửa đổi, bổ sung một số điều của Nghị quyết số 15/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân thành phố Hải Phòng.",
+      "1.12. Sắp xếp, tổ chức lại thôn Kỳ Sơn 8 và một phần thôn Kỳ Sơn 9 thành lập thôn Hạ Côi 1. a. Về đặc điểm, tình hình, quy mô thôn sau sắp xếp. Tên thôn mới: Thôn Hạ Côi 1 Thành phần sắp xếp, tổ chức lại: thôn Kỳ Sơn 8 và một phần Thôn Kỳ Sơn 9 (Trừ phần diện tích tổ chức, sắp xếp lại về thôn Vũ Lao, thôn Pháp Cổ 2). Vị trí địa lý, ranh giới của thôn Hạ Côi 1: được xác định trên cơ sở ranh giới nguyên trạng của thôn Kỳ Sơn 8 và một phần thôn Kỳ Sơn 9; ranh giới cụ thể thể hiện tạo hồ sơ, bản đồ kèm theo. Số hộ gia đình: 764 Số nhân khẩu: 2.513 người Diện tích tự nhiên: 145.9 ha Cơ sở hạ tầng kinh tế - xã hội thiết yếu: 02 Nhà văn hóa, Đình Hạ Côi (Di tích lịch sử văn hóa cấp Thành phố). Số Chi bộ Đảng dự kiến thành lập: 01 Chi bộ thôn Hạ Côi 1 trên cơ sở hợp nhất Chi bộ thôn Kỳ Sơn 8 và chi bộ thôn Kỳ Sơn 9. b. Lý do sắp xếp, tổ chức lại Thôn Kỳ Sơn 8 chưa bảo đảm quy mô số hộ gia đình theo quy định, có quy mô từ 70% đến dưới 100% số hộ gia đình theo tiêu chuẩn. Thôn Kỳ Sơn 8 và phần diện tích, dân cư thuộc thôn Kỳ Sơn 9 là các khu dân cư liền kề, có điều kiện tự nhiên, lịch sử hình thành, phong tục, tập quán và quan hệ cộng đồng dân cư gắn bó mật thiết với nhau. Nhân dân khu vực dự kiến sắp xếp đều có nguồn gốc từ làng văn hóa Hạ Côi; có chung đời sống tín ngưỡng, cùng sinh hoạt văn hóa tại các di tích lịch sử - văn hóa cấp thành phố Đình Hạ Côi và Chùa Thượng, Hạ Hạ Côi, có sự tương đồng về nguồn gốc cư dân, đời sống văn hóa, tín ngưỡng và các mối quan hệ thân tộc, dòng họ. Nhân dân các khu dân cư có chung không gian sinh hoạt văn hóa truyền thống, cùng tham gia các hoạt động cộng đồng, phong trào địa phương; có sự tương đồng về điều kiện kinh tế - xã hội, nghề nghiệp, tập quán sinh hoạt, việc giao lưu, đi lại và tổ chức các hoạt động cộng đồng diễn ra thường xuyên, thuận lợi. Khu vực sau sắp xếp có vị trí địa lý liên hoàn, thuận lợi cho công tác quản lý nhà nước, tổ chức các hoạt động cộng đồng dân cư, đồng thời phù hợp với định hướng quy hoạch phát triển kinh tế - xã hội của địa phương. Do đó, việc sắp xếp, tổ chức lại thôn Kỳ Sơn 8 và thôn Kỳ Sơn 9 để thành lập thôn Hạ Côi 1 (nơi đặt Đình làng Hạ Côi) vừa bảo đảm tiêu chuẩn về quy mô dân cư theo quy định, vừa kế thừa các giá trị lịch sử, văn hóa truyền thống của cộng đồng dân cư làng Hạ Côi; góp phần tinh gọn tổ chức ở cơ sở, nâng cao hiệu quả quản lý nhà nước, thuận lợi trong tổ chức các hoạt động cộng đồng, sử dụng hiệu quả cơ sở vật chất hiện có, đồng thời tạo điều kiện thuận lợi cho phát triển kinh tế, quy hoạch và xây dựng địa phương trong thời gian tới. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách và người tham gia hoạt động trực tiếp ở thôn. Đối với người hoạt động không chuyên trách ở thôn, hiện có 06 người, gồm 02 Bí thư Chi bộ, 02 Trưởng thôn, 02 Trưởng ban Công tác Mặt trận. Sau sắp xếp, dự kiến bố trí 03 chức danh, gồm 01 Bí thư Chi bộ, 01 Trưởng thôn, 01 Trưởng ban Công tác Mặt trận; dôi dư 03 người. Đối với người tham gia hoạt động trực tiếp ở thôn, thực hiện rà soát thực trạng và xây dựng phương án sắp xếp, bố trí các chức danh người tham gia hoạt động trực tiếp ở tổ dân phố theo quy định Nghị quyết số 09/2024/NQ-HĐND ngày 19/7/2024 của Hội đồng nhân dân thành phố Hải Phòng sửa đổi, bổ sung một số điều của Nghị quyết số 15/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân thành phố Hải Phòng.",
+      "1.13. Sắp xếp, tổ chức lại nguyên trạng thôn An Sơn 1 với phần lớn thôn An Sơn 2, một phần thôn An Sơn 3 để thành lập thôn An Nội. a. Về đặc điểm, tình hình, quy mô thôn sau sắp xếp. Tên thôn mới: Thôn An Nội Thành phần sắp xếp, tổ chức lại: nguyên trạng thôn An Sơn 1 và Phần lớn thôn An Sơn 2 (Thẳng trục đường Đèo Am qua hợp tác xã tới kênh Hòn Ngọc về phía Trụ sở BCH Quân sự xã) và Một phần thôn An Sơn 3 (Thẳng trục từ sông Kinh Thầy qua Đèo Am qua hợp tác xã tới kênh Hòn Ngọc phía giáp Ngọc Khê) Vị trí địa lý, ranh giới của thôn An Nội: được xác định trên cơ sở ranh giới hiện trạng của thôn An Sơn 1 và một phần thôn An Sơn 2, một phần An Sơn 3. Trong đó: Phía Đông giáp thôn Phù Lưu và thôn Ngọc Khê, phía Tây giáp thôn An Ngoại, phía Nam giáp phường Nguyễn Đại Năng qua sông Kinh Thầy, Phía Bắc giáp thôn Doãn Lại (ranh giới cụ thể thể hiện tại hồ sơ, bản đồ kèm theo). Số hộ gia đình: 840 hộ Số nhân khẩu: 2.626 người Diện tích tự nhiên: 152,1 ha Cơ sở hạ tầng kinh tế - xã hội thiết yếu: 02 Nhà văn hóa, Đình An Nội, Đình Phù Ngoại, chùa Phù Ngoại. Số Chi bộ Đảng dự kiến thành lập: 01 Chi bộ thôn An Nội trên cơ sở hợp nhất Chi bộ thôn An Sơn 1 và chi bộ thôn An Sơn 2, một phần chi bộ thôn An Sơn 3. b. Lý do sắp xếp, tổ chức lại các khu dân cư liền kề, có vị trí địa lý liên thông, thuận lợi trong công tác quản lý nhà nước, tổ chức các hoạt động cộng đồng và phát triển kinh tế - xã hội. Trong đó, thôn An Sơn 1 và phần lớn thôn An Sơn 2, một phần thôn An Sơn 3 đều có quy mô từ 70% đến dưới 100% số hộ gia đình theo quy định. quán và quan hệ cộng đồng dân cư gắn bó mật thiết với nhau; có sự tương đồng về điều kiện kinh tế - xã hội, nghề nghiệp, tập quán sinh hoạt và các mối quan hệ dòng họ, thân tộc lâu đời. Việc giao lưu, đi lại, tổ chức các hoạt động cộng đồng giữa Nhân dân các khu vực diễn ra thường xuyên, thuận lợi. liền với các thiết chế văn hóa truyền thống như Đình An Nội, Chùa Long Tiên (An Nội), Đình Phù Ngoại và Chùa Phù Ngoại. Việc sắp xếp, tổ chức lại thôn chỉ nhằm đáp ứng yêu cầu về tổ chức hành chính và quản lý nhà nước ở cơ sở, không làm thay đổi các giá trị văn hóa truyền thống, phong tục, tập quán và nhu cầu sinh hoạt tín ngưỡng của Nhân dân. Sau khi sắp xếp, người dân vẫn được duy trì và tự do lựa chọn địa điểm tham gia các hoạt động tín ngưỡng, lễ hội, sinh hoạt văn hóa cộng đồng theo phong tục, tập quán và nguyện vọng cá nhân như trước đây. phát triển liên hoàn, thuận lợi cho công tác quy hoạch, đầu tư hạ tầng kỹ thuật, hạ tầng xã hội, chỉnh trang khu dân cư và phát triển kinh tế - xã hội của địa phương trong thời gian tới. và một phần thôn An Sơn 3 để thành lập thôn An Nội vừa bảo đảm tiêu chuẩn về quy mô dân cư theo quy định, vừa kế thừa và phát huy các giá trị lịch sử, văn hóa truyền thống của cộng đồng dân cư; góp phần tinh gọn tổ chức ở cơ sở, nâng cao hiệu lực, hiệu quả quản lý nhà nước, sử dụng hiệu quả cơ sở vật chất hiện có, đồng thời tạo điều kiện thuận lợi cho công tác quy hoạch, phát triển kinh tế - xã hội và xây dựng khu dân cư văn minh trong giai đoạn mới. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách và người tham gia hoạt động trực tiếp ở thôn. Đối với người hoạt động không chuyên trách ở thôn, hiện có 08 người, gồm 03 Bí thư Chi bộ, 02 Trưởng thôn, 03 Trưởng ban Công tác Mặt trận. Sau sắp xếp, dự kiến bố trí 03 chức danh, gồm 01 Bí thư Chi bộ, 01 Trưởng thôn, 01 Trưởng ban Công tác Mặt trận; dôi dư 03 người. Đối với người tham gia hoạt động trực tiếp ở thôn, thực hiện rà soát thực trạng và xây dựng phương án sắp xếp, bố trí các chức danh người tham gia hoạt động trực tiếp ở tổ dân phố theo quy định Nghị quyết số 09/2024/NQ-HĐND ngày 19/7/2024 của Hội đồng nhân dân thành phố Hải Phòng sửa đổi, bổ sung một số điều của Nghị quyết số 15/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân thành phố Hải Phòng.",
+      "1.14. Sắp xếp, tổ chức lại một phần thôn An Sơn 2, một phần thôn An Sơn 3 và thôn An Sơn 4 để thành lập thôn An Ngoại. a. Về đặc điểm, tình hình, quy mô thôn sau sắp xếp. Tên thôn mới: Thôn An Ngoại Thành phần sắp xếp, tổ chức lại: Một phần thôn An Sơn 2 (Phần diện tích còn lại sau khi đã sắp xếp, tổ chức lại thôn An Nội), Một phần Thôn An Sơn 3 (Phần diện tích còn lại sau khi đã sắp xếp, tổ chức lại thôn An Nội), nguyên trạng thôn An sơn 4 Vị trí địa lý, ranh giới của thôn An Ngoại: được xác định trên cơ sở ranh giới hiện trạng của một phần thôn An Sơn 2 và một phần thôn An Sơn 3, thôn An Sơn 4. Trong đó: Phía Đông giáp thôn An Nội, phía Tây và Bắc giáp thôn Trại Sơn, phía Nam giáp phường Nguyễn Đại Năng qua sông Kinh Thầy (ranh giới cụ thể thể hiện tại hồ sơ, bản đồ kèm theo). Cơ sở hạ tầng kinh tế - xã hội thiết yếu: 03 Nhà văn hóa, (trong đó có Nhà văn hóa An Sơn cũ), chùa Long Tiên, chùa An Linh, đình An Ninh Ngoại (di tích lịch sử văn hóa cấp Thành phố). Số Chi bộ Đảng dự kiến thành lập: 01 Chi bộ thôn An Ngoại trên cơ sở hợp nhất một phần Chi bộ thôn An Sơn 2, một phần thôn An Sơn 3 và Chi bộ thôn An Sơn 4. b. Lý do sắp xếp, tổ chức lại đều chưa bảo đảm đầy đủ tiêu chuẩn về quy mô hộ gia đình theo quy định. Trong đó, phần diện tích, dân cư dự kiến sắp xếp của thôn An Sơn 2 có quy mô dưới 50% số hộ gia đình theo quy định; phần diện tích, dân cư dự kiến sắp xếp của thôn An Sơn 3 có quy mô từ 50% đến dưới 70% số hộ gia đình; thôn An Sơn 4 có quy mô trên 100% số hộ gia đình theo quy định. liên thông, cùng nằm về một phía của trục giao thông chính qua khu vực Đèo Am, thuận lợi cho công tác quản lý nhà nước, tổ chức các hoạt động cộng đồng và đầu tư phát triển hạ tầng trong tương lai. Các khu dân cư có mối quan hệ gắn bó lâu đời, có sự tương đồng về điều kiện tự nhiên, lịch sử hình thành, nghề nghiệp, phong tục, tập quán và đời sống sinh hoạt của Nhân dân. gắn liền với các công trình tín ngưỡng, tôn giáo và thiết chế văn hóa truyền thống như Đình An Ninh Ngoại (Di tích lịch sử văn hóa cấp thành phố), Chùa Long Tiên và Chùa An Linh. Việc sắp xếp, tổ chức lại thôn không làm thay đổi các giá trị văn hóa truyền thống, phong tục, tập quán và nhu cầu sinh hoạt tín ngưỡng của Nhân dân; người dân vẫn được duy trì và lựa chọn địa điểm sinh hoạt văn hóa, tín ngưỡng theo nguyện vọng và tập quán lâu đời của cộng đồng dân cư. thường xuyên tham gia các hoạt động văn hóa, lễ hội truyền thống, phong trào thi đua và các hoạt động cộng đồng tại địa phương. Việc giao lưu, đi lại và tổ chức các hoạt động chung giữa Nhân dân các khu vực diễn ra thuận lợi, tạo điều kiện tốt cho việc hình thành một đơn vị dân cư thống nhất sau sắp xếp. Do đó, việc sắp xếp, tổ chức lại một phần thôn An Sơn 2, một phần thôn An Sơn 3 và thôn An Sơn 4 để thành lập thôn An Ngoại vừa bảo đảm tiêu chuẩn về quy mô dân cư theo quy định, vừa kế thừa và phát huy các giá trị lịch sử, văn hóa truyền thống của cộng đồng dân cư; góp phần tinh gọn tổ chức ở cơ sở, nâng cao hiệu lực, hiệu quả quản lý nhà nước, sử dụng hiệu quả cơ sở vật chất hiện có, đồng thời tạo điều kiện thuận lợi cho công tác quy hoạch, phát triển kinh tế - xã hội và xây dựng khu dân cư văn minh trong giai đoạn tới. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách và người tham gia hoạt động trực tiếp ở thôn Đối với người hoạt động không chuyên trách ở thôn, hiện có 04 người, gồm 01 Bí thư Chi bộ, 02 Trưởng thôn, 01 Trưởng ban Công tác Mặt trận. Sau sắp xếp, dự kiến bố trí 03 chức danh, gồm 01 Bí thư Chi bộ, 01 Trưởng thôn, 01 Trưởng ban Công tác Mặt trận; dôi dư 03 người. Đối với người tham gia hoạt động trực tiếp ở thôn, thực hiện rà soát thực trạng và xây dựng phương án sắp xếp, bố trí các chức danh người tham gia hoạt động trực tiếp ở tổ dân phố theo quy định Nghị quyết số 09/2024/NQ-HĐND ngày 19/7/2024 của Hội đồng nhân dân thành phố Hải Phòng sửa đổi, bổ sung một số điều của Nghị quyết số 15/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân thành phố Hải Phòng.",
+      "1.15. Sắp xếp, tổ chức lại thôn An Sơn 5, Thôn An Sơn 6, một phần diện tích đất công, bãi bồi khu vực thôn Lại Xuân 2, thôn Lại Xuân 5 để thành lập Thôn Trại Sơn. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp Tên thôn mới: Thôn Trại Sơn. Thành phần sắp xếp, tổ chức lại: Thôn An Sơn 5, Thôn An Sơn 6, một phần diện tích mỏ đá, đất công, đất nông nghiệp khu vực Thôn Lại Xuân 2, Lại Xuân 5. Vị trí địa lý, ranh giới của thôn Trại Sơn: được xác định trên cơ sở ranh giới hiện trạng của thôn Thôn An Sơn 5, Thôn An Sơn 6, Thôn Lại Xuân 2, Lại Xuân 5; ranh giới cụ thể thể hiện tại hồ sơ, bản đồ kèm theo. Số hộ gia đình: 749 hộ. Số nhân khẩu: 2.506 người. Diện tích tự nhiên: 378,6 ha. Cơ sở hạ tầng kinh tế - xã hội thiết yếu: hiện có 03 nhà văn hóa; có Đình Trại Sơn, chùa Kim Liên (chùa Trại Sơn) nằm trong Cụm di tích Trại Sơn xếp hạng di tích lịch sử văn hóa cấp Thành phố. Số Chi bộ Đảng dự kiến thành lập: 01 Chi bộ thôn Trại Sơn trên cơ sở sắp xếp, tổ chức lại Chi bộ Thôn An Sơn 5 và chi bộ Thôn An Sơn 6. b) Lý do sắp xếp, tổ chức lại Thôn An Sơn 5, Thôn An Sơn 6 và một phần thôn Lại Xuân 2, Lại Xuân 5 có vị trí liền kề, có quan hệ cộng đồng dân cư gắn bó, thuận lợi cho tổ chức quản lý và sinh hoạt chung. Các thôn liền kề nhau, 1 thôn có quy mô từ 70% đến dưới 100% số hộ gia đình, 1 thôn có quy mô đạt trên 100% số hộ gia đình theo quy định; cùng chung Làng Văn hóa Trại Sơn, phong tục tập quán, các yếu tố văn hóa không bị ảnh hưởng, thuận lợi cho việc sinh hoạt của Nhân dân; thuận lợi phát triển kinh tế, quy hoạch tại địa phương. nghiệp khu vực thôn Lại Xuân 2, thôn Lại Xuân 5 là các khu vực có vị trí địa lý liền kề, có sự gắn kết chặt chẽ về không gian cư trú, sản xuất và sinh hoạt cộng đồng. Trong đó, thôn An Sơn 5 có quy mô từ 70% đến dưới 100% số hộ gia đình theo quy định; thôn An Sơn 6 có quy mô trên 100% số hộ gia đình theo quy định. quán và đời sống văn hóa tương đồng; cùng thuộc không gian văn hóa truyền thống của làng Trại Sơn. Nhân dân có chung đời sống tín ngưỡng, tâm linh, thường xuyên tham gia các hoạt động văn hóa, lễ hội truyền thống tại Đình Trại Sơn và Chùa Kim Liên (Chùa Trại Sơn) thuộc Cụm di tích lịch sử - văn hóa cấp thành phố. Việc sắp xếp, tổ chức lại không làm ảnh hưởng đến các yếu tố lịch sử, văn hóa, tín ngưỡng và nhu cầu sinh hoạt cộng đồng của Nhân dân. trên địa bàn xã, quỹ đất phát triển rộng, bao gồm cả đất dân cư, đất nông nghiệp, đất công và khu vực khai thác khoáng sản; tạo điều kiện thuận lợi cho việc mở rộng không gian phát triển, thực hiện quy hoạch đồng bộ về hạ tầng kỹ thuật, hạ tầng xã hội và bố trí các công trình phục vụ dân sinh trong tương lai. của xã Việt Khê, nằm trên trục kết nối giữa khu vực trung tâm xã với các phường phía Tây thành phố Hải Phòng, đồng thời có điều kiện thuận lợi để kết nối với tỉnh Quảng Ninh thông qua hệ thống giao thông liên vùng hiện có và định hướng quy hoạch trong thời gian tới. Việc hình thành một đơn vị dân cư có quy mô phù hợp sẽ tạo điều kiện thuận lợi cho công tác quản lý nhà nước, thu hút đầu tư, khai thác hiệu quả tiềm năng đất đai và thúc đẩy phát triển kinh tế - xã hội của địa phương. nghiệp, tập quán sinh hoạt; có mối quan hệ thân tộc, dòng họ lâu đời; việc giao lưu, đi lại và tổ chức các hoạt động cộng đồng diễn ra thường xuyên, thuận lợi. Sau khi sắp xếp, địa bàn quản lý được mở rộng theo hướng thống nhất, tạo điều kiện thuận lợi cho công tác quy hoạch, quản lý đất đai, bảo vệ môi trường, phát triển sản xuất và xây dựng nông thôn mới nâng cao. Do đó, việc sắp xếp, tổ chức lại thôn An Sơn 5, thôn An Sơn 6 và một phần diện tích đất công, đất nông nghiệp khu vực thôn Lại Xuân 2, thôn Lại Xuân 5 để thành lập thôn Trại Sơn vừa bảo đảm tiêu chuẩn về quy mô dân cư theo quy định, vừa kế thừa và phát huy các giá trị lịch sử, văn hóa truyền thống của cộng đồng dân cư; góp phần tinh gọn tổ chức ở cơ sở, nâng cao hiệu lực, hiệu quả quản lý nhà nước, sử dụng hiệu quả nguồn lực đất đai và cơ sở vật chất hiện có, đồng thời tạo dư địa phát triển lâu dài, phù hợp với định hướng quy hoạch và phát triển kinh tế - xã hội của xã Việt Khê trong giai đoạn mới. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách và người tham gia hoạt động trực tiếp ở thôn Đối với người hoạt động không chuyên trách ở thôn, hiện có 06 người, gồm 02 Bí thư Chi bộ, 02 Trưởng thôn, 02 Trưởng ban Công tác Mặt trận. Sau sắp xếp, dự kiến bố trí 03 chức danh, gồm 01 Bí thư Chi bộ, 01 Trưởng thôn, 01 Trưởng ban Công tác Mặt trận; số người dôi dư sau sắp xếp là 03 người. Đối với người tham gia hoạt động trực tiếp ở thôn, thực hiện rà soát thực trạng và xây dựng phương án sắp xếp, bố trí các chức danh người tham gia hoạt động trực tiếp ở tổ dân phố theo quy định Nghị quyết số 09/2024/NQ-HĐND ngày 19/7/2024 của Hội đồng nhân dân thành phố Hải Phòng sửa đổi, bổ sung một số điều của Nghị quyết số 15/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân thành phố Hải Phòng."
+    ]
+  },
+  "11506": {
+    "name": "Lê Ích Mộc",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 12,
+    "scanned_files": 4,
+    "best_evidence": "plan",
+    "rows": 76,
+    "unread_clauses": [
+      "1.8. Sáp nhập một toàn bộ tổ dân phố Hợp Thành 6 với toàn bộ Tổ dân phố Hợp Thành 7 để thành lập Tổ dân phố mới, dự kiến tên gọi là Tổ dân phố Hợp Thành 4. Sau sắp xếp, Tổ dân phố Hợp Thành 4 đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau sắp xếp: Hợp Thành 4 cũ chạy dọc theo kênh Hòn Ngọc đến khu vực Cầu Hợp Thành; Phía Đông từ Kênh Hòn Ngọc (khu vực cầu Hợp Thành) chạy dọc theo Kênh Hòn Ngọc đến khu vực sau chùa Ruỗi; Phía Nam chạy dọc tiếp theo kênh Hòn Ngọc đến điểm tiếp giáp với TDP Hợp thành 3 cũ; Phía Tây: chạy từ kênh Hòn Ngọc dọc theo đường địa giới với TDP Hợp Thành 3 cũ đến khu vực nhà ông Bùi Hữu Khiên, chạy dọc theo đường qua ngã tư trạm Y tế đến Kênh Hòn Ngọc. Phía Bắc: tiếp giáp với TDP Quảng Thanh 1 và TDP Quảng Thanh 3. Phía Đông: tiếp giáp với TDP Quảng Thanh 4. Phía Nam: tiếp giáp TDP Hợp Thành 2. Phía Tây: tiếp giáp với TDP Hợp Thành 2 và TDP Hợp Thành 3. tích đất ở là 33 ha, diện tích đất nông nghiệp và đất khác là 92,7 ha. trường Mầm non cũ, trường TDCS cũ. Phúc Tư, Miếu cây đa đầu làng. b) Lý do sắp xếp, tổ chức lại: Các tổ dân phố trên đều dưới 50% số hộ gia đình liền kề nhau, nhập 02 tổ dân phố mới đảm bảo quy mô số hộ gia đình theo quy định. Việc sắp xếp lại tổ dân phố như trên đảm bảo Tổ dân phố mới hình thành có vị trí địa lý, địa giới hành chính đảm bảo thuận tiện cho việc quản lý, thiết chế văn hóa, truyền thống, lịch sử, tôn giáo. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn, tổ dân phố tổ dân phố; 02 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm. đó: 01 Bí thư Chi bộ, 01 Tổ trưởng tổ dân phố; 01 Trưởng ban Công tác mặt trận. thực trạng và xây dựng phương án sắp xếp, bố trí các chức danh người tham gia hoạt động trực tiếp ở tổ dân phố theo quy định Nghị quyết số 09/2024/NQ-HĐND ngày 19/7/2024 của Hội đồng nhân dân thành phố Hải Phòng sửa đổi, bổ sung một số điều của Nghị quyết số 15/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân thành phố Hải Phòng.",
+      "1.10. Sáp nhập toàn bộ Tổ dân phố Cao Nhân 4 với phần lớn Tổ dân phố Cao nhân",
+      "1.1. Sắp xếp, sáp nhập 1/2 Chi bộ Tổ dân phố Quảng Thanh 1 và Chi bộ Tổ dân phố Quảng Thanh 2 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Quảng Thanh 1. Sau sắp xếp, Chi bộ Tổ dân phố Quảng Thanh 1 với tổng số 88 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.2. Sắp xếp, sáp nhập 1/2 Chi bộ Tổ dân phố Quảng Thanh 1 và Chi bộ Tổ dân phố Quảng Thanh 5 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Quảng Thanh 2. Sau sắp xếp, Chi bộ Tổ dân phố Quảng Thanh 2 với tổng số 40 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.3. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Quảng Thanh 3 và Chi bộ Tổ dân phố Quảng Thanh 4 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Quảng Thanh 3. Sau sắp xếp, Chi Tổ dân phố Quảng Thanh 3 với tổng số 66 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.4. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Quảng Thanh 6 và Chi bộ Tổ dân phố Quảng Thanh 7 và Chi bộ Tổ dân phố Quảng Thanh 8 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi Tổ dân phố Quảng Thanh 4. Sau sắp xếp, Chi bộ Tổ dân phố Quảng Thanh 4 với tổng số 88 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.5. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Hợp Thành 1 và Chi bộ tổ dân phố Hợp Thành 2 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Hợp Thành 1. Sau sắp xếp, Chi bộ Tổ dân phố Hợp Thành 1 với tổng số 68 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.6. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Hợp Thành 3 và 1/2 Chi bộ tổ dân phố Hợp Thành 4 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Hợp Thành 2. Sau sắp xếp, Chi bộ Tổ dân phố Hợp Thành 2 với tổng số 32 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.7. Sắp xếp, sáp nhập 1/2 Chi bộ tổ dân phố Hợp Thành 4 và Chi bộ tổ dân phố Hợp Thành 5 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Hợp Thành 3. Sau sắp xếp, Chi bộ Tổ dân phố Hợp Thành 3 với tổng số 45 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.8. Sắp xếp, sáp nhập Chi bộ tổ dân phố Hợp Thành 6 và Chi bộ Tổ dân phố Hợp Thành 7 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Hợp Thành 4. Sau sắp xếp, Chi bộ Tổ dân phố Hợp Thành 4 với tổng số đảng viên 68 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.9. Sắp xếp, sáp nhập Chi bộ tổ dân phố Cao Nhân 1 và Chi bộ Tổ dân phố Cao Nhân 2 và Chi bộ Tổ dân phố Cao Nhân 3 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi Tổ dân phố Cao Nhân 1. Sau sắp xếp, Chi Tổ dân phố Cao Nhân 1 với tổng số 58 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.10. Sắp xếp, sáp nhập chi bộ Tổ dân phố Cao Nhân 4 và 2/3 Chi bộ Tổ dân phố Cao nhân 5, 1/2 Chi bộ tổ dân phố Cao Nhân 6 và 1/3 Chi bộ Tổ dân phố Cao Nhân 7 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Cao Nhân 2. Sau sắp xếp, Chi bộ Tổ dân phố Tổ dân phố Cao Nhân 2 dự kiến với tổng số 38 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.11. Sắp xếp, sáp nhập 2/3 Chi bộ Tổ dân phố Cao Nhân 7 và Chi bộ Tổ dân phố Cao Nhân 8 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Cao Nhân 3. Sau sắp xếp, Chi Tổ dân phố Cao Nhân 3 với tổng số 26 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.12. Sắp xếp, sáp nhập 2/3 Chi bộ Tổ dân phố Cao Nhân 6 và Chi bộ Tổ dân phố Cao Nhân 9 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Cao Nhân 4. Sau sắp xếp, Chi bộ Tổ dân phố Cao Nhân 4 (Chi bộ Tổ dân phố Quang Trung) với tổng số 40 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.13. Sắp xếp, sáp nhập Chi bộ tổ dân phố Mỹ Đồng 1 và Chi Tổ dân phố Mỹ Đồng 2 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Mỹ Đồng 1. Sau sắp xếp, Chi bộ Tổ dân phố Mỹ Đồng 1 với tổng số 24 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.14. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Mỹ Đồng 3 và Chi bộ Tổ dân phố Mỹ Đồng 6 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi Tổ dân phố Mỹ Đồng 2. Sau sắp xếp, Chi Tổ dân phố Mỹ Đồng 2 với tổng số 54 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.15. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Mỹ Đồng 4 và Chi bộ Tổ dân phố Mỹ Đồng 5 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Mỹ Đồng 3. Sau sắp xếp, Chi bộ Tổ dân phố Mỹ Đồng 3 với tổng số 59 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.16. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Chính Mỹ 1 và Chi bộ Tổ dân phố Chính Mỹ 8 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Chính Mỹ 1. Sau sắp xếp, Chi bộ Tổ dân phố Chính Mỹ 1 với tổng số 34 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.17. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Chính Mỹ 2 và Chi bộ Tổ dân phố Chính Mỹ 3 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Chính Mỹ 2. Sau sắp xếp, Chi bộ Tổ dân phố Chính Mỹ 2 với tổng số 57 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.18. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Chính Mỹ 4 và Chi bộ Tổ dân phố Chính Mỹ 5 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Chính Mỹ 3 Sau sắp xếp, Chi bộ Tổ dân phố Chính Mỹ 3 với tổng số 42 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.19. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Chính Mỹ 6 và Chi bộ Tổ dân phố Chính Mỹ 7 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Chính Mỹ 4 Sau sắp xếp, Chi bộ Tổ dân phố Chính Mỹ 4 với tổng số 58 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…). Tổng số chi bộ sau sắp xếp, sáp nhập từ 38 Chi bộ giảm còn 19 chi bộ. * Đối với việc sắp xếp, hợp nhất Ban Công tác mặt trận và các Chi hội, Chi đoàn Tổ dân phố công tác mặt trận. hội, Chi đoàn.",
+      "1.8. Sáp nhập một toàn bộ tổ dân phố Hợp Thành 6 với toàn bộ Tổ dân phố Hợp Thành 7 để thành lập Tổ dân phố mới, dự kiến tên gọi là Tổ dân phố Hợp Thành 4. Sau sắp xếp, Tổ dân phố Hợp Thành 4 đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau sắp xếp: Thành 4 cũ chạy dọc theo kênh Hòn Ngọc đến khu vực Cầu Hợp Thành; Phía Đông từ Kênh Hòn Ngọc (khu vực cầu Hợp Thành) chạy dọc theo Kênh Hòn Ngọc đến khu vực sau chùa Ruỗi; Phía Nam chạy dọc tiếp theo kênh Hòn Ngọc đến điểm tiếp giáp với TDP Hợp thành 3 cũ; Phía Tây: chạy từ kênh Hòn Ngọc dọc theo đường địa giới với TDP Hợp Thành 3 cũ đến khu vực nhà ông Bùi Hữu Khiên, chạy dọc theo đường qua ngã tư trạm Y tế đến Kênh Hòn Ngọc. Phía Bắc: tiếp giáp với TDP Quảng Thanh 1 và TDP Quảng Thanh 3. Phía Đông: tiếp giáp với TDP Quảng Thanh 4. Phía Nam: tiếp giáp TDP Hợp Thành 2. Phía Tây: tiếp giáp với TDP Hợp Thành 2 và TDP Hợp Thành 3. tích đất ở là 33 ha, diện tích đất nông nghiệp và đất khác là 92,7 ha. trường Mầm non cũ, trường TDCS cũ. Mạc Phúc Tư, Miếu cây đa đầu làng. b) Lý do sắp xếp, tổ chức lại: Các tổ dân phố trên đều dưới 50% số hộ gia đình liền kề nhau, nhập 02 tổ dân phố mới đảm bảo quy mô số hộ gia đình theo quy định. Việc sắp xếp lại tổ dân phố như trên đảm bảo Tổ dân phố mới hình thành có vị trí địa lý, địa giới hành chính đảm bảo thuận tiện cho việc quản lý, thiết chế văn hóa, truyền thống, lịch sử, tôn giáo. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn, tổ dân phố trưởng tổ dân phố; 02 Trưởng ban Công tác mặt trận (không bao gồm chức danh kiêm nhiệm. trong đó: 01 Bí thư Chi bộ, 01 Tổ trưởng tổ dân phố; 01 Trưởng ban Công tác mặt trận. thực trạng và xây dựng phương án sắp xếp, bố trí các chức danh người tham gia hoạt động trực tiếp ở tổ dân phố theo quy định Nghị quyết số 09/2024/NQ-HĐND ngày 19/7/2024 của Hội đồng nhân dân thành phố Hải Phòng sửa đổi, bổ sung một số điều của Nghị quyết số 15/2023/NQ-HĐND ngày 08/12/2023 của Hội đồng nhân dân thành phố Hải Phòng.",
+      "1.1. Sắp xếp, sáp nhập 1/2 Chi bộ Tổ dân phố Quảng Thanh 1 và Chi bộ Tổ dân phố Quảng Thanh 2 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Quảng Thanh 1. Sau sắp xếp, Chi bộ Tổ dân phố Quảng Thanh 1 với tổng số 88 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.2. Sắp xếp, sáp nhập 1/2 Chi bộ Tổ dân phố Quảng Thanh 1 và Chi bộ Tổ dân phố Quảng Thanh 5 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Quảng Thanh 2. Sau sắp xếp, Chi bộ Tổ dân phố Quảng Thanh 2 với tổng số 40 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.3. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Quảng Thanh 3 và Chi bộ Tổ dân phố Quảng Thanh 4 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Quảng Thanh 3. Sau sắp xếp, Chi Tổ dân phố Quảng Thanh 3 với tổng số 66 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.4. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Quảng Thanh 6 và Chi bộ Tổ dân phố Quảng Thanh 7 và Chi bộ Tổ dân phố Quảng Thanh 8 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi Tổ dân phố Quảng Thanh 4. Sau sắp xếp, Chi bộ Tổ dân phố Quảng Thanh 4 với tổng số 88 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.5. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Hợp Thành 1 và Chi bộ tổ dân phố Hợp Thành 2 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Hợp Thành 1. Sau sắp xếp, Chi bộ Tổ dân phố Hợp Thành 1 với tổng số 68 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.6. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Hợp Thành 3 và 1/2 Chi bộ tổ dân phố Hợp Thành 4 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Hợp Thành 2. Sau sắp xếp, Chi bộ Tổ dân phố Hợp Thành 2 với tổng số 32 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.7. Sắp xếp, sáp nhập 1/2 Chi bộ tổ dân phố Hợp Thành 4 và Chi bộ tổ dân phố Hợp Thành 5 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Hợp Thành 3. Sau sắp xếp, Chi bộ Tổ dân phố Hợp Thành 3 với tổng số 45 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.8. Sắp xếp, sáp nhập Chi bộ tổ dân phố Hợp Thành 6 và Chi bộ Tổ dân phố Hợp Thành 7 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Hợp Thành 4. Sau sắp xếp, Chi bộ Tổ dân phố Hợp Thành 4 với tổng số đảng viên 68 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.9. Sắp xếp, sáp nhập Chi bộ tổ dân phố Cao Nhân 1 và Chi bộ Tổ dân phố Cao Nhân 2 và Chi bộ Tổ dân phố Cao Nhân 3 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi Tổ dân phố Cao Nhân 1. Sau sắp xếp, Chi Tổ dân phố Cao Nhân 1 với tổng số 58 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.10. Sắp xếp, sáp nhập chi bộ Tổ dân phố Cao Nhân 4 và 2/3 Chi bộ Tổ dân phố Cao nhân 5, 1/2 Chi bộ tổ dân phố Cao Nhân 6 và 1/3 Chi bộ Tổ dân phố Cao Nhân 7 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Cao Nhân 2. Sau sắp xếp, Chi bộ Tổ dân phố Tổ dân phố Cao Nhân 2 dự kiến với tổng số 38 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.11. Sắp xếp, sáp nhập 2/3 Chi bộ Tổ dân phố Cao Nhân 7 và Chi bộ Tổ dân phố Cao Nhân 8 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Cao Nhân 3. Sau sắp xếp, Chi Tổ dân phố Cao Nhân 3 với tổng số 26 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.12. Sắp xếp, sáp nhập 2/3 Chi bộ Tổ dân phố Cao Nhân 6 và Chi bộ Tổ dân phố Cao Nhân 9 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Cao Nhân 4. Sau sắp xếp, Chi bộ Tổ dân phố Cao Nhân 4 (Chi bộ Tổ dân phố Quang Trung) với tổng số 40 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.13. Sắp xếp, sáp nhập Chi bộ tổ dân phố Mỹ Đồng 1 và Chi Tổ dân phố Mỹ Đồng 2 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Mỹ Đồng 1. Sau sắp xếp, Chi bộ Tổ dân phố Mỹ Đồng 1 với tổng số 24 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.14. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Mỹ Đồng 3 và Chi bộ Tổ dân phố Mỹ Đồng 6 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi Tổ dân phố Mỹ Đồng 2. Sau sắp xếp, Chi Tổ dân phố Mỹ Đồng 2 với tổng số 54 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.15. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Mỹ Đồng 4 và Chi bộ Tổ dân phố Mỹ Đồng 5 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Mỹ Đồng 3. Sau sắp xếp, Chi bộ Tổ dân phố Mỹ Đồng 3 với tổng số 59 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.16. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Chính Mỹ 1 và Chi bộ Tổ dân phố Chính Mỹ 8 để thành lập Chi Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Chính Mỹ 1. Sau sắp xếp, Chi bộ Tổ dân phố Chính Mỹ 1 với tổng số 34 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.17. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Chính Mỹ 2 và Chi bộ Tổ dân phố Chính Mỹ 3 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Chính Mỹ 2. Sau sắp xếp, Chi bộ Tổ dân phố Chính Mỹ 2 với tổng số 57 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.18. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Chính Mỹ 4 và Chi bộ Tổ dân phố Chính Mỹ 5 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Chính Mỹ 3 Sau sắp xếp, Chi bộ Tổ dân phố Chính Mỹ 3 với tổng số 42 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…).",
+      "1.19. Sắp xếp, sáp nhập Chi bộ Tổ dân phố Chính Mỹ 6 và Chi bộ Tổ dân phố Chính Mỹ 7 để thành lập Chi bộ Tổ dân phố mới, dự kiến tên gọi là Chi bộ Tổ dân phố Chính Mỹ 4 Sau sắp xếp, Chi bộ Tổ dân phố Chính Mỹ 4 với tổng số 58 đảng viên. Cơ cấu cấp ủy từ 5 đến 7 đồng chí (Bí thư Chi bộ, Phó Bí thư Chi bộ (Tổ trưởng tổ dân phố), Chi ủy viên (Trưởng ban công tác mặt trận,…). Tổng số chi bộ sau sắp xếp, sáp nhập từ 38 Chi bộ giảm còn 19 chi bộ. * Đối với việc sắp xếp, hợp nhất Ban Công tác mặt trận và các Chi hội, Chi đoàn Tổ dân phố Ban công tác mặt trận. Chi hội, Chi đoàn."
+    ]
+  },
+  "11533": {
+    "name": "Hòa Bình",
+    "platform": "vnpt",
+    "documents": 6,
+    "files": 5,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11542": {
+    "name": "Nam Triệu",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 24,
+    "unread_clauses": []
+  },
+  "11557": {
+    "name": "Thiên Hương",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11560": {
+    "name": "Thủy Nguyên",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11581": {
+    "name": "An Dương",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11593": {
+    "name": "An Phong",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11602": {
+    "name": "Hồng An",
+    "platform": "vnpt",
+    "documents": 6,
+    "files": 4,
+    "scanned_files": 2,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11617": {
+    "name": "An Hải",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 11,
+    "scanned_files": 3,
+    "best_evidence": "plan",
+    "rows": 22,
+    "unread_clauses": [
+      "2. Giữ nguyên hiện trạng 12 Tổ dân phố của phường An Hải sau khi thực hiện mô hình chính quyền địa phương 02 cấp, gồm:",
+      "2. Giữ nguyên hiện trạng 12 Tổ dân phố của phường An Hải sau khi thực hiện mô hình chính quyền địa phương 02 cấp, gồm:"
+    ]
+  },
+  "11629": {
+    "name": "An Lão",
+    "platform": "vnpt",
+    "documents": 6,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 23,
+    "unread_clauses": [
+      "1.5. Sáp nhập thôn Trung Dũng, thôn Quyết Thắng và một phần thôn An Luận, một phần thôn Trần Phú, thôn Quyết Tiến 2, thôn Quyết Tiến 3 để thành lập thôn mới, dự kiến tên gọi là Quyết Thắng. Sau sắp xếp, thôn Quyết Thắng đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp và một phần thôn An Luận, một phần thôn Trần Phú, thôn Quyết Tiến 2, thôn Quyết Tiến 3. phía Nam giáp thôn Bách Phú, phía Bắc giáp thôn Khúc Giản. 02 nhà văn hóa, nơi sinh hoạt cộng đồng; 02 khu thể thao, khu vui chơi; b) Lý do sắp xếp, tổ chức lại: Thôn Trung Dũng, thôn Quyết Thắng, 1 phần thôn An Luận, 1 phần thôn Trần Phú, thôn Quyết Tiến 2, thôn Quyết Tiến 3 có vị trí địa lý liền kề, quy mô dân số của thôn Quyết Thắng thấp hơn mức quy định (93%). Sau khi sáp nhập, quy mô số hộ gia đình của đơn vị mới đạt 262,3% so với quy định, bảo đảm tiêu chuẩn theo quy định hiện hành (ghi chú: phần thôn An Luận: 150 hộ, phần thôn Trần Phú: 60 hộ). Việc sáp nhập trên phù hợp với định hướng xây dựng chính quyền đô thị tại xã An Lão và không làm ảnh hưởng đến phong tục, tập quán, bản sắc văn hóa của cộng đồng dân cư, đồng thời tạo điều kiện thuận lợi cho công tác quản lý, tổ chức các hoạt động cộng đồng và sinh hoạt của Nhân dân. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn, tổ phố và người tham gia hoạt động trực tiếp ở thôn, tổ dân phố thôn; 02 Trưởng ban Công tác mặt trận. trong đó: 01 Bí thư Chi bộ, 01 Trưởng thôn; 01 Trương ban Công tác mặt trận. Trưởng thôn, 0 Y tế thôn, 02 Cộng tác viên dân số, 02 Chi hội trưởng phụ nữ, 02 Chi hội trưởng nông dân, 01 Chi hội trưởng cựu chiến binh. trong đó: 01 Phó Trưởng thôn, 01 Cộng tác viên dân số, 01 Chi hội trưởng phụ nữ,"
+    ]
+  },
+  "11635": {
+    "name": "An Trường",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11647": {
+    "name": "An Quang",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11668": {
+    "name": "An Khánh",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 7,
+    "scanned_files": 1,
+    "best_evidence": "resolution_ocr",
+    "rows": 16,
+    "unread_clauses": []
+  },
+  "11674": {
+    "name": "An Hưng",
+    "platform": "vnpt",
+    "documents": 10,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 22,
+    "unread_clauses": []
+  },
+  "11680": {
+    "name": "Kiến Thụy",
+    "platform": "vnpt",
+    "documents": 7,
+    "files": 4,
+    "scanned_files": 1,
+    "best_evidence": "resolution_ocr",
+    "rows": 6,
+    "unread_clauses": [
+      "1. Sắp xếp, tổ chức lại 10 thôn trên địa bàn xã Kiến Thụy thành 06 thôn:",
+      "- Sáp nhập 01 phần thôn Cẩm Xuân với thôn Thọ Xuân, 01 phần thôn Xuân La với thôn Thọ Xuân thành lập thôn Thọ Xuân.",
+      "- Sáp nhập 01 phần thôn Câm Xuân với thôn Câm Hoàn thành lập thôn Câm Hoàn.",
+      "- Sáp nhập 01 phần thôn Cẩm Xuân với thôn Xuân La, chuyền 01 phần thôn Xuân La sang thôn Thọ Xuân, thành lập thôn Xuân La."
+    ]
+  },
+  "11689": {
+    "name": "Hưng Đạo",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11692": {
+    "name": "Dương Kinh",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 2,
+    "unread_clauses": [
+      "1.4. Sáp nhập toàn bộ Tổ dân phố số 7 với một phần còn lại của Tổ dân phố số 4 (tiếp giáp) để thành lập mới Tổ dân phố Tĩnh Hải Phương án cụ thể: Sắp xếp, sáp nhập toàn bộ tổ dân phố số 7 (có quy mô từ 70% đến dưới 100%) và một phần còn lại tổ dân phố số 4 (bên trái đường Đại Thắng từ Cống chéo đến hết đường Đại Thắng) thành tổ dân phố mới có tên là Tổ dân phố Tĩnh Hải, cụ thể: a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau sắp xếp b) Lý do sắp xếp, tổ chức lại c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tổ phố và người tham gia hoạt động trực tiếp ở tổ dân phố * Thực trạng * Phương án",
+      "1.5. Sáp nhập toàn bộ Tổ dân phố số 6 với một phần Tổ dân phố số 9 (tiếp giáp) và Tổ dân phố số 10 (tiếp giáp) để thành lập mới Tổ dân phố Tĩnh Hoà Phương án cụ thể: Sắp xếp, sáp nhập tổ dân phố số 6 (có quy mô từ 70% đến dưới 100%) và một phần Tổ dân phố số 9 (từ ngõ 310 đường 362 thuộc Tổ dân phố số 9 tiếp giáp Tổ dân phố số 6) và một phần Tổ dân phố số 10 (từ cống Lai Tổ 10 về phía Tổ 6) thành tổ dân phố mới có tên là Tổ dân phố Tĩnh Hoà. a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau sắp xếp b) Lý do sắp xếp, tổ chức lại c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tổ phố và người tham gia hoạt động trực tiếp ở tổ dân phố * Thực trạng * Phương án",
+      "1.6. Sáp nhập toàn bộ Tổ dân phố số 8 với một phần còn lại của Tổ dân phố số 9 (tiếp giáp) và một phần Tổ dân phố số 10 (tiếp giáp) để thành lập mới Tổ dân phố Trường Sơn Phương án cụ thể: Sáp nhập toàn bộ Tổ dân phố số 8 với một phần còn lại của Tổ dân phố số 9 và một phần Tổ dân phố số 10 (Từ Cống Lai về Tổ dân phố số 9) để thành lập mới Tổ dân phố Trường Sơn a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau sắp xếp b) Lý do sắp xếp, tổ chức lại Việc Sáp nhập toàn bộ Tổ dân phố số 8 với một phần còn lại của Tổ dân phố số 9 và một phần Tổ dân phố số 10 để thành lập mới Tổ dân phố Trường Sơn đảm bảo quy mô số hộ gia đình theo quy định tại Nghị định số 185/2026/NĐ-CP ngày 26/5/2026 của Chính phủ; giúp giảm được số lượng cán bộ không chuyên trách tại Tổ dân phố, là 03 tổ dân phố liền kề nhau, về phong tục, tập quán, các yếu tố văn hoá không bị ảnh hưởng. Sau khi sáp nhập Tổ dân phố có 01 nhà văn hóa (nhà văn hóa Tổ dân phố số 8, 9 cũ). c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tổ phố và người tham gia hoạt động trực tiếp ở tổ dân phố * Thực trạng * Phương án",
+      "1.8. Sáp nhập toàn bộ Tổ dân phố số 12 với phần còn lại của Tổ dân phố số 10 và phần còn lại Tổ dân phố số 11 để thành lập mới Tổ dân phố An Thắng Phương án cụ thể: Sắp xếp, sáp nhập toàn bộ tổ dân phố số 12 với còn lại của Tổ dân phố số 10 và phần còn lại Tổ dân phố số 11 (dọc đường 362 phía đối diện nhà Văn hóa) thành tổ dân phố mới có tên là Tổ dân phố An Thắng, cụ thể: a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau sắp xếp b) Lý do sắp xếp, tổ chức lại Việc sáp nhập toàn bộ Tổ dân phố số 12 với phần còn lại của tổ dân phố số 10, 11 (dọc đường 362 phía đối diện nhà Văn hóa) thành tổ dân phố mới có tên Tổ dân phố An Thắng đảm bảo quy mô số hộ gia đình theo quy định tại Nghị định số 185/2026/NĐ-CP ngày 26/5/2026 của Chính phủ; giúp giảm được số lượng cán bộ không chuyên trách tại Tổ dân phố, là 03 tổ dân phố liền kề nhau, về phong tục, tập quán, các yếu tố văn hoá không bị ảnh hưởng. Sau khi sáp nhập Tổ dân phố có 01 nhà thờ An Toàn, 01 chùa Trường Phúc, 01 đình An Lập. * Thực trạng * Phương án",
+      "1.9. Sáp nhập toàn bộ Tổ dân phố Tân Lập một phần tổ dân phố Tân Hợp (tiếp giáp) để thành lập mới Tổ dân phố Tân Lập Phương án cụ thể: Sắp xếp, sáp nhập toàn bộ tổ dân phố Tân Hợp với một phần tổ dân phố Tân Lập thành tổ dân phố mới có tên là Tổ dân phố Tân Lập, cụ thể: a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau sắp xếp b) Lý do sắp xếp, tổ chức lại Việc sáp nhập toàn bộ Tổ dân phố Tân Lập với một phần tổ dân phố Tân Hợp thành tổ dân phố mới có tên là Tổ dân phố Tân Lập đảm bảo quy mô số hộ gia đình theo quy định tại Nghị định số 185/2026/NĐ-CP ngày 26/5/2026 của Chính phủ; là 02 tổ dân phố liền kề nhau, về phong tục, tập quán, các yếu tố văn hoá không bị ảnh hưởng. Sau khi sáp nhập Tổ dân phố có 01 nhà văn hóa. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tổ phố và người tham gia hoạt động trực tiếp ở tổ dân phố * Thực trạng * Phương án",
+      "1.10. Tổ chức lại Tổ dân phố Tân Hợp sau khi cắt một phần về Tổ dân phố Tân Lập Phương án cụ thể: Tổ dân phố Tân Hợp sau khi cắt một phần về Tổ dân phố Tân Lập a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau sắp xếp b) Lý do sắp xếp, tổ chức lại Sau khi cắt một phần về Tổ dân phố Tân Lập, Tổ dân phố Tân Hợp tổ chức lại vẫn đảm bảo quy mô số hộ gia đình theo quy định tại Nghị định số 185/2026/NĐ-CP ngày 26/5/2026 của Chính phủ; là 02 tổ dân phố liền kề nhau, về phong tục, tập quán, các yếu tố văn hoá không bị ảnh hưởng c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tổ phố và người tham gia hoạt động trực tiếp ở tổ dân phố * Thực trạng * Phương án",
+      "1.11. Sáp nhập toàn bộ Tổ dân phố Hải Thành 2 với phần còn lại của Tổ dân phố Ninh Hải 2 (tiếp giáp) để thành lập Tổ dân phố Hải Hòa Phương án cụ thể: Sắp xếp, sáp nhập toàn bộ tổ dân phố Hải Thành 2 có quy mô số hộ từ 50% đến dưới 70% với phần còn lại tổ dân phố Ninh Hải 2 thành tổ dân phố mới có tên là Tổ dân phố Hải Hòa, cụ thể: a) Về đặc điểm, tình hình, quy mô Tổ dân phố sau sắp xếp b) Lý do sắp xếp, tổ chức lại Việc sáp nhập toàn bộ Tổ dân phố Hải Thành 2 với phần còn lại của tổ dân phố Ninh Hải 2 thành tổ dân phố mới có tên là Tổ dân phố Hải Hòa đảm bảo quy mô số hộ gia đình theo quy định tại Nghị định số 185/2026/NĐ-CP ngày 26/5/2026 của Chính phủ; là 02 tổ dân phố liền kề nhau, về phong tục, tập quán, các yếu tố văn hoá không bị ảnh hưởng. Sau khi sáp nhập Tổ dân phố có 01 nhà văn hóa, 01 trường Mầm non Hải Thành c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở tổ phố và người tham gia hoạt động trực tiếp ở tổ dân phố * Thực trạng * Phương án (Phương án cụ thể kèm theo Phụ lục 4 kèm theo)."
+    ]
+  },
+  "11713": {
+    "name": "Nghi Dương",
+    "platform": "vnpt",
+    "documents": 28,
+    "files": 28,
+    "scanned_files": 1,
+    "best_evidence": "plan",
+    "rows": 26,
+    "unread_clauses": [
+      "- Đổi tên thành Thôn Tú Đôi 4 * Lý do giữ ổn định, không sắp xếp, sáp nhập:",
+      "- Đổi tên thành Thôn Du Lễ 2 * Lý do giữ ổn định, không sắp xếp, sáp nhập:",
+      "- Đổi tên thành Thôn Du Lễ 3 * Lý do giữ ổn định, không sắp xếp, sáp nhập:",
+      "- Đổi tên thành Thôn Tú Đôi 4 bộ; 01 Trưởng thôn; 01 Trưởng ban công tác mặt trận thôn thôn: 01 người; Nhân viên y tế thôn: 01 người; Cộng tác viên dân số: 01 người; Chi hội phụ nữ: 01 người; Chi hội nông dân: 01 người; Chi hội Cựu chiến binh: 01 người; Chi đoàn thanh niên: 01 người. Lý do giữ ổn định, không sắp xếp, sáp nhập: chức bộ máy hoạt động hiệu quả, đáp ứng yêu cầu quản lý ở cơ sở. ngũ cán bộ thôn, các chi hội, đoàn thể hoạt động nền nếp, hiệu quả.",
+      "- Đổi tên thành Thôn Du Lễ 2 bộ; 01 Trưởng thôn; 01 Trưởng ban công tác mặt trận thôn. thôn: 01 người; Nhân viên y tế thôn: 01 người; Cộng tác viên dân số: 01 người; Chi hội nông dân: 01 người; Chi hội Cựu chiến binh: 01 người; Chi đoàn thanh niên: 01 người. * Lý do giữ ổn định, không sắp xếp, sáp nhập: chức bộ máy hoạt động hiệu quả, đáp ứng yêu cầu quản lý ở cơ sở. ngũ cán bộ thôn, các chi hội, đoàn thể hoạt động nền nếp, hiệu quả.",
+      "- Đổi tên thành Thôn Du Lễ 3 bộ; 01 Trưởng thôn; 01 Trưởng ban công tác mặt trận thôn. thôn: 01 người; Nhân viên y tế thôn: 01 người; Cộng tác viên dân số: 01 người; Chi hội phụ nữ: 01 người; Chi hội nông dân: 01 người; Chi hội Cựu chiến binh: 01 người; Chi đoàn thanh niên: 01 người. * Lý do giữ ổn định, không sắp xếp, sáp nhập: chức bộ máy hoạt động hiệu quả, đáp ứng yêu cầu quản lý ở cơ sở. ngũ cán bộ thôn, các chi hội, đoàn thể hoạt động nền nếp, hiệu quả."
+    ]
+  },
+  "11725": {
+    "name": "Kiến Minh",
+    "platform": "vnpt",
+    "documents": 6,
+    "files": 10,
+    "scanned_files": 1,
+    "best_evidence": "resolution",
+    "rows": 51,
+    "unread_clauses": []
+  },
+  "11728": {
+    "name": "Kiến Hưng",
+    "platform": "vnpt",
+    "documents": 12,
+    "files": 10,
+    "scanned_files": 4,
+    "best_evidence": "resolution_ocr",
+    "rows": 40,
+    "unread_clauses": [
+      "3. Sắp xếp, sáp nhập nguyên trạng thôn Đại Thắng với thôn Trúc thành thôn mới, dự kiến tên gọi là thôn Đại Thắng nghị lấy tên là Cổ Trai): 293 hộ, đạt 37,27%. Trong đó: thôn: 571 hộ, đạt 99,65%; không đồng ý sáp nhập thôn: 02 đạt 0,35%; đồng ý sáp nhập thôn nhưng có ý kiến khác về tên thôn mới (đề nghị lấy tên là Cổ Trai): 293 hộ, đạt 51,13%.",
+      "3. Sắp xếp, sáp nhập nguyên trạng thôn Đại Thắng với thôn Trúc thành thôn mới, dự kiến tên gọi là thôn Đại Thắng nghị lấy tên là Cổ Trai): 293 hộ, đạt 37,27%. Trong đó: thôn: 571 hộ, đạt 99,65%; không đồng ý sáp nhập thôn: 02 đạt 0,35%; đồng ý sáp nhập thôn nhưng có ý kiến khác về tên thôn mới (đề nghị lấy tên là Cổ Trai): 293 hộ, đạt 51,13%.",
+      "- Sáp nhập Chi bộ thôn Cao Tiến với chị bộ thôn Cao bộ thành Chi bộ thôn Cao Bộ.",
+      "- Sáp nhập Chi bộ thôn 5 với chi bộ thôn Ngọc Liễn thành Chi bộ thôn Ngọc Liễn.",
+      "- Sáp nhập Chi bộ thôn Trúc với chi bộ thôn Đại Thắng thành Chi bộ thôn Đại Thắng.",
+      "- Sáp nhập Chi bộ thôn Hòa Nhất với chi bộ thôn Đồng Rồi thành Chi bộ thôn Đồng Nhất. b) Các chi hội tổ chức đoàn thể: Sắp xếp, hợp nhất 08 chi hội đoàn thể ở 08 thôn thành 04 chi hội đoàn thể ở 04 thôn, cụ thể:",
+      "- Sáp nhập Chi hội tổ chức đoàn thể ở thôn Cao bộ với thôn Cao Tiến thành thôn Cao Bộ.",
+      "- Sáp nhập Chi hội tổ chức đoàn thể ở thôn Ngọc Liễn với thôn 5 thành thôn Ngọc Liễn.",
+      "- Sáp nhập Chi hội tổ chức đoàn thể ở thôn Đại Thắng với thôn Trúc thành thôn Đại Thắng.",
+      "- Sáp nhập Chi hội tổ chức đoàn thể ở thôn Hòa Nhất với thôn Đồng Rồi thành thôn Đồng Nhất.",
+      "- Sáp nhập Chi bộ thôn Cao bộ với thôn Cao Tiến thành Chi bộ thôn Cao Bộ.",
+      "- Sáp nhập Chi bộ thôn Ngọc Liễn với thôn 5 thành Chi bộ thôn Ngọc Liễn.",
+      "- Sáp nhập Chi bộ thôn Đại Thắng với thôn Trúc thành Chi bộ thôn Đại Thắng.",
+      "- Sáp nhập Chi bộ thôn Hòa Nhất với thôn Đồng Rồi thành Chi bộ thôn Đồng Nhất. b) Các chi hội tổ chức đoàn thể: Sắp xếp, hợp nhất 08 tổ chức đoàn thể ở 08 thôn thành 04 tổ chức đoàn thể ở 04 thôn, cụ thể:",
+      "- Sáp nhập Chi hội tổ chức đoàn thể ở thôn Cao bộ với thôn Cao Tiến thành thôn Cao Bộ.",
+      "- Sáp nhập Chi hội tổ chức đoàn thể ở thôn Ngọc Liễn với thôn 5 thành thôn Ngọc Liễn.",
+      "- Sáp nhập Chi hội tổ chức đoàn thể ở thôn Đại Thắng với thôn Trúc thành thôn Đại Thắng.",
+      "- Sáp nhập Chi hội tổ chức đoàn thể ở thôn Hòa Nhất với thôn Đồng Rồi thành thôn Đồng Nhất."
+    ]
+  },
+  "11737": {
+    "name": "Nam Đồ Sơn",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11749": {
+    "name": "Kiến Hải",
+    "platform": "vnpt",
+    "documents": 12,
+    "files": 7,
+    "scanned_files": 1,
+    "best_evidence": "plan",
+    "rows": 59,
+    "unread_clauses": [
+      "- Sáp nhập 03 thôn Đại Lộc, Việt Tiến 1, Việt Tiến 2 thành 01 thôn mới, tên gọi là thôn Việt Tiến; diện tích: 193,9 ha; tổng số hộ gia đình: 936 hộ; tổng số dân: 3229 TBƯỜI. :",
+      "- Sáp nhập 02 thôn 3, thôn 6 thành 01 thôn mới, tên gọi là thôn Tú Sơn; diện tích: 177,5 ha; tổng số hộ gia đình: 856 hộ; tổng số đân: 3029 người.",
+      "- Sáp nhập 03 thôn Đắc Lộc 1, Đắc Lộc 2, Đông Xá thành 01 thôn mới, tên gọi là thôn Đắc Lộc; điện tích: 235,06 ha; tổng số hộ gia đình: 831 hộ; tổng số dân: 3009 TIPƯỜI.",
+      "- Sáp nhập 02 thôn Đoan Xá 1, Đoan Xá 2 thành 01 thôn mới, tên gọi là thôn Đoan Xá; điện tích: 182,86 ha; tổng số hộ gia đình: 574 hộ; tổng số dân: 2142 người.",
+      "- Sáp nhập 03 thôn Đoan Xá 3, Đoan Xá 4, Lộc Xá thành 01 thôn mới, tên gọi là thôn Đoàn Xá; diện tích: 267,67 ha; tổng số hộ gia đình: 774 hộ; tổng số dân: 2982 nPƯỜI."
+    ]
+  },
+  "11755": {
+    "name": "Tiên Lãng",
+    "platform": "vnpt",
+    "documents": 6,
+    "files": 5,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "4.1.1. Sắp xếp, tổ chức lại thôn Rỗ và các hộ từ cầu Tây đến cầu Ắn mới thuộc các thôn: An Tử 1, An Tử 2, An Tử 3, An Dụ 1, An Dụ 2 và 1 phần của thôn Đoàn Kết (Nghiện cũ)+ khu đấu giá đất Đồng Tam thuộc An Tử 1, An Tử 2 để thành lập thôn Thanh Khê. Sau sắp xếp, thôn đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp phía Bắc giáp sông Mới, phía Nam giáp thôn An Tử. đồng; 02 đình làng; 02 chùa, 01 miếu. b) Lý do sắp xếp, tổ chức lại: Các thôn và khu dân cư nhỏ lẻ trên đều có quy mô số hộ gia đình dưới 400 hộ, liền kề nhau, có tập quán, truyền thống tương đồng nhau và sau sắp xếp mới đảm bảo quy mô số hộ gia đình theo quy định; có không gian dân cư liên thông, điều kiện tự nhiên và thuận lợi cho việc hợp nhất tổ chức quản lý và phát triển hạ tầng đồng bộ. Việc sáp nhập nhằm hình thành đơn vị thôn có quy mô dân cư hợp lý hơn, khắc phục tình trạng phân tán, tăng hiệu quả quản lý nhà nước ở cơ sở, đồng thời tạo điều kiện thuận lợi cho việc tổ chức các hoạt động cộng đồng và phát triển kinh tế - xã hội lâu dài. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn Trưởng ban công tác mặt trận, 01 Trưởng thôn. người do Bí thư chi bộ kiêm Trưởng ban công tác mặt trận. 01 cộng tác viên dân số; 01 nhân viên y tế thôn; 01 Chi hội trưởng cựu chiến binh; Chi hội trưởng phụ nữ (cộng tác viên dân số kiêm nhiệm); 01 Chi hội trưởng nông dân; 01 Bí thư Đoàn thanh niên. thiếu 01 chức danh."
+    ]
+  },
+  "11761": {
+    "name": "Quyết Thắng",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 6,
+    "unread_clauses": [
+      "1.3. Sáp nhập thôn Để Xuyên với thôn Giang Khẩu để thành lập thôn mới, dự kiến tên gọi là Giang Xuyên. Sau sắp xếp, thôn đảm bảo quy mô số hộ gia đình theo quy định. a) Về đặc điểm, tình hình, quy mô thôn sau sắp xếp b) Lý do sắp xếp, tổ chức lại: Các thôn trên đều có quy mô số hộ gia đình dưới 400 hộ gia đình, liền kề nhau, nhập 02 thôn mới đảm bảo quy mô số hộ gia đình theo quy định. c) Thực trạng và phương án bố trí, sắp xếp người hoạt động không chuyên trách ở thôn và người tham gia hoạt động trực tiếp ở thôn"
+    ]
+  },
+  "11779": {
+    "name": "Tân Minh",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11791": {
+    "name": "Tiên Minh",
+    "platform": "vnpt",
+    "documents": 12,
+    "files": 4,
+    "scanned_files": 1,
+    "best_evidence": "resolution_ocr",
+    "rows": 33,
+    "unread_clauses": [
+      "7. Sắp xếp, tô chức lại thôn Đông Quy, thôn Đốc Hành và thôn Bằng Viên để thành lập thôn mới có tên gọi là thôn Toàn Thăng. §. Sắp xếp, tổ chức lại thôn Ngọc Khánh và thôn Tự Tiên để thành lập thôn mới có tên gọi là thôn Tự Tiên."
+    ]
+  },
+  "11806": {
+    "name": "Chấn Hưng",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11809": {
+    "name": "Hùng Thắng",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11824": {
+    "name": "Vĩnh Bảo",
+    "platform": "vnpt",
+    "documents": 6,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 48,
+    "unread_clauses": [
+      "1.12. Phương án sắp xếp thôn Tân Hòa, một phần thôn Ái Quốc và một phần thôn Quang Trung Tên gọi thôn mới dự kiến: Thôn Tân Hòa Vị trí địa lý, ranh giới hành chính: Mô tả chi tiết: Trải dài liên tục dọc theo tuyến đường Quốc lộ 10 đoạn từ Bệnh viện Đa Khoa Quốc tế Vĩnh Bảo đến Trung tâm Y tế Vĩnh Bảo cũ. Đường Quốc lộ 37 đoạn từ nhà ông Khải đến nhà ông Phúc và đường bao phía nam đoạn từ Trung Tâm y tế Vĩnh Bảo cũ đến Miếu Mục. Vị trí tiếp giáp: Phía Đông giáp thôn Cựu Điện, phía Nam giáp thôn Nhân Mục, phía Bắc giáp sông Chanh Dương là ranh giới thôn Đông Thái, Thôn 1/5, phía Tây giáp sông Chanh Dương là ranh giới thôn Điềm Niêm. Quy mô dân cư: Tổng số 452 hộ gia đình với 1.460 nhân khẩu. Trong đó, tổng số đảng viên chính thức sinh hoạt là 97 đảng viên. Sau sắp xếp thôn Tân Hòa có 452 hộ gia đình đạt 82,1% so với nguyên tắc sắp xếp của phương án (Các thôn sau sắp xếp cần tiệm cận với quy mô tiêu chí của đơn vị hành chính đô thị, cụ thể thôn có từ 550 hộ gia đình trở lên), tuy nhiên trên địa bàn thôn Tân Hòa dự án chỉnh trang khu dân cư Nhân mục (giáp Bệnh viện đa khoa Vĩnh Bảo) với tổng diện tích 8,6 ha, tương đương với 347 lô sẽ làm tăng tổng hộ hộ gia đình, sẽ đảm bảo tiêu chí theo quy chuẩn. Diện tích tự nhiên: Tổng diện tích đạt 84,2 ha (Đất ở nông thôn: 23,68 ha; Đất sản xuất nông nghiệp quy hoạch: 60,52ha). Cơ sở hạ tầng và thiết chế văn hóa: Thôn mới kế thừa đồng bộ 01 nhà văn hóa hiện trạng. Trung tâm sinh hoạt cộng đồng chính đặt tại Nhà văn hóa Thôn Tân Hòa cũ Tiếp tục khai thác hiệu quả các công trình văn hóa, thể thao hiện có phục vụ Nhân dân. Các thiết chế văn hóa, tín ngưỡng, di tích lịch sử tiếp tục được quản lý, bảo tồn và phát huy giá trị theo quy định. Tổ chức Đảng bộ/Chi bộ: Thành lập 01 Chi bộ Đảng duy nhất (Chi bộ Thôn Tân Hòa) trên cơ sở hợp nhất nguyên trạng toàn bộ đảng viên của Chi bộ Thôn Tân Hòa, một phần thôn Ái Quốc và một phần thôn Quang Trung. Lý do sáp nhập: (1) khu tái định cư Nhân Hòa mới hình thành trên diện tích của xã Nhân Hòa cũ, tuy nhiên hiện tại đa số hộ gia đình sinh sống tại khu tái định cư là người dân Thị Trấn Vĩnh Bảo cũ hoặc nơi khác đến; mặt khác vị trí khu tái định cư bị chia cắt với thôn Ái Quốc (xã Nhân Hòa cũ) bởi Tỉnh lộ 354, đoạn đường nối từ cầu Đăng đến cầu Giao Thông. (2) Một phần diện tích của thôn Quang Trung tiếp giáp với thôn Tân Hòa bị chia cắt với thôn Quang Trung bởi Tỉnh lộ 354, đoạn nối từ cầu Giao thông đến Quốc lộ 10. Do vậy việc chuyển một phần thôn Ái quốc (khu tái định cư) và một phần thôn Quang Trung nhập với thôn Tân Hòa là tạo thuận lợi cho việc thiết lập hệ thống tự quản và tương đồng về văn hóa. Phương án nhân sự: Hiện có mặt: 03 người hoạt động không chuyên trách (03 người ở thôn Tân Hòa). Phương án bố trí: Giữ lại 03 người đảm nhiệm 3 chức danh quy chuẩn theo quy định tại Nghị định số 185/2026/NĐ-CP."
+    ]
+  },
+  "11836": {
+    "name": "Vĩnh Thịnh",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 27,
+    "unread_clauses": []
+  },
+  "11842": {
+    "name": "Vĩnh Thuận",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11848": {
+    "name": "Vĩnh Hòa",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11875": {
+    "name": "Vĩnh Hải",
+    "platform": "vnpt",
+    "documents": 10,
+    "files": 8,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 152,
+    "unread_clauses": []
+  },
+  "11887": {
+    "name": "Vĩnh Am",
+    "platform": "vnpt",
+    "documents": 16,
+    "files": 7,
+    "scanned_files": 2,
+    "best_evidence": "resolution_ocr",
+    "rows": 86,
+    "unread_clauses": []
+  },
+  "11911": {
+    "name": "Nguyễn Bỉnh Khiêm",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "11914": {
+    "name": "Cát Hải",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 108,
+    "unread_clauses": []
+  },
+  "11948": {
+    "name": "Bạch Long Vĩ",
+    "platform": null,
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  }
+}

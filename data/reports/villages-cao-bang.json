@@ -1,0 +1,570 @@
+{
+  "01273": {
+    "name": "Thục Phán",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01279": {
+    "name": "Nùng Trí Cao",
+    "platform": "vnpt",
+    "documents": 13,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01288": {
+    "name": "Tân Giang",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01290": {
+    "name": "Bảo Lâm",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "resolution_ocr",
+    "rows": 2,
+    "unread_clauses": []
+  },
+  "01294": {
+    "name": "Lý Bôn",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01297": {
+    "name": "Nam Quang",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01304": {
+    "name": "Quảng Lâm",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01318": {
+    "name": "Yên Thổ",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01321": {
+    "name": "Bảo Lạc",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01324": {
+    "name": "Cốc Pàng",
+    "platform": "vnpt",
+    "documents": 10,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01327": {
+    "name": "Cô Ba",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01336": {
+    "name": "Khánh Xuân",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01339": {
+    "name": "Xuân Trường",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01351": {
+    "name": "Hưng Đạo",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01354": {
+    "name": "Huy Giáp",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 3,
+    "scanned_files": 2,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01360": {
+    "name": "Sơn Lộ",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01363": {
+    "name": "Thông Nông",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01366": {
+    "name": "Cần Yên",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01387": {
+    "name": "Thanh Long",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01392": {
+    "name": "Trường Hà",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 5,
+    "scanned_files": 2,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01393": {
+    "name": "Lũng Nặm",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01414": {
+    "name": "Tổng Cọt",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01438": {
+    "name": "Hà Quảng",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01447": {
+    "name": "Trà Lĩnh",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01456": {
+    "name": "Quang Hán",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01465": {
+    "name": "Quang Trung",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01477": {
+    "name": "Trùng Khánh",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01489": {
+    "name": "Đình Phong",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01501": {
+    "name": "Đàm Thủy",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01525": {
+    "name": "Đoài Dương",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01537": {
+    "name": "Lý Quốc",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01552": {
+    "name": "Quang Long",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01558": {
+    "name": "Hạ Lang",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 25,
+    "unread_clauses": [
+      "10. Sáp nhập xóm Sộc Quân, xóm Nà Ến và một bộ phận dân cư tại khu đường mới chợ tạm thành xóm Hồng Tâm.",
+      "11. Sáp nhập các xóm: Đông Mu, một phần khu dân cư xóm Đoỏng Đeng (không bao gồm cụm Đông Chả) và một phần khu dân cư xóm Thanh Hạ (cụm gốc cây gạo - hoa hồng) thành xóm Thanh Nhật.",
+      "12. Sáp nhập các xóm: Thanh Hạ, Đoỏng Hoan và một phần khu dân cư xóm Đoỏng Đeng (cụm Đông Chả) thành xóm Thịnh Nguyên."
+    ]
+  },
+  "01561": {
+    "name": "Vinh Quý",
+    "platform": "vnpt",
+    "documents": 7,
+    "files": 5,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 23,
+    "unread_clauses": [
+      "13. Đổi tên các xóm thành tên gọi mới là thôn gồm:"
+    ]
+  },
+  "01576": {
+    "name": "Quảng Uyên",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01594": {
+    "name": "Độc Lập",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01618": {
+    "name": "Hạnh Phúc",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01636": {
+    "name": "Bế Văn Đàn",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01648": {
+    "name": "Phục Hòa",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01654": {
+    "name": "Hòa An",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01660": {
+    "name": "Nam Tuấn",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01699": {
+    "name": "Nguyễn Huệ",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01708": {
+    "name": "Bạch Đằng",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01726": {
+    "name": "Nguyên Bình",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01729": {
+    "name": "Tĩnh Túc",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01738": {
+    "name": "Ca Thành",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01747": {
+    "name": "Minh Tâm",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01768": {
+    "name": "Phan Thanh",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01774": {
+    "name": "Tam Kim",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01777": {
+    "name": "Thành Công",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "resolution_ocr",
+    "rows": 3,
+    "unread_clauses": []
+  },
+  "01786": {
+    "name": "Đông Khê",
+    "platform": "vnpt",
+    "documents": 7,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 28,
+    "unread_clauses": []
+  },
+  "01789": {
+    "name": "Canh Tân",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01792": {
+    "name": "Kim Đồng",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "01795": {
+    "name": "Minh Khai",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 7,
+    "unread_clauses": [
+      "b) Sáp nhập các thôn chưa đạt tiêu chuẩn quy mô số hộ gia đình, có vị trí liền kề nhau trong cùng một đơn vị hành chính cấp xã, địa hình không bị chia cắt phức tạp, thuận tiện cho việc phát triển kinh tế - xã hội, sản xuất, kinh doanh và ổn định đời sống của nhân dân để tinh gọn bộ máy, nâng cao hoạt động hiệu lực, hiệu quả quản lý của chính quyền cấp xã và nâng cao hiệu quả đầu tư cơ sở hạ tầng kinh tế - xã hội của thôn mới; khuyến khích sáp nhập các thôn để thành lập thôn mới mà trước đây hoạt động chưa thực sự hiệu lực, hiệu quả. c) Không chia tách các thôn đang hoạt động ổn định để thành lập thôn mới; chỉ xem xét thành lập mới trong trường hợp các thôn nằm trong quy hoạch giải phóng mặt bằng, quy hoạch giãn dân, tái định cư hoặc điều chỉnh địa giới hành chính được cấp có thẩm quyền phê duyệt. d) Bảo đảm tính ổn định, kế thừa và phát triển trong tổ chức, hoạt động của thôn; bảo đảm đồng bộ, thống nhất với hệ thống pháp luật, phù hợp với mô hình tổ chức chính quyền địa phương 02 cấp, đáp ứng yêu cầu đổi mới phương thức quản trị ở cơ sở."
+    ]
+  },
+  "01807": {
+    "name": "Thạch An",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 5,
+    "scanned_files": 2,
+    "best_evidence": "resolution",
+    "rows": 17,
+    "unread_clauses": []
+  },
+  "01822": {
+    "name": "Đức Long",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  }
+}

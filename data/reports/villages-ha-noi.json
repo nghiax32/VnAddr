@@ -1,0 +1,1400 @@
+{
+  "00004": {
+    "name": "Ba Đình",
+    "platform": "desktopmodule",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00008": {
+    "name": "Ngọc Hà",
+    "platform": "desktopmodule",
+    "documents": 8,
+    "files": 5,
+    "scanned_files": 3,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00025": {
+    "name": "Giảng Võ",
+    "platform": "desktopmodule",
+    "documents": 4,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00070": {
+    "name": "Hoàn Kiếm",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00082": {
+    "name": "Cửa Nam",
+    "platform": "desktopmodule",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00091": {
+    "name": "Phú Thượng",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00097": {
+    "name": "Hồng Hà",
+    "platform": "desktopmodule",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00103": {
+    "name": "Tây Hồ",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00118": {
+    "name": "Bồ Đề",
+    "platform": "desktopmodule",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00127": {
+    "name": "Việt Hưng",
+    "platform": "desktopmodule",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00136": {
+    "name": "Phúc Lợi",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00145": {
+    "name": "Long Biên",
+    "platform": "desktopmodule",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00160": {
+    "name": "Nghĩa Đô",
+    "platform": "desktopmodule",
+    "documents": 5,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00166": {
+    "name": "Cầu Giấy",
+    "platform": "desktopmodule",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00175": {
+    "name": "Yên Hòa",
+    "platform": "desktopmodule",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Sắp xếp, tổ chức lại và đôi tên các tổ dân phố trên địa bàn phường Yên Hòa theo Phụ lục kèm theo Nghị quyết này."
+    ]
+  },
+  "00190": {
+    "name": "Ô Chợ Dừa",
+    "platform": "desktopmodule",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 80,
+    "unread_clauses": []
+  },
+  "00199": {
+    "name": "Láng",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00226": {
+    "name": "Văn Miếu - Quốc Tử Giám",
+    "platform": "desktopmodule",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00229": {
+    "name": "Kim Liên",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00235": {
+    "name": "Đống Đa",
+    "platform": "desktopmodule",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Sắp xếp, tổ chức lại các tổ dân phố trên địa bàn phường Đống Đa theo Phụ lục kèm theo Nghị quyết này."
+    ]
+  },
+  "00256": {
+    "name": "Hai Bà Trưng",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00283": {
+    "name": "Vĩnh Tuy",
+    "platform": "desktopmodule",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00292": {
+    "name": "Bạch Mai",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00301": {
+    "name": "Vĩnh Hưng",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00316": {
+    "name": "Định Công",
+    "platform": "desktopmodule",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00322": {
+    "name": "Tương Mai",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00328": {
+    "name": "Lĩnh Nam",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00331": {
+    "name": "Hoàng Mai",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00337": {
+    "name": "Hoàng Liệt",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00340": {
+    "name": "Yên Sở",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00352": {
+    "name": "Phương Liệt",
+    "platform": "desktopmodule",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00364": {
+    "name": "Khương Đình",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00367": {
+    "name": "Thanh Xuân",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00376": {
+    "name": "Sóc Sơn",
+    "platform": "desktopmodule",
+    "documents": 10,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "2.1. Sáp nhập toàn bộ Tổ dân phố số 1, Tổ dân phố số 2, thôn Xuân Đoài dự kiến đặt tên: Tổ dân phố số 1 Nội dung TDP số 1 TDP số 2 Thôn Xuân Đoài Sau sáp nhập (TDP số 1) Số hộ Dân số Diện tích (km²) 0,3 0,29 0,75 1,34 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.2. Sáp nhập TDP số 3, TDP số 4 và TDP số 5, 1 phần xóm 2 thôn Dược Thượng dự kiến đặt tên: Tổ dân phố số 2 Nội dung TDP số 3 TDP số 4 TDP số 5 Xóm 2 thôn Dược Thượng Sau sáp nhập (TDP số 2) Số hộ Dân số 1.125 Diện tích (km²) 0,15 0,08 0,06 0,2 0,49 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.3. Sáp nhập Thôn Cả, Thôn Bến, Thôn Chôi, Thôn 17 dự kiến đặt tên: Thôn Xuân Kỳ Nội dung Thôn Cả Thôn Bến Thôn 17 Thôn Chôi Sau sáp nhập (Thôn Xuân Kỳ) Số hộ 1.916 Dân số 2.628 1.614 2.067 Diện tích (km²) 1,2 0,9 0,3 0,5 2,9 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.4. Sáp nhập Thôn Phú Thọ, Thôn Đồng Dành, Thôn Yêm dự kiến đặt tên: Thôn Đông Tảo Nội dung Thôn phú Thọ Thôn Đồng Dành Thôn Yêm Sau sáp nhập (Thôn Đông Tảo) Số hộ Dân số 1.858 1.323 Diện tích (km²) 0,9 0,4 0,6 1,9 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.5. Sáp nhập Thôn Thượng, Thôn Đông Thủy, dự kiến đặt tên: Thôn Thanh Thủy Nội dung Thôn Thượng Thôn Đông Thủy Sau sáp nhập (Thôn Thanh Thủy) Số hộ Dân số Diện tích (km²) 0,9 1,9 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.6. Sáp nhập Thôn Ấp Cút, Thôn Đông Bài, Thôn Lạc Nông, Hoàng Dương, Thôn Thế Trạch dự kiến đặt tên: Thôn Thống Nhất Nội dung Thôn Ấp Cút Thôn Đông Bài Thôn Lạc Nông Thôn Hoàng Dương Thôn Thế Trạch Sau sáp nhập (Thôn Thống Nhất) Số hộ Dân số Diện tích (km²) 0,3 1,2 1,3 0,8 0,9 4,5 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.7. Sáp nhập Thôn Hương Đình Đoài, Thôn Hương Đình Đông, Thôn Đạc Tài dự kiến đặt tên: Thôn Hương Đình Nội dung Thôn Hương Đình Đoài Thôn Hương Đình Đông Thôn Đạc Tài Sau sáp nhập (Thôn Hương Đình) Số hộ Dân số Diện tích (km²) 0,9 1,3 1,2 3,4 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.8. Sáp nhập Thôn Tuyền, Thôn Nội Phật, Khu 971 của Thôn Dược Hạ dự kiến đặt tên: Thôn Phúc Sơn Nội dung Thôn Tuyền Thôn Nội Phật Khu 971 Thôn Dược Hạ Sau sáp nhập (Thôn Phúc Sơn) Số hộ Dân số Diện tích (km²) 0,7 0,5 0,02 1,22 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.9. Sáp nhập Thôn Mai Đoài, Thôn Mai Đông, Thôn Mai Nội, dự kiến đặt tên: Thôn Mai Sơn Nội dung Thôn Mai Đoài Thôn Mai Đông Thôi Mai Nội Sau sáp nhập (Thôn Mai Sơn) Số hộ Dân số Diện tích (km²) 1,1 0,8 1,2 3,1 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.10. Sáp nhập Thôn 25, Thôn Đường 2 dự kiến đặt tên: Thôn 225 Nội dung Thôn 25 Thôn Đường 2 (Mai Đình) Sau sáp nhập (Thôn 225) Số hộ Dân số Diện tích (km²) 0,05 0,15 0,2 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.11. Sáp nhập Thôn Bắc Giã và thôn Liên Lý, phần lớn thôn Đường 2 (Phù Lỗ) dự kiến đặt tên: Thôn Bắc Lý Nội dung Thôn Bắc Giã Thôn Liên Lý Phần lớn của thôn Đường 2 (Phù Lỗ) Sau sáp nhập (Thôn Bắc Lý) Số hộ Dân số Diện tích (km²) 0,4 0,3 0,76 1,46 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.12. Sáp nhập Thôn Tây Đoài, Thôn Đông Đoài, Khu Xóm Làng, 1 phần Thôn Liên Lý (khoảng 30 hộ) dự kiến đặt tên: Thôn Đoài Nội dung Thôn Tây Đoài Thôn Đông Đoài Thôn Xóm Làng 1 phần Thôn Liên Lý Sau sáp nhập (Thôn Đoài) Số hộ Dân số Diện tích (km²) 0,5 0,3 0,1 0,0025 0,9025 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.13. Sáp nhập Khu Xóm Cầu, Xóm Đồng, Xóm Trong Ngoài, Xóm Sau, Tân Do Xóm Chòm, phần lớn Thôn Đông dự kiến đặt tên: Thôn Đông Nội dung Khu Xóm Cầu Khu Xóm Đồng Khu Trong Ngoài Khu Xóm Sau Tân Do Xóm Chòm Phần lớn Thôn Đông Sau sáp nhập (Thôn Đông) Số hộ Dân số Diện tích (km²) 0,2 0,3 0,3 0,7 0,5 0,27 2,27 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.14. Sáp nhập Thôn Phố Chợ và Thôn Đường 3, một phần Thôn Đường 2, 1 phần Thôn Đông (Phía bắc Đường 16) dự kiến đặt tên: Thôn Phố Chợ Nội dung Thôn Phố Chợ Thôn Đường 3 1 phần Đường 2 1 phần thôn Đông Sau sáp nhập (Thôn Phố Chợ) Số hộ Dân số Diện tích (km²) 0,8 0,19 0,03 2,02 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.15. Sáp nhập Thôn Xuân Đồng và Thôn dân cư 418 dự kiến đặt tên: Thôn Xuân Đồng Nội dung Thôn Xuân Đồng Thôn dân cư 418 Sau sáp nhập (Thôn Xuân Đồng) Số hộ Dân số Diện tích (km²) 1,8 0,3 2,1 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.16. Sáp nhập Thôn Vệ Sơn Đông và Thôn Vệ Sơn Đoài , Thôn dân cư Thủy Lợi 2 dự kiến đặt tên: Thôn Vệ Sơn Nội dung Thôn Vệ Sơn Đông Thôn dân cư Thủy Lợi 2 Thôn Vệ Sơn Đoài Sau sáp nhập (Thôn Vệ Sơn) Số hộ Dân số Diện tích (km²) 1,3 0,4 2,1 3,8 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.17. Sáp nhập Thôn Lương Châu và Thôn Miếu Thờ dự kiến đặt tên: Thôn Lương Châu Nội dung Thôn Lương Châu Thôn Miếu Thờ Sau sáp nhập (Thôn Lương Châu) Số hộ Dân số Diện tích (km²) 1,3 0,5 1,8 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách",
+      "2.18. Sáp nhập Thôn Đồng Chầm, Thôn Đồng Lạc, Thôn Thanh Hà dự kiến đặt tên: Thôn Đồng Lạc Nội dung Thôn Đồng Lạc Thôn Thanh Hà Thôn Đồng Chầm Sau sáp nhập (Thôn Đồng Lạc) Số hộ Dân số Diện tích (km²) 1,3 0,2 1,8 3,3 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Người hoạt động không chuyên trách"
+    ]
+  },
+  "00382": {
+    "name": "Kim Anh",
+    "platform": "desktopmodule",
+    "documents": 8,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "2. Thành lập Tổ bầu cử tại các khu vực bỏ phiếu Thực hiện theo quy định tại Điều 25, Luật Bầu cử đại biêu Quốc hội và đại biêu Hội đồng nhân dân."
+    ]
+  },
+  "00385": {
+    "name": "Trung Giã",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00430": {
+    "name": "Đa Phúc",
+    "platform": "desktopmodule",
+    "documents": 3,
+    "files": 10,
+    "scanned_files": 4,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00433": {
+    "name": "Nội Bài",
+    "platform": "vnpt",
+    "documents": 8,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00454": {
+    "name": "Đông Anh",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00466": {
+    "name": "Phúc Thịnh",
+    "platform": "desktopmodule",
+    "documents": 4,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00475": {
+    "name": "Thư Lâm",
+    "platform": "desktopmodule",
+    "documents": 59,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00493": {
+    "name": "Thiên Lộc",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00508": {
+    "name": "Vĩnh Thanh",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00541": {
+    "name": "Phù Đổng",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00562": {
+    "name": "Thuận An",
+    "platform": "desktopmodule",
+    "documents": 9,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00565": {
+    "name": "Gia Lâm",
+    "platform": "desktopmodule",
+    "documents": 10,
+    "files": 7,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "2.1. Sáp nhập thành Tổ dân phố Nông Lâm Nội dung Thôn/TDP Thôn/TDP Sau sáp nhập Tên thôn/TDP TDP Nông Lâm TDP Vườn Dâu TDP Nông Lâm Số hộ 416 644 1.060 Dân số 1856 1865 3.721 Nhà văn hóa/điểm sinh hoạt NVH Nông Lâm NVH Vườn Dâu NVH Nông Lâm cộng đồng Người hoạt động không 03 02 05 chuyên trách Căn cứ kết quả rà soát thực trạng quy mô hộ gia đình, dân số và yêu cầu sắp xếp tổ chức khu dân cư trên địa bàn xã Gia Lâm, UBND xã đề xuất thành lập Tổ dân phố Nông Lâm trên cơ sở sáp nhập Tổ dân phố Nông Lâm và Tổ dân phố Vườn Dâu. Hiện nay, Tổ dân phố Nông Lâm có 416 hộ dân với 1.856 nhân khẩu; Tổ dân phố Vườn Dâu có 644 hộ dân với 1.865 nhân khẩu. Hai tổ dân phố có vị trí địa lý liền kề, hệ thống giao thông kết nối thuận lợi, có nhiều nét tương đồng về lịch sử hình thành, đời sống văn hóa, phong tục tập quán và mối quan hệ cộng đồng dân cư. Việc tổ chức các hoạt động chính trị, văn hóa, xã hội giữa hai khu dân cư có sự gắn kết chặt chẽ, tạo điều kiện thuận lợi cho việc sắp xếp, hợp nhất. Cả hai tổ dân phố hiện nay đều chưa bảo đảm tiêu chuẩn về quy mô hộ gia đình đối với tổ dân phố theo quy định. Vì vậy, việc sáp nhập nhằm hình thành đơn vị dân cư có quy mô phù hợp, nâng cao hiệu quả quản lý nhà nước, chất lượng hoạt động của hệ thống chính trị ở cơ sở và phát huy hiệu quả các nguồn lực hiện có. Sau khi sáp nhập, Tổ dân phố Nông Lâm có tổng số 1.060 hộ gia đình, 3.721 nhân khẩu, là địa bàn có đông sinh viên tạm trú, đây là phương án phù hợp với đặc điểm dân cư, bảo đảm tính liền vùng, liền khoảnh, ổn định cộng đồng dân cư và thuận lợi trong công tác quản lý. Đồng thời, quy mô dân cư của tổ dân phố sau sắp xếp cơ bản đáp ứng yêu cầu quản lý lâu dài và phù hợp với định hướng phát triển đô thị của địa phương. Tên gọi Tổ dân phố Nông Lâm được lựa chọn để kế thừa tên gọi truyền thống, có tính nhận diện cao trong cộng đồng dân cư, hạn chế tối đa việc thay đổi, xáo trộn trong đời sống sinh hoạt và các hoạt động của người dân. Về ranh giới, tổ dân phố mới được hình thành trên cơ sở toàn bộ diện tích tự nhiên và dân số của Tổ dân phố Nông Lâm và Tổ dân phố Vườn Dâu. Ranh giới cụ thể được xác định theo hiện trạng quản lý dân cư và hồ sơ địa giới của địa phương. Về cơ sở vật chất, tiếp tục sử dụng Nhà văn hóa Tổ dân phố Nông Lâm làm địa điểm sinh hoạt cộng đồng, tổ chức hội họp và triển khai các nhiệm vụ chính trị tại địa bàn. Nhà văn hóa Tổ dân phố Vườn Dâu tiếp tục được khai thác phục vụ các hoạt động văn hóa, thể thao và sinh hoạt cộng đồng của Nhân dân. Về tổ chức hệ thống chính trị, sau khi thành lập tổ dân phố mới sẽ thực hiện kiện toàn Chi bộ, Ban Công tác Mặt trận và các chi hội đoàn thể theo quy định. Các chức danh người hoạt động không chuyên trách được bố trí theo hướng tinh gọn, hiệu quả, bảo đảm hoạt động ổn định, liên tục và đáp ứng yêu cầu nhiệm vụ tại địa bàn dân cư. Việc thành lập Tổ dân phố Nông Lâm không làm ảnh hưởng đến quyền và lợi ích hợp pháp của Nhân dân; không làm phát sinh thủ tục hành chính đối với người dân và tổ chức; đồng thời góp phần nâng cao hiệu lực, hiệu quả quản lý nhà nước ở cơ sở, phù hợp với yêu cầu phát triển kinh tế - xã hội của xã Gia Lâm trong giai đoạn mới.",
+      "2.2. Sáp nhập thành Tổ dân phố An Đào Nội dung Thôn/TDP Thôn/TDP Sau sáp nhập Tên thôn/TDP TDP An Đào TDP Đào Nguyên TDP An Đào Số hộ 1.638 279 1.917 Dân số 6.869 893 7.762 Nhà văn hóa/điểm sinh NVH An Đào NVH Đào Nguyên NVH An Đào hoạt cộng đồng Người hoạt động không 03 02 05 chuyên trách Tổ dân phố An Đào có 1.638 hộ dân với 6.869 nhân khẩu; Tổ dân phố Đào Nguyên có 279 hộ dân với 893 nhân khẩu. Hai tổ dân phố có vị trí địa lý liền kề, có mối liên hệ mật thiết trong đời sống sinh hoạt, sản xuất kinh doanh và các hoạt động văn hóa, xã hội; đồng thời có sự tương đồng về lịch sử hình thành, phong tục tập quán và truyền thống cộng đồng dân cư. Mặc dù Tổ dân phố An Đào đã bảo đảm tiêu chuẩn về quy mô hộ gia đình theo quy định, tuy nhiên Tổ dân phố Đào Nguyên chưa đạt tiêu chuẩn đối với tổ dân phố. Việc sáp nhập nhằm bảo đảm tính thống nhất trong quản lý địa bàn, khắc phục tình trạng đơn vị dân cư có quy mô nhỏ, đồng thời nâng cao hiệu quả hoạt động của hệ thống chính trị ở cơ sở và đáp ứng yêu cầu quản lý dân cư trong điều kiện đô thị hóa ngày càng phát triển. Sau khi sáp nhập, Tổ dân phố An Đào có tổng số 1.917 hộ gia đình, 7.762 nhân khẩu, bảo đảm quy mô phù hợp đối với tổ dân phố theo quy định hiện hành. Về ranh giới, tổ dân phố mới được hình thành trên cơ sở toàn bộ diện tích tự nhiên và dân số của Tổ dân phố An Đào và Tổ dân phố Đào Nguyên. Ranh giới cụ thể được xác định theo hồ sơ quản lý địa giới và hiện trạng sử dụng đất của địa phương. Về cơ sở vật chất, tiếp tục sử dụng Nhà văn hóa Tổ dân phố An Đào làm địa điểm sinh hoạt cộng đồng, tổ chức hội họp, sinh hoạt chính trị và các hoạt động văn hóa, xã hội của tổ dân phố mới. Nhà văn hóa Tổ dân phố Đào Nguyên tiếp tục được khai thác, sử dụng phục vụ các hoạt động cộng đồng tại khu vực dân cư. Về tổ chức hệ thống chính trị, sau khi thành lập Tổ dân phố An Đào sẽ thực hiện kiện toàn Chi bộ, Ban Công tác Mặt trận và các chi hội đoàn thể theo quy định; sắp xếp các chức danh người hoạt động không chuyên trách theo hướng tinh gọn, hiệu quả, bảo đảm hoạt động ổn định, liên tục và không bỏ trống địa bàn quản lý. Việc thành lập Tổ dân phố An Đào không làm ảnh hưởng đến quyền và lợi ích hợp pháp của Nhân dân; không làm phát sinh thủ tục hành chính đối với người dân và tổ chức; góp phần nâng cao hiệu lực, hiệu quả quản lý nhà nước, phát huy sức mạnh đoàn kết cộng đồng và tạo điều kiện thuận lợi cho phát triển kinh tế - xã hội trên địa bàn xã Gia Lâm.",
+      "2.3. Sáp nhập thành tổ dân phố Bình Minh Nội dung Thôn/TDP Thôn/TDP Điều chỉnh ranh giới Sau sáp nhập TDP TDP Khu tập thể Viện kiểm sát TDP Tên thôn/TDP Bình Minh Voi Phục thuộc TDP Cơ Khí Bình Minh Số hộ 356 329 79 754 Dân số 1.458 698 246 2.402 Nhà văn hóa/điểm NVH TDP NVH TDP NVH TDP sinh hoạt cộng đồng Bình Minh Voi Phục Bình Minh Người hoạt động 02 02 04 không chuyên trách Tổ dân phố Bình Minh và Tổ dân phố Voi Phục là hai đơn vị dân cư có vị trí địa lý liền kề, có mối liên hệ chặt chẽ trong đời sống sinh hoạt, các hoạt động văn hóa - xã hội và công tác quản lý địa bàn. Bên cạnh đó, khu tập thể Viện Kiểm sát hiện thuộc phạm vi quản lý của Tổ dân phố Cơ Khí có vị trí tiếp giáp trực tiếp với khu dân cư của Tổ dân phố Bình Minh và Tổ dân phố Voi Phục, thuận lợi cho việc quản lý tập trung, thống nhất. Hiện nay, Tổ dân phố Bình Minh có 356 hộ gia đình với 1.458 nhân khẩu; Tổ dân phố Voi Phục có 329 hộ gia đình với 698 nhân khẩu; khu tập thể Viện Kiểm sát có 79 hộ gia đình với 246 nhân khẩu. Tổng quy mô của các đơn vị sau sắp xếp là 754 hộ gia đình và 2.402 nhân khẩu, bảo đảm tiêu chuẩn quy mô tổ dân phố theo quy định hiện hành. Việc sáp nhập Tổ dân phố Bình Minh và Tổ dân phố Voi Phục, đồng thời điều chỉnh khu tập thể Viện Kiểm sát từ Tổ dân phố Cơ Khí về đơn vị mới quản lý nhằm thực hiện chủ trương sắp xếp thôn, tổ dân phố của Trung ương và Thành phố; bảo đảm tinh gọn đầu mối tổ chức ở cơ sở, nâng cao hiệu lực, hiệu quả quản lý nhà nước, tạo thuận lợi trong công tác quản lý dân cư, giữ gìn an ninh trật tự, vệ sinh môi trường, phòng cháy chữa cháy và triển khai các nhiệm vụ chính trị tại địa phương. Sau sắp xếp, đơn vị mới dự kiến lấy tên là Tổ dân phố Bình Minh, kế thừa tên gọi truyền thống, quen thuộc với Nhân dân và bảo đảm tính ổn định trong công tác quản lý. Ranh giới tổ dân phố mới được xác định trên cơ sở toàn bộ diện tích tự nhiên của Tổ dân phố Bình Minh, Tổ dân phố Voi Phục, khu tập thể Viện Kiểm sát thuộc Tổ dân phố Cơ Khí hiện nay, không làm thay đổi địa giới hành chính cấp xã. Sau khi sáp nhập, thực hiện kiện toàn 01 chi bộ, 01 Ban Công tác Mặt trận, các chi hội đoàn thể và các chức danh người hoạt động không chuyên trách theo quy định của Trung ương, Thành phố và xã. Nhà văn hóa Tổ dân phố Bình Minh được lựa chọn làm địa điểm sinh hoạt cộng đồng chính; đồng thời tiếp tục khai thác, sử dụng hiệu quả Nhà văn hóa Tổ dân phố Voi Phục phục vụ các hoạt động hội họp, văn hóa, văn nghệ, thể dục thể thao và sinh hoạt cộng đồng của Nhân dân trên địa bàn. Việc thành lập Tổ dân phố Bình Minh góp phần tinh gọn bộ máy, nâng cao hiệu quả quản lý địa bàn, phát huy các nguồn lực cộng đồng, đáp ứng yêu cầu phát triển đô thị và xây dựng chính quyền cơ sở vững mạnh trong giai đoạn hiện nay.",
+      "2.4. Sáp nhập thành thôn Thuận Tiến Nội dung Thôn/TDP Thôn/TDP Sau sáp nhập Thôn TDP Tên thôn/TDP Thôn Thuận Tiến Thuận Tiến Nội Thương Số hộ 288 408 696 Dân số 1.016 1.143 2.159 Nhà văn hóa/điểm sinh hoạt NVH thôn NVH TDP NVH thôn cộng đồng Thuận Tiến Nội Thương Thuận Tiến Người hoạt động không 03 03 04 chuyên trách Thôn Thuận Tiến và Tổ dân phố Nội Thương là hai đơn vị dân cư có vị trí địa lý liền kề, có mối quan hệ gắn bó lâu dài trong đời sống sinh hoạt, lao động sản xuất và các hoạt động văn hóa, xã hội. Hai đơn vị có nhiều nét tương đồng về lịch sử hình thành, phong tục tập quán, truyền thống văn hóa và điều kiện phát triển kinh tế - xã hội, tạo thuận lợi cho việc tổ chức, quản lý sau sắp xếp. Hiện nay, thôn Thuận Tiến có 288 hộ gia đình với 1.016 nhân khẩu; Tổ dân phố Nội Thương có 408 hộ gia đình với 1.143 nhân khẩu. Tổng quy mô sau sắp xếp là 696 hộ gia đình, 2.159 nhân khẩu, bảo đảm tiêu chuẩn quy mô thôn theo quy định tại Nghị định số 185/2026/NĐ-CP của Chính phủ. Việc sáp nhập thôn Thuận Tiến và Tổ dân phố Nội Thương nhằm thực hiện chủ trương sắp xếp thôn, tổ dân phố của Trung ương và Thành phố; góp phần tinh gọn đầu mối tổ chức ở cơ sở, nâng cao hiệu lực, hiệu quả quản lý nhà nước; tạo thuận lợi trong công tác quản lý dân cư, giữ gìn an ninh trật tự, bảo vệ môi trường, xây dựng đời sống văn hóa và triển khai các nhiệm vụ chính trị tại địa phương. Sau sắp xếp, đơn vị mới dự kiến lấy tên là thôn Thuận Tiến, kế thừa tên gọi truyền thống, quen thuộc với Nhân dân địa phương, bảo đảm tính ổn định trong công tác quản lý và phù hợp với nguyện vọng của cộng đồng dân cư. Ranh giới của thôn Thuận Tiến mới được xác định trên cơ sở toàn bộ diện tích tự nhiên của thôn Thuận Tiến và Tổ dân phố Nội Thương hiện nay; không làm thay đổi địa giới hành chính cấp xã. Sau khi sáp nhập, thực hiện kiện toàn 01 chi bộ, 01 Ban Công tác Mặt trận, các chi hội đoàn thể và bố trí người hoạt động không chuyên trách theo quy định hiện hành. Nhà văn hóa thôn Thuận Tiến được lựa chọn là địa điểm sinh hoạt cộng đồng chính; đồng thời tiếp tục khai thác, sử dụng hiệu quả Nhà văn hóa Tổ dân phố Nội Thương phục vụ các hoạt động hội họp, văn hóa, văn nghệ, thể dục thể thao và sinh hoạt cộng đồng của Nhân dân trên địa bàn. Việc thành lập thôn Thuận Tiến sau sắp xếp góp phần tinh gọn tổ chức bộ máy ở cơ sở, nâng cao hiệu quả hoạt động của hệ thống chính trị, phát huy nguồn lực cộng đồng, đáp ứng yêu cầu quản lý dân cư và phát triển kinh tế - xã hội của địa phương trong giai đoạn hiện nay.",
+      "2.5. Sáp nhập thành Tổ dân phố số 1 Nội dung Thôn/TDP Thôn/TDP Điều chỉnh ranh giới Sau sáp nhập TDP TDP Khu X8, Đồng Âu (thuộc TDP Tên thôn/TDP Số 2 Số 3 TDP Cơ Khí) Số 1 Số hộ 680 613 20 1.313 Dân số 1.881 2.127 74 4.082 Nhà văn hóa/điểm NVH TDP NVH TDP NVH TDP sinh hoạt cộng đồng Số 2 Số 3 Số 3 Người hoạt động 02 02 05 không chuyên trách Tổ dân phố số 02 và Tổ dân phố số 03 là hai đơn vị dân cư có vị trí địa lý liền kề, thuộc khu vực đô thị phát triển của xã Gia Lâm, có hệ thống hạ tầng kỹ thuật, hạ tầng xã hội đồng bộ và mối liên hệ chặt chẽ trong đời sống sinh hoạt, lao động, kinh doanh cũng như các hoạt động văn hóa, xã hội. Bên cạnh đó, khu vực X8, Đồng Âu thuộc Tổ dân phố Cơ Khí có vị trí tiếp giáp trực tiếp với Tổ dân phố số 02 và Tổ dân phố số 03, thuận lợi cho việc quản lý thống nhất về dân cư, an ninh trật tự và phát triển đô thị. Hiện nay, Tổ dân phố số 02 có 680 hộ gia đình với 1.881 nhân khẩu; Tổ dân phố số 03 có 613 hộ gia đình với 2.127 nhân khẩu; khu vực điều chỉnh gồm Khu X8, Đồng Âu của TDP Cơ Khí. Sau sắp xếp, đơn vị mới có tổng số 1.313 hộ gia đình, 4.082 nhân khẩu, đáp ứng tiêu chuẩn quy mô tổ dân phố theo quy định hiện hành. Việc sáp nhập Tổ dân phố số 02 và Tổ dân phố số 03, đồng thời điều chỉnh địa bàn Khu X8, Đồng Âu thuộc Tổ dân phố Cơ Khí vào đơn vị mới nhằm thực hiện chủ trương sắp xếp thôn, tổ dân phố của Trung ương và Thành phố; tinh gọn đầu mối tổ chức ở cơ sở, nâng cao hiệu lực, hiệu quả quản lý nhà nước; tạo thuận lợi trong công tác quản lý dân cư, bảo đảm an ninh trật tự, vệ sinh môi trường, phòng cháy chữa cháy, chuyển đổi số và triển khai các nhiệm vụ chính trị tại địa phương. Sau sắp xếp, đơn vị mới dự kiến lấy tên là Tổ dân phố số 01, phù hợp với hệ thống tên gọi các tổ dân phố trên địa bàn, bảo đảm tính thống nhất trong quản lý hành chính và đáp ứng yêu cầu phát triển đô thị của địa phương. Ranh giới tổ dân phố mới được xác định trên cơ sở toàn bộ diện tích tự nhiên của Tổ dân phố số 02, Tổ dân phố số 03 và phần diện tích điều chỉnh gồm Khu X8, Đồng Âu thuộc Tổ dân phố Cơ Khí; bảo đảm tính liền vùng, liền khoảnh và không làm thay đổi địa giới hành chính cấp xã. Sau khi sáp nhập, thực hiện kiện toàn 01 chi bộ, 01 Ban Công tác Mặt trận, các chi hội đoàn thể và bố trí các chức danh người hoạt động không chuyên trách theo quy định của Trung ương, Thành phố và xã. Nhà văn hóa Tổ dân phố số 03 được lựa chọn làm địa điểm sinh hoạt cộng đồng chính của tổ dân phố mới; đồng thời tiếp tục khai thác, sử dụng hiệu quả Nhà văn hóa Tổ dân phố số 02 phục vụ các hoạt động hội họp, văn hóa, văn nghệ, thể dục thể thao và sinh hoạt cộng đồng của Nhân dân trên địa bàn. Việc thành lập Tổ dân phố số 01 góp phần tinh gọn bộ máy, nâng cao hiệu quả quản lý địa bàn, phát huy các nguồn lực cộng đồng, đáp ứng yêu cầu phát triển đô thị và xây dựng chính quyền cơ sở vững mạnh trong giai đoạn hiện nay.",
+      "2.6. Sáp nhập thành thôn Cam Sau sáp Nội dung Thôn/TDP Thôn/TDP Điều chỉnh ranh giới nhập Thôn Thôn Khu Hồ Rền, Khu tập thể Tên thôn/TDP Thôn Cam Cam 1 Cam 2 Hồng Hà thuộc TDP Cơ Khí Số hộ 794 873 50 1.717 Sau sáp Nội dung Thôn/TDP Thôn/TDP Điều chỉnh ranh giới nhập Thôn Thôn Khu Hồ Rền, Khu tập thể Tên thôn/TDP Thôn Cam Cam 1 Cam 2 Hồng Hà thuộc TDP Cơ Khí Dân số 2.336 2.540 150 5.026 Nhà văn hóa/điểm NVH thôn NVH thôn NVH thôn sinh hoạt cộng Cam 1 Cam 2 Cam đồng Người hoạt động không chuyên 02 03 05 trách Thôn Cam 1 và thôn Cam 2 là hai khu dân cư truyền thống có vị trí địa lý liền kề, có mối liên hệ chặt chẽ về lịch sử hình thành, đời sống văn hóa, phong tục tập quán và quá trình phát triển kinh tế - xã hội. Đồng thời, khu Hồ Rền và khu Tập thể Hồng Hà thuộc Tổ dân phố Cơ Khí có vị trí tiếp giáp trực tiếp với khu vực hai thôn, thuận lợi trong công tác quản lý dân cư, tổ chức các hoạt động cộng đồng và triển khai nhiệm vụ chính trị ở cơ sở. Hiện nay, thôn Cam 1 có 794 hộ gia đình với 2.336 nhân khẩu; thôn Cam 2 có 873 hộ gia đình với 2.540 nhân khẩu; khu Hồ Rền và khu Tập thể Hồng Hà thuộc Tổ dân phố Cơ Khí có 50 hộ gia đình với 150 nhân khẩu. Việc sáp nhập hai thôn và điều chỉnh địa bàn khu Hồ Rền, khu tập thể Hồng Hà về đơn vị mới nhằm thực hiện chủ trương sắp xếp thôn, tổ dân phố theo quy định của Trung ương và Thành phố; bảo đảm quy mô dân cư phù hợp, tinh gọn đầu mối tổ chức, nâng cao hiệu lực, hiệu quả hoạt động của hệ thống chính trị ở cơ sở. Sau sáp nhập, đơn vị mới dự kiến lấy tên là thôn Cam, kế thừa tên gọi truyền thống đã gắn bó lâu đời với cộng đồng dân cư địa phương. Thôn Cam sau sắp xếp có quy mô 1.717 hộ gia đình, 5.026 nhân khẩu, bảo đảm tiêu chuẩn quy mô đối với thôn theo quy định hiện hành và đáp ứng yêu cầu quản lý trong điều kiện phát triển đô thị hóa của địa phương. Ranh giới thôn Cam được xác định trên cơ sở toàn bộ diện tích tự nhiên của thôn Cam 1, thôn Cam 2 hiện nay và phần diện tích điều chỉnh gồm khu Hồ Rền, khu Tập thể Hồng Hà thuộc Tổ dân phố Cơ Khí; không làm thay đổi địa giới hành chính cấp xã, bảo đảm tính liên thông, ổn định trong quản lý và sinh hoạt của Nhân dân. Sau sáp nhập, thực hiện kiện toàn 01 chi bộ, 01 Ban Công tác Mặt trận, các chi hội đoàn thể và các chức danh người hoạt động không chuyên trách theo quy định của Trung ương, Thành phố và xã. Về cơ sở vật chất, tiếp tục sử dụng Nhà văn hóa thôn Cam 1 làm địa điểm sinh hoạt cộng đồng chính; đồng thời khai thác hiệu quả Nhà văn hóa thôn Cam 2 để phục vụ hội họp, sinh hoạt văn hóa, văn nghệ, thể dục thể thao và các hoạt động cộng đồng của Nhân dân. Việc thành lập thôn Cam góp phần tinh gọn tổ chức ở cơ sở, nâng cao chất lượng quản lý địa bàn, tiết kiệm kinh phí hoạt động, phát huy hiệu quả các thiết chế văn hóa hiện có, đồng thời tạo điều kiện thuận lợi cho Nhân dân trong sinh hoạt, giao dịch hành chính và tham gia các phong trào thi đua, xây dựng cộng đồng dân cư đoàn kết, văn minh, phát triển bền vững.",
+      "2.7. Sáp nhập thành thôn Vàng Nội dung Thôn/TDP Thôn/TDP Điều chỉnh ranh giới Sau sáp nhập TDP Cơ Khí (từ đường Thôn Thôn Tên thôn/TDP lên cầu Thanh Trì đến khu Thôn Vàng Vàng 1 Vàng 2 tập thể Nhà máy Cơ Khí) Số hộ 900 589 155 1.644 Dân số 1.862 1.819 471 4.152 Nhà văn hóa/điểm NVH thôn NVH thôn Thôn Vàng sinh hoạt cộng đồng Vàng 1 Vàng 2 Người hoạt động 02 02 02 05 không chuyên trách Thôn Vàng 1, thôn Vàng 2 và khu dân cư thuộc Tổ dân phố Cơ Khí (từ đường lên cầu Thanh Trì đến khu tập thể Nhà máy Cơ Khí) là các khu dân cư có vị trí địa lý liền kề, có sự gắn kết chặt chẽ về lịch sử hình thành, đời sống sinh hoạt, các hoạt động kinh tế - xã hội và hệ thống hạ tầng kỹ thuật. Các khu vực này có nhiều điểm tương đồng về điều kiện phát triển, thuận lợi cho việc tổ chức quản lý thống nhất sau sắp xếp. Hiện nay, thôn Vàng 1 có 900 hộ gia đình với 1.862 nhân khẩu; thôn Vàng 2 có 589 hộ gia đình với 1.819 nhân khẩu; khu dân cư điều chỉnh từ Tổ dân phố Cơ Khí có 155 hộ gia đình với 471 nhân khẩu. Việc sáp nhập và điều chỉnh ranh giới nhằm thực hiện chủ trương sắp xếp thôn, tổ dân phố theo quy định của Trung ương và Thành phố, đồng thời đáp ứng yêu cầu quản lý địa bàn trong điều kiện đô thị hóa ngày càng phát triển. Sau sắp xếp, đơn vị mới có tên gọi là thôn Vàng, với tổng số 1.644 hộ gia đình, 4.152 nhân khẩu, bảo đảm tiêu chuẩn về quy mô hộ gia đình đối với thôn theo quy định hiện hành. Tên gọi thôn Vàng được lựa chọn nhằm kế thừa địa danh truyền thống đã gắn bó lâu đời với Nhân dân địa phương, bảo đảm tính ổn định và tạo sự đồng thuận trong cộng đồng dân cư. Ranh giới của thôn Vàng được xác định trên cơ sở toàn bộ diện tích tự nhiên của thôn Vàng 1, thôn Vàng 2 và phần diện tích điều chỉnh từ Tổ dân phố Cơ Khí gồm khu vực từ đường lên cầu Thanh Trì đến khu tập thể Nhà máy Cơ Khí; không làm thay đổi địa giới hành chính cấp xã và không ảnh hưởng đến quyền, lợi ích hợp pháp của Nhân dân. Sau khi sáp nhập, thực hiện kiện toàn 01 chi bộ, 01 Ban Công tác Mặt trận, các chi hội đoàn thể và các chức danh người hoạt động không chuyên trách theo quy định của Trung ương, Thành phố và xã. Về cơ sở vật chất, tiếp tục sử dụng Nhà văn hóa thôn Vàng 1 làm địa điểm sinh hoạt cộng đồng chính; đồng thời duy trì, khai thác hiệu quả Nhà văn hóa thôn Vàng 2 phục vụ các hoạt động hội họp, sinh hoạt văn hóa, văn nghệ, thể dục thể thao và các hoạt động cộng đồng của Nhân dân. Việc thành lập thôn Vàng góp phần tinh gọn đầu mối tổ chức ở cơ sở, nâng cao hiệu quả hoạt động của hệ thống chính trị, tăng cường hiệu lực, hiệu quả quản lý nhà nước trên địa bàn, đồng thời tạo điều kiện thuận lợi cho việc huy động các nguồn lực xây dựng cộng đồng dân cư đoàn kết, văn minh và phát triển bền vững trong thời gian tới.",
+      "2.8. Sáp nhập thành thôn Xuân Gia Nội dung Thôn/TDP Thôn/TDP Sau sáp nhập Tên thôn/TDP Thôn Xuân Thụy Thôn Gia Cốc Thôn Xuân Gia Số hộ 484 568 1.052 Dân số 1.498 1.745 3.243 Nhà văn hóa/điểm sinh NVH thôn NVH thôn NVH thôn hoạt cộng đồng Xuân Thụy Gia Cốc Xuân Thụy Người hoạt động không 03 02 05 chuyên trách Thôn Xuân Thụy và thôn Gia Cốc có vị trí địa lý liền kề, có sự gắn kết chặt chẽ trong đời sống sinh hoạt, sản xuất và các hoạt động văn hóa, xã hội của Nhân dân. Hai thôn có nhiều nét tương đồng về lịch sử hình thành, truyền thống văn hóa, phong tục tập quán và điều kiện phát triển kinh tế - xã hội; đồng thời có hệ thống giao thông kết nối thuận lợi, tạo điều kiện cho việc tổ chức quản lý thống nhất sau sáp nhập. Hiện nay, thôn Xuân Thụy có 484 hộ gia đình với 1.498 nhân khẩu; thôn Gia Cốc có 568 hộ gia đình với 1.745 nhân khẩu. Mặc dù mỗi thôn đều có bề dày lịch sử và bản sắc văn hóa riêng, song quy mô dân cư chưa thực sự đáp ứng yêu cầu phát triển trong giai đoạn mới. Việc sáp nhập hai thôn nhằm thực hiện chủ trương sắp xếp thôn, tổ dân phố theo quy định của Trung ương và Thành phố; đồng thời nâng cao hiệu quả quản lý nhà nước, tinh gọn bộ máy và phát huy hiệu quả các nguồn lực hiện có trên địa bàn. Sau sáp nhập, đơn vị mới có tên gọi là thôn Xuân Gia, được hình thành trên cơ sở sáp nhập toàn bộ thôn Xuân Thụy và thôn Gia Cốc. Tên gọi Xuân Gia được lựa chọn trên cơ sở kết hợp tên gọi truyền thống của hai thôn, bảo đảm tính kế thừa về lịch sử, văn hóa, giữ gìn bản sắc cộng đồng và tạo sự đồng thuận trong Nhân dân. Thôn Xuân Gia sau sắp xếp có quy mô 1.052 hộ gia đình, 3.243 nhân khẩu, đáp ứng tiêu chuẩn về quy mô hộ gia đình đối với thôn theo quy định hiện hành. Ranh giới thôn Xuân Gia được xác định trên cơ sở toàn bộ diện tích tự nhiên của thôn Xuân Thụy và thôn Gia Cốc hiện nay; không làm thay đổi địa giới hành chính cấp xã, bảo đảm ổn định đời sống, sản xuất, sinh hoạt của Nhân dân và thuận lợi trong công tác quản lý địa bàn. Sau sáp nhập, thực hiện kiện toàn 01 chi bộ, 01 Ban Công tác Mặt trận, các chi hội đoàn thể và các chức danh người hoạt động không chuyên trách theo quy định của Trung ương, Thành phố và xã. Về cơ sở vật chất, lựa chọn Nhà văn hóa thôn Xuân Thụy làm địa điểm sinh hoạt cộng đồng chính; đồng thời tiếp tục khai thác, sử dụng hiệu quả Nhà văn hóa thôn Gia Cốc phục vụ hội họp, sinh hoạt cộng đồng, tổ chức các hoạt động văn hóa, văn nghệ, thể dục thể thao và các phong trào thi đua tại địa phương. Việc thành lập thôn Xuân Gia góp phần tinh gọn đầu mối tổ chức ở cơ sở, nâng cao chất lượng quản lý địa bàn, sử dụng hiệu quả cơ sở vật chất hiện có, tiết kiệm kinh phí hoạt động, đồng thời tạo điều kiện thuận lợi để Nhân dân phát huy truyền thống đoàn kết, chung sức xây dựng cộng đồng dân cư văn minh, phát triển bền vững trong giai đoạn mới.",
+      "2.9. Sáp nhập thành thôn Hoàng Chu Báo Nội dung Thôn/TDP Thôn/TDP Thôn/TDP Thôn/TDP Sau sáp nhập Thôn Thôn Thôn TDP Thôn Tên thôn/TDP Hoàng Xá Chu Xá Báo Đáp Liên Cơ Hoàng Chu Báo Số hộ 364 240 432 272 1.308 Dân số 1.237 921 1.343 872 4.373 Nhà văn hóa/điểm sinh NVH thôn NVH thôn NVH thôn NVH TDP NVH thôn hoạt cộng đồng Hoàng Xá Chu Xá Báo Đáp Liên Cơ Chu Xá Người hoạt động không 03 02 02 03 05 chuyên trách Thôn Hoàng Xá, thôn Chu Xá, thôn Báo Đáp và Tổ dân phố Liên Cơ là các đơn vị dân cư có vị trí địa lý liền kề, có mối liên hệ chặt chẽ trong đời sống sinh hoạt, lao động sản xuất và các hoạt động văn hóa - xã hội. Các khu dân cư có sự tương đồng về điều kiện phát triển kinh tế - xã hội, truyền thống văn hóa, phong tục tập quán và quá trình hình thành cộng đồng dân cư; đồng thời có hệ thống giao thông kết nối thuận lợi, tạo điều kiện cho việc tổ chức quản lý thống nhất sau sáp nhập. Hiện nay, thôn Hoàng Xá có 364 hộ gia đình với 1.237 nhân khẩu; thôn Chu Xá có 240 hộ gia đình với 921 nhân khẩu; thôn Báo Đáp có 432 hộ gia đình với 1.343 nhân khẩu và Tổ dân phố Liên Cơ có 272 hộ gia đình với 872 nhân khẩu. Các đơn vị có quy mô hộ gia đình chưa đáp ứng tiêu chuẩn theo quy định hiện hành, vì vậy việc sắp xếp, sáp nhập là cần thiết nhằm bảo đảm quy mô dân cư, tinh gọn đầu mối tổ chức và nâng cao hiệu quả hoạt động của hệ thống chính trị ở cơ sở. Sau sáp nhập, đơn vị mới dự kiến lấy tên là thôn Hoàng Chu Báo, được hình thành trên cơ sở kế thừa các địa danh truyền thống Hoàng Xá, Chu Xá và Báo Đáp. Tên gọi này vừa bảo đảm giá trị lịch sử, văn hóa của địa phương, vừa thể hiện sự gắn kết cộng đồng dân cư và tạo sự đồng thuận trong Nhân dân. Thôn Hoàng Chu Báo sau sắp xếp có quy mô 1.308 hộ gia đình, 4.373 nhân khẩu, đáp ứng tiêu chuẩn quy mô thôn theo quy định hiện hành. Ranh giới của thôn Hoàng Chu Báo được xác định trên cơ sở toàn bộ diện tích tự nhiên của thôn Hoàng Xá, thôn Chu Xá, thôn Báo Đáp và Tổ dân phố Liên Cơ hiện nay; không làm thay đổi địa giới hành chính cấp xã, bảo đảm ổn định đời sống, sản xuất và sinh hoạt của Nhân dân, đồng thời thuận lợi cho công tác quản lý địa bàn. Sau sáp nhập, thực hiện kiện toàn 01 chi bộ, 01 Ban Công tác Mặt trận, các chi hội đoàn thể và các chức danh người hoạt động không chuyên trách theo quy định của Trung ương, Thành phố. Việc kiện toàn tổ chức chính trị ở cơ sở bảo đảm hoạt động ổn định, liên tục, phát huy vai trò lãnh đạo của tổ chức đảng và hiệu quả hoạt động của hệ thống chính trị tại địa bàn dân cư. Về cơ sở vật chất, lựa chọn Nhà văn hóa thôn Chu Xá làm địa điểm sinh hoạt cộng đồng chính do có vị trí trung tâm, thuận lợi cho việc tổ chức hội họp, sinh hoạt cộng đồng và triển khai các nhiệm vụ chính trị của thôn. Đồng thời tiếp tục khai thác, sử dụng hiệu quả các nhà văn hóa hiện có tại Hoàng Xá, Báo Đáp và Liên Cơ phục vụ các hoạt động văn hóa, văn nghệ, thể dục thể thao, hội họp và sinh hoạt cộng đồng của Nhân dân. Việc thành lập thôn Hoàng Chu Báo góp phần tinh gọn tổ chức ở cơ sở, nâng cao chất lượng quản lý địa bàn, sử dụng hiệu quả nguồn nhân lực và cơ sở vật chất hiện có, đồng thời tạo điều kiện thuận lợi để Nhân dân phát huy truyền thống đoàn kết, xây dựng đời sống văn hóa, phát triển kinh tế - xã hội và giữ vững an ninh, trật tự trên địa bàn.",
+      "3. Thành lập mới Tổ dân phố số 5 1944 586 1358 4918 2217 2701 09) Gồm Cụm tòa nhà S2 (từ S2-10 đến S2-",
+      "4. Thành lập mới Tổ dân phố số 6 2520 806 1714 5336 3231 2105 19) Tòa Zurich, Paris, London, Beverly, 5 Masteri, The Zenpark, The Pavilon, The Thành lập mới Tổ dân phố số 7 1614 736 878 4259 2632 1627 Sinique 28 CỘNG 34 462 24 883 9 579 104 371 80 849 23 522",
+      "1.1. Sáp nhập thôn, tổ dân phố",
+      "1.3. Thành lập mới tổ dân phố trong Khu đô thị Gia Lâm.",
+      "(1) Tổ dân phố số 3: Gồm toàn bộ Cụm nhà chung cư S1.",
+      "1.4. Đổi tên thôn",
+      "1. Thôn Phú Thị: Đổi tên từ thôn Phú Thuỵ.",
+      "- Thành lập mới các tổ dân phố tại Khu đô thị Gia Lâm - Vinhomes Ocean Park đáp ứng yêu cầu quản lý dân cư, tổ chức hoạt động cộng đồng và xây dựng chính quyền đô thị.",
+      "- Thành lập mới các tổ dân phố tại Khu đô thị Gia Lâm - Vinhomes Ocean Park đáp ứng yêu cầu quản lý dân cư, tổ chức hoạt động cộng đồng và xây dựng chính quyền đô thị."
+    ]
+  },
+  "00577": {
+    "name": "Bát Tràng",
+    "platform": "desktopmodule",
+    "documents": 10,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00592": {
+    "name": "Từ Liêm",
+    "platform": "desktopmodule",
+    "documents": 2,
+    "files": 2,
+    "scanned_files": 2,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00598": {
+    "name": "Thượng Cát",
+    "platform": "desktopmodule",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00602": {
+    "name": "Đông Ngạc",
+    "platform": "desktopmodule",
+    "documents": 5,
+    "files": 7,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Thành lập 23 tổ dân phố trên địa bàn phường Đông Ngạc trên cơ sở sắp xếp, tổ chức lại 54 tổ dân phố hiện có."
+    ]
+  },
+  "00611": {
+    "name": "Xuân Đỉnh",
+    "platform": "desktopmodule",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00613": {
+    "name": "Tây Tựu",
+    "platform": "desktopmodule",
+    "documents": 3,
+    "files": 5,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Sắp xếp, tổ chức lại tổ dân phố trên địa bàn phường Tây Tựu theo Phụ lục kèm theo Nghị quyết này.",
+      "1. Giữ nguyên khu dân cư, có điều chỉnh ranh giới theo các tuyến đường hiện có và quy hoạch đối với 02 tổ dân phố: Nguyên Xá 1, Nguyên Xá 2. Sáp nhập 25 tổ dân phố thành 12 tổ dân phố sau sắp xếp: Phúc Lý 1, Phúc Lý 2, Văn Trì 1, Văn Trì 2, Ngọa Long, Minh Khai, Thượng 1, Thượng 2, Trung 1, Trung 2, Hạ 1, Hạ 2."
+    ]
+  },
+  "00619": {
+    "name": "Phú Diễn",
+    "platform": "desktopmodule",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00622": {
+    "name": "Xuân Phương",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00634": {
+    "name": "Tây Mỗ",
+    "platform": "desktopmodule",
+    "documents": 3,
+    "files": 2,
+    "scanned_files": 2,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00637": {
+    "name": "Đại Mỗ",
+    "platform": "desktopmodule",
+    "documents": 7,
+    "files": 5,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00640": {
+    "name": "Thanh Trì",
+    "platform": "desktopmodule",
+    "documents": 8,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00643": {
+    "name": "Thanh Liệt",
+    "platform": "desktopmodule",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00664": {
+    "name": "Đại Thanh",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "00679": {
+    "name": "Ngọc Hồi",
+    "platform": "desktopmodule",
+    "documents": 10,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Thành lập thôn Nhị Xuân trên cơ sở nhập toàn bộ diện tích tự nhiên (1,007km), quy mô hộ gia đình (801 hộ) của thôn Nhị Châu và toàn bộ diện tích tự nhiên (0,382kzz?), quy mô hộ gia đình (251 hộ) của thôn Xuân Nê. a) Cơ sở và lý do của việc sắp xếp đơn vị hành chính : _ 500 hộ trở lên) theo quy định tại Nghị định số 185/2026/NĐ-CP ngày 26/5/2026 x của Chính phủ. ,, kết nối giao thông, quy mô, tiềm năng, lợi thế và trình độ phát triển kinh tế phù AC hợp; yếu tố truyền thông lịch sử, nét sinh hoạt văn hoá tương đồng. b) Kết quả sau sắp xếp đình 1052 hộ (8ạf 210% so với tiêu chuẩn). Nhà văn hóa thôn Nhị Châu hiện nay.",
+      "2. Thành lập thôn Phương Nhị trên cơ sở nhập toàn bộ diện tích tự nhiên (0,49/#z?), quy mô hộ gia đình (58 hđ) của thôn Phương Nhị và toàn bộ diện tích tự nhiên (0,0312kz), quy mô hộ gia đình (522hộ) của thôn Cơ khí & Xây lắp số 7. a) Cơ sở và lý do của việc sắp xếp đơn vị hành chính thuận tiện trong kết nối giao thông, quy mô, tiềm năng, lợi thế và trình độ phát triển kinh tế phù hợp; yếu tô truyên thông lịch sử, nét sinh hoạt văn hoá tương đông. b) Kết quả sau sắp xếp đình 1106 hộ (đa 221 % so với tiêu chuẩn). Nhà Văn hóa thôn Cơ khí và Xây lắp số 7 hiện nay.",
+      "3. Thành lập thôn Phúc Am trên cơ sở nhập toàn bộ diện tích tự nhiên (0,213kzz?), quy mô hộ gia đình (589 hộ) của thôn Cơ quan đường Quốc lộ 1A TÃỗẶ 7 Do ag .ooy.yoggegAvVsjagggd TU bộ và toàn bộ diện tích tự nhiên (0,282k2), quy mô hộ gia đình (398hộ) của thôn Phúc Am. a) Cơ sở và lý do của việc sắp xếp đơn vị hành chính ì 500 bộ trở lên) theo quy định tại Nghị định số 185/2026/NĐ-CP ngày 26/5/2026 của Chính phủ. bá, TH thuận tiện trong kết nôi giao thông, quy mô, tiềm năng, lợi thê và trình độ phát triển kinh tế phù hợp; yêu tô truyền thông lịch sử, nét sinh hoạt văn hoá tương đồng. Khi thức hiện sáp nhập hai thôn thì sẽ đáp ứng tiêu chí quy mô hộ gia đình và góp phần sử dụng hiệu quả nguồn lực của hai thôn, nâng cao chất lượng phục vự nhân dân và thúc đây phát triên kinh tê - xã hội địa phương. b) Kết quả sau sắp xếp ễ 987 hộ (đạ: 197% so với tiêu chuẩn). Nhà Văn hóa thôn Phúc Am hiện nay.",
+      "4. Thành lập Thôn 1 trên cơ sở nhập toàn bộ diện tích tự nhiên (0,0515km?), quy mô hộ gia đình (293 hộ) của thôn 1, toàn bộ diện tích tự nhiên (0,11 kưn?), quy mô hộ gia đình (292 hộ) của thôn 2 và nhập thêm một phần diện tích tự nhiên (0,08km?) quy mô hộ gia đình (200 hộ) của thôn Ngọc Hải. a) Cơ sở và lý do của việc sắp xếp đơn vị hành chính 500 hộ trở lên) theo quy định tại Nghị định số 185/2026/NĐ-CP ngày 26/5/2026 của Chính phủ. biệt với thôn Ngọc Hồi, giáp thôn 1 và thôn 2. Các thôn có vị trí địa lý liền kề; thuận tiện trong kết nối giao thông, quy mô, tiềm năng, lợi thế và trình độ phát triển kinh tế phù hợp; yếu tô truyền thông lịch sử, nét sinh hoạt văn hoá tương đồng. Khi thực hiện sáp nhập hình thành thôn mới đáp ứng tiêu chí quy mô hộ gia đình và thuận lợi trong công tác quản lý hành chính, đầu tư cơ sở hạ tầng và tô chức hoạt động cộng đồng. b) Kết quả sau sắp xếp (đạt 157% so với tiêu chuẩn). Nhà Văn hóa thôn 1 hiện nay. : 5. Thành lập thôn 591 trên cơ sở nhập toàn bộ diện tích tự nhiên (0,031k?), quy mô hộ gia đình (438 hộ) của thôn Cụm 591 và toàn bộ diện tích tự nhiên (0,021zz?), quy mô hộ gia đình (2432) của thôn C-591. a) Cơ sở và lý do của việc sắp xếp đơn vị hành chính tiêu chuẩn đờừ 500 hộ trở lên) theo quy định tại Nghị định số 185/2026/NĐ-CP ngày 26/5/2026 của Chính phủ. —_ - Thôn Cụm 591 và Thôn C-591 có vị trí địa lý liền kề; thuận tiện trong kết nỗi giao thông, quy mô, tiêm năng, lợi thế và trình độ phát triển kinh tế phù hợp; yếu tố truyền thống lịch sử, nét sinh hoạt văn hoá tương đồng. Khi thực hiện sáp nhập hai thôn thì sẽ đáp ứng tiêu chí quy mô hộ gia đình và thuận lợi trong công tác quản lý hành chính, đầu tư cơ sở hạ tầng và tÔ chức các hoạt động cộng đồng. b) Kết quả sau sắp xếp hộ (đạt 136% so với tiêu chuẩn). Nhà Văn hóa thôn C-591 hiện nay."
+    ]
+  },
+  "00685": {
+    "name": "Nam Phù",
+    "platform": "desktopmodule",
+    "documents": 14,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04930": {
+    "name": "Yên Xuân",
+    "platform": "desktopmodule",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "08974": {
+    "name": "Quang Minh",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "08980": {
+    "name": "Yên Lãng",
+    "platform": "desktopmodule",
+    "documents": 5,
+    "files": 7,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "- Sáp nhập 03 thôn, gồm thôn Cẩm Vân (141 hộ), Tiên Đài (360 hộ), Trung Xuân (136 hộ) thành 01 thôn với tổng số hộ là 637, dân số 3003 nhân khẩu, diện tích 124,10 ha (1,24 km²). Dự kiến tên thôn mới sau sắp xếp là Tiên Xuân Cẩm. Lý do sáp nhập do vị trí địa lý phù hợp và trước đây 3 thôn cùng Hợp tác xã tên là Tiên Xuân Cẩm. Nội dung Thôn Thôn Thôn Sau sáp nhập Tên thôn Cẩm Vân Tiên Đài Trung Xuân Tiên Xuân Cẩm Số hộ 141 360 136 637 Dân số 628 1726 649 3003 Diện tích (ha) 19,10 68,80 36,20 124,10 Số đảng viên 6 50 0 56 Nhà văn hóa/điểm sinh hoạt 1 1 1 3 cộng đồng Người hoạt động không 2 2 2 4 chuyên trách",
+      "- Sáp nhập 02 thôn gồm thôn Yên Nội (412 hộ) và thôn Vạn Phúc Xuyên (389 hộ) thành 01 thôn với tổng số hộ là 801, dân số 3585 nhân khẩu, diện tích 169,20 ha (1,69 km²). Dự kiến tên thôn mới sau sắp xếp là Vạn Yên. Lý do sáp nhập: do vị trí địa lý phù hợp. Nội dung Thôn Thôn Sau sáp nhập Tên thôn Yên Nội Vạn Phúc Vạn Yên Xuyên Số hộ 412 389 801 Dân số 1962 1623 3585 Diện tích (ha) 88,50 80,70 169,20 Số đảng viên 59 42 101 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 1 2 Người hoạt động không chuyên trách 3 2 5",
+      "- Sáp nhập 02 thôn gồm thôn Chu Trần (145 hộ) và thôn Thọ Lão (614 hộ) thành 01 thôn với tổng số hộ là 759, dân số 3563 nhân khẩu, diện tích 160,25 ha (1,60 km²). Dự kiến tên thôn mới sau sắp xếp là Thọ Chu. Lý do sáp nhập: do vị trí địa lý phù hợp, nền văn hóa tương đồng và trước đây 02 thôn được chia tách cùng 01 thôn có tên là Thọ Chu. Nội dung Thôn Thôn Sau sáp nhập Tên thôn Thọ Lão Chu Trần Thọ Chu Số hộ 614 145 759 Dân số 2833 730 3563 Diện tích (ha) 115,02 45,23 160,25 Số đảng viên 73 36 109 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 1 2 Người hoạt động không chuyên trách 3 2 4",
+      "- Sáp nhập 03 thôn, gồm thôn Thanh Điềm (445 hộ), Yên Giáp (229 hộ), Kỳ Đồng (169 hộ) thành 01 thôn với tổng số hộ là 852, dân số 3685 nhân khẩu, diện tích 287,25 ha (2,87 km²). Dự kiến tên thôn mới sau sắp xếp là Tiến Thịnh. Lý do sáp nhập do vị trí địa lý phù hợp, nền văn hóa tương đồng và trước đây thôn Kỳ Đồng và Yên Giáp cùng 01 thôn tên là Kỳ Yên. Nội dung Thôn Thôn Thôn Sau sáp nhập Tên thôn Thanh Điềm Yên Giáp Kỳ Đồng Tiến Thịnh Số hộ 445 229 169 843 Dân số 1974 970 741 3685 Diện tích (ha) 217,75 37,6 31,9 287,25 Số đảng viên 42 35 23 100 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 1 1 3 Người hoạt động không chuyên trách 2 3 3 5",
+      "- Sáp nhập 02 thôn gồm thôn Chu Phan (208 hộ) và thôn Nại Châu (1304 hộ) thành 01 thôn với tổng số hộ là 1512, dân số 6446 nhân khẩu, diện tích 597 ha (5,97 km²). Dự kiến tên thôn mới sau sắp xếp là Châu Phan. Lý do sáp nhập: do vị trí địa lý phù hợp, nền văn hóa tương đồng. Nội dung Thôn Thôn Sau sáp nhập Tên thôn Chu Phan Nại Châu Châu Phan Số hộ 208 1.304 1512 Dân số 938 5508 6446 Diện tích (ha) 54 543 597 Số đảng viên 18 145 163 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 5 6 Người hoạt động không chuyên trách 2 3 5",
+      "- Sáp nhập 02 thôn gồm thôn Mạnh Trữ (828 hộ) và thôn Xa Khúc (117 hộ) thành 01 thôn với tổng số hộ là 945, dân số 4229 nhân khẩu, diện tích 212,76 ha (2,13km²). Dự kiến tên thôn mới sau sắp xếp là thoon Mạnh Trữ. Lý do sáp nhập: do vị trí địa lý phù hợp, nền văn hóa tương đồng; trước đây cùng 01 Hợp tác xã Mạnh Trữ. Nội dung Thôn Thôn Sau sáp nhập Tên thôn Mạnh Trữ Xa Khúc Mạnh Trữ Số hộ 828 117 945 Dân số 3693 536 4229 Diện tích (ha) 186,96 25,8 212,76 Số đảng viên 95 19 114 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 1 2 Người hoạt động không chuyên trách 2 1 5",
+      "- Sáp nhập 02 thôn gồm thôn Hoàng Kim (530 hộ) và thôn Tây Xá (365 hộ) thành 01 thôn với tổng số hộ là 895, dân số 3761 nhân khẩu, diện tích 274,51 ha (2,75 km²). Dự kiến tên thôn mới sau sắp xếp là thôn Đồng Tiến . Lý do sáp nhập: do vị trí địa lý phù hợp, nền văn hóa tương đồng. Nội dung Thôn Thôn Sau sáp nhập Tên thôn Hoàng Kim Tây Xá Đồng Tiến Số hộ 530 365 895 Dân số 2256 1505 3761 Diện tích (ha) 190,40 88,11 274,51 Số đảng viên 92 36 128 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 1 2 Người hoạt động không chuyên trách 3 3 5",
+      "- Sáp nhập 03 thôn, gồm thôn Cẩm Vân (141 hộ), Tiên Đài (360 hộ), Trung Xuân (136 hộ) thành 01 thôn với tổng số hộ là 637, dân số 3003 nhân khẩu, diện tích 124,10 ha (1,24 km²). Dự kiến tên thôn mới sau sắp xếp là Tiên Xuân Cẩm. Lý do sáp nhập do vị trí địa lý phù hợp và trước đây 3 thôn cùng Hợp tác xã tên là Tiên Xuân Cẩm. Nội dung Thôn Thôn Thôn Sau sáp nhập Tên thôn Cẩm Vân Tiên Đài Trung Xuân Tiên Xuân Cẩm Số hộ 141 360 136 637 Dân số 628 1726 649 3003 Diện tích (ha) 19,10 68,80 36,20 124,10 Số đảng viên 6 50 0 56 Nhà văn hóa/điểm sinh hoạt 1 1 1 3 cộng đồng Người hoạt động không 2 2 2 4 chuyên trách",
+      "- Sáp nhập 02 thôn gồm thôn Yên Nội (412 hộ) và thôn Vạn Phúc Xuyên (389 hộ) thành 01 thôn với tổng số hộ là 801, dân số 3585 nhân khẩu, diện tích 169,20 ha (1,69 km²). Dự kiến tên thôn mới sau sắp xếp là Vạn Yên. Lý do sáp nhập: do vị trí địa lý phù hợp. Nội dung Thôn Thôn Sau sáp nhập Tên thôn Yên Nội Vạn Phúc Vạn Yên Xuyên Số hộ 412 389 801 Dân số 1962 1623 3585 Diện tích (ha) 88,50 80,70 169,20 Số đảng viên 59 42 101 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 1 2 Người hoạt động không chuyên trách 3 2 5",
+      "- Sáp nhập 02 thôn gồm thôn Chu Trần (145 hộ) và thôn Thọ Lão (614 hộ) thành 01 thôn với tổng số hộ là 759, dân số 3563 nhân khẩu, diện tích 160,25 ha (1,60 km²). Dự kiến tên thôn mới sau sắp xếp là Thọ Chu. Lý do sáp nhập: do vị trí địa lý phù hợp, nền văn hóa tương đồng và trước đây 02 thôn được chia tách cùng 01 thôn có tên là Thọ Chu. Nội dung Thôn Thôn Sau sáp nhập Tên thôn Thọ Lão Chu Trần Thọ Chu Số hộ 614 145 759 Dân số 2833 730 3563 Diện tích (ha) 115,02 45,23 160,25 Số đảng viên 73 36 109 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 1 2 Người hoạt động không chuyên trách 3 2 4",
+      "- Sáp nhập 03 thôn, gồm thôn Thanh Điềm (445 hộ), Yên Giáp (229 hộ), Kỳ Đồng (169 hộ) thành 01 thôn với tổng số hộ là 852, dân số 3685 nhân khẩu, diện tích 287,25 ha (2,87 km²). Dự kiến tên thôn mới sau sắp xếp là Tiến Thịnh. Lý do sáp nhập do vị trí địa lý phù hợp, nền văn hóa tương đồng và trước đây thôn Kỳ Đồng và Yên Giáp cùng 01 thôn tên là Kỳ Yên. Nội dung Thôn Thôn Thôn Sau sáp nhập Tên thôn Thanh Điềm Yên Giáp Kỳ Đồng Tiến Thịnh Số hộ 445 229 169 843 Dân số 1974 970 741 3685 Diện tích (ha) 217,75 37,6 31,9 287,25 Số đảng viên 42 35 23 100 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 1 1 3 Người hoạt động không chuyên trách 2 3 3 5",
+      "- Sáp nhập 02 thôn gồm thôn Chu Phan (208 hộ) và thôn Nại Châu (1304 hộ) thành 01 thôn với tổng số hộ là 1512, dân số 6446 nhân khẩu, diện tích 597 ha (5,97 km²). Dự kiến tên thôn mới sau sắp xếp là Châu Phan. Lý do sáp nhập: do vị trí địa lý phù hợp, nền văn hóa tương đồng. Nội dung Thôn Thôn Sau sáp nhập Tên thôn Chu Phan Nại Châu Châu Phan Số hộ 208 1.304 1512 Dân số 938 5508 6446 Diện tích (ha) 54 543 597 Số đảng viên 18 145 163 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 5 6 Người hoạt động không chuyên trách 2 3 5",
+      "- Sáp nhập 02 thôn gồm thôn Mạnh Trữ (828 hộ) và thôn Xa Khúc (117 hộ) thành 01 thôn với tổng số hộ là 945, dân số 4229 nhân khẩu, diện tích 212,76 ha (2,13km²). Dự kiến tên thôn mới sau sắp xếp là thoon Mạnh Trữ. Lý do sáp nhập: do vị trí địa lý phù hợp, nền văn hóa tương đồng; trước đây cùng 01 Hợp tác xã Mạnh Trữ. Nội dung Thôn Thôn Sau sáp nhập Tên thôn Mạnh Trữ Xa Khúc Mạnh Trữ Số hộ 828 117 945 Dân số 3693 536 4229 Diện tích (ha) 186,96 25,8 212,76 Số đảng viên 95 19 114 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 1 2 Người hoạt động không chuyên trách 2 1 5",
+      "- Sáp nhập 02 thôn gồm thôn Hoàng Kim (530 hộ) và thôn Tây Xá (365 hộ) thành 01 thôn với tổng số hộ là 895, dân số 3761 nhân khẩu, diện tích 274,51 ha (2,75 km²). Dự kiến lấy ý kiến nhân dân về tên gọi của thôn Hoàng Kim và thôn Tây Xá sau sắp xếp với một trong ba phương án như sau:",
+      "- Sáp nhập 03 thôn, gồm thôn Cẩm Vân (138 hộ), Tiên Đài (359 hộ), Trung Xuân (135 hộ) thành 01 thôn với tổng số hộ là 632, dân số 3003 nhân khẩu, diện tích 124,10 ha (1,24 km²). Dự kiến tên thôn mới sau sắp xếp là “Tiên Xuân Cẩm”. Lý do sáp nhập do vị trí địa lý phù hợp và trước đây 3 thôn cùng Hợp tác xã tên là Tiên Xuân Cẩm.",
+      "- Sáp nhập 02 thôn gồm thôn Yên Nội (412 hộ) và thôn Vạn Phúc Xuyên (389 hộ) thành 01 thôn với tổng số hộ là 801, dân số 3585 nhân khẩu, diện tích 169,20 ha (1,69 km²). Dự kiến tên thôn mới sau sắp xếp là “Vạn Yên”. Lý do sáp nhập: do vị trí địa lý phù hợp .",
+      "- Sáp nhập 02 thôn gồm thôn Chu Trần (146 hộ) và thôn Thọ Lão (637 hộ) thành 01 thôn với tổng số hộ là 783, dân số 3563 nhân khẩu, diện tích 160,25 ha (1,60 km²). Dự kiến tên thôn mới sau sắp xếp là “Thọ Chu”. Lý do sáp nhập: do vị trí địa lý phù hợp, nền văn hóa tương đồng và trước đây 02 thôn được chia tách cùng 01 thôn có tên là Thọ Chu.",
+      "- Sáp nhập 03 thôn, gồm thôn Thanh Điềm (454 hộ), Yên Giáp (229 hộ), Kỳ Đồng (135 hộ) thành 01 thôn với tổng số hộ là 852, dân số 3685 nhân khẩu, diện tích 287,25 ha (2,87 km²). Dự kiến tên thôn mới sau sắp xếp là “Tiến Thịnh”. Lý do sáp nhập do vị trí địa lý phù hợp, nền văn hóa tương đồng và trước đây thôn Kỳ Đồng và Yên Giáp cùng 01 thôn tên là Kỳ Yên.",
+      "- Sáp nhập 02 thôn gồm thôn Chu Phan (208 hộ) và thôn Nại Châu (1319 hộ) thành 01 thôn với tổng số hộ là 1527, dân số 6446 nhân khẩu, diện tích 597 ha (5,97 km²). Dự kiến tên thôn mới sau sắp xếp là “Châu Phan”. Lý do sáp nhập: do vị trí địa lý phù hợp, nền văn hóa tương đồng.",
+      "- Sáp nhập 02 thôn gồm thôn Mạnh Trữ (836 hộ) và thôn Xa Khúc (113 hộ) thành 01 thôn với tổng số hộ là 949, dân số 4229 nhân khẩu, diện tích 212,76 ha (2,13km²). Dự kiến tên thôn mới sau sắp xếp là “Mạnh Trữ”. Lý do sáp nhập: do vị trí địa lý phù hợp, nền văn hóa tương đồg; trước đây cùng 01 Hợp tác xã Mạnh Trữ.",
+      "- Sáp nhập 02 thôn gồm thôn Hoàng Kim (530 hộ) và thôn Tây Xá (360 hộ) thành 01 thôn với tổng số hộ là 890, dân số 3761 nhân khẩu, diện tích 274,51 ha (2,75 km²). Dự kiến tên thôn mới sau sắp xếp là “Kim Xá”. Lý do sáp nhập: do vị trí địa lý phù hợp, nền văn hóa tương đồng, trước đây cùng 01 thôn tên là Kim Xá. Phương án cụ thể như sau: thôn; dự kiến tên thôn mới sau sáp nhập là “Tiên Xuân Cẩm”: Nội dung Thôn Thôn Thôn Sau sáp nhập Tên thôn Cẩm Vân Tiên Đài Trung Xuân Tiên Xuân Cẩm Số hộ 138 359 135 632 Dân số 628 1726 649 3003 Diện tích (ha) 19,10 68,80 36,20 124,10 Số đảng viên 6 50 0 56 Nhà văn hóa/điểm sinh hoạt 1 1 1 3 cộng đồng Người hoạt động không 2 2 2 4 chuyên trách Dự kiến tên thôn mới sau sắp xếp là “Vạn Yên”: Nội dung Thôn Thôn Sau sáp nhập Tên thôn Yên Nội Vạn Phúc Vạn Yên Xuyên Số hộ 412 389 801 Dân số 1962 1623 3585 Nội dung Thôn Thôn Sau sáp nhập Diện tích (ha) 88,50 80,70 169,20 Số đảng viên 59 42 101 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 1 2 Người hoạt động không chuyên trách 3 2 5 tên thôn mới sau sắp xếp là “Thọ Chu”: Nội dung Thôn Thôn Sau sáp nhập Tên thôn Thọ Lão Chu Trần Thọ Chu Số hộ 637 146 783 Dân số 2833 730 3563 Diện tích (ha) 115,02 45,23 160,25 Số đảng viên 73 36 109 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 1 2 Người hoạt động không chuyên trách 3 2 4 dự kiến tên thôn mới sau sắp xếp là “Tiến Thịnh”: Nội dung Thôn Thôn Thôn Sau sáp nhập Tên thôn Thanh Điềm Yên Giáp Kỳ Đồng Tiến Thịnh Số hộ 454 229 169 852 Dân số 1974 970 741 3685 Diện tích (ha) 217,75 37,6 31,9 287,25 Nội dung Thôn Thôn Thôn Sau sáp nhập Số đảng viên 42 35 23 100 Nhà văn hóa/điểm sinh 1 1 1 3 hoạt cộng đồng Người hoạt động 2 3 3 5 không chuyên trách kiến tên thôn mới sau sắp xếp là “Châu Phan”: Nội dung Thôn Thôn Sau sáp nhập Tên thôn Chu Phan Nại Châu Châu Phan Số hộ 208 1.319 1527 Dân số 938 5508 6446 Diện tích (ha) 54 543 597 Số đảng viên 18 145 163 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 5 6 Người hoạt động không chuyên trách 2 3 5 kiến tên thôn mới sau sắp xếp là “Mạnh Trữ”: Nội dung Thôn Thôn Sau sáp nhập Tên thôn Mạnh Trữ Xa Khúc Mạnh Trữ Số hộ 836 113 949 Dân số 3693 536 4229 Diện tích (ha) 186,96 25,8 212,76 Nội dung Thôn Thôn Sau sáp nhập Số đảng viên 95 19 114 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 1 2 Người hoạt động không chuyên trách 2 1 5 kiến tên thôn mới sau sắp xếp là “Kim Xá”: Nội dung Thôn Thôn Sau sáp nhập Tên thôn Hoàng Kim Tây Xá Kim Xá Số hộ 530 360 890 Dân số 2256 1505 3761 Diện tích (ha) 190,40 88,11 274,51 Số đảng viên 92 36 128 Nhà văn hóa/điểm sinh hoạt cộng đồng 1 1 2 Người hoạt động không chuyên trách 3 3 5"
+    ]
+  },
+  "08995": {
+    "name": "Tiến Thắng",
+    "platform": "desktopmodule",
+    "documents": 3,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09022": {
+    "name": "Mê Linh",
+    "platform": "desktopmodule",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09552": {
+    "name": "Kiến Hưng",
+    "platform": "desktopmodule",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09556": {
+    "name": "Hà Đông",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09562": {
+    "name": "Yên Nghĩa",
+    "platform": "desktopmodule",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09568": {
+    "name": "Phú Lương",
+    "platform": "desktopmodule",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09574": {
+    "name": "Sơn Tây",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09604": {
+    "name": "Tùng Thiện",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09616": {
+    "name": "Đoài Phương",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09619": {
+    "name": "Quảng Oai",
+    "platform": "desktopmodule",
+    "documents": 8,
+    "files": 6,
+    "scanned_files": 3,
+    "best_evidence": "plan_ocr",
+    "rows": 38,
+    "unread_clauses": [
+      "2.1. Thôn Thụy An: Sáp nhập toàn bộ diện tích và dân số thôn Thụy Phiêu, Đông Cao, Duyên Lãm, Đông Kỳ; Lý do phù hợp với vị trí địa lý, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Thụy Phiêu Thôn Đông Cao Thôn Duyên Lãm Thôn Đông Kỳ Sau sáp nhập: Thụy An Số hộ Dân số 3.432 Diện tích (km²) 1.90 1.00 1.43 1.74 6.07 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng Nhà Văn hóa Thụy Phiêu Nhà Văn hóa Đông Cao NVH Duyên Lãm NVH Đông Kỳ Nhà Văn hóa Đông Cao Người hoạt động không chuyên trách",
+      "2.2. Thôn Liên Minh: Sáp nhập toàn bộ diện tích và dân số thôn Liên Minh, Áng Đông, Đông An; Lý do phù hợp với vị trí địa lý, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Liên Minh Thôn Áng Đông Thôn Đông An Sau sáp nhập: Liên Minh Số hộ Dân số Diện tích (km²) 0.47 1.25 1.99 3.71 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Liên Minh NVH Áng Đông NVH Đông An NVH Liên Minh Người hoạt động không chuyên trách",
+      "2.3. Thôn Yên Khoái: Giữ nguyên diện tích và dân số thôn Yên khoái; Lý do phù hợp với quy mô, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Yên Khoái Sau sáp nhập: Yên Khoái Số hộ Dân số Diện tích (km²) 4.55 4.55 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Yên Khoái NVH Yên Khoái Người hoạt động không chuyên trách",
+      "2.4. Thôn Tiên Phong: Sáp nhập toàn bộ diện tích và dân số thôn Vị Nhuế, Thanh Lũng; Lý do phù hợp với vị trí địa lý, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Vị Nhuế Thôn Thanh Lũng Sau sáp nhập: Tiên Phong Số hộ Dân số Diện tích (km²) 1.56 3.15 4.71 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Vị Nhuế NVH Thanh Lũng NVH Vị Nhuế Người hoạt động không chuyên trách",
+      "2.5. Thôn Kim Bằng: Sáp nhập toàn bộ diện tích và dân số thôn Bằng Lũng, Kim Bí, thôn Đông Phong; Lý do phù hợp với vị trí địa lý, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Bằng Lũng Thôn Kim Bí Thôn Đông Phong Sau sáp nhập: Kim Bằng Số hộ Dân số Diện tích (km²) 1.12 1.79 1.09 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Bằng Lũng NVH Kim Bí NVH Đông Phong NVH Kim Bí Người hoạt động không chuyên trách",
+      "2.6. Thôn Đông Quang: Sáp nhập toàn bộ diện tích và dân số thôn Đông Viên, Cao Cương và thôn Quang Húc; Lý do phù hợp với vị trí địa lý, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Đông Viên Thôn Cao Cương Thôn Quang Húc Sau sáp nhập tên thôn: Đông Quang Số hộ Dân số 2.422 1.431 5.826 Diện tích (km²) 1,28 1,57 0.98 3.83 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Đông Viên NVH Cao Cương NVH Quang Húc NVH Đông Viên Người hoạt động không chuyên trách",
+      "2.7. Thôn Tây Đằng: Sáp nhập toàn bộ diện tích và dân số thôn Đông, Đoài, Bắc; Lý do phù hợp với vị trí địa lý, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Đông Thôn Đoài Thôn Bắc Sau sáp nhập tên thôn: Tây Đằng Số hộ Dân số 1.114 1.667 3.765 Diện tích (km²) 0,31 0,45 0,09 0,85 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Đông NVH Đoài NVH Bắc Điểm TYT Tây Đằng Người hoạt động không chuyên trách",
+      "2.8. Thôn Nam Cao: Sáp nhập toàn bộ diện tích và dân số thôn Nam, Cao Nhang, Cầu Bã; Lý do phù hợp với vị trí địa lý, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Nam Thôn Cao Nhang Thôn Cầu Bã Sau sáp nhập tên thôn: Nam Cao Số hộ Dân số 1.174 1.792 3.923 Diện tích (km²) 0,56 0,76 2,02 3,34 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Nam NVH Cao Nhang NVH Cầu Bã NVH Cao Nhang Người hoạt động không chuyên trách",
+      "2.9. Thôn Vân Lai: Sáp nhập toàn bộ diện tích và dân số thôn Lai Bồ, Vân Trai; Lý do phù hợp với vị trí địa lý, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Lai Bồ Thôn Vân Trai Sau sáp nhập tên thôn: Vân Lai Số hộ Dân số 1.070 1.642 2.712 Diện tích (km²) 0,54 0,64 1,18 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Lai Bồ NVH Vân Trai NVH Vân Trai Người hoạt động không chuyên trách",
+      "2.10. Thôn Liễu Hồng: Sáp nhập toàn bộ diện tích và dân số thôn Vân Hồng, Phú Mỹ, Đài Hoa, Cửa Đình, thôn Chợ Chàng; Lý do phù hợp với vị trí địa lý, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Vân Hồng Thôn Phú Mỹ Thôn Đài Hoa Thôn Cửa Đình Thôn Chợ Chàng Sau sáp nhập tên thôn: Liễu Hồng Số hộ 1.141 Dân số 1.126 1.051 Diện tích (km²) 0,70 0,72 0,25 1,11 0,2 2.98 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Vân Hồng NVH Phú Mỹ NVH Đài Hoa NVH Cửa Đình NVH Chợ Chàng NVH Đài Hoa Người hoạt động không chuyên trách",
+      "2.11. Thôn Hưng Đạo: Giữ nguyên diện tích và dân số thôn Hưng Đạo; Lý do phù hợp với quy mô, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Hưng Đạo Sau sáp nhập tên thôn: Hưng Đạo Số hộ Dân số 2,815 2,815 Diện tích (km²) 0,95 0,95 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Hưng Đạo NVH Hưng Đạo Người hoạt động không chuyên trách",
+      "2.12. Thôn Cam Thượng: Sáp nhập toàn bộ diện tích và dân số thôn Bài Nha, thôn Nam An, Thôn Thịnh Thôn, thôn Cam Đà; Lý do phù hợp với vị trí địa lý, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Bài Nha Thôn Nam An Thôn Thịnh Thôn Thôn Cam Đà Sau sáp nhập tên thôn: Cam Thượng Số hộ 1.080 Dân số Diện tích (km²) 0.95 0.41 0.7 0.85 2,91 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Bài Nha NVH Nam An NVH Thịnh Thôn NVH Cam Đà NVH Cam Đà Người hoạt động không chuyên trách",
+      "2.13. Thôn Văn Minh: Sáp nhập toàn bộ diện tích và dân số thôn Quỳnh cao, thôn Cốc Thôn, thôn Văn Minh; Lý do phù hợp với vị trí địa lý, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Quỳnh Cao Thôn Cốc Thôn Thôn Văn Minh Sau sáp nhập tên thôn: Văn Minh Số hộ Dân số Diện tích (km²) 2.34 0.33 2.62 5.29 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Quỳnh Cao NVH Cốc Thôn NVH Văn Minh NVH Quỳnh cao Người hoạt động không chuyên trách",
+      "2.14. Thôn Chu Quyến: Sáp nhập toàn bộ diện tích và dân số thôn Chu Quyến 1, thôn Chu Quyến 2, thôn Chu Quyến 3; Lý do phù hợp với vị trí địa lý, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Chu Quyến 1 Thôn Chu Quyến 2 Thôn Chu Quyến 3 Sau sáp nhập tên thôn: Chu Quyến Số hộ Dân số Diện tích (km²) 0.88 0.55 0.77 2.2 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Chu Quyến 1 Miếu Xóm Đồng NVH Chu Quyến 3 NVHChu Quyến 1 Người hoạt động không chuyên trách",
+      "2.15. Thôn Vĩnh Phệ: Giữ nguyên diện tích và dân số thôn Vĩnh Phệ; Lý do phù hợp với quy mô, lịch sử - văn hóa, phong tục tập quán. Nội dung Thôn Vĩnh Phệ Sau sáp nhập tên thôn: Vĩnh Phệ Số hộ Dân số Diện tích (km²) 1.56 1.56 Số đảng viên Nhà văn hóa/điểm sinh hoạt cộng đồng NVH Vĩnh Phệ NVH Vĩnh Phệ Người hoạt động không chuyên trách",
+      "6. Thành lập Thôn Đông Quang: Trên cở sở sáp nhập diện tích tự nhiên, quy mô dân số của thôn: Đông Viên, Cao Cương, Quang Húc. Dự kiến trụ sở Nhà văn hóa thôn mới tại Nhà văn hóa thôn: Đông Viên."
+    ]
+  },
+  "09634": {
+    "name": "Cổ Đô",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09661": {
+    "name": "Minh Châu",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09664": {
+    "name": "Vật Lại",
+    "platform": "vnpt",
+    "documents": 9,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "4.1. Thành lập thôn Phú Hữu: sáp nhập toàn bộ 4 thôn Đông Hữu, thôn Thượng Tả, thôn Nhông Nương Tụ, thôn Cao Lĩnh; lý do: phù hợp với vị trí địa lý; tương đồng về mặt tôn giáo, tín ngưỡng (3 thôn Đông Hữu, Thượng Tả, Nhông Nương Tụ chung Đình và Chùa; thôn Cao Lĩnh tuy có Đình Chùa riêng tuy nhiên thôn có tôn giáo tương đồng với 3 thôn trên và số hộ nhỏ). Lấy tên Phú Hữu vì lịch sử hình thành các thôn Đông Hữu, Thượng Tả, Nhông Nương Tụ trước đây gọi là làng cổ Phú Hữu. Tổng số hộ sau sáp nhập 1.447 hộ; Dân số 6.283 khẩu; Diện tích 547,22 ha; tổng số người hoạt động không chuyên trách 05; Dự kiến lựa chọn nhà văn hóa trung tâm thôn sau sắp xếp là nhà văn hóa thôn Đông Hữu.",
+      "4.2. Thành lập thôn Yên Kỳ: Sáp nhập toàn bộ diện tích và dân số thôn Yên Kỳ, thôn Phú Mỹ, Thôn Quy Mông; Lý do: phù hợp với vị trí địa lý; tương đồng về mặt tôn giáo, tín ngưỡng. Lấy tên thôn Yên Kỳ vì đây là địa danh cụ thể mang tính lịch sử thân quen đối với người dân trong ngoài xã. Tổng số hộ sau sáp nhập 982 hộ; Dân số 4.154 khẩu; Diện tích 839,51 ha; tổng số người hoạt động không chuyên trách 05; Dự kiến lựa chọn nhà văn hóa trung tâm thôn sau sắp xếp là nhà văn hóa thôn Yên Kỳ.",
+      "4.3. Thành lập thôn Thái Hòa: Sáp nhập toàn bộ diện tích và dân số thôn Chu Mật, thôn Cộng Hòa, thôn Thuận An; Lý do: phù hợp với vị trí địa lý; tương đồng về mặt tôn giáo, tín ngưỡng. Lấy tên thôn Thái Hòa vì dễ nhớ, gần gũi với 3 thôn, có ý nghĩa lịch sử hình thành xã Thái Hoà trước khi sáp nhập. Tổng số hộ sau sáp nhập 1.397 hộ; Dân số 5.765 khẩu; Diện tích 300,16 ha; tổng số người hoạt động không chuyên trách 05; Dự kiến lựa chọn nhà văn hóa trung tâm thôn sau sắp xếp là nhà văn hóa thôn Cộng Hòa.",
+      "4.4. Thành lập thôn Trung Hà: Sáp nhập toàn bộ diện tích và dân số thôn Phú An, thôn Trung Hà, thôn Phú Nhiêu; Lý do: phù hợp với vị trí địa lý; tương đồng về mặt tôn giáo, tín ngưỡng. Lấy tên thôn Trung Hà vì tại đây có ý nghĩa về mặt lịch sử, tên của địa danh gợi nhớ về cửa ngõ kinh tế quan trọng của Hà Nội ở phía bắc (giáp với tình Phú Thọ) đồng thời có các địa danh có Cầu Trung Hà, Bến xe Trung Hà là vị trí thường được nhắc đến của Nhân dân trong và ngoài xã. Tổng số hộ sau sáp nhập 921 hộ; Dân số 3.983 khẩu; Diện tích 269,8 ha; tổng số người hoạt động không chuyên trách 05; Dự kiến lựa chọn nhà văn hóa trung tâm thôn sau sắp xếp là nhà văn hóa thôn Trung Hà.",
+      "4.5. Thành lập thôn Tri Lai: Sáp nhập toàn bộ diện tích và dân số thôn Tri Lai, thôn Thái Bình (trừ xóm Gò Khua); Lý do: phù hợp với vị trí địa lý. Lấy tên thôn Tri Lai đảm bảo ngắn gọn, dễ nhớ, lịch sử hình thành lâu năm. Tổng số hộ sau sáp nhập 1.211 hộ; Dân số 6.031 khẩu; Diện tích 354,28 ha; tổng số người hoạt động không chuyên trách 05; Dự kiến lựa chọn nhà văn hóa trung tâm thôn sau sắp xếp là nhà văn hóa thôn Tri Lai.",
+      "4.6. Thành lập thôn Đồng Bảng: Sáp nhập một phần diện tích và dân số thôn Thái Bình là xóm Gò Khua sáp nhập với toàn bộ diện tích và dân số thôn Đồng Bảng. Lý do phù hợp với vị trí địa lý. Tổng số hộ sau sáp nhập 1.311 hộ; Dân số 6.374 khẩu; Diện tích 277,91 ha; tổng số người hoạt động không chuyên trách 05; Dự kiến lựa chọn nhà văn hóa trung tâm thôn sau sắp xếp là nhà văn hóa thôn Đồng Bảng.",
+      "4.7. Thành lập thôn Vật Lại: Sáp nhập toàn bộ diện tích và dân số thôn Vật Lại 1, thôn Vật Lại 2, thôn Vật Lại 3; Lý do: phù hợp với vị trí địa lý, có lịch sử hình thành từ 01 thôn trước đây. Tổng số hộ sau sáp nhập 1.430 hộ; Dân số 8.263 khẩu; Diện tích 583,78 ha; tổng số người hoạt động không chuyên trách 05; Dự kiến lựa chọn nhà văn hóa trung tâm thôn sau sắp xếp là nhà văn hóa thôn Vật Lại 2.",
+      "4.8. Thành lập thôn Vật Phụ: Sáp nhập toàn bộ diện tích và dân số thôn Tân Phú Mỹ, thôn Vật Phụ; Lý do: phù hợp với vị trí địa lý. Lấy tên thôn Vật Phụ vì làng Vật Phụ có lịch sử hình thành lâu đời, địa danh quen thuộc được nhân dân xã và huyện cũ trước đây nhắc đến. Tổng số hộ sau sáp nhập 566 hộ; Dân số 2.532 khẩu; Diện tích 112,88 ha; tổng số người hoạt động không chuyên trách 04; Dự kiến lựa chọn nhà văn hóa trung tâm thôn sau sắp xếp là nhà văn hóa thôn Vật Phụ.",
+      "4.9. Thành lập thôn Phúc Xuyên: Sáp nhập toàn bộ diện tích và dân số thôn Phú Xuyên 2, thôn Phú Xuyên 3; Lý do: phù hợp với vị trí địa lý; Đặt tên thôn Phúc Xuyên, theo Lịch sử Đảng bộ xã Phú Châu, đây là một tên cổ có từ thời Nhà Trần (thế kỷ XIII), chữ Phúc Xuyên mang ý nghĩa cuộc sống bình yên, thịnh vượng, may mắn. Tổng số hộ sau sáp nhập 850 hộ; Dân số 3.392 khẩu; Diện tích 213,45 ha; tổng số người hoạt động không chuyên trách 05; Dự kiến lựa chọn nhà văn hóa trung tâm thôn sau sắp xếp là nhà văn hóa thôn Phú Xuyên 2.",
+      "4.10. Thành lập thôn Phú Châu: Sáp nhập toàn bộ diện tích và dân số thôn Phú Xuyên 4, thôn Liễu Châu; Lý do: phù hợp với vị trí địa lý. Tên thôn Phú Châu dễ nhớ, gần gũi và giữ lại truyền thống cách mạng của Nhân dân. Tổng số hộ sau sáp nhập 784 hộ; Dân số 3.352 khẩu; Diện tích 299,09 ha; tổng số người hoạt động không chuyên trách 04; Dự kiến lựa chọn nhà văn hóa trung tâm thôn sau sắp xếp là nhà văn hóa thôn Liễu Châu."
+    ]
+  },
+  "09676": {
+    "name": "Bất Bạt",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09694": {
+    "name": "Suối Hai",
+    "platform": "desktopmodule",
+    "documents": 5,
+    "files": 5,
+    "scanned_files": 3,
+    "best_evidence": "plan_ocr",
+    "rows": 31,
+    "unread_clauses": [
+      "2. Thành lập Thôn Búi Thông trên cơ sở sáp nhập toàn bộ Diện tích tự nhiên và quy mô dân sô Thôn 2, Thôn 4, Thôn 5 và một phần thôn 6 ( xóm Đoàn Kết 75 hộ dân nông trường Sông Đà). Sau sắp xếp Thôn mới có diện tích tự nhiên 391 ha, Quy mô dân số trên 1078 hộ. Dự kiến NVH thôn mới đặt tại NVH Thôn 4.",
+      "7. Thành lập Thôn Yên Hồng trên cơ sở sáp nhập toàn bộ Diện tích tự nhiên và quy mô dân sô Thôn Cua Chu, Thôn Gò Sống và Thôn Bát Đầm. Sau sắp xếp Thôn mới có diện tích tự nhiên 444,9 ha, Quy mô dân số là 854 hộ. Dự kiến Nhà văn hóa (NVH) thôn mới đặt tại NVH Thôn Gò Sống.",
+      "8. Tổ chức lại Thôn Đức Thịnh trên cơ sở sáp nhập toàn bộ Diện tích tự nhiên và quy mô dân số Thôn Ké Mới, Thôn Đức Thịnh và một phần Thôn Việt Long 116 hộ - Bên phải đường từ tỉnh lộ 414 đến Cổng Vườn Quốc gia Ba Vì). Sau sắp xếp Thôn mới có diện tích tự nhiên 304 ha, Quy mô dân sô khoảng trên 890 hộ. Dự kiến Nhà văn hóa (NVH) thôn mới đặt tại NVH Thôn Ké Mới.",
+      "9. Thành lập Thôn Mỹ Giang trên cơ sở sáp nhập toàn bộ Diện tích tự nhiên và quy mô dân sô Thôn Hát Giang, Thôn Tam Mỹ và phần còn lại của thôn Việt Long. Sau sắp xếp Thôn mới có diện tích tự nhiên 412,7 ha, Quy mô dân số là trên 1039 hộ. Dự kiến Nhà văn hóa (NVH) thôn mới đặt tại NVH Thôn Tam Mỹ Đánh giá Phương án sắp xếp thực hiện giảm số lượng thôn từ 24 thôn xuống còn 09 thôn, bảo đảm mục tiêu: hướng phát triển lâu dài của địa phương, đồng thời vẫn giữ được cơ bản tính liên kết cộng đồng dân cư hiện có. giảm số lượng Người hoạt động KCT thôn và người trực tiếp hoạt động tại thôn. tập trung hơn; thuận lợi trong triển khai chuyển đổi số; nâng cao hiệu quả điều hành của chính quyền cơ sở; thuận lợi trong công tác: an ninh trật tự; vệ sinh môi trường; quản lý đất đai; xây dựng HỮNG thôn mới. mô lớn hơn sẽ tạo điều kiện thuận lợi cho triển khai chuyển đổi số ở cơ sở, từng bước hiện đại hóa công tác quản lý dân cư và điều hành cộng đồng, mới phù hợp với định hướng phát triển trong tương lai.Tạo thuận lợi cho quy hoạch hạ tâng; phát triển kinh tế - xã hội; đầu tư công trình công cộng; tổ chức không gian dân cư đồng bộ hơn. Phương án có sự điều chỉnh linh hoạt một phần địa giới của: Thôn 6, Thôn Việt Long. Việc điều chỉnh này giúp Bảo đảm các cụm dân cư có tính liên kết thực tế được bố trí cùng một thôn; Hạn chế chia cắt bởi tuyến giao thông, địa hình; Phù hợp hơn với tập quán sinh hoạt, giao lưu cộng đồng của người dân. Phương án được xây dựng trên cơ sở bám sát thực tiễn cư trú, địa hình và mối liên kết cộng đồng dân cư; Khắc phục được một số bất cập của địa giới hiện trạng; Bảo đảm tính ôn định, hợp lý và thuận lợi cho quản lý lâu dài; Phù hợp với yêu cầu đổi mới quản trị địa phương, chuyền đổi số và xây dựng chính quyên cơ sở hiện đại; Tạo nên tảng thuận lợi cho việc quy hoạch, đầu tư hạ tầng và tổ chức hoạt động cộng đồng sau sắp xếp. Tuy nhiên, để triển khai hiệu quả cần: Làm tốt công tác tuyên truyền, tạo đồng thuận trong nhân dân; Rà soát kỹ địa giới, dữ liệu dân cư và hồ sơ địa chính; ĐỘNG KHÔN G CHUYÊN TRÁCH; THỰC HIỆN, GIẢI QUYẾT CHÉ ĐỌ, CHÍNH SÁCH",
+      "2.2. Thành lập Thôn Búi Thông trên cơ sở sáp nhập toàn bộ Diện tích tự nhiên và quy mô dân số Thôn 2, Thôn 4, Thôn 5 và một phần thôn 6 (xóm Đoàn Kết -75 hộ dân nông trường Sông Đà). Sau sắp xếp Thôn mới có diện tích tự nhiên 550,1 ha, Quy mô dân số trên 1078 hộ. Dự kiến NVH thôn mới đặt tại NVH Thôn 4. Nội dung Thôn 2 Thôn 4 Thôn 5 1 phần nhỏ Sau sáp thôn 6 nhập Số hộ 258 199 546 75 1078 Dân số 1158 889 2220 302 4569 Diện tích 128,8 100,7 233,6 55 518,1 (km²) Số đảng viên 29 23 68 15 135 Nhà văn 1 1 1 0 1 NVH hóa/điểm trung tâm sinh hoạt cộng đồng Nội dung Thôn 2 Thôn 4 Thôn 5 1 phần nhỏ Sau sáp thôn 6 nhập Người hoạt 3 3 3 0 5 động không chuyên trách",
+      "2.8. Tổ chức lại Thôn Đức Thịnh trên cơ sở sáp nhập toàn bộ Diện tích tự nhiên và quy mô dân số Thôn Đức Thịnh, Thôn Ké Mới và một phần Thôn Việt Long (116 hộ - Bên phải đường từ tỉnh lộ 414 đến Cổng Vườn Quốc gia Ba Vì). Sau sắp xếp Thôn mới có diện tích tự nhiên 304 ha, Quy mô dân số khoảng trên 890 hộ. Dự kiến Nhà văn hóa (NVH) thôn mới đặt tại NVH Thôn Ké Mới. Nội dung Thôn Đức Thôn Ké Một phần Sau sáp nhập Thịnh Mới thôn Việt Long Số hộ 433 354 116 903 Dân số 1703 1487 464 3654 Diện tích (km²) 120,2 145,4 38,4 304 Số đảng viên 49 18 15 82 Nội dung Thôn Đức Thôn Ké Một phần Sau sáp nhập Thịnh Mới thôn Việt Long Nhà văn hóa/điểm 1 1 1 1 NVH trung sinh hoạt cộng tâm đồng Người hoạt động 3 3 3 5 không chuyên trách"
+    ]
+  },
+  "09700": {
+    "name": "Ba Vì",
+    "platform": "desktopmodule",
+    "documents": 7,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09706": {
+    "name": "Yên Bài",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09715": {
+    "name": "Phúc Thọ",
+    "platform": "desktopmodule",
+    "documents": 6,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09739": {
+    "name": "Phúc Lộc",
+    "platform": "desktopmodule",
+    "documents": 7,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09772": {
+    "name": "Hát Môn",
+    "platform": "desktopmodule",
+    "documents": 7,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09784": {
+    "name": "Đan Phượng",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09787": {
+    "name": "Liên Minh",
+    "platform": "desktopmodule",
+    "documents": 6,
+    "files": 2,
+    "scanned_files": 2,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "2.1. Sáp nhập toàn bộ các thôn: La Thạch, Phương Mạc, Ích Vịnh thành thôn La Phương Ích Lý do: Phù hợp với vị trí địa lý, tương đồng về phong tục tập quán, truyền thống văn hóa, yếu tố lịch sử và định hướng phát triển. Kết quả sau sắp xếp: - Tên gọi: thôn La Phương Ích; ba thôn: La Thạch, Phương Mạc, Ích Vịnh. Năm 1966, thực hiện sự chỉ đạo của huyện và xã, tiến hành sáp nhập các hợp tác nhỏ thành các hợp tác xã có quy mô lớn đê thuận lợi cho việc phát triên kinh tê, văn hóa, xã hội, các hợp tác xã La Thạch, Phương Mạc, Ích Vịnh được sát nhập thành hợp tác xã La Phương Ích, các chỉ bộ cũng được sáp nhập thành chỉ bộ La Phương Ích. (7Öeo íài liệu Truyên thông lịch sử - văn hóa làng La Thạch, trang 53,54). thôn, 02 Phó thôn, 01 Bí thư chi bộ, 01 Trưởng Ban công tác mặt trận); hiện nay (do thuận lợi vê giao thông, vị trí trung tâm, bảo đảm diện tích, điêu kiện cơ sở vật chất phù hợp phục vụ sinh hoạt cộng đồng, hội họp và tổ chức các hoạt động văn hóa, thể thao của Nhân dân thôn mới sau sắp xếp).",
+      "2.2. Sáp nhập toàn bộ các thôn: Địch Trung, Địch Thượng, Địch Đình, Địch Trong thành thôn Địch Vỹ Lý do: Để đảm bảo tiêu chí quy mô hộ gia địnhg, phù hợp với vị trí địa lý, tương đồng về phong tục tập quán, truyền thống văn hóa, yếu tố lịch sử. Kết quả sau sắp xếp: - Tên gọi: thôn Địch Vỹ; Á Địch Vỹ gôm các thôn Địch Trung, Địch Thượng, Địch Đình và Địch Trong, 4 thôn có chung đình Địch Vỹ và chùa Địch Vỹ. Tài liệu tham khảo: Lịch sử Đảng bộ và Nhân dân xã Phương Đình (1930-2014), tại mục 2. Quá trình hình thành làng xã và dân cư (trang 13,14). thôn, 02 Phó thôn, 01 Bí thư chỉ bộ, 01 Trưởng Ban công tác mặt trận); hiện nay (do thuận lợi về giao thông, vị trí trung tâm, bảo đảm diện tích, điều kiện cơ sở vật chất phù hợp phục vụ sinh hoạt cộng đồng, hội họp và tổ chức các hoạt động văn hóa, thể thao của Nhân dân thôn mới sau sắp xếp).",
+      "2.3. Sáp nhập toàn bộ các thôn: Cổ Hạ, Cổ Thượng, Cô Ngõa thành thôn Cổ Ngõa Lý do: Để đảm bảo tiêu chí quy mô hộ gia đình, phù hợp với vị trí địa lý, tương đồng về phong tục tập quán, truyền thống văn hóa, yếu tổ lịch sử. Kết quả sau sắp xếp: - Tên gọi: thôn Cổ Ngỡõa; Cổ Ngõa gồm các thôn Cổ Hạ, Cổ Thượng, Cổ Ngõa. Cổ Ngõa là một trong những địa danh lâu đời của vùng Phương Đình, gắn liền với các làng Cổ Hạ, Cổ Thượng và Cô Ngõa. Đây là vùng đất có lịch sử hình thành lâu đời, mang đậm dấu ấn văn hóa truyền thống của cư dân địa phương. Việc lựa chọn tên gọi cô Ngõa cho thôn mới nhằm bảo tồn giá trị lịch sử, văn hóa của địa danh cổ, đồng thời tạo sự đồng thuận và gắn kết trong cộng đồng dân cư sau sắp xếp. Tài liệu tham khảo: Lịch sử Đảng bộ và Nhân dân xã Phương Đình (1930-2014), tại mục 2. Quá trình hình thành làng xã và dân cư (trang 13,14) thôn, 02 Phó thôn, 01 Bí thư chỉ bộ, 01 Trưởng Ban công tác mặt trận); (Trại dưới) hiện nay (do thuận lợi về giao thông, vị trí trung tâm, bảo đảm diện tích, điều kiện cơ sở vật chất phù hợp phục vụ sinh hoạt cộng đồng, hội họp và tổ chức các hoạt động văn hóa, thể thao của Nhân dân thôn mới sau Sắp xếp).",
+      "2.4. Sáp nhập toàn bộ các cụm dân cư số 1,2,10 (khu vực Thọ Xuân) thành thôn Tiến Bộ Lý do: Để đảm bảo tiêu chí quy mô hộ gia đình, phù hợp với vị trí địa lý, tương đồng về phong tục tập quán, truyền thống văn hóa, yếu tố lịch sử. ` ` Kết quả sau sắp xếp: - Tên gọi: thôn Tiến Bộ; của xã Thọ Xuân trước đây cho đến giờ. Tên gọi thể hiện khát vọng vươn lên, xây dựng cuộc sống mới của Nhân dân sau Cách mạng Tháng Tám. Việc lựa chọn tên. Tiến Bộ cho thôn mới nhằm giữ gìn giá trị lịch sử của địa phương, đồng thời tiếp nối truyền thống đoàn kết, đổi mới và phát triển. Để phù hợp địa giới hành chính mới, dự kiến bố trí sắp xếp Cụm 1, Cụm 2 và Cụm 10 khu vực Thọ Xuân để thành thôn mới và lấy tên là thôn Tiến Bộ. Tài liệu tham khảo: Lịch sử Đảng bộ và Nhân dân xã Thọ Xuân (1930-2015). Tại mục 2. Quá trình hình thành làng xã và cộng đông dân cư (trang 15,16). thôn, 01 Phó thôn, 01 Bí thư chi bộ, 01 Trưởng Ban công tác mặt trận); (Thọ Xuân) hiện nay (do thuận lợi về giao thông, vị trí trung tâm, bảo đảm diện tích, điều kiện cơ sở vật chất phù hợp phục vụ sinh hoạt cộng đồng, hội họp và tổ chức các hoạt động văn hóa, thể thao của Nhân dân thôn mới sau sắp xếp).",
+      "2.5. Sáp nhập toàn bộ các cụm dân cư số 3,4 (khu vực Thọ Xuân) thành thôn Thống Nhất Lý do: Để đảm bảo tiêu chí quy mô hộ gia đình, phù hợp với vị trí địa lý, tương đồng về phong tục tập quán, truyền thống văn hóa, yếu tố lịch sử. Kết quả sau sắp xếp: - Tên gọi: thôn Thống Nhất; của xã Thọ Xuân trước đây cho đến giờ; gắn liền với quá trình xây dựng quê hương trong thời kỳ cách mạng, thể hiện tỉnh thần đoàn kết và đồng lòng của Nhân dân địa phương. Năm 2023, Đảng ủy, HĐND,UBND, UB MTTQ xã Thọ Xuân cũ ban hành cuốn Lịch sử truyền thống văn hóa thôn Thống Nhất (Lưu hành nội bộ) Đề phù hợp địa giới hành chính mới, bố trí sắp xếp Cụm 3, Cụm 4, khu vực Thọ Xuân để thành thôn mới và lấy tên là thôn Thống Nhất. Tài liệu tham khảo: (1)Lịch sử Đảng bộ và Nhân dân xã Thọ Xuân (1930-2015). Tại mục 2. Quá trình hình thành làng xã và cộng đông dân cư (trang 15,16)",
+      "2.6. Sáp nhập cụm dân cư số 5 (khu vực Thọ Xuân, không bao gồm 47 hộ với 193 nhân khẩu thuộc xóm Tràng Sinh), toàn bộ các cụm dân cư 6,7 (khu vực Thọ Xuân) và thôn 6 (Trung Châu) thành thôn Chiến Thắng Lý do: Đề đảm bảo tiêu chí quy mô hộ gia đình, phù hợp với vị trí địa lý, tương đồng về phong tục tập quán, truyền thống văn hóa, yếu tố lịch sử. Kết quả sau sắp xếp: - Tên gọi: thôn Chiến Thắng; thống của xã Thọ Xuân trước đây cho đến giờ; phản ánh truyền thống yêu nước, tỉnh thần đấu tranh cách mạng và những thành quả đạt được trong sự nghiệp bảo vệ và xây dựng quê hương. Để phù hợp địa giới hành chính mới, dự kiến bố trí sắp xếp Cụm 5, Cụm 6, Cụm 7 khu vực Thọ Xuân và Thôn 6 khu vực Trung Châu để thành thôn mới và lấy tên là thôn Chiến Thắng. Tài liệu tham khảo: Lịch sử Đảng bộ và Nhân dân xã Thọ Xuân (1930-2015). Tại mục 2. Quá trình hình thành làng xã và cộng đông dân cư (trang 15,16). thôn, 02 Phó thôn, 01 Bí thư chi bộ, 01 Trưởng Ban công tác mặt trận); (Thọ Xuân) hiện nay (do thuận lợi về giao thông, vị trí trung tâm, bảo đảm diện tích, điêu kiện cơ sở vật chất phù hợp phục vụ sinh hoạt cộng đồng, hội họp và tổ chức các hoạt động văn hóa, thể thao của Nhân dân thôn mới sau sắp xếp).",
+      "2.7. Sáp nhập toàn bộ các cụm dân cư số 8,9 (khu vực Thọ Xuân), phần còn lại của cụm dân cư số 5 (khu vực Thọ Xuân) thành thôn Hòa Bình Lý do: Để đảm bảo tiêu chí quy mô hộ gia đình, phù hợp với vị trí địa lý, tương đồng về phong tục tập quán, truyền thống văn hóa, yếu tố lịch sử. Kết quả sau sắp xếp: - Tên gọi: thôn Hòa Bình; của xã Thọ Xuân trước đây cho đên giờ; mang ý nghĩa sâu sắc vê khát vọng hòa bình, ôn định và phát triên của Nhân dân địa phương sau những năm tháng chiên tranh. Việc tiếp tục sử dụng tên gọi Hòa Bình không chỉ giữ gìn giá trị lịch sử mà còn thể hiện mong muốn xây dựng cộng đồng dân cư đoàn kết, văn minh và phát triển bền vững. Tài liệu tham khảo: Lịch sử Đảng bộ và Nhân dân xã Thọ Xuân (1930-2015). Tại mục 2. Quá trình hình thành làng xã và cộng đông dân cư (trang 15,16) thôn, 01 Phó thôn, 01 Bí thư chi bộ, 01 Trưởng Ban công tác mặt trận); (Thọ Xuân) hiện nay (do thuận lợi về giao thông, vị trí trung tâm, bảo đảm diện tích, điều kiện cơ sở vật chất phù hợp phục vụ sinh hoạt cộng đồng, hội họp và tổ chức các hoạt động văn hóa, thể thao của Nhân dân thôn mới sau sắp xếp).",
+      "2.8. Sáp nhập toàn bộ các cụm dân cư số: 1,2,3,4 (khu vực Thọ An) thành thôn Đông Hải Lý do: Để đảm bảo tiêu chí quy mô hộ gia đình, phù hợp với vị trí địa lý, tương đồng về phong tục tập quán, truyền thống văn hóa, yếu tố lịch sử. Kết quả sau sắp xếp: - Tên gọi: thôn Đông Hải; hình thành địa giới hành chính của xã Thọ An cũ trước năm 1245 bao gồm toàn bộ diện tích và dân số của 04 cụm dân cư gồm Cụm dân cư số 1, Cụm dân cư số 2, Cụm dân cư số 3 và Cụm dân cư số 4. Việc lựa chọn tên gọi Đông Hải nhằm bảo tồn địa danh truyền thống, ghi nhận lịch sử hình thành và phát triển lâu đời của cộng đồng dân cư trong khu vực. Để phù hợp địa giới hành chính mới, bố trí sắp xếp Cụm 1, Cụm 2, Cụm 3 và Cụm là thôn Đông Hải phù hợp, giữ nguyên tên vốn có Tài liệu tham khảo: Cuốn Lịch sử Đảng bộ và Nhân dân xã Thọ An (1930-2018). Tại mục 2. Truyền thống lịch sử, văn hóa Thọ An từ khởi nguồn đến CMT8 1945 (trang 18,19,42,53, 116) thôn, 02 Phó thôn, 01 Bí thư chi bộ, 01 Trưởng Ban công tác mặt trận); (Thọ An) hiện nay (do thuận lợi về giao thông, vị trí trung tâm, bảo đảm diện tích, điều kiện cơ sở vật chất phù hợp phục vụ sinh hoạt cộng đồng, hội họp và tổ chức các hoạt động văn hóa, thể thao của Nhân dân thôn mới sau sắp xếp).",
+      "2.9. Sáp nhập toàn bộ các cụm dân cư số: 5,6,7,8 (khu vực Thọ An) thành thôn Tây Sơn Lý do: Để đảm bảo tiêu chí quy mô hộ gia đình, phù hợp với vị trí địa lý, tương đồng về phong tục tập quán, truyền thống văn hóa, yếu tổ lịch sử. Kết quả sau sắp XẾp: - Tên gọi: thôn Tây Sơn; hình thành địa giới hành chính của xã Thọ An cũ trước năm 1945, bao gôm toàn bộ diện § tích và dân số của 04 cụm dân cư gồm: Cụm 5, Cụm 6, Cụm 7 và Cụm 8. Việc tiếp tục sử dụng tên gọi Tây Sơn nhằm giữ gìn giá trị văn hóa, lịch sử và tạo sự ổn định trong đời sông cộng đồng sau khi thực hiện sắp XẾp. Tài liệu tham khảo: Cuốn Lịch sử Đảng bộ và Nhân dân xã Thọ An (1930-2018). Tại mục 2. Truyền thống lịch sử, văn hóa Thọ An từ khởi nguồn đến CMT§ 1945 (trang 18,19,42,53, 116) : Tổng số hộ: 1.063; thôn, 02 Phó thôn, 01 Bí thư chỉ bộ, 01 Trưởng Ban công tác mặt trận); (Thọ An) hiện nay (do thuận lợi về giao thông, vị trí trung tâm, bảo đảm diện tích, điều kiện cơ sở vật chất phù hợp phục vụ sinh hoạt cộng đồng, hội họp và tổ chức các hoạt động văn hóa, thể thao của Nhân dân thôn mới sau sắp xếp).",
+      "2.10. Sáp nhập toàn bộ các cụm dân cư số: 9,10,11,12 (khu vực Thọ An) thành thôn Bắc Hà Lý do: Để đảm bảo tiêu chí quy mô hộ gia đình, phù hợp với vị trí địa lý, tương đồng về phong tục tập quán, truyền thống văn hóa, yếu tố lịch sử. Kết quả sau sắp xếp: - Tên gọi: thôn Bắc Hà; hình thành địa giới hành chính của xã Thọ An cũ trước năm 1945, bao gồm toàn bộ diện tích và dân số của 04 cụm dân cư gồm: Cụm 9, Cụm 10, Cụm I1 và Cụm 12 Việc giữ nguyên tên gọi Bắc Hà góp phần bảo tồn bản sắc văn hóa địa phương, đồng thời tạo sự thống nhất trong quản lý và tổ chức cộng đồng dân cư. Tài liệu tham khảo: Cuốn Lịch sử Đảng bộ và Nhân dân xã Thọ An (1930-2018). Tại mục 2. Truyền thống lịch sử, văn hóa Thọ An từ khởi nguồn đến CMT8 1945 (trang 18,19,42,53, 116) thôn, 02 Phó thôn, 01 Bí thư chỉ bộ, 01 Trưởng Ban công tác mặt trận); (Thọ An) hiện nay (do thuận lợi về giao thông, vị trí trung tâm, bảo đảm diện tích, điều kiện cơ sở vật chất phù hợp phục vụ sinh hoạt cộng đồng, hội họp và tổ chức các hoạt động văn hóa, thể thao của Nhân dân thôn mới sau sắp xếp).",
+      "2.11. Sáp nhập toàn bộ các Thôn: 1,2,3,4,5 và 18 hộ thuộc thôn Vạn Vỹ (khu vực Trung Châu) thành thôn Vân Thủy Lý do: Để đảm bảo tiêu chí quy mô hộ gia đình, phù hợp với vị trí địa lý, tương đồng về phong tục tập quán, truyền thống văn hóa, yếu tố lịch sử. Kết quả sau sắp xếp: đây, hình thành từ sự hợp nhất của các làng Vân Môn và Hưu Trưng. Việc lựa chọn tên gọi Vân Thủy cho thôn mới nhằm lưu giữ giá trị lịch sử của địa danh cô, thê hiện sự tiếp nôi truyền thông và niềm tự hào của cộng đông dân cư địa phương. Để phù hợp địa giới hành chính mới, bố trí sắp xếp Thôn 1, Thôn 2, Thôn 3, Thôn",
+      "2.12. Sáp nhập toàn bộ các Thôn: 7,8,9 (Nại Sa, Yên Châu),10,11 và 31 hộ của thôn Vạn Vỹ (khu vực Trung Châu) thành thôn Ngũ Châu _ Lý do: Để đảm bảo tiêu chí quy mô hộ gia đình, phù hợp với vị trí địa lý, tương đông vệ phong tục tập quán, truyên thông văn hóa, yếu tố lịch sử. Kết quả sau sắp xếp: - Tên gọi: thôn Ngũ Châu; từ trước năm 1948. Theo tư liệu lịch sử, Ngũ Châu găn với vùng cư dân sinh sông ven châu thô sông Hồng và mang đậm bản sắc văn hóa vùng bãi. Việc sử dụng tên gọi Ngũ Châu cho thôn mới nhằm bảo tồn giá trị lịch sử của địa danh truyền thông, đông thời khăng định sự kê thừa, phát huy bản sắc văn hóa của vùng đât Trung Châu qua các thời kỳ phát triển. Để phù hợp địa giới hành chính mới, bố trí sắp xếp Thôn 7, Thôn 8, Thôn 9, Thôn"
+    ]
+  },
+  "09817": {
+    "name": "Ô Diên",
+    "platform": "desktopmodule",
+    "documents": 11,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09832": {
+    "name": "Hoài Đức",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09856": {
+    "name": "Dương Hòa",
+    "platform": "desktopmodule",
+    "documents": 17,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09871": {
+    "name": "Sơn Đồng",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09877": {
+    "name": "An Khánh",
+    "platform": "desktopmodule",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09886": {
+    "name": "Dương Nội",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09895": {
+    "name": "Quốc Oai",
+    "platform": "desktopmodule",
+    "documents": 6,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09910": {
+    "name": "Kiều Phú",
+    "platform": "desktopmodule",
+    "documents": 4,
+    "files": 4,
+    "scanned_files": 1,
+    "best_evidence": "resolution",
+    "rows": 24,
+    "unread_clauses": [
+      "Giữ nguyên, đổi tên | Thôn Thôn Liên Sơn"
+    ]
+  },
+  "09931": {
+    "name": "Hưng Đạo",
+    "platform": "desktopmodule",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09952": {
+    "name": "Phú Cát",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09955": {
+    "name": "Thạch Thất",
+    "platform": "desktopmodule",
+    "documents": 7,
+    "files": 30,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09982": {
+    "name": "Hạ Bằng",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "09988": {
+    "name": "Hòa Lạc",
+    "platform": "desktopmodule",
+    "documents": 3,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 13,
+    "unread_clauses": [
+      "3.1. Sáp nhập một phần diện tích và dân số thôn 2 vào Thôn 1 khu tái định cư Bắc Phú Cát và khu vực dân cư thuộc thôn 2 (đoạn từ cầu Rau đến khu vực vòng xuyến Đại lộ Thăng Long). với 3.490 nhân khẩu và khu vực dân cư thuộc thôn 2 có 140 hộ với 667 nhân khẩu. cộng đồng của thôn sau sắp xếp.",
+      "3.3. Sáp nhập một phần diện tích và dân số cụm dân cư số 1, số 2 thuộc thôn 5, một phần diện tích và dân số thôn 2 vào Thôn 7 - Tên gọi sau sắp xếp: Thôn 7. thuộc thôn 5 và khu vực dân cư thuộc thôn 2; có ranh giới được xác định từ khu vực cổng Đại học Quốc gia Hà Nội (giáp vòng xuyến Đại lộ Thăng Long), chạy dọc theo Đại lộ Thăng Long đến hết địa giới hành chính xã Hòa Lạc, tiếp giáp với xã Yên Xuân và xã Yên Bài. với 74 hộ, 264 nhân khẩu, thôn 7 với 322 hộ, 1342 nhân khẩu Tổng số 582 hộ 2.593 nhân khẩu"
+    ]
+  },
+  "10003": {
+    "name": "Tây Phương",
+    "platform": "desktopmodule",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10015": {
+    "name": "Chương Mỹ",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10030": {
+    "name": "Phú Nghĩa",
+    "platform": "desktopmodule",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10045": {
+    "name": "Xuân Mai",
+    "platform": "desktopmodule",
+    "documents": 11,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "resolution",
+    "rows": 37,
+    "unread_clauses": [
+      "1. Sắp xếp thôn trên địa bàn xã Xuân Mai theo Phụ lục kèm theo Nghị quyết này.",
+      "Sắp xếp toàn bộ diện tích tự nhiên và quy mô dân số của thôn Tân Mai, một phần diện tích tự nhiên và quy mô dân số của tổ 3, tổ 5, toàn bộ diện tích tự nhiên và quy mô dân số của tổ 7 thôn Chiến Thắng. | Thôn Tân Mai"
+    ]
+  },
+  "10072": {
+    "name": "Quảng Bị",
+    "platform": "desktopmodule",
+    "documents": 10,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10081": {
+    "name": "Trần Phú",
+    "platform": "desktopmodule",
+    "documents": 8,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10096": {
+    "name": "Hòa Phú",
+    "platform": "desktopmodule",
+    "documents": 13,
+    "files": 1,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10114": {
+    "name": "Thanh Oai",
+    "platform": "vnpt",
+    "documents": 22,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 5,
+    "unread_clauses": [
+      "6. Thành lập trên cơ sở toàn bộ thôn 753 639 Đôn Thư .; Nhà văn hóa Thôn Trình Văn Quán và thôn Trình Xá - Phía Nam giáp: Tổ dân phố Đỗ Văn Quán Động .; xã Tam Hưng. 7 Tổ dân phố Đỗ Động Thành lập trên cơ sở toàn bộ thôn 1118 1246 thôn Tân Dân. Nhà văn hóa TDP Cự Thần và thôn Động Giã - Phía Nam giáp: Xã Dân Hòa; Động Giã Trình. Địa điểm ST Tên thôn/TDP sau Loại Số hộ Phạm vi, ranh giới quản lý Cơ sở hình thành Dân số sinh hoạt Ghi chú T sắp xếp hình gia đình (nếu xác định được) cộng đồng Thôn - Phía Đông giáp: Thôn Tân Kiều. 8 Thôn Phương Trung Thành lập trên cơ sở toàn bộ thôn 1210 1122 Nhà văn hóa Tây Sơn và thôn Chung Chính Chung Chính Thôn - Phía Đông giáp: Thôn Tân Kiều; 9 Thôn Tân Quang Thành lập trên cơ sở toàn bộ thôn 1314 1205 - Phía Tây giáp: Xã Hòa Phú; Nhà văn hóa Quang Trung và thôn Liên Tân - Phía Nam giáp: Xã Dân Hòa; Quang Trung Trung. Thôn - Phía Đông giáp: Thôn Đỗ Động. 10 Thôn Tân Kiều Thành lập trên cơ sở toàn bộ thôn 1348 1279 - Phía Tây giáp: Thôn Phương Nhà văn hóa Mã Kiều và thôn Tân Tiến Trung và thôn Tân Quang. Mã Kiều Thôn - Phía Đông giáp: Thôn Đỗ Động. 11 Thôn Tân Dân Thành lập trên cơ sở toàn bộ thôn 1174 1168 Nhà văn hóa Tân Dân 1 và thôn Tân Dân 2 Tân Dân 1 TDP - Phía Đông giáp: xã Tam Hưng 12 Tổ dân phố My Hạ Giữ nguyên 1249 4630 - Phía Nam giáp: Tổ dân phố Kim Giữ nguyên Động; 13 Thôn My Thượng Thôn - Phía Đông giáp: xã Tam Hưng. Giữ nguyên Giữ nguyên 986 3635 Địa điểm ST Tên thôn/TDP sau Loại Số hộ Phạm vi, ranh giới quản lý Cơ sở hình thành Dân số sinh hoạt Ghi chú T sắp xếp hình gia đình (nếu xác định được) cộng đồng Hạ; Thôn - Phía Đông giáp: xã Tam Hưng Giữ nguyên 14 Thôn My Dương - Phía Tây giáp: xã Hòa Phú ; Giữ nguyên 925 3407 Tổng cộng sau sắp xếp: 14 thôn, tổ dân phố; trong đó có 09 thôn và 05 tổ dân phố."
+    ]
+  },
+  "10126": {
+    "name": "Bình Minh",
+    "platform": "desktopmodule",
+    "documents": 5,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10144": {
+    "name": "Tam Hưng",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10180": {
+    "name": "Dân Hòa",
+    "platform": "desktopmodule",
+    "documents": 16,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10183": {
+    "name": "Thường Tín",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10210": {
+    "name": "Hồng Vân",
+    "platform": "desktopmodule",
+    "documents": 8,
+    "files": 4,
+    "scanned_files": 3,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10231": {
+    "name": "Thượng Phúc",
+    "platform": "desktopmodule",
+    "documents": 17,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Sắp xếp thôn trên địa bàn xã Thượng Phúc theo Phụ lục kèm theo Nghị quyết này."
+    ]
+  },
+  "10237": {
+    "name": "Chương Dương",
+    "platform": "desktopmodule",
+    "documents": 6,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10273": {
+    "name": "Phú Xuyên",
+    "platform": "desktopmodule",
+    "documents": 8,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10279": {
+    "name": "Phượng Dực",
+    "platform": "vnpt",
+    "documents": 6,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10330": {
+    "name": "Chuyên Mỹ",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10342": {
+    "name": "Đại Xuyên",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10354": {
+    "name": "Vân Đình",
+    "platform": "desktopmodule",
+    "documents": 11,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10369": {
+    "name": "Ứng Thiên",
+    "platform": "desktopmodule",
+    "documents": 7,
+    "files": 10,
+    "scanned_files": 1,
+    "best_evidence": "resolution",
+    "rows": 19,
+    "unread_clauses": []
+  },
+  "10402": {
+    "name": "Ứng Hòa",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10417": {
+    "name": "Hòa Xá",
+    "platform": "desktopmodule",
+    "documents": 16,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 76,
+    "unread_clauses": [
+      "2.3. Thành lập thôn Dư Xá trên cơ sắp xếp toàn bộ diện tích tự nhiên và quy mô hộ gia đình, dân số của 03 thôn Dư Xá Thượng, Dư Xá Hạ, Quán Xá. Sau khi thành lập thôn Dư Xá có diện tích là 3,53 km2 và quy mô hộ gia đình, dân số là 1.491 hộ, 5.847 người. Thôn Dư Xá phía Bắc giáp thôn Nội Xá và thôn Đinh Xuyên; phía Nam giáp thôn Đặng Giang; phía Đông giáp xã Ứng Hòa; phía Tây giáp sông Đáy."
+    ]
+  },
+  "10441": {
+    "name": "Mỹ Đức",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10459": {
+    "name": "Phúc Sơn",
+    "platform": "desktopmodule",
+    "documents": 10,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10465": {
+    "name": "Hồng Sơn",
+    "platform": "desktopmodule",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "10489": {
+    "name": "Hương Sơn",
+    "platform": "desktopmodule",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  }
+}

@@ -1,0 +1,1018 @@
+{
+  "21025": {
+    "name": "Cẩm Thành",
+    "platform": "unknown",
+    "documents": 29,
+    "files": 61,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21028": {
+    "name": "Nghĩa Lộ",
+    "platform": "unknown",
+    "documents": 18,
+    "files": 53,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21034": {
+    "name": "An Phú",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21040": {
+    "name": "Bình Sơn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21061": {
+    "name": "Vạn Tường",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21085": {
+    "name": "Bình Minh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21100": {
+    "name": "Bình Chương",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21109": {
+    "name": "Đông Sơn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21115": {
+    "name": "Trà Bồng",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 5,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21124": {
+    "name": "Thanh Bồng",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21127": {
+    "name": "Đông Trà Bồng",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21136": {
+    "name": "Cà Đam",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21154": {
+    "name": "Tây Trà",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21157": {
+    "name": "Tây Trà Bồng",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21172": {
+    "name": "Trương Quang Trọng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21181": {
+    "name": "Thọ Phong",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21196": {
+    "name": "Trường Giang",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21205": {
+    "name": "Ba Gia",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21211": {
+    "name": "Tịnh Khê",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21220": {
+    "name": "Sơn Tịnh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21235": {
+    "name": "Tư Nghĩa",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21238": {
+    "name": "Vệ Giang",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21244": {
+    "name": "Trà Giang",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 6,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 1,
+    "unread_clauses": [
+      "1. Thành lập 07 thôn trên cơ sở sắp xếp, tổ chức lại các thôn địa bàn xã.",
+      "3. Giữ nguyên trạng 02 thôn:"
+    ]
+  },
+  "21250": {
+    "name": "Nghĩa Giang",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 3,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Thành lập 11 Đội dân phòng tại 11 thôn trên địa bàn xã Nghĩa Giang gồm các đội dân phòng sau đây: (có kèm theo Phụ lục 1: Danh sách 11 đội dân phòng, số lượng Đội trưởng, Đội phó và Đội viên)"
+    ]
+  },
+  "21289": {
+    "name": "Sơn Hà",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21292": {
+    "name": "Sơn Hạ",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21307": {
+    "name": "Sơn Linh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21319": {
+    "name": "Sơn Thủy",
+    "platform": "unknown",
+    "documents": 18,
+    "files": 54,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21325": {
+    "name": "Sơn Kỳ",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 5,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21334": {
+    "name": "Sơn Tây Thượng",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21340": {
+    "name": "Sơn Tây",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21343": {
+    "name": "Sơn Tây Hạ",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21349": {
+    "name": "Sơn Mai",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21361": {
+    "name": "Minh Long",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21364": {
+    "name": "Nghĩa Hành",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 4,
+    "unread_clauses": [
+      "1. Sáp nhập toàn bộ thôn Phú Bình Đông và phía Đông trục đường TL-624 của thôn Phú Bình Trung (258 hộ) thành thôn mới có tên gọi: Thôn Phú Bình Đông (580 hộ).",
+      "2. Sáp nhập toàn bộ thôn Phú Bình Tây và phía Tây trục đường TL-624 của thôn Phú Bình Trung (163 hộ) thành thôn mới có tên gọi: Thôn Phú Bình Tây (611 hộ).",
+      "3. Sáp nhập toàn bộ thôn An Phú và 01 phần phía Bắc và Tây Bắc của thôn Đại Xuân (230 hộ, của thôn Xuân An cũ và Xóm 3 cũ về phía Bắc đường ĐH- 59B) thành thôn mới có tên gọi: Thôn An Phú (764 hộ)."
+    ]
+  },
+  "21370": {
+    "name": "Phước Giang",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 5,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21385": {
+    "name": "Đình Cương",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 17,
+    "unread_clauses": []
+  },
+  "21388": {
+    "name": "Thiện Tín",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21400": {
+    "name": "Mộ Đức",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21409": {
+    "name": "Long Phụng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21421": {
+    "name": "Mỏ Cày",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21433": {
+    "name": "Lân Phong",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21439": {
+    "name": "Đức Phổ",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21451": {
+    "name": "Trà Câu",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21457": {
+    "name": "Nguyễn Nghiêm",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 6,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21472": {
+    "name": "Khánh Cường",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21478": {
+    "name": "Sa Huỳnh",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21484": {
+    "name": "Ba Tơ",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Sáp nhập nguyên trạng Thôn Nước Đang (125 hộ, 368 người) và Thôn Đồng Vào (155 hộ, 497 người). Thôn mới được đặt tên: Ba Lục. Phía Tây giáp: Xã Ba Dinh; Phía Nam giáp: Xã Ba Tô; Phía Bắc giáp: Giáp xã Ba Dinh và thôn Ba Bích, xã Ba Tơ.",
+      "2. Sáp nhập nguyên trạng Thôn Con Rã (151 hộ, 565 người) và Thôn Đồng Tiên (153 hộ, 529 người). Thôn mới được đặt tên: Ba Bích Dung, xã Ba Tơ; Phía Tây giáp: Thôn Đá Bàn, xã Ba Tơ; Phía Nam giáp: Thôn Ba Lục, xã Ba Tơ; Phía Bắc giáp: Thôn Đá Bàn và thôn Kon Dung, xã Ba Tơ.",
+      "3. Sáp nhập Thôn Nước Trinh (74 hộ, 221 người) và Thôn Đồng Chùa (196 hộ, 585 người). Thôn mới được đặt tên: Ba Chùa Phía Tây giáp: Thôn Gò Ghềm, xã Ba Dinh; Phía Nam giáp: Thôn Đá Bàn, xã Ba Tơ; Phía Bắc giáp: Xã Ba Vinh.",
+      "4. Sáp nhập Thôn Gò Loa-Đồng Xoài (162 hộ, 503 người) và Thôn Gò Rét-Ma Nghít (161 hộ, 567 người). Thôn mới được đặt tên: Ba Trung. giáp: Thôn Tài Năng, xã Ba Tơ; Phía Nam giáp: Thôn Kon Dung, xã Ba Tơ và xã Đặng Thùy Trâm Phía Bắc giáp: Thôn Ba Cung, xã Ba Tơ.",
+      "5. Sáp nhập Thôn Đồng Dâu-Kon Kua (145 hộ, 511 người) và Thôn Làng Giấy-Dốc Mốc (245 hộ, 750 người). Thôn mới được đặt tên: Ba Cung. giáp: Thôn Ba Chùa, xã Ba Tơ; Phía Nam giáp: Thôn Ba Trung, xã Ba Tơ; Phía Bắc giáp: Xã Ba Vinh.",
+      "6. Sáp nhập Thôn Bắc Hoàn Đồn (206 hộ, 805 người) và Thôn Nam Hoàn Đồn (272 hộ, 1097 người). Thôn mới được đặt tên: Ba Đình. Phía Tây giáp: Thôn Đá Bàn, xã Ba Tơ; Phía Nam giáp: Thôn Kon Dung, xã Ba Tơ, Phía Bắc giáp: Thôn Ba Cung và thôn Ba Chùa, xã Ba Tơ",
+      "7. Sáp nhập Thôn Uy Năng (178 hộ, 658 người) và Thôn Tài Năng (321 hộ, 1368 người). Thôn mới được đặt tên: Thôn mới được đặt tên: Tài Năng Phía Tây giáp: Thôn Ba Đình, xã Ba Tơ; Phía Nam giáp: Thôn Kon Dung, xã Ba Tơ, Phía Bắc giáp: Thôn Ba Cung, xã Ba Tơ."
+    ]
+  },
+  "21490": {
+    "name": "Ba Vinh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21496": {
+    "name": "Ba Động",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21499": {
+    "name": "Ba Dinh",
+    "platform": "unknown",
+    "documents": 13,
+    "files": 25,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 22,
+    "unread_clauses": [
+      "- Sáp nhập thôn Ba Nhà và thôn Nước Lô thành 01 thôn;",
+      "- Sáp nhập thôn Đồng Dinh và thôn Gò Lê thành 01 thôn; và Làng Măng. Sau sắp xếp, xã Ba Dinh giảm từ 10 thôn xuống còn 08 thôn.",
+      "1. Sáp nhập thôn Ba Nhà và thôn Nước Lô liền kề, có mối quan hệ gắn bó trong đời sống sinh hoạt, lao động sản xuất và các hoạt động cộng đồng dân cư. Theo số liệu do Công an xã Ba Dinh cung cấp, thôn Ba Nhà có 163 hộ, 589 nhân khẩu; thôn Nước Lô có 151 hộ, 540 nhân khẩu. theo hướng dẫn của UBND tỉnh đối với thôn thuộc địa bàn miền núi, xã vùng đồng bào dân tộc thiểu số và miền núi. Vì vậy, việc sáp nhập thôn Ba Nhà và thôn Nước Lô là cần thiết, phù hợp quy định, đồng thời bảo đảm tinh gọn đầu mối quản lý ở cơ sở. cư, cơ sở hạ tầng, tài sản công cộng và địa bàn quản lý của thôn Ba Nhà và thôn Nước Lô trước khi sáp nhập. phù hợp với địa danh truyền thống, đồng thời thuận lợi cho công tác quản lý, sinh hoạt cộng đồng và nhận diện địa bàn sau sắp xếp. nay, đây là khu vực có địa hình chia cắt, giao thông đi lại khó khăn, có khoảng 53 hộ dân, có yếu tố đặc thù về quốc phòng, phòng thủ dân sự và rừng phòng hộ. Như vậy, qua rà soát hiện nay chưa bảo đảm điều kiện về số hộ và nguồn nhân sự để thành lập thôn mới độc lập. Do đó, UBND xã chưa đề xuất thành lập thôn mới tại khu vực này trong giai đoạn hiện nay, mà tiếp tục quản lý trong phạm vi thôn Ba Nhà sau sắp xếp; đồng thời tăng cường các hình thức quản lý cộng đồng như tổ tự quản, tổ an ninh trật tự, tổ phòng thủ dân sự, tổ liên gia và tiếp tục bồi dưỡng, tạo nguồn nhân sự tại chỗ để xem xét trong giai đoạn sau khi đủ điều kiện.",
+      "2. Sáp nhập thôn Đồng Dinh và thôn Gò Lê lý liền kề, có sự kết nối về giao thông, có mối quan hệ giao lưu kinh tế, văn hóa, xã hội và sinh hoạt cộng đồng trong quá trình phát triển của địa phương. 681 nhân khẩu; thôn Gò Lê có 114 hộ, 386 nhân khẩu. Cả hai thôn đều chưa bảo đảm tiêu chuẩn quy mô từ 200 hộ gia đình trở lên theo hướng dẫn của UBND tỉnh đối với thôn thuộc địa bàn miền núi, xã vùng đồng bào dân tộc thiểu số và miền núi. Trong đó, thôn Đồng Dinh chủ yếu là đồng bào dân tộc Hrê sinh sống; thôn Gò Lê chủ yếu là người Kinh. Tuy có sự khác biệt nhất định về thành phần dân cư, nhưng trong quá trình sinh sống trên địa bàn xã Ba Dinh, Nhân dân hai thôn luôn đoàn kết, gắn bó, hỗ trợ lẫn nhau trong lao động sản xuất, phát triển kinh tế, giữ gìn an ninh trật tự, xây dựng đời sống văn hóa và tham gia các phong trào tại địa phương. hóa truyền thống của đồng bào dân tộc Hrê và người Kinh; ngược lại góp phần tăng cường khối đại đoàn kết toàn dân tộc trên địa bàn, tạo điều kiện để Nhân dân hai thôn giao lưu, hỗ trợ nhau trong phát triển kinh tế - xã hội, tiếp cận các chính sách của Nhà nước, nâng cao chất lượng đời sống và xây dựng cộng đồng dân cư ổn định, đoàn kết, văn minh. cư, cơ sở hạ tầng, tài sản công cộng và địa bàn quản lý của thôn Đồng Dinh và thôn Gò Lê trước khi sáp nhập. - Tên gọi “Đồng Dinh” được lựa chọn nhằm bảo đảm tính kế thừa yếu tố lịch sử, truyền thống, sự ổn định trong cộng đồng dân cư và thuận lợi trong quản lý hành chính, sinh hoạt cộng đồng sau sắp xếp. vận động, phát huy vai trò của cấp ủy, Mặt trận Tổ quốc, người có uy tín, già làng, trưởng thôn, các đoàn thể để tạo sự đồng thuận trong Nhân dân; đồng thời bảo đảm hài hòa giữa các cộng đồng dân cư, tôn trọng phong tục tập quán, giữ gìn bản sắc văn hóa và củng cố khối đại đoàn kết toàn dân tộc. (Có phụ lục 2 Nhập thôn và phụ lục 5 Kết quả kèm theo)",
+      "- Sáp nhập thôn Đồng Dinh và thôn Gò Lê thành thôn Đồng Dinh; và Làng Măng.",
+      "1. Thôn Ba Nhà: Sáp nhập thôn Ba Nhà và thôn Nước Lô với 314 hộ; 1.129 khẩu.",
+      "2. Thôn Gò Khôn: Giữ nguyên với 162 hộ; 601 khẩu.",
+      "3. Thôn Kà La: Giữ nguyên với 288 hộ; 1.040 khẩu.",
+      "4. Thôn Gò Ghềm: Giữ nguyên với 220 hộ; 767 khẩu.",
+      "5. Thôn Đồng Dinh: Sáp nhập thôn Đồng Dinh và thôn Gò Lê với 308 hộ; 1.067 khẩu.",
+      "6. Thôn Kách Lang: Giữ nguyên với 246 hộ; 982 khẩu.",
+      "7. Thôn Nước Lang: Giữ nguyên với 210 hộ; 754 khẩu.",
+      "8. Thôn Làng Măng: Giữ nguyên với 263 hộ; 953 khẩu. tinh gọn đầu mối quản lý ở cơ sở. theo quy định và hướng dẫn đối với địa bàn có yếu tố đặc thù; trường hợp thôn Gò Khôn chưa đạt 200 hộ nhưng có yếu tố đặc thù về địa hình chia cắt, giao thông khó khăn, dân cư phân tán nên đề xuất giữ nguyên theo tiêu chuẩn thôn đặc thù từ 60 hộ trở lên. tộc, phong tục tập quán riêng; hạn chế tối đa xáo trộn đời sống Nhân dân; phù hợp với yêu cầu bảo đảm quốc phòng, an ninh, phòng thủ dân sự trên địa bàn xã An toàn khu, xã trọng điểm về quốc phòng. không chuyên trách ở thôn theo hướng tinh gọn, nâng cao chất lượng, hiệu quả hoạt động; góp phần nâng cao hiệu quả quản lý nhà nước ở cơ sở, thuận lợi cho việc triển khai các chủ trương, chính sách của Đảng, pháp luật của Nhà nước, các chương trình phát triển kinh tế - xã hội, giảm nghèo, xây dựng nông thôn mới, bảo đảm an ninh trật tự và phát huy quyền làm chủ của Nhân dân. Phần V PHƯƠNG ÁN KIỆN TOÀN TỔ CHỨC VÀ NGƯỜI HOẠT ĐỘNG KHÔNG CHUYÊN TRÁCH Ở THÔN"
+    ]
+  },
+  "21520": {
+    "name": "Đặng Thùy Trâm",
+    "platform": "unknown",
+    "documents": 7,
+    "files": 13,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21523": {
+    "name": "Ba Tô",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Sáp nhập nguyên trạng Thôn Nước Đang (125 hộ, 368 người) và Thôn Đồng Vào (155 hộ, 497 người). Thôn mới được đặt tên: Ba Lục. Phía Tây giáp: Xã Ba Dinh; Phía Nam giáp: Xã Ba Tô; Phía Bắc giáp: Giáp xã Ba Dinh và thôn Ba Bích, xã Ba Tơ.",
+      "2. Sáp nhập nguyên trạng Thôn Con Rã (151 hộ, 565 người) và Thôn Đồng Tiên (153 hộ, 529 người). Thôn mới được đặt tên: Ba Bích Dung, xã Ba Tơ; Phía Tây giáp: Thôn Đá Bàn, xã Ba Tơ; Phía Nam giáp: Thôn Ba Lục, xã Ba Tơ; Phía Bắc giáp: Thôn Đá Bàn và thôn Kon Dung, xã Ba Tơ.",
+      "3. Sáp nhập Thôn Nước Trinh (74 hộ, 221 người) và Thôn Đồng Chùa (196 hộ, 585 người). Thôn mới được đặt tên: Ba Chùa Phía Tây giáp: Thôn Gò Ghềm, xã Ba Dinh; Phía Nam giáp: Thôn Đá Bàn, xã Ba Tơ; Phía Bắc giáp: Xã Ba Vinh.",
+      "4. Sáp nhập Thôn Gò Loa-Đồng Xoài (162 hộ, 503 người) và Thôn Gò Rét-Ma Nghít (161 hộ, 567 người). Thôn mới được đặt tên: Ba Trung. giáp: Thôn Tài Năng, xã Ba Tơ; Phía Nam giáp: Thôn Kon Dung, xã Ba Tơ và xã Đặng Thùy Trâm Phía Bắc giáp: Thôn Ba Cung, xã Ba Tơ.",
+      "5. Sáp nhập Thôn Đồng Dâu-Kon Kua (145 hộ, 511 người) và Thôn Làng Giấy-Dốc Mốc (245 hộ, 750 người). Thôn mới được đặt tên: Ba Cung. giáp: Thôn Ba Chùa, xã Ba Tơ; Phía Nam giáp: Thôn Ba Trung, xã Ba Tơ; Phía Bắc giáp: Xã Ba Vinh.",
+      "6. Sáp nhập Thôn Bắc Hoàn Đồn (206 hộ, 805 người) và Thôn Nam Hoàn Đồn (272 hộ, 1097 người). Thôn mới được đặt tên: Ba Đình. Phía Tây giáp: Thôn Đá Bàn, xã Ba Tơ; Phía Nam giáp: Thôn Kon Dung, xã Ba Tơ, Phía Bắc giáp: Thôn Ba Cung và thôn Ba Chùa, xã Ba Tơ",
+      "7. Sáp nhập Thôn Uy Năng (178 hộ, 658 người) và Thôn Tài Năng (321 hộ, 1368 người). Thôn mới được đặt tên: Thôn mới được đặt tên: Tài Năng Phía Tây giáp: Thôn Ba Đình, xã Ba Tơ; Phía Nam giáp: Thôn Kon Dung, xã Ba Tơ, Phía Bắc giáp: Thôn Ba Cung, xã Ba Tơ."
+    ]
+  },
+  "21529": {
+    "name": "Ba Vì",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 5,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21538": {
+    "name": "Ba Xa",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21548": {
+    "name": "Lý Sơn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23284": {
+    "name": "Đăk Cấm",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23293": {
+    "name": "Kon Tum",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23302": {
+    "name": "Đăk Bla",
+    "platform": "unknown",
+    "documents": 19,
+    "files": 52,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23317": {
+    "name": "Ngọk Bay",
+    "platform": "unknown",
+    "documents": 7,
+    "files": 12,
+    "scanned_files": 0,
+    "best_evidence": "other",
+    "rows": 2,
+    "unread_clauses": [
+      "- Tổ chức lại Thôn Kroong Ktu trên cơ sở điều chỉnh, sáp nhập một phần địa giới (diện tích khoảng 0,02km2) thuộc Thôn Kroong Klah hiện nay; ranh giới điều chỉnh từ vị trí đất nhà bà Nguyễn Thị Lệ Thủy đến ngã ba đường giáp đất nhà bà Lý Thị Thê và từ ranh giới đất nhà bà Y Loan cắt thẳng qua đất nhà ông Võ Dũng. Điều chuyển 43 hộ/157 nhân khẩu (có hộ khẩu thường trú tại Thôn 2 nhưng thực tế cư trú tại Thôn Kroong Klah) về Thôn Kroong Ktu. Sau khi tổ chức lại, Thôn Kroong Ktu có diện tích tự nhiên là 1,13 km2, quy mô dân số là 217 hộ/1.022 nhân khẩu.",
+      "1. Thành lập Thôn Plei Klech trên cơ sở sắp xếp Thôn Plei Klech với Thôn Đăk Rơ Đe. quy mô dân số là 402 hộ/1.972 nhân khẩu. Kết quả cụ thể như sau: Số lượng cử tri đại Kết quả lấy ý kiến diện hộ gia đình Số cử Số tri cử Số cử TT Tên thôn sắp xếp Tổng đại tri tri số hộ diện Tỷ lệ Tỷ lệ Tỷ lệ đại không gia tham (%) (%) (%) diện đồng đình gia đồng ý lấy ý ý kiến 1 Thôn Plei Klech 306 261 85,3% 257 84% 4 1,3% 2 Thôn Đăk Rơ Đe 96 75 78,1% 69 71,8% 6 6,3%",
+      "2. Tổ chức lại Thôn Kroong Ktu trên cơ sở điều chỉnh một phần diện tích (khoảng 0,02 Km2) và 43 hộ/157 nhân khẩu có hộ khẩu thường trú tại Thôn 2 nhưng thực tế cư trú tại địa bàn Thôn Kroong Klah về Thôn Kroong Ktu. nhân khẩu. Kết quả cụ thể như sau: Số lượng cử tri đại diện Kết quả lấy ý kiến hộ gia đình Số Số Số cử tri cử cử Tổng TT Tên thôn sắp xếp đại diện tri tri số hộ Tỷ lệ Tỷ lệ Tỷ lệ tham gia đại khôn gia (%) (%) (%) lấy ý diện g đình kiến đồng đồng ý ý 1 Thôn Kroong Ktu 174 174 100% 173 99,4% 1 0,6% 2 Thôn Kroong Klah 307 250 81,4% 225 73,3% 25 8,1% 3 Thôn 2 257 190 74% 187 72,8% 3 1,2% Trên đây là Báo cáo tổng hợp kết quả lấy ý kiến cử tri đại diện hộ gia đình về Đề án sắp xếp thôn trên địa bàn xã Ngọk Bay, kính trình Hội đồng nhân dân xã khóa XIII, kỳ họp chuyên đề lần thứ hai xem xét, quyết định/. TM. ỦY BAN NHÂN DÂN Nơi nhận:"
+    ]
+  },
+  "23326": {
+    "name": "Ia Chim",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23332": {
+    "name": "Đăk Rơ Wa",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23341": {
+    "name": "Đăk Pék",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23344": {
+    "name": "Đăk Plô",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23356": {
+    "name": "Xốp",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23365": {
+    "name": "Ngọc Linh",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23368": {
+    "name": "Đăk Long",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23374": {
+    "name": "Đăk Môn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23377": {
+    "name": "Bờ Y",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23383": {
+    "name": "Dục Nông",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 6,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23392": {
+    "name": "Sa Loong",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23401": {
+    "name": "Đăk Tô",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23416": {
+    "name": "Đăk Sao",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23419": {
+    "name": "Đăk Tờ Kan",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23425": {
+    "name": "Tu Mơ Rông",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23428": {
+    "name": "Ngọk Tụ",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 6,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 16,
+    "unread_clauses": []
+  },
+  "23430": {
+    "name": "Kon Đào",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Thành lập thôn Bãi Ri trên cơ sở nhập thôn Tân Long và thôn Huy Ba I thuộc xã Ba Động Một phần thôn Tân Long 280 91 Bãi Ri 1447 395 Đạt chuẩn > 200 Thôn Huy Ba I 1167 304 X",
+      "2. Thành lập thôn Làng Teng - Suối Loa trên cơ sở nhập thôn Suối Loa và Làng Teng thuộc xã Ba Động Thôn Làng Teng 1120 325 Làng Teng -Suối Loa 1.762 510 Đạt chuẩn > 200 Thôn Suối Loa 642 185 X",
+      "3. Thành lập thôn Hóc Kè - Huy Ba trên cơ sở nhập Thôn Hóc Kè và Huy Ba II và một phần của thôn Trường An 2 thuộc xã Ba Động Thôn Hóc Kè 643 168 Thôn Huy Ba II 612 152 Một phần thôn Trường An 2 Hóc Kè - Huy Ba 1563 400 Đạt chuẩn > 200 168 43 X ( tổ Hóc Kè) Một phần của Thôn Tân Long 140 37",
+      "4. Thành lập thôn Ba Liên trên cơ sở nhập thôn Đá Chát và thôn Hương Chiên thuộc xã Ba Động Thôn Đá Chát 976 267 Ba Liên 1487 404 Đạt chuẩn > 200 Thôn Hương Chiên 511 137 X",
+      "5. Thành lập thôn Trường An trên cơ sở nhập Trường An 1 và 1 phần của Trường An 2 thuộc xã Ba Động Thôn Trường An 1 1119 331 X Thôn Trường An 2 ( tổ Trường An 1369 399 Đạt chuẩn > 200 250 68 Trường An) 57 Xã Đặng Thùy Trâm 1 Tổ chức lại thôn Vẩy Ốc trên cơ sở nhập thôn Nước Giáp và 1 phần thôn Vẩy Ốc) Thôn Vẩy Ốc (Tổ 1 Vẩy Ốc) 426 123 X Thôn Vẩy Ốc 918 274 Đạt chuẩn > 200 Thôn Nước Giáp 492 151 2 Tổ chức lại thôn Đồng Răm trên cơ sở sáp nhập thôn Đồng Răm và 1 phần thôn Vẩy Ốc) Thôn Đồng Răm 623 179 Thôn Vẩy Ốc (Tổ Đồng Thôn Đồng Răm 1.009 293 Đạt chuẩn > 200 386 114 X Răm 1) 3 Tổ chức lại thôn Kon Dóc trên cơ sở nhập thôn Kon Dóc và Kon Riêng Thôn Kon Dóc 623 164 Thôn Kon Dóc 1163 317 Đạt chuẩn > 200 Thôn Kon Riêng 540 153 X 58 Xã Ba Xa 1 Tổ chức lại thôn Mang Mu trên cơ sở nhập thôn Mang Mu và 1 phần thôn Ba Ha Thôn Mang Mu 537 131 X Thôn Mang Mu 884 219 Đạt chuẩn > 200 Thôn Ba Ha (Tổ 3,4) 347 88 2 Tổ chức lại thôn Nước Chạch trên cơ sở nhập thôn Nước Chạch và 1 phần thôn Ba Ha Thôn Nước Chạch 595 151 Đạt chuẩn > 60 Thôn Nước Chạch 711 184 (Có địa hình chia cắt phức tạp không thể sắp Thôn Ba Ha (Tổ 1,2) 116 33 xếp tiếp với thôn liền kề) X 59 Đặc khu Lý Sơn (Giữ nguyên) 60 Xã Ngọk Bay 1 Tổ chức lại thôn Đăk Rơ Đe trên cơ sở nhập thôn Đăk Rơ Đe và thôn Plei Klech Đăk Rơ Đe 466 96 Sau sáp nhập thực hiện theo X 1.972 402 Đạt chuẩn > 200 Plei Klech 1.506 306 quy trình khi xã xây dựng Đề 1 Tổ chức lại thôn Kroong Ktu trên cơ sở nhập thôn Kroong Ktu và Một phần Thôn 2 Thôn Kroong Ktu 835 174 Sau sáp nhập thực hiện theo 992 217 Đạt chuẩn > 200 Một phần Thôn 2 157 43 quy trình khi xã xây dựng Đề X 61 Xã Ia Chim",
+      "1. Thành lập Thôn Đoàn Kết trên cơ sở nhập thôn 6; thôn 7 và thôn 8 Thôn 6 1152 286 Thôn 6, thôn 7 và thôn 8 về X tên Thôn Đoàn Kết sau sáp Thôn 7 582 148 2359 583 Đạt chuẩn > 200 nhập thực hiện theo quy trình Thôn 8 625 149 khi xã XD Đề án",
+      "2. Thành lập Thôn Đak Năng trên cơ sở nhập thôn Plei Rơ Wăk và thôn Ngô Thạnh PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) Thôn PLei Rơ Wăk 1692 374 Thôn PLei Rơ Wăk, thôn Ia Hội về tên Thôn Đak Năng 2522 525 Đạt chuẩn > 200 sau sáp nhập thực hiện theo Thôn Ia Hội 274 151 quy trình khi xã XD Đề án X",
+      "3. Thành lập Thôn Plei Jơ Drợp trên cơ sở nhập thôn Ia Kim; Thôn Ngô Thành và thôn Plei Jơ Drộp Thôn Plei Jơ Drộp 1783 397 Thôn Ia Kim và thôn Plei Jơ Drộp về tên Thôn Plei Jơ Thôn Ia Kim, 208 70 2245 539 Đạt chuẩn > 200 X Drợp sau sáp nhập thực hiện Ngô Thạnh 254 72 theo quy trình khi xã XD Đề án",
+      "4. Thành lập Thôn Nghĩa An trên cơ sở nhập Thôn Nghĩa An và Thôn Tân An Thôn Nghĩa An 872,00 236 Thôn Nghĩa An, thôn Tân An X về tên Thôn Nghĩa An sau sáp 2641 705 Đạt chuẩn > 200 nhập thực hiện theo quy trình Thôn Tân An 1.799 469 khi xã XD Đề án",
+      "5. Thành lập hôn PLei Lay trên cơ sở nhập thôn PLei Lay và thôn Klâu Klah Thôn PLei Lay 1017 299 Thôn Plei Lay và thôn Klâu X Klah về tên Thôn PLei Lay 2034 520 Đạt chuẩn > 200 sau sáp nhập thực hiện theo Thôn Klâu KLah 927 221 quy trình khi xã XD Đề án",
+      "6. Thành lập Thôn Plei Weh trên cơ sở nhập thôn Plei Weh và thôn Plei Bur Thôn Plei Weh 830,00 228 Thôn PLei Weh và thôn Thôn PLei Bur Về tên Thôn PLei 1516 401 Đạt chuẩn > 200 Bur sau sáp nhập thực hiện Thôn Plei Bur 686,00 173 theo quy trình khi xã XD Đề án X 7 Tổ chức lại thôn Klâu Ngol trên cơ sở nhập thôn KLâu Ngol Zố; thôn Thôn Klâu Ngol Ngó Thôn Klâu Ngol Zố và thôn Thôn KLâu Ngol Zố 1.025 198 X Thôn Klâu Ngol Ngó về tên Thôn Klâu Ngol sau sáp nhập 2349 450 Đạt chuẩn > 200 thực hiện theo quy trình khi xã Thôn Klâu Ngol Ngó 1.324 252 XD Đề án 62 Xã Đăk Rơ Wa 1 Tổ chức lại thôn (….) trên cơ sở nhập thôn Kép Ram và thôn Plei Dơng Sau sáp nhập thực hiện theo Thôn Kép Ram 742 171 X quy trình khi xã xây dựng Đề 1674 366 Đạt chuẩn > 200 án (Dự kiến tên gọi thôn Kép Thôn Plei Dơng 932 195 Ram) 2 Tổ chức lại thôn (...) trên cơ sở nhập thôn 5 và thôn Plei Chor. Sau sáp nhập thực hiện theo Thôn 5 543 136 X quy trình khi xã xây dựng Đề 1315 288 Đạt chuẩn > 200 án (Dự kiến tên gọi thôn Plei Thôn Plei Chor 772 152 Chor) 3 Tổ chức lại thôn (...) trên cơ sở nhập thôn 1 và thôn 3 Sau sáp nhập thực hiện Thôn 1 474 141 theo quy trình khi xã xây 748 220 Đạt chuẩn > 200 dựng Đề án (Dự kiến tên gọi Thôn 3 274 79 X thôn Hòa Bình 1) 4 Tổ chức lại thôn (...) trên cơ sở nhập thôn Chư Hreng và thôn Đak Krăk Sau sáp nhập thực hiện Thôn Đak Krăk 511 95 theo quy trình khi xã xây 1040 239 Đạt chuẩn > 200 dựng Đề án (Dự kiến tên gọi Thôn Chư Hreng 529 144 X thôn Chư Hreng) Tổ chức lại thôn (...) trên cơ sở nhập thôn Kon Hra Ktu và thôn Kon Hra Klah Sau sáp nhập thực hiện Thôn Kon Hra Klah 685 181 X theo quy trình khi xã xây 1634 354 Đạt chuẩn > 200 dựng Đề án (Dự kiến tên gọi Thôn Kon Hra Ktu 949 173 thôn Kon Hra) PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) Tổ chức lại thôn (...) trên cơ sở nhập thôn Đăk Prông và thôn Plei Groi Sau sáp nhập thực hiện Thôn Đăk Prông 1107 300 theo quy trình khi xã xây 1775 441 Đạt chuẩn > 200 dựng Đề án (Dự kiến tên gọi Thôn Plei Groi 668 141 X thôn Plei Đăk Prông) Tổ chức lại thôn (...) trên cơ sở nhập thôn Kon Tum Kơ Nâm và thôn Kon Tum Kơ Pơng Sau sáp nhập thực hiện Thôn Kon Tum Kơ Nâm 740 160 theo quy trình khi xã xây 1712 385 Đạt chuẩn > 200 dựng Đề án (Dự kiến tên gọi Thôn Kon Tum Kơ Pơng 972 225 X thôn Kon Tum) 8 Tổ chức lại thôn (...) trên cơ sở nhập thôn Kon Jơ Dri và thôn Kon Kơ Tu Sau sáp nhập thực hiện Thôn Kon Jơ Dri 1048 209 X theo quy trình khi xã xây 1948 363 Đạt chuẩn > 200 dựng Đề án (Dự kiến tên gọi Thôn Kon Kơ Tu 900 154 thôn Kon Kơ Tu Jơ Dri) Tổ chức lại thôn (...) trên cơ sở nhập thôn Kon Jơ Drẻ Plơng, thôn Kon Jơ Dreh và thôn Kon Gur Thôn Kon Jơ Drẻ Plơng 558 119 X Sau sáp nhập thực hiện theo quy trình khi xã xây Thôn Kon Jơ Dreh 1.041 198 2466 479 Đạt chuẩn > 200 dựng Đề án (Dự kiến tên gọi thôn Đăk Blà) Thôn Kon Gur 867 162 63 Xã Đăk Pxi (Giữ nguyên) 64 Xã Đăk Mar 1 Tổ chức lại thôn Kon Mong trên cơ sở nhập thôn Đăk KLong và thôn Kon Mong Thôn Đăk Klong 1 .647 292 X Thôn Kon Mong 2 .464 436 Đạt chuẩn > 200 Thôn Kon Mong 8 17 144 2 Tổ chức lại Thôn Kon Pro Tu Ria trên cơ sở nhập Thôn Kon Pro Tu Ria và thôn Tu Ria Pêng Thôn Kon Pro Tu Ria 1 .078 167 X Thôn Kon Pro Tu Ria 2 .023 283 Đạt chuẩn > 200 Thôn Tu Ria Pêng 9 45 116 Tổ chức lại Thôn Kon Hnong Pêng trên cơ sở nhập Thôn Kon Hnong Pêng và một phần thôn Tân Lập B Từ cổng chào thôn Kon Hnong Pêng đến hết tổ 5 của thôn Tân Lập B (trừ khu quy hoạch phía đông) Thôn Kon Hnong Pêng 1 .155 252 Từ cổng chào thôn Kon Hnong Pêng đến hết tổ 5 Thôn Kon Hnong Pêng 1 .371 306 Đạt chuẩn > 200 216 54 X của thôn Tân Lập B (trừ khu quy hoạch phía đông) 4 Tổ chức lại Thôn Kon Hnong Yôp trên cơ sở nhập Thôn Kon Hnong Yôp và Tách một phần thôn 1 từ Siêu thị nông xanh đến đườg dây 500kw Thôn Kon Hnong Yôp 1027 266 Tách một phần thôn 1 từ Thôn Kon Hnong Yôp 1 .179 304 Đạt chuẩn > 200 Siêu thị nông xanh đến 152 38 X đườg dây 500kw 5 Tổ chức lại Thôn 3 trên cơ sở nhập Thôn 3 và Tách 1 phần thôn 4 (Từ hồ A2 Đội 2 đến giáp thôn 3 Thôn 3 1164 287 X Tách 1 phần thôn 4 (Từ hồ Thôn 3 1 .388 346 Đạt chuẩn > 200 224 59 A2 Đội 2 đến giáp thôn 3 6 Tổ chức lại Thôn 5 trên cơ sở nhập Thôn 5 và Tách 1 phần thôn 4 Từ hồ A2 Đội 2 đến giáp thôn 5 Tách 1 phần thôn 4 Từ hồ 739 175 X A2 Đội 2 đến giáp thôn 5 Thôn 5 1 .637 391 Đạt chuẩn > 200 Thôn 5 898 216 7 Tổ chức lại Thôn 7 trên cơ sở nhập Thôn Kon Gung và Thôn Đăk Mút Thôn Kon Gung 1822 237 thôn 7 2 .941 396 Đạt chuẩn > 200 Thôn Đăk Mút 1119 159 X Giữ nguyên tên thôn Tân Lập B với 317 hộ/1.249 nhân khẩu có ranh giới còn lại sau khi chia tách một phần 8 diện tích từ cổng chào thôn Kon Hnong Pêng đến hết tổ 5 của thôn Tân Lập B (trừ khu quy hoạch phía đông) sang thôn Kon Hnong Pêng Tân Lập B 1249 317 Tân Lập B 1.249 317 Đạt chuẩn > 200 X",
+      "9. Giữ nguyên tên thôn 1 với 410 hộ/1713 nhân khẩu sau khi tách một phần thôn 1 từ Siêu thị nông xanh đến đườg dây 500kw Thôn 1 1713 410 Thôn 1 1.713 410 Đạt chuẩn > 200 X 65 Xã Đăk Ui PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) 1 Tổ chức lại thôn trên cơ sở nhập nguyên trạng thôn Đăk Kđem, một phần thôn Đăk Bình và một phần thôn Đoàn Kết Thôn Đăk Kđem 896 140 Xóm 1, 2, 3, 4 - Thôn Đăk 589 149 Thôn Đăk Kđem 1.665 329 Đạt chuẩn > 200 hộ X Bình Xóm 3 - Thôn Đoàn Kết 180 40 2 Tổ chức lại thôn trên cơ sở nhập nguyên trạng thôn Đăk Tin và một phần thôn Đăk Bình Xóm 5, 6 - Thôn Đăk Bình 240 58 Thôn Đăk Tin 1.420 327 Đạt chuẩn > 200 hộ X Thôn Đăk Tin 1.180 269 3 Tổ chức lại thôn trên cơ sở nhập một phần thôn Đoàn Kết, nguyên trạng thôn Đăk Lợi và thôn Thanh Xuân Xóm 1, 2 , 4 - Thôn Đoàn 396 105 Kết Thôn Đăk Lợi 1.414 348 Đạt chuẩn > 200 hộ X Thôn Đăk Lợi 529 136 Thôn Thanh Xuân 489 107 4 Tổ chức lại thôn trên cơ sở nhập nguyên trạng thôn 8 và thôn Đăk Xuân Thôn 8 892 229 Thôn Đăk Xuân 1.261 311 Đạt chuẩn > 200 hộ X Thôn Đăk Xuân 369 82 5 Tổ chức lại thôn trên cơ sở nhập nguyên trạng thôn Kon Rngâng và thôn Đăk Kơ Đêm Thôn Kon Rngâng 1.022 163 Thôn Đăk Plang 2.314 395 Đạt chuẩn > 200 hộ X Thôn Đăk Kơ Đêm 1.292 232 6 Tổ chức lại thôn trên cơ sở nhập nguyên trạng thôn Mnhuô Mriang, thôn Wang Hra và một phần Kon Năng Treang Thôn Mnhuô Mriang 1.238 219 Thôn Wang Hra 826 171 Thôn Đăk Prông 2.240 434 Đạt chuẩn > 200 hộ X Xóm 1 - Thôn Kon Năng 176 44 Treang 7 Tổ chức lại thôn trên cơ sở nhập nguyên trạng thôn Kon Pông, thôn Kon Tu và một phần Kon Năng Treang Thôn Kon Pông 586 147 Thôn Kon Tu 577 117 Thôn Đăk Xe 1.777 416 Đạt chuẩn > 200 hộ X Xóm 2, 3, 4, 5 - Thôn Kon 614 152 Năng Treang 66 Xã Ngọk Réo 1 Tổ chức lại thôn Đăk Duông trên cơ sở nhập thôn Đăk Duông và thôn Kon Jri Thôn Đăk Duông 1.173 253 X Thôn Đăk Duông 1.727 355 Đạt chuẩn > 200 hộ Thôn Kon Jri 554 102 2 Tổ chức lại thôn Đoàn kết trên cơ sở nhập thôn 7 và thôn Kon Brông Thôn 7 491 130 Thôn Đoàn kết 1.395 300 Đạt chuẩn > 200 hộ X Thôn Kon Brông 904 170 3 Tổ chức lại thôn Kon Rôn trên cơ sở nhập thôn Kon Rôn và thôn Kon Sơ Tiu Thôn Kon Rôn 835 235 Thôn Kon Rôn 1.443 359 Đạt chuẩn > 200 hộ X Thôn Kon Sơ Tiu 608 124 4 Tổ chức lại thôn Đăk Lôi trên cơ sở nhập thôn Kon Krơk, thôn Kon Hơ Drế và thôn Kon Jong Thôn Kon Krơk 698 143 Thôn Kon Hơ Drế 787 140 Thôn Đăk Lôi 1.861 379 Đạt chuẩn > 200 hộ X Thôn Kon Jong 376 96 67 Xã Đăk Hà 1 Tổ chức lại thôn trên cơ sở nhập thôn Hà Mòn 1; thôn Hà Mòn 5 và 1 phần thôn Hà Mòn 3 Thôn Hà Mòn 1 843 205 Thôn Hà Mòn 5 1175 289 Hà Mòn 2213 517 Đạt chuẩn > 200 hộ X Thôn Hà Mòn 3 (1 phần) 195 23 2 Tổ chức lại thôn trên cơ sở nhập 1 phần Hà Mòn 2; phần lớn thôn Hà Mòn 3 và thôn Thống Nhất Thôn Hà Mòn 2 390 100 Thôn Hà Mòn 3 350 111 Thống Nhất 1328 352 Đạt chuẩn > 200 hộ X Thống Nhất 588 141 3 Tổ chức lại thôn trên cơ sở nhập phần lớn thôn Hà Mòn 2, thôn Hà Mòn 4; thôn Bình Minh Hà Mòn 2 466 119 Thôn Hà Mòn 4 768 192 Bình Minh 1792 443 Đạt chuẩn > 200 hộ X Thôn Bình Minh 558 132 4 Tổ chức lại thôn trên cơ sở nhập Kon Trang Kla; 1 phần thôn Đăk La 6 và 1 phần thôn Ngô Trang Kép Thôn Kon Trang KLa 983 186 Ngô Trang Kép (1 phần) 1044 191 Kon Trang Kla 2285 431 Đạt chuẩn > 200 hộ X Đăk La 6 (1 phần) 258 54 5 Tổ chức lại thôn trên cơ sở nhập thôn Đăk La 2; Đăk Tiêng Kơ Tu; Đăk La 3 và 1 phần thôn Đăk La 6 Đăk La 2 327 81 Đăk Tiêng Kơ Tu 937 157 Đăk La 2 2911 650 Đạt chuẩn > 200 hộ Thôn Đăk La 3 1131 265 X Thôn Đăk La 6 516 147 Tổ chức lại thôn trên cơ sở nhập thôn Kon Trang Mơ Năy và một phần thôn Ngô Trang Kép (làng Kon Trang Kép ) Thôn Kon Trang Mơ Năy 1740 318 Kon Trang X 2351 430 Đạt chuẩn > 200 hộ Mơ Năy PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) 2351 430 Đạt chuẩn > 200 hộ Thôn Ngô Trang Kép 611 112 Mơ Năy 7 Tổ chức lại thôn trên cơ sở nhập thôn Đăk Tiêng Klar; thôn Đăk Rơ Chót Thôn Đăk Tiêng Klah 1458 233 Thôn Đăk X 2162 360 Đạt chuẩn > 200 hộ Thôn Đăk Rơ Chót 704 127 Tiêng Klah 8 Tổ chức lại thôn trên cơ sở nhập diện tích, dân số của thôn Đăk Hà 1 và phần thôn Đăk Hà 10, một phần thôn Đăk Hà 2A Thôn Đăk Hà 1 1747 408 Thôn Thôn Đăk Hà 10 504 117 2453 575 Đạt chuẩn > 200 hộ X Đăk Hà 1 Thôn Đăk Hà 2A 202 50 Tổ chức lại thôn trên cơ sở Sáp nhập toàn bộ diện tích, dân số của thôn Đăk Hà 2B, phần lớn thôn Đăk Hà 2A Thôn Đăk Hà 2B 1508 385 Thôn X 2744 681 Đạt chuẩn > 200 hộ Thôn Đăk Hà 2A 1236 296 Đăk Hà 2 10 Tổ chức lại thôn trên cơ sở Sáp nhập toàn bộ diện tích, dân số của thôn Đăk Hà 4A và thôn Đăk Hà 4B. Thôn Đăk Hà 4A 1421 352 Thôn X 2853 696 Đạt chuẩn > 200 hộ Thôn Đăk Hà 4B 1432 344 Đăk Hà 4 11 Tổ chức lại thôn trên cơ sở Sáp nhập toàn bộ diện tích, dân số của thôn Đăk Hà 5 và thôn Đăk Hà 8 Thôn Đăk Hà 5 1613 386 Thôn X 3047 720 Đạt chuẩn > 200 hộ Thôn Đăk Hà 8 1434 334 Đăk Hà 5 12 Tổ chức lại thôn trên cơ sở nhập toàn bộ diện tích, dân số của thôn Đăk Hà 6 và 1 phần Đăk Hà 10 Đăk Hà 6 1321 299 Thôn X 1865 423 Đạt chuẩn > 200 hộ Thôn Đăk Hà 10 544 124 Đăk Hà 6 13 Tổ chức lại thôn trên cơ sở nhập toàn bộ diện tích, dân số của thôn Đăk Hà 7 và 1 phần Đăk Hà 10 Đăk Hà 7 2069 468 Thôn 2600 589 Đạt chuẩn > 200 hộ X Thôn Đăk Hà 10 531 121 Đăk Hà 7 68 Xã Ngọk Tụ 1 Tổ chức lại thôn Đăk Chờ trên cơ sở nhập thôn Kon Pring và thôn Đăk Chờ Thôn Kon Pring 841 152 Thôn Đăk Chờ (Về tên thôn sau sáp nhập thực hiện theo 1368 256 Đạt chuẩn > 200 hộ X Thôn Đăk Chờ 527 104 quy trình khi xã XD Đề án 2 Tổ chức lại thôn Đăk No trên cơ sở nhập 1 phần thôn Đăk Chờ và thôn Đăk No Phần còn lại thôn Đăk Chờ 330 55 Thôn Đăk No 1368 256 Đạt chuẩn > 200 hộ X Thôn Đăk No 313 67 3 Tổ chức lại thôn Đăk Nu trên cơ sở nhập thôn Đăk Nu; thôn Đăk Tông Thôn Đăk Nu 681 133 Thôn Đăk Nu (Về tên thôn sau sáp nhập thực hiện theo quy 1444 278 Đạt chuẩn > 200 hộ X Thôn Đăk Tông 763 145 trình khi xã XD Đề án 4 Tổ chức lại thôn Đăk Manh trên cơ sở nhập thôn Đăk Manh I và thôn Đăk Manh II Thôn Đăk Manh I 828 161 Thôn Đăk Manh (Về tên thôn sau sáp nhập thực hiện theo 1594 327 Đạt chuẩn > 200 hộ X quy trình khi xã XD Đề án Thôn Đăk Manh II 766 166 5 Tổ chức lại thôn Đăk Dé trên cơ sở nhập phần còn lại thôn Đăk Manh II và thôn Đăk Dé Phần còn lại thôn Đăk 320 50 Manh II Thôn Đăk Dé 1316 274 Đạt chuẩn > 200 hộ X Thôn Đăk Dé 996 224 6 Tổ chức lại thôn Đăk Pung trên cơ sở nhập thôn Đăk Pung và thôn Đăk Kon Thôn Đăk Pung 856 166 Thôn Đăk Pung (Về tên thôn sau sáp nhập thực hiện theo 1.764 343 Đạt chuẩn > 200 hộ X Thôn Đăk Kon 908 177 quy trình khi xã XD Đề án 69 Xã Đăk Tô 1 Tổ chức lại thôn Tân Cảnh 1 trên cơ sở nhập thôn Tân Cảnh 1 và thôn Tân Cảnh 2 Thôn Tân Cảnh 1 862 274 Thôn Tân Cảnh 1 2048 594 Đạt chuẩn > 200 hộ X Thôn Tân Cảnh 2 1186 320 2 Tổ chức lại thôn Tân Cảnh 2 trên cơ sở nhập thôn Tân Cảnh 3, thôn Tân Cảnh 4 Thôn Tân Cảnh 3 872 247 Thôn Tân Cảnh 2 1895 547 Đạt chuẩn > 200 hộ X Thôn Tân Cảnh 4 1023 300 3 Tổ chức lại thôn Đăk Ri Peng I trên cơ sở nhập thôn Đăk Ri Peng I và thôn Đăk Ri Peng II Thôn Đăk Ri Peng I 645 173 Thôn Đăk Ri Peng I 1284 335 Đạt chuẩn > 200 hộ X Thôn Đăk Ri Peng II 639 162 PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) 4 Tổ chức lại thôn Đăk Mơ Ham trên cơ sở nhập thôn Đăk Rao Nhỏ; thôn Đăk Mơ Ham và thôn Đăk Ri Dốp Thôn Đăk Rao Nhỏ 870 185 Thôn Đăk Mơ Ham 248 52 Thôn Đăk Mơ Ham 1592 358 Đạt chuẩn > 200 hộ X Thôn Đăk Ri Dốp 474 121 5 Tổ chức lại thôn Kon Tu Dốp 1 trên cơ sở nhập thôn Kon Tu Dốp 1, thôn Kon Tu Dốp 2 Thôn Kon Tu Dốp 1 626 149 Thôn Kon Tu Dốp 1 1568 384 Đạt chuẩn > 200 hộ X Thôn Kon Tu Dốp 2 942 235 6 Tổ chức lại thôn Kon Cheo trên cơ sở nhập thôn Kon Cheo và thôn Đăk Tô 7 Thôn Kon Cheo 1047 235 Thôn Kon Cheo 1889 482 Đạt chuẩn > 200 hộ X Thôn Đăk Tô 7 842 247 7 Tổ chức lại thôn Đăk Rao Lớn trên cơ sở nhập thôn Đăk Rao Lớn và thôn Đăk Tô 10 Thôn Đăk Tô 10 979 310 Thôn Đăk Rao Lớn 2109 574 Đạt chuẩn > 200 hộ X Thôn Đăk Rao Lớn 1130 264 8 Tổ chức lại thôn Diên Bình 1 trên cơ sở nhập thôn Diên Bình 1 và thôn Diên Bình 3 Thôn Diên Bình 1 841 229 Thôn Diên Bình 1 1474 417 Đạt chuẩn > 200 hộ X Thôn Diên Bình 3 633 188 70 Xã Kon Đào 1 Tổ chức lại thôn 1 trên cơ sở sáp nhập Thôn 1 và Thôn Đăk Lung Thôn 1 292 87 Thôn Đăk Lung 1043 214 Đạt chuẩn > 200 hộ X Thôn Đăk Lung 751 127 2 Tổ chức lại thôn Kon Đào trên cơ sở sáp nhập Thôn Kon Đào và Thôn 3 Thôn Kon Đào 1739 265 Thôn Kon Đào 2017 342 Đạt chuẩn > 200 hộ X Thôn 3 278 77 3 Tổ chức lại thôn 2 trên cơ sở sáp nhập Thôn 2 và Thôn 7 Thôn 2 423 125 Thôn Kon Đào 2 923 267 Đạt chuẩn > 200 hộ X Thôn 7 500 142 4 Tổ chức lại thôn Đăk Rô Gia trên cơ sở nhập thôn Đăk Rô Gia và thôn Đăk Dring Thôn Đăk Rô Gia 1189 220 Thôn Đăk Rô Gia 1642 304 Đạt chuẩn > 200 hộ X Thôn Đăk Dring 453 84 5 Tổ chức lại thôn Đăk Trăm trên cơ sở nhập thôn Đăk Trăm, thôn Tê Pheo và thôn Tê Pên 1 Thôn Đăk Trăm 720 187 Thôn Tê Pheo 632 111 Thôn Đăk Trăm 1837 415 Đạt chuẩn > 200 hộ X Thôn Tê Pên 1 485 117 6 Tổ chức lại thôn Đăk Mông trên cơ sở sáp nhập thôn Đăk Mông và thôn Đăk Rò Thôn Đăk Mông 926 185 Thôn Đăk Mông 1955 360 Đạt chuẩn > 200 hộ X Thôn Đăk Rò 1029 175 7 Tổ chức lại thôn Tê Rông trên cơ sở nhập thôn Tê Rông, thôn Tê Pên 2 và thôn Đăk Sing Thôn Tê Rông 900 186 Thôn Tê Pên 2 500 100 Thôn Tê Rông 1511 312 Đạt chuẩn > 200 hộ X Thôn Đăk Sing 111 26 71 Xã Đăk Sao 1 Tổ chức lại thôn (Thôn Đăk Na) trên cơ sở nhập thôn Mô Bành 1; thôn Ba Ham; thôn Long Tum và thôn Lê Văng. Thôn Mô Bành I 345 95 Thôn Ba Ham 177 49 Thôn Đăk Na 951 257 Đạt chuẩn > 200 hộ X Thôn Long Tum 184 47 Thôn Lê Văng 245 66 2 Tổ chức lại thôn (Thôn Đăk Riếp) trên cơ sở nhập thôn Đăk Riếp 1; thôn Đăk Riếp 2; thôn Hà Lăng và thôn Kon Chai. Thôn Đắk Riếp I 285 88 Thôn Đắk Riếp II 281 75 Thôn Đăk Riếp 1148 302 Đạt chuẩn > 200 hộ X Thôn Hà Lăng 441 105 Thôn Kon Chai 141 34 3 Tổ chức lại thôn (Thôn Ngok Loong) trên cơ sở nhập thôn Đăk Rê 1; thôn Đăk Rê 2; thôn Mô Bành II Thôn Mô Bành II 421 123 Thôn Kon Sang 106 24 Thôn Ngok Loong 1159 281 Đạt chuẩn > 200 hộ X Thôn Đắk Rê I 473 100 Thôn Đắk Rê II 159 34 4 Tổ chức lại thôn (Thôn Năng Lớn) trên cơ sở nhập thôn Năng Nhỏ 1; thôn Năng Lớn 1 và thôn Năng Thôn Năng Nhỏ 1 523 160 Thôn Năng Lớn 3 302 97 Thôn Năng Lớn 1023 313 Đạt chuẩn > 200 hộ X Thôn Năng Lớn 1 198 56 5 Tổ chức lại thôn (Thôn Đăk Chang) trên cơ sở nhập thôn Năng Nhỏ 2; thôn Kon Cung và thôn Đăk Giá. Thôn Năng Nhỏ 2 407 124 Thôn Kon Cung 449 144 Thôn Đăk Chang 1117 336 Đạt chuẩn > 200 hộ X Thôn Đắk Giá 261 68 6 Tổ chức lại thôn (Thôn Đăk Né) trên cơ sở nhập thôn Kạch Nhỏ; thôn Kạch lớn 1; thôn Kạch lớn 2 và Thôn Kạch Nhỏ 391 109 PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) Thôn Kạch Lớn 1 285 81 Thôn Đăk Né 1325 369 Đạt chuẩn > 200 hộ X Thôn Kạch Lớn 2 506 132 Thôn Năng Lớn 2 143 47 72 Xã Đăk Tờ Kan 1 Tổ chức lại thôn (TDP A) trên cơ sở nhập thôn Kon Hnông và thôn Đăk Prông Thôn Kon Hnông 1.112 205 Thôn Kon Hnông 1887 351 Đạt chuẩn > 200 hộ X Thôn Đăk Prông 775 146 2 Tổ chức lại thôn (TDP) … trên cơ sở nhập thôn Đăk Nông, Thôn Đăk Hnăng, Thôn Tê Xô Ngoài, Thôn Tê Xô Trong Thôn Đăk Nông 569 94 Thôn Đăk Hnăng 860 138 Thôn Đăk Kan 2047,00 368 Đạt chuẩn > 200 hộ X Thôn Tê Xô Ngoài 301 64 Thôn Tê Xô Trong 317 72 3 Tổ chức lại thôn (TDP) … trên cơ sở nhập thôn Đăk Trăng, Thôn Mô Pành, Thôn Ngọc Năng 2 Thôn Đăk Trăng 470 90 Thôn Mô Pành 739 184 Thôn Tae Win 1488,00 330 Đạt chuẩn > 200 hộ X Thôn Ngọc Năng 2 279 56 4 Tổ chức lại thôn (TDP) … trên cơ sở nhập thôn Măng Lỡ, Thôn Đăk Plò, Thôn Ngọc Năng 1, Thôn La Giông Thôn Măng Lỡ 211 58 Thôn Đăk Plò 886 161 Thôn Tea Rơ Ông 1837,00 368 Đạt chuẩn > 200 hộ X Thôn Ngọc Năng 1 423 83 Thôn La Giông 317 66 5 Tổ chức lại thôn (TDP) … trên cơ sở nhập thôn Kon Hia 3, Thôn Kon Hia 2, Thôn Kon Hia 1 Thôn Kon Hia 3 765 166 Thôn Kon Hia 2 282 65 Thôn Kon Hia 1951,00 413 Đạt chuẩn > 200 hộ X Thôn Kon Hia 1 904 182 73 Xã Tu Mơ Rông 1 Tổ chức lại thôn Đăk Neang trên cơ sở nhập thôn Văn Sang và thôn Đăk Neang. Thôn Văn Sang 176 36 Đạt chuẩn > 60 hộ Th T ô h n ô Đ n ă V k ă N n e S a a n n g g ) ; s t a h u ô n sá Đ p ă n k h ậ N p e a th n ự g c ( h V iệ ề n t ê th n e o 429 80 (Thôn thuộc vùng DTTS & MN, ĐBKK, vùng X Thôn Đăk Neang 253 44 quy trình khi xã XD Đề án sâu, vùng xa nằm biệt lập giao thông đi lại khó khăn; địa hình chia cắt) 2 Tổ chức lại thôn Tu Cấp trên cơ sở nhập thôn Tu Cấp và thôn Đăk Ka Thôn Tu Cấp 286 77 Đạt chuẩn > 60 hộ T C h ấ ô p n ) s T a u u C sá ấ p p n v h à ậ t p h ô th n ự Đ c ă h k iệ K n a t h ( e V o ề q t u ên y t T r h ìn ô h n k T h u i 440 115 (Thôn thuộc vùng DTTS & MN, ĐBKK, vùng X Thôn Đăk Ka 154 38 xã XD Đề án sâu, vùng xa nằm biệt lập giao thông đi lại khó khăn; địa hình chia cắt) 3 Tổ chức lại thôn Long Leo trên cơ sở nhập thôn Long Leo và thôn Đăk Chum 2 Thôn Long Leo 137 39 Đạt chuẩn > 60 hộ T T h h ô ô n n L L o o n n g g L L e e o o ) v s à a t u h ô sá n p Đ n ă h k ậ p C t h h u ự m c h 2 i ( ệ V n ề t h t e ê o n 224 66 (Thôn thuộc vùng DTTS & MN, ĐBKK, vùng X Thôn Đăk Chum 2 87 27 quy trình khi xã XD Đề án sâu, vùng xa nằm biệt lập giao thông đi lại khó khăn; địa hình chia cắt) 4 Tổ chức lại thôn Tu Mơ Rông trên cơ sở nhập thôn Đăk Chum 1 và thôn Tu Mơ Rông Thôn Đăk Chum 1 195 49 Đạt chuẩn > 60 hộ tê T n h T ôn h ô Đ n ă T k u C M hu ơ m R 1 ô n v g à ) t h sa ô u n s T á u p M nh ơ ậ p R t ô h n ự g c ( h V iệ ề n 445 119 (Thôn thuộc vùng DTTS & MN, ĐBKK, vùng X Thôn Tu Mơ Rông 250 70 theo quy trình khi xã XD Đề án sâu, vùng xa nằm biệt lập giao thông đi lại khó khăn; địa hình chia cắt) 5 Tổ chức lại thôn Ngọc Leang trên cơ sở nhập thôn Ngọc Leang và thôn Ngọc Leang Thôn Đăk Siêng 206 48 Đạt chuẩn > 60 hộ T T h h ô ô n n N N g g ọ ọ c c L L e e a a n n g g ) s v a à u t h sá ô p n n Đ h ă ậ k p S th iê ự n c g h ( i V ện ề t t h ê e n o 1028 169 (Thôn thuộc vùng DTTS & MN, ĐBKK, vùng X Thôn Ngọc Leang 822 121 quy trình khi xã XD Đề án sâu, vùng xa nằm biệt lập giao thông đi lại khó khăn; địa hình chia cắt) 6 Tổ chức lại thôn Ty Tu trên cơ sở nhập thôn Kon Ling; thôn Ty Tu và thôn Đăk Pơ Trang Thôn Kon Ling 371 64 Thôn Kon Ling; thôn Ty Tu và thôn Đăk Pơ Thôn Ty Tu 522 92 Trangg (Về tên Thôn Đăk Pơ Trang) sau sáp 1232 215 Đạt chuẩn > 200 hộ X nhập thực hiện theo quy trình khi xã XD Đề án Thôn Đăk Pơ Trang 339 59 7 Tổ chức lại thôn Mô Pả trên cơ sở nhập thôn Kon Tun và thôn Mô Pả PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) Thôn Kon Tun 447 121 Thôn Kon Tun và thôn Mô Pả (Về tên Thôn Mô Pả) sau sáp nhập thực hiện theo quy trình 1274 350 Đạt chuẩn > 200 hộ X Thôn Mô Pả 827 229 khi xã XD Đề án 74 Xã Măng Ri 1 Tổ chức lại thôn Ngọc La trên cơ sở nguyên trạng thôn Ngọc La và nhập một số hộ dân của thôn Long Hy (nhóm 1) Thôn Ngọc La 543 159 Thôn Long Hy 738 212 Đạt chuẩn > 200 hộ X Thôn Long Hy 195 53 2 Nhập thôn Đăk Dơn và thôn Long Láy thành thôn Đăk Dơn Thôn Long Láy 195 53 Đạt chuẩn > 60 hộ X Thôn Đăk Dơn 621 164 (Thôn thuộc vùng DTTS & MN, ĐBKK, vùng sâu, vùng xa; có địa hình phức tạp, giao thông Thôn Đăk Dơn 426 111 đi lại khó khăn, dân cư sinh sống phân tán...) 3 Nhập thôn Măng Rương 1 và thôn Măng Rương 2 thành thôn Măng Rương Thôn Măng Rương 1 171 49 Đạt chuẩn > 60 hộ X Thôn Măng Rương 272 77 (Thôn thuộc vùng DTTS & MN, ĐBKK, vùng sâu, vùng xa; có địa hình phức tạp, giao thông Thôn Măng Rương 2 101 28 đi lại khó khăn, dân cư sinh sống phân tán...) 4 Nhập thôn Tu Bung và thôn Kô Xia 2 thành thôn Kô Xia Thôn Tu Bung 146 39 Đạt chuẩn > 60 hộ X Thôn Kô Xia 319 92 (Thôn thuộc vùng DTTS & MN, ĐBKK, vùng sâu, vùng xa; có địa hình phức tạp, giao thông Thôn Kô Xia 2 173 53 đi lại khó khăn, dân cư sinh sống phân tán...) 5 Nhập thôn Đăk Văn 1 và Thôn Đăk Văn Linh thành thôn Đăk Văn Linh Thôn Đăk Văn 1 217 65 Đạt chuẩn > 60 hộ X Thôn Đăk Văn Linh 434 114 (Thôn thuộc vùng DTTS & MN, ĐBKK, vùng sâu, vùng xa; có địa hình phức tạp, giao thông Thôn Đăk Văn Linh 217 49 đi lại khó khăn, dân cư sinh sống phân tán...) 6 Nhập thôn Ba Khen và thôn Long Tro thành thôn Ba Khen Long Tro 239 73 Đạt chuẩn > 60 hộ X Thôn Long Tro 343 122 (Thôn thuộc vùng DTTS & MN, ĐBKK, vùng sâu, vùng xa; có địa hình phức tạp, giao thông Ba Khen 104 49 đi lại khó khăn, dân cư sinh sống phân tán...) 7 Nhập thôn Ba Tu 1 và thôn Ba Tu 3 thành thôn Ba Tu Ba Tu 1 128 42 Đạt chuẩn > 60 hộ X Thôn Ba Tu 594 183 (Thôn thuộc vùng DTTS & MN, ĐBKK, vùng sâu, vùng xa; có địa hình phức tạp, giao thông Ba Tu 3 249 79 đi lại khó khăn, dân cư sinh sống phân tán...) 8 Tổ chức lại thôn Long Hy sau khi điều chỉnh 53 hộ về thôn Ngọc La Thôn Long Hy 217 62 Thôn Long Hy 217 62 Đạt chuẩn > 60 hộ X 75 Xã Bờ Y 1 Tổ chức lại thôn (Thôn Plei Kần) trên cơ sở nhập TDP 1, TDP4 Tổ dân phố 1 1.280 383 Thôn Plei Kần 2.123 639 Đạt chuẩn > 200 hộ X Tổ dân phố 4 843 256 Tổ chức lại thôn (Thôn Pô Kô) trên cơ sở nhập TDP 2+ 1 phần dân số (Khoảng 60% dân số ) TDP3 gồm các Tuyến đường Nguyễn Khuyến, Ngô Gia Tự, Hoàng Văn Thụ và Đinh Tiên Hoàng Tổ dân phố 2 1.163 415 Thôn PôKô 2.244 738 Đạt chuẩn > 200 hộ X Tổ dân phố 3 1.081 323 Tổ chức lại thôn (Thôn Ngọc Hồi ) trên cơ sở nhập TDP 7 + 1 phần dân số (Khoảng 40% dân số ) TDP3- Từ Nhà bà Vũ Thị Cần đường Hùng Vương đến Lâm trường Ngọc Hồi. Tổ dân phố 7 1.866 503 Thôn Ngọc Hồi 2.588 719 Đạt chuẩn > 200 hộ X Tổ dân phố 3 722 216 4 Tổ chức lại thôn (Thôn Đắk Nông) trên cơ sở nhập TDP 6, Thôn Đăk Nông Tổ dân phố 6 2.594 732 Thôn Đắk Nông 3.052 860 Đạt chuẩn > 200 hộ X Thôn Đắk Nông 458 128 5 Tổ chức lại thôn (Thôn Đăk Nhỏ) trên cơ sở nhập Thôn 6, Thôn 7 Thôn 6 697 217 Thôn Đăk Nhỏ 1.897 534 Đạt chuẩn > 200 hộ X Thôn 7 1200 317 6 Tổ chức lại thôn Ngọc Thư trên cơ sở nhập Thôn Ngọc Thư, Thôn Ngọc Tiền Thôn Ngọc Thư 494 148 Thôn Ngọc Thư 1.226 355 Đạt chuẩn > 200 hộ X Thôn Ngọc Tiền 732 207 PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) 7 Tổ chức lại thôn Chiên chiết trên cơ sở nhập Thôn Chiên Chiết+ 1 phần dân số (Khoảng 55% dân số) Thôn Chiên Chiết 1649 498 Thôn Chiên Chiết 2.250 666 Đạt chuẩn > 200 hộ X Thôn Kejoi 601 168 Tổ chức lại thôn Đăk Tang trên cơ sở nhập Thôn Đăk Tang, Thôn Xuân Tân + 1 phần dân số (Khoảng 45% dân số Thôn Kejoi giáp với thôn Đăk Tang Thôn Đắk Tang 607 178 Thôn Xuân Tân 927 290 Thôn Đắk Tang 2.026 606 Đạt chuẩn > 200 hộ X Thôn Kejoi 492 138 9 Tổ chức lại thôn (Thôn ĐăkLong Giao) trên cơ sở nhập Thôn Đăk Long Giao, Thôn Phia Pháp Thôn Đắk Long Giao 719 179 Thôn Đắk Long Giao 1.379 353 Đạt chuẩn > 200 hộ X Thôn Phia Pháp 660 174 10 Tổ chức lại thôn (Thôn Đăk Mế) trên cơ sở nhập Thôn Đăk Mế, Thôn Kon Khôn Thôn Đắk Mế 1.179 374 Thôn Đắk Mế 1.915 585 Đạt chuẩn > 200 hộ X Thôn Kon Khôn 736 211 11 Tổ chức lại thôn (Thôn Đăk Răng) trên cơ sở nhập Thôn Đăk Răng, Thôn Tà Ka Thôn Đắk Răng 610 178 Thôn Đắk Răng 1.289 379 Đạt chuẩn > 200 hộ X Thôn Tà Ka 679 201 12 Tổ chức lại thôn (Thôn Ngọc Hải) trên cơ sở nhập Thôn Ngọc Hải và thôn Ngọc Yên phúc Thôn Ngọc Hải 1.143 333 Thôn Ngọc Hải 1.463 427 Đạt chuẩn > 200 hộ X Thôn Ngọc Yên Phúc 320 94 76 Xã Sa Loong 1 Tổ chức lại thôn Văn Minh trên cơ sở nhập thôn 1 và thôn 4. Thôn 1 775 228 Thôn Văn Minh (Về tên Thôn 1.521 427 Đạt chuẩn > 200 hộ X Thôn 4 746 199 sau sáp nhập thực hiện theo 2 Tổ chức lại thôn Đăk Kan trên cơ sở nhập thôn 2 và thôn 3. Thôn 2 790 214 Thôn Đăk Kan (Về tên Thôn 1.377 361 Đạt chuẩn > 200 hộ X Thôn 3 587 147 sau sáp nhập thực hiện theo 3 Tổ chức lại thôn Hạnh Phúc trên cơ sở nhập thôn Hoà Bình và thôn Ngọc Tặng Thôn Hoà Bình 515 147 Thôn Hạnh Phúc (Về tên Thôn 1.055 304 Đạt chuẩn > 200 hộ X Thôn Ngọc Tặng 540 157 sau sáp nhập thực hiện theo 77 Xã Dục Nông 1 Tổ chức lại thôn Gia Tun trên cơ sở nhập thôn Gia Tun và thôn Đăk Sút. Thôn Gia Tun 1222 246 Thôn Gia Tun 2103 419 Đạt chuẩn > 200 hộ X Thôn Đăk Sút 881 173 2 Tổ chức lại thôn Đăk Giá I trên cơ sở nhập thôn Đăk Giá I và thôn Đăk Giá II. Thôn Đăk Giá II 601 144 Thôn Đăk Giá I 1218 305 Đạt chuẩn > 200 hộ X Thôn Đăk Giá I 617 161 3 Tổ chức lại thôn Đăk Blái trên cơ sở nhập thôn Long Dôn và thôn Đăk Blái. Thôn Long Dôn 1157 266 Thôn Đăk Blái 2478 527 Đạt chuẩn > 200 hộ X Thôn Đăk Blái 1321 261 4 Tổ chức lại thôn Nông Chả trên cơ sở nhập thôn Nông Chả và thôn Ngọc Hiệp. Thôn Nông Chả 625 163 Thôn Nông Chả 1013 270 Đạt chuẩn > 200 hộ X Thôn Ngọc Hiệp 388 107 5 Tổ chức và đặt lại tên thôn Đăk Seang trên cơ sở nhập thôn Đăk Hú và thôn Đăk Răng. Thôn Đăk Hú 363 102 Thôn Đăk Seang 816 220 Đạt chuẩn > 200 hộ X Thôn Đăk Răng 453 118 6 Tổ chức lại thôn Dục Nhầy 3 trên cơ sở nhập thôn Dục Nhầy 3 và thôn Dục Nhầy 1. Thôn Dục Nhầy 3 512 123 Thôn Dục Nhầy 3 1065 270 Đạt chuẩn > 200 hộ X Thôn Dục Nhầy 1 553 147 7 Tổ chức lại thôn Nông Kon trên cơ sở nhập thôn Nông Kon và thôn Lộc Nông Thôn Nông Kon 965 273 Thôn Nông Kon 1161 326 Đạt chuẩn > 200 hộ X Thôn Lộc Nông 196 53 8 Tổ chức lại thôn Dục Nội trên cơ sở nhập thôn Dục Nội và thôn Đắk Giàng Thôn Dục Nội 892 272 Thôn Dục Nội 1314 398 Đạt chuẩn > 200 hộ X Thôn Đắk Giàng 422 126 9 Tổ chức lại thôn Kà Nhảy trên cơ sở nhập thôn Kà Nhảy và thôn Tà Pók Thôn Kà Nhảy 548 159 Thôn Kà Nhảy 946 271 Đạt chuẩn > 200 hộ X Thôn Tà Pók 398 112 10 Tổ chức lại thôn Nông Nhầy II trên cơ sở nhập thôn Chả Nội II, thôn Quảng Nông và thôn Nông Nhầy II Thôn Chả Nội II 364 101 Thôn Quảng Nông 113 31 Thôn Nông Nhầy II 815 242 Đạt chuẩn > 200 hộ X Thôn Nông Nhầy II 338 110 PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) 78 Xã Xốp 1 Tổ chức lại thôn (Đăk Bla) trên cơ sở nhập thôn Đăk Bla và thôn Đăk Mi Thôn Đăk Bla 648 179 Dự kiến là Đăk Bla (Về tên Thôn sau sáp nhập thực hiện theo quy trình khi xã XD Đề án và 1197 336 Đạt chuẩn > 200 hộ X Thôn Đăk Mi 549 157 lấy ý kiến nhân dân) 2 Tổ chức lại thôn (Mô Mam) trên cơ sở nhập thôn Mô Mam; thôn La Lua, Kon Brỏi Mô Mam 793 203 Dự kiến là Mô Mam (Về tên Thôn sau sáp nhập La Lua 302 80 thực hiện theo quy trình khi xã XD Đề án và 1479 370 Đạt chuẩn > 200 hộ X lấy ý kiến nhân dân) Kon Brỏi 384 87 3 Tổ chức lại thôn (Xốp Dùi) trên cơ sở nhập thôn Kon Liêm, Xốp Dùi và Đăk Xi Na Đăk Xi Na 457 123 Dự kiến là Xốp Dùi (Về tên Thôn sau sáp nhập thực hiện theo quy trình khi xã XD Đề án và 1336 376 Đạt chuẩn > 200 hộ X Thôn Xốp Dùi 879 253 lấy ý kiến nhân dân) 4 Tổ chức lại thôn (Xốp Nghét) trên cơ sở nhập thôn Kon Liêm, thôn Xốp nghét Kon Liêm 436 123 Dự kiến là Xốp Nghét (Về tên Thôn sau sáp ĐẠT chuẩn > 60 hộ X nhập thực hiện theo quy trình khi xã XD Đề án 701 196 Thôn Xốp Nghét 265 73 và lấy ý kiến nhân dân) (Thôn nằm biệt lập trên cù lao, cồn trên sông) 79 Xã Ngọc Linh 1 Tổ chức lại thôn Đăk Bể trên cơ sở sáp nhập thôn Đăk Bể và Làng Đung Thôn Đăk Bể 392 108 Đạt chuẩn > 60 X Thôn Đăk Bể sau sáp nhập (Điều kiện thực tiễn các thôn đều là thôn miền núi, DTTS, đặc biệt khó khăn, có 98 % là người đồng bào DTTS. Nên thực hiện theo quy trình khi xã 557 154 sau khi sắp xếp nguyên trạng 03 thôn vẫn không đạt tiêu XD đề án chí quy mô hộ gia đình tại Công văn số 4946/UBND-NC ngày 29/5/2026, nhưng không thể sắp xếp được với các Thôn Làng Đung 165 46 thôn liền kề vì điều kiện địa hình chia cắt phức tạp.) 2 Tổ chức lại thôn Đăk Bể trên cơ sở sáp nhập thôn Đăk Bể và Làng Đung Thôn Đăk Rế 325 92 X Thôn Mường Hoong sau sáp nhập thực hiện theo quy trình 844 260 Đạt chuẩn >200 hộ khi xã XD đề án Thôn Làng Mới 519 168 3 Tổ chức lại thôn Long Năng trên cơ sở sáp nhập thôn Long Năng và Sa múc Đạt chuẩn > 60 Thôn Long Năng 313 101 Thôn Long Năng sau sáp nhập (Điều kiện thực tiễn các thôn đều là thôn miền núi, DTTS, X đặc biệt khó khăn, có 98 % là người đồng bào DTTS. Nên thực hiện theo quy trình khi xã 678 172 sau khi sắp xếp nguyên trạng 03 thôn vẫn không đạt tiêu XD đề án chí quy mô hộ gia đình tại Công văn số 4946/UBND-NC Thôn Sa Múc 365 71 ngày 29/5/2026, nhưng không thể sắp xếp được với các thôn liền kề vì điều kiện địa hình chia cắt phức tạp.) 4 Tổ chức lại Thôn Tu Dốp trên cơ sở sáp nhập Thôn Tu Dốp, Kung Rang và Kon Tua Thôn Kung Rang 393 118 X Thôn Tu Dốp sau sáp nhập Đạt chuẩn >60 hộ Thôn Tu Dốp 149 38 thực hiện theo quy trình khi xã 624 184 (Có địa hình chia cắt phức tạp, dân cư phân XD đề án tán, đi lại rất khó khăn) Thôn Kon Tua 82 28 5 Tổ chức lại Thôn Tân Rát trên cơ sở sáp nhập Ngọc Súc, Đăk Sun và Tân Rát Thôn Ngọc Súc 275 80 Đạt chuẩn > 60 hộ X Điều kiện thực tiễn các thôn đều là thôn miền núi, DTTS, đặc biệt khó khăn, có 98 % là Thôn Tân Rát sau sáp nhập người đồng bào DTTS. Nên sau khi sắp xếp Thôn Đăk Sun 156 45 thực hiện theo quy trình khi xã 675 194 nguyên trạng 03 thôn vẫn không đạt tiêu chí XD đề án quy mô hộ gia đình tại Công văn số 4946/UBND-NC ngày 29/5/2026, nhưng Thôn Tân Rát 244 69 không thể sắp xếp được với các thôn liền kề vì điều kiện địa hình chia cắt phức tạp. 6 Tổ chức lại thôn Mô Po trên cơ sở sáp nhập thôn Mô Po và Xa Úa Đạt chuẩn > 60 hộ Thôn Mô Po 137 32 (Điều kiện thực tiễn các thôn đều là thôn miền X núi, DTTS, đặc biệt khó khăn, có 98 % là Thôn Xa Úa sau sáp nhập thực người đồng bào DTTS. Nên sau khi sắp xếp hiện theo quy trình khi xã XD 453 110 nguyên trạng 03 thôn vẫn không đạt tiêu chí PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) hiện theo quy trình khi xã XD 453 110 nguyên trạng 03 thôn vẫn không đạt tiêu chí đề án quy mô hộ gia đình tại Công văn số 4946/UBND-NC ngày 29/5/2026, nhưng Thôn Xa Úa 316 78 không thể sắp xếp được với các thôn liền kề vì điều kiện địa hình chia cắt phức tạp.) 80 Xã Đăk Plô Tổ chức lại thôn Bung Koong trên cơ sở nhập thôn Bung Koong; thôn Bung Tôn 1 Thôn Bung Koong 327 98 Thôn Bung Koong sau sáp X nhập thực hiện theo quy trình 671 206 Đạt chuẩn >200 2 Thôn Bung Tôn 344 108 khi xã XD Đề án 81 Xã Đăk Pék Tổ chức lại thôn 14B trên cơ sở sáp nhập thôn Măng Rao và thôn 14B Thôn Măng Rao 332 96 X 1 thôn 14B 1.327 401 Đạt chuẩn >200 Thôn 14B 995 305 Tổ chức lại thôn Đăk Xanh trên cơ sở sáp nhập thôn Đăk Ra và thôn Đăk Xanh Thôn Đăk Xanh 1111 317 2 Thôn Đăk Xanh 1.720 492 Đạt chuẩn >200 Thôn Đăk Ra 609 175 X Tổ chức lại thôn 16/5 trên cơ sở sáp nhập thôn Đăk Dung và thôn 16/5 Thôn Đăk Dung 593 178 3 Thôn 16/5 1.587 468 Đạt chuẩn >200 Thôn 16/5 994 290 X Tổ chức lại thôn Đông Sông trên cơ sở sáp nhập thôn Đông Sông và thôn Đông Thượng Thôn Đông Sông 408 117 X 4 thôn Đông Sông 812 230 Đạt chuẩn >200 Thôn Đông Thượng 404 113 Tổ chức lại thôn Đăk Poi trên cơ sở sáp nhập thôn Đăk Poi, Đăk Tung và thôn Long Nang Thôn Đăk Poi 704 169 X 5 Thôn Đăk Tung 686 159 thôn Đăk Poi 2.174 498 Đạt chuẩn >200 Thôn Long Nang 784 170 82 Xã Đăk Môn 1 Tổ chức lại thôn mới trên cơ sở nhập thôn Đăk Sút và Đăk Túc Thôn Đăk Sút 439 112 X Về tên thôn tổ chức lấy ý kiến 1.507 354 Đạt chuẩn >200 nhân dân theo quy định Thôn Đăk Túc 1068 242 2 Tổ chức lại thôn mới trên cơ sở nhập thôn Broong Mỹ và Lanh Tôn Thôn Broong Mỹ 929 250 Về tên thôn tổ chức lấy ý kiến X 1 .454 398 Đạt chuẩn >200 Thôn Lanh Tôn 525 148 nhân dân theo quy định 3 Tổ chức lại thôn mới trên cơ sở nhập thôn Broong Mẹt, Măng Lon và Nú Kon Thôn Broong Mẹt 478 120 Về tên thôn tổ chức lấy ý kiến 1.613 448 Đạt chuẩn >200 Thôn Măng Lon 443 133 nhân dân theo quy định X Thôn Nú Kon 692 195 4 Tổ chức lại thôn mới trên cơ sở nhập thôn Kon Boong và Đăk Tum Thôn Kon Boong 371 113 Về tên thôn tổ chức lấy ý kiến X 986 306 Đạt chuẩn >200 Thôn Đăk Tum 615 193 nhân dân theo quy định 5 Tổ chức lại thôn mới trên cơ sở nhập thôn Đăk Xam, Ri Mẹt và Ri Nầm Thôn Đăk Xam 403 115 Về tên thôn tổ chức lấy ý kiến Thôn Ri Mẹt 561 115 1 .379 344 Đạt chuẩn >200 X nhân dân theo quy định Thôn Ri Nầm 415 114 6 Tổ chức lại thôn mới trên cơ sở nhập thôn Đăk Giấc và Đăk Nai Thôn Đăk Giấc 703 155 Về tên thôn tổ chức lấy ý kiến X 1 .551 323 Đạt chuẩn >200 Thôn Đăk Nai 848 168 nhân dân theo quy định 7 Tổ chức lại thôn mới trên cơ sở nhập thôn Đăk Bo và Đăk Wâk Thôn Đăk Bo 323 99 Về tên thôn tổ chức lấy ý kiến X 1 .767 470 Đạt chuẩn >200 Thôn Đăk Wâk 1444 371 nhân dân theo quy định 83 Xã Sa Thầy 1 Tổ chức lại Thôn 1 trên cơ sở nhập Thôn 1 và Thôn 5. Thôn 1 4 .435 1143 X Thôn 1 4926 1304 Đạt chuẩn > 200 Thôn 5 4 91 161 2 Tổ chức lại Thôn 2 trên cơ sở nhập Thôn 2 và Thôn 4. Thôn 2 2.824 730 X Thôn 2 3627 995 Đạt chuẩn > 200 Thôn 4 803 265 3 Tổ chức lại Thôn Sa Sơn trên cơ sở nhập Thôn Sa Sơn 1, Thôn Sa Sơn 2, thôn Sơn An PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) Thôn Sa Sơn 1 522 152 Thôn Sa Sơn 2 716 215 Thôn Sa Sơn 1669 540 Đạt chuẩn > 200 X Thôn Sơn An 431 173 4 Tổ chức lại thôn Sa Nhơn 1 trên cơ sở nhập Thôn Nhơn An và Thôn Đức Lý Thôn Nhơn An 687 191 X Thôn Sa Nhơn 1 1511 426 Đạt chuẩn > 200 Thôn Đức Lý 824 235 5 Tổ chức lại Thôn Sa Nhơn 2 trên cơ sở nhập Thôn Nhơn Khánh, Thôn Nhơn Nghĩa và Thôn Nhơn Bình Thôn Nhơn Khánh 813 244 X Thôn Nhơn Nghĩa 802 225 Thôn Sa Nhơn 2 2060 596 Đạt chuẩn > 200 Thôn Nhơn Bình 445 127 84 Xã Sa Bình 1 Tổ chức lại thôn Lung Leng trên cơ sở nhập thôn Bình Loong và thôn Lung Leng Thôn Bình Loong 282 66 X Lung Leng 1.603 362 Đạt chuẩn > 200 Thôn Lung Leng 1.321 296 2 Tổ chức lại thôn Khúc Na trên cơ sở nhập thôn Khúc Na và thôn Kà Bầy Thôn Kà Bầy 1.007 230 X Khúc Na 1.511 370 Đạt chuẩn > 200 Thôn Khúc Na 504 140 3 Tổ chức lại thôn Bình Tây trên cơ sở nhập thôn Bình Tây và thôn Bình Trung Thôn Bình Trung 832 227 X Bình Tây 1.229 353 Đạt chuẩn > 200 Thôn Bình Tây 397 126 4 Tổ chức lại thôn Hòa Bình trên cơ sở nhập thôn Hòa Bình và thôn Nghĩa Dũng Thôn Nghĩa Dũng 1.277 378 X Hòa Bình 2.012 604 Đạt chuẩn > 200 Thôn Hòa Bình 735 226 5 Tổ chức lại thôn Tân Sang trên cơ sở nhập thôn Tân Sang và thôn Đăk Wơk Yôp Thôn Tân Sang 747 209 X Tân Sang 1.273 301 Đạt chuẩn > 200 Thôn Đăk Wơk Yôp 526 92 6 Tổ chức lại thôn Đăk Yo trên cơ sở nhập thôn Đăk Yo và thôn Kơ Tu Thôn Kơ Tol 1.160 219 X Thôn Đăk Yo 1.953 366 Đăk Yo 3.663 698 Đạt chuẩn > 200 Thôn Kơ Tu 550 113 85 Xã Ya Ly 1 Tổ chức lại thôn (...) trên cơ sở nhập làng Lung, thôn Ya De và Kiến Hưng. Thôn Ya De 543 183 tên Thôn sau sáp nhập thực hiện theo quy trình 966 329 Đạt chuẩn > 200 X khi xã XD Đề án Thôn Kiến Hưng 423 146 2 Tổ chức lại thôn (...) trên cơ sở nhập Thôn 1 và Thôn Thanh Xuân Thôn 1 805 211 tên Thôn sau sáp nhập thực hiện theo quy trình 1.777 462 Đạt chuẩn > 200 X Thôn Thanh Xuân 972 251 khi xã XD Đề án 3 Tổ chức lại thôn (...) trên cơ sở nhập làng Điệp Lốk và làng Lút Làng Điệp Lốk 482 143 tên Thôn sau sáp nhập thực hiện theo quy trình 747 225 Đạt chuẩn > 200 X Làng Lút 265 82 khi xã XD Đề án 4 Tổ chức lại thôn (...) trên cơ sở nhập làng Tum, làng Chứ và làng Chờ Làng Tum 543 152 X Làng Chứ 1.001 273 tên Thôn sau sáp nhập thực hiện theo quy trình 1.931 527 Đạt chuẩn > 200 khi xã XD Đề án Làng Chờ 387 102 86 Xã Ia Tơi (không thực hiện việc sắp xếp thôn) 87 Xã Đăk Kôi 1 Tổ chức lại thôn Đoàn Kết trên cơ sở nhập Thôn Kon Keng và thôn Kon Lung Thôn Kon Keng 682 177 Thôn Đoàn Kết 961 249 Đạt chuẩn > 200 Thôn Kon Lung 279 72 X 2 Tổ chức lại thôn Kon Rá - Vi Vàng trên cơ sở nhập Thôn Kon Rá và thôn Kon Vi Vàng Đạt chuẩn > 60 hộ Do điều kiện thực tiễn các thôn đều là thôn Thôn Kon Rá 163 43 miền núi, DTTS, đặc biệt khó khăn, có 95 % là người đồng bào DTTS. Nên sau khi sắp xếp nguyên trạng 02 thôn vẫn không đạt tiêu chí Thôn Kon Rá - Vi Vàng 393 108 quy mô hộ gia đình tại Công văn số 4946/UBND-NC ngày 29/5/2026 của UBND tỉnh (<200 hộ). Tuy nhiên không thể sáp nhập Thôn Kon Vi Vàng 230 65 tiếp với thôn thứ 3 vì địa bàn đồi núi, sông X suối nhiều dễ chia cắt vào mùa mưa bảo, khó khăn trong việc quản lý của địa phương. 3 Tổ chức lại thôn Đăk Tơ Lung trên cơ sở nhập Thôn Kon Bỉ và thôn Kon Mong Tu Thôn Kon Bỉ 324 83 Thôn Đăk Tơ Lung 769 205 Đạt chuẩn > 200 Thôn Kon Mong Tu 445 122 X 4 Tổ chức lại thôn Kon Long - Kon Lỗ trên cơ sở nhập thôn Kon Lỗ và Thôn Kon Long Đạt chuẩn > 60 hộ Do điều kiện thực tiễn các thôn đều là thôn Thôn Kon Long 423 103 miền núi, DTTS, đặc biệt khó khăn, có 95 % là người đồng bào DTTS. Nên sau khi sắp xếp nguyên trạng 02 thôn vẫn không đạt tiêu chí Thôn Kon Long - Kon Lỗ 787 190 quy mô hộ gia đình tại Công văn số PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) Thôn Kon Long - Kon Lỗ 787 190 quy mô hộ gia đình tại Công văn số 4946/UBND-NC ngày 29/5/2026 của UBND tỉnh (<200 hộ). Tuy nhiên không thể sáp nhập Thôn Kon Lổ 364 87 tiếp với thôn thứ 3 vì địa bàn đồi núi, sông X suối nhiều dễ chia cắt vào mùa mưa bảo, khó khăn trong việc quản lý của địa phương. 5 Tổ chức lại Thôn Nước Lò trên cơ sở nhập Thôn Kon Đó và Thôn Tu Ngó - Kon Bông Đạt chuẩn > 60 hộ Thôn Kon Đó 346 99 Do điều kiện thực tiễn các thôn đều là thôn miền núi, DTTS, đặc biệt khó khăn, có 95 % là người đồng bào DTTS. Nên sau khi sắp xếp Thôn Nước Lò 701 198 nguyên trạng 02 thôn vẫn không đạt tiêu chí quy mô hộ gia đình tại Công văn số Thôn Tu Ngó - Kon Bông 355 99 4946/UBND-NC ngày 29/5/2026 của UBND X tỉnh (<200 hộ). Tuy nhiên không thể sáp nhập tiếp với thôn thứ 3 vì địa bàn đồi núi, sông 6 Tổ chức lại Thôn Ngó Cần trên cơ sở nhập thôn Kon RGỗh và thôn Kon Rlong Đạt chuẩn > 60 hộ Thôn Kon RGỗh 277 79 Do điều kiện thực tiễn các thôn đều là thôn X miền núi, DTTS, đặc biệt khó khăn, có 95 % là người đồng bào DTTS. Nên sau khi sắp xếp nguyên trạng 02 thôn vẫn không đạt tiêu chí Thôn Ngó Cần 645 194 quy mô hộ gia đình tại Công văn số 4946/UBND-NC ngày 29/5/2026 của UBND tỉnh (<200 hộ). Tuy nhiên không thể sáp nhập Thôn Kon RLong 368 115 tiếp với thôn thứ 3 vì địa bàn đồi núi, sông suối nhiều dễ chia cắt vào mùa mưa bảo, khó khăn trong việc quản lý của địa phương. 7 Tổ chức lại thôn Đăk Pia trên cơ sở nhập Thôn Ngọc Răng - Nhân Liếu và Thôn Tu Krối Thôn Ngọc Răng - Nhân Liếu 428 128 X thôn Đăk Pia 716 218 Đạt chuẩn > 200 Thôn Tu Krối 288 90 8 Tổ chức lại Thôn Tea Reang - Tu Rơ Băngtrên cơ sở nhập Thôn Tea Reang và Thôn Tu Rơ Băng Đạt chuẩn > 60 hộ Do điều kiện thực tiễn các thôn đều là thôn Thôn Tea Reang 330 91 X miền núi, DTTS, đặc biệt khó khăn, có 95 % là người đồng bào DTTS. Nên sau khi sắp xếp nguyên trạng 02 thôn vẫn không đạt tiêu chí Thôn Tea Reang - Tu Rơ Băng 618 167 quy mô hộ gia đình tại Công văn số 4946/UBND-NC ngày 29/5/2026 của UBND tỉnh (<200 hộ). Tuy nhiên không thể sáp nhập Thôn Tu Rơ Băng 288 76 tiếp với thôn thứ 3 vì địa bàn đồi núi, sông suối nhiều dễ chia cắt vào mùa mưa bảo, khó khăn trong việc quản lý của địa phương. 88 Xã Kon Braih 1 Tổ chức lại thôn (….) trên cơ sở nhập Thôn Kon Săm Lũ và Thôn Kon Dơ Xing. Thôn A (về tên Thôn sau sáp Thôn Kon Săm Lũ 970 188 X nhập thực hiện theo quy trình 1.922 381 Đạt chuẩn > 200 Thôn Kon Dơ Xing 952 193 khi xã XD Đề án) 2 Tổ chức lại thôn (….) trên cơ sở nhập Thôn Đak Pơ Kong và Thôn Kon Rơ Pen. Thôn Đak Pơ Kong 1.313 239 Thôn B (về tên Thôn sau sáp X 1.610 295 Đạt chuẩn > 200 Thôn Kon Rơ Pen 297 56 nhập thực hiện theo quy trình 3 Tổ chức lại thôn (….) trên cơ sở nhập Thôn Đak Jri và Thôn Tam Sơn. Thôn Đak Jri 584 150 Thôn C (về tên Thôn sau sáp X 918 256 Đạt chuẩn > 200 Thôn Tam Sơn 334 106 nhập thực hiện theo quy trình 4 Tổ chức lại thôn (….) trên cơ sở nhập Thôn 14 và Thôn 11 (Làng Kon Tuh). Thôn 11 (Làng Kon Tuh) 700 147 Thôn D (về tên Thôn sau sáp X 900 206 Đạt chuẩn > 200 Thôn 14 200 59 nhập thực hiện theo quy trình 5 Tổ chức lại thôn (….) trên cơ sở nhập Thôn 12 và một phần Thôn 11 (Làng Kon Bdeh). Thôn 11 (Làng Kon Bdeh) 412 65 Thôn E (về tên Thôn sau sáp X 1.604 314 Đạt chuẩn > 200 Thôn 12 1.192 249 nhập thực hiện theo quy trình 6 Tổ chức lại thôn (….) trên cơ sở nhập Thôn 9 và Thôn 10. Thôn 9 1.748 457 Thôn F (về tên Thôn sau sáp X 2.596 620 Đạt chuẩn > 200 Thôn 10 848 163 nhập thực hiện theo quy trình 7 Tổ chức lại thôn (….) trên cơ sở nhập Thôn 8 và Thôn 13. Thôn 8 669 134 Thôn G (về tên Thôn sau sáp X 1.365 322 Đạt chuẩn > 200 Thôn 13 696 188 nhập thực hiện theo quy trình 8 Tổ chức lại thôn (….) trên cơ sở nhập thôn 1 và Thôn 2. Thôn 1 575 176 Thôn H (về tên Thôn sau sáp X 1.472 427 Đạt chuẩn > 200 Thôn 2 897 251 nhập thực hiện theo quy trình 9 Tổ chức lại thôn (….) trên cơ sở nhập Thôn 3 và Thôn 6. Thôn 3 1.140 304 Thôn I (về tên Thôn sau sáp X 1.585 419 Đạt chuẩn > 200 Thôn 6 445 115 nhập thực hiện theo quy trình 10 Tổ chức lại thôn (….) trên cơ sở nhập Thôn 4 và Thôn 5. Thôn 4 574 163 Thôn K (về tên Thôn sau sáp X 1.389 347 Đạt chuẩn > 200 Thôn 5 815 184 nhập thực hiện theo quy trình 89 Xã Đăk Rve PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) 1 Tổ chức lại thôn Đăk Pne trên cơ sở nhập thôn 2 và thôn 3 Thôn 2 447 129 X Thôn Đăk Pne 1033 308 Đạt chuẩn >200 Thôn 3 586 179 2 Tổ chức lại thôn Kon Gol trên cơ sở nhập thôn Kon Gol 1 và thôn Kon Gol 2 Thôn Kon Gol 1 856 243 X Thôn Kon Gol 1143 318 Đạt chuẩn >200 Thôn Kon Gol 2 287 75 90 Xã Măng Đen 1 Tổ chức lại thôn mới trên cơ sở nhập thôn Đăk Long và thôn Kon Pring Thôn Đăk Long 654 241 sau sáp nhập thực hiện theo X 920 322 Đạt chuẩn >200 Thôn Kon Pring 266 81 quy trình khi xã XD Đề án 2 Tổ chức lại thôn mới trên cơ sở nhập thôn Kon Chốt và thôn Kon Brayh Đạt chuẩn yếu tố đặc thù từ 60 hộ trở lên. Thôn Kon Chốt 303 81 Sau khi sáp nhập dân số vẫn chưa đảm bảo X sau sáp nhập thực hiện theo theo quy định. Tuy nhiên, không thể sáp nhập 623 171 với các thôn liền kề vì khoảng cách đến thôn quy trình khi xã XD Đề án Kon Xủh khoảng hơn 10 km, có địa hình biệt Thôn Kon Brayh 320 90 lập. Việc sáp nhập gây khó khăn trong việc quản lý dân cư. 3 Tổ chức lại thôn mới trên cơ sở nhập thôn Vi Xây và thôn Đăk Tăng Đạt chuẩn yếu tố đặc thù từ 60 hộ trở lên. Thôn Vi Xây 193 59 Sau khi sáp nhập dân số vẫn chưa đảm bảo X sau sáp nhập thực hiện theo theo quy định. Tuy nhiên, không thể sáp nhập 524 175 với thôn liền kề là thôn Vi Ring vì có tôn giáo quy trình khi xã XD Đề án khác, thôn Rô Xia cách khoảng 10 km. Việc Thôn Đắk Tăng 331 116 sáp nhập gây khó khăn trong việc quản lý dân cư. 4 Tổ chức lại thôn mới trên cơ sở nhập thôn Kon Du, thôn Đắk Ne và thôn Măng Pành Thôn Kon Du 462 127 sau sáp nhập thực hiện theo Thôn Đắk Ne 238 69 950 276 Đạt chuẩn >200 X quy trình khi xã XD Đề án Thôn Măng Pành 250 80 5 Tổ chức lại thôn mới trên cơ sở nhập thôn Măng Cành và thôn Kon Kum Đạt chuẩn yếu tố đặc thù từ 60 hộ trở lên. Thôn Măng Cành 255 67 Sau khi sáp nhập dân số vẫn chưa đảm bảo X sau sáp nhập thực hiện theo theo quy định. Tuy nhiên, không thể sáp nhập 468 132 với thôn liền kề vì thôn Đăk Ne đã thực hiện quy trình khi xã XD Đề án sáp nhập, nếu sáp nhập tiếp địa bàn quá rộng Thôn Kon Kum 213 65 sẽ gây khó khăn cho việc quản lý và hội họp của thôn. 6 Tổ chức lại thôn mới trên cơ sở nhập thôn Kon Chênh và thôn Kon Năng Đạt chuẩn yếu tố đặc thù từ 60 hộ trở lên. Thôn Kon Chênh 373 110 Sau khi sáp nhập dân số vẫn chưa đảm bảo X sau sáp nhập thực hiện theo theo quy định. Tuy nhiên, không thể nhập với 580 166 quy trình khi xã XD Đề án thôn liền kề vì không phù hợp với văn hóa, tôn Thôn Kon Năng 207 56 giáo, khoảng cách xa gây khó khăn trong việc quản lý dân cư và hội họp của thôn. 7 Tổ chức lại thôn mới trên cơ sở nhập thôn Kon Tu Ma và thôn Vi Ring Đạt chuẩn yếu tố đặc thù từ 60 hộ trở lên. Thôn Kon Tu Ma Sau khi sáp nhập dân số vẫn chưa đảm bảo X 175 47 sau sáp nhập thực hiện theo theo quy định. Tuy nhiên, không thể nhập với 445 118 thôn liền kề vì hai thôn sáp nhập có tôn giáo quy trình khi xã XD Đề án riêng, Khoảng cách đến các thôn liền kề xa, Thôn Vi Ring 270 71 gây khó khăn trong việc quản lý dân cư, hội họp của thôn. 91 Xã Măng Bút 1 Tổ chức lại thôn Đắk Niêng trên cơ sở nhập thôn Đắk Niêng và thôn Vang Loa Thôn Đắk Niêng 541 164 X Thôn Đắk Niêng 868 266 Đạt chuẩn >200 Thôn Vang Loa 327 102 2 Tổ chức lại thôn Đắk Chun trên cơ sở nhập thôn Đắk Chun và thôn Đắk Dắt Thôn Đắk Chun 599 164 X Thôn Đắk Chun 866 246 Đạt chuẩn >200 Thôn Đắk Dăt 267 82 3 Tổ chức lại thôn Kô Chắk trên cơ sở nhập thôn Kô Chắk và thôn Tu Nông Thôn Kô Chắk 441 131 X Thôn Kô Chắk 845 262 Đạt chuẩn >200 Thôn Tu Nông 404 131 4 Tổ chức lại thôn Vác Y Nhông trên cơ sở nhập thôn Vác Y Nhông và thôn Ngọc Ring Thôn Vác Y Nhông 499 145 X Thôn Vác Y Nhông 710 203 Đạt chuẩn >200 Thôn Ngọc Ring 211 58 5 Tổ chức lại thôn Đắk Lâng trên cơ sở nhập thôn Đắk Lâng, thôn Đắk Ang và thôn Đắk Kla PHƯƠNG ÁN DỰ KIẾN SẮP XẾP, TỔ CHỨC Không Hiện trạng đơn vị hành chính Đạt LẠI THÔN, TDP đạt STT Tên đơn vị hành chính Dân số Số hộ gia Tên thôn (TDP) mới sau sắp Nhân khẩu Quy mô Ghi chú (người) đình/thôn xếp, tổ chức lại (người) hộ gia (TDP) (hộ) đình (hộ) Thôn Đắk Lâng 154 36 Đạt chuẩn yếu tố đặc thù từ 60 hộ trở lên Thôn Đắk Ang 176 56 Thôn Đắk Lâng 497 136 (Sau khi sáp nhập, địa bàn thôn tương đối X rộng, khoảng cách giữa các cụm dân cư trên 7 km, đường xá đi lại khó khăn vào mùa mưa) Thôn Đắk Kla 167 44 6 Tổ chức lại thôn Đắk Púk trên cơ sở nhập thôn Đắk Púk và thôn Đắk Tiêu Đạt chuẩn yếu tố đặc thù từ 60 hộ trở lên Thôn Đắk Púk 232 58 (Sau khi sáp nhập, địa bàn thôn tương đối Thôn Đắk Púk 472 127 rộng, khoảng cách giữa các cụm dân cư gần 5 X km, một số cum dân cư chia cắt bởi lòng hồ Thôn Đắk Tiêu 240 69 thủy điện, đường xá đi lại khó khăn vào mùa mưa) 7 Tổ chức lại thôn Đắk Lúp trên cơ sở nhập thôn Đắk Lúp và thôn Đắk Lai Đạt chuẩn yếu tố đặc thù từ 60 hộ trở lên Thôn Đắk Lúp 454 119 (Sau khi sáp nhập, địa bàn thôn tương đối Thôn Đắk Lúp 734 185 rộng, khoảng cách giữa các cụm dân cư gần 7 X km, một số cum dân cư chia cắt bởi lòng hồ Thôn Đắk Lai 280 66 thủy điện, đường xá đi lại khó khăn vào mùa mưa) 8 Tổ chức lại thôn Đắk Doa trên cơ sở nhập thôn Đắk Doa, thôn Xô Thák và làng Xô Luông dưới (thôn Xô Luông) Thôn Đắk Doa 244 69 Đạt chuẩn yếu tố đặc thù từ 60 hộ trở lên (Sau khi sáp nhập, địa bàn thôn tương đối Thôn Xô Thák 272 66 Thôn Đắk Doa 662 179 rộng, khoảng cách giữa các cụm dân cư gần X 6,2 km, một số cum dân cư chia cắt bởi lòng Làng Xô Luông dưới (Thôn 146 44 hồ thủy điện, đường xá đi lại khó khăn vào Xô Luông) mùa mưa) 9 Tổ chức lại thôn Tu Thôn trên cơ sở nhập thôn Tu Thôn, thôn Tu Rét và làng Xô Luông trên (thôn Xô Luông) Thôn Tu Thôn 226 60 Thôn Tu Rét 386 103 Thôn Tu Thôn 825 214 Đạt chuẩn >200 X Làng Xô Luông trên (Thôn 213 51 Xô Luông) 92 Xã Kon Plông 1 Tổ chức lại thôn Vi Chring trên cơ sở nhập thôn Đăk Lom và thôn Vi Chring Thôn Đăk Lom 308 128 583 Thôn Vi Chring 202 Đạt chuẩn >200 X Thôn Vi Chring 275 74 349 2 Tổ chức lại thôn Vi Choong trên cơ sở nhập thôn Tu Cần và thôn Vi Choong Đạt chuẩn yếu tố đặc thù từ 60 hộ trở lên (Theo QĐ số 25/QĐ-UBND, ngày 16/01/2026 của UBDN tỉnh Quảng Ngãi về phê duyệt danh sách các thôn vùng ĐB DTTS&MN, thôn đặc biệt khó khăn; Thôn Tu Cần 362 85 447 xã vùng đồng bào DTTS&MN, xã khu vực I, II,III giai đoạn 2026-2030 trên địa bàn tỉnh Quảng Ngãi thì 02 thôn Tu Cần và Vi Choong thuộc thôn đặc biệt Thôn Vi Choong 147 khó khăn, thuộc thôn DTTS&MN, thôn có diện tích X lớn, dân cư phân tán, khoảng cách từ 02 thôn trên đến các thôn lân cận đều trên 04 km, có nét văn hóa và đời sống riêng. Việc sáp nhập với các thôn khác để đủ tiêu chí số hộ sẽ dẫn đến khó khăn trong công Thôn Vi Choong 241 62 303 tác quản lý, họp thôn, triển khai các nhiệm vụ phát triển kinh tế xã hội tại địa phương. Mặt khác, trình độ của người hoạt động không chuyên trách thôn còn hạn chế, nếu nhập nhiều thôn lại với nhau sẽ 3 Tổ chức lại thôn Vi Klâng trên cơ sở nhập thôn Vi Klâng 1 và thôn Vi Klâng 2 Thôn Vi KLâng 1 313 91 404 X Thôn Vi KLâng 201 Đạt chuẩn >200 Thôn Vi KLâng 2 461 110 571 93 Xã Đăk Long (không thực hiện việc sắp xếp thôn) 94 Xã Rờ Kơi (không thực hiện việc sắp xếp thôn) 95 Xã Mô Rai 1 Tổ chức lại làng Grập trên cơ sở nhập làng Rẽ và Làng GRập. Làng Rẽ 527 156 X Làng GRập 1.079 316 Đạt chuẩn >200 Làng Grập 552 160 2 Tổ chức lại làng Kênh trên cơ sở nhập làng Tang và Làng Kênh. Làng Tang 517 168 X Làng Kênh 916 286 Đạt chuẩn >200 Làng Kênh 399 118 3 Tổ chức lại làng KĐin trên cơ sở nhập làng Kđin và Làng Xộp. Làng Kđin 637 201 X Làng Xộp 971 303 Đạt chuẩn >200 Làng Xộp 334 102 4 Tổ chức lại thôn Ia Tri trên cơ sở nhập với thôn Ia Ho và thôn Ia Tri Thôn Ia Ho 574 149 X Thôn Ia Tri 954 247 Đạt chuẩn >200 Thôn Ia Tri 380 98 96 Xã Ia Đal (không thực hiện việc sắp xếp thôn)"
+    ]
+  },
+  "23446": {
+    "name": "Măng Ri",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23455": {
+    "name": "Măng Bút",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23473": {
+    "name": "Măng Đen",
+    "platform": "unknown",
+    "documents": 16,
+    "files": 23,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23476": {
+    "name": "Kon Plông",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "resolution_ocr",
+    "rows": 6,
+    "unread_clauses": []
+  },
+  "23479": {
+    "name": "Đăk Rve",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23485": {
+    "name": "Đăk Kôi",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23497": {
+    "name": "Kon Braih",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23500": {
+    "name": "Đăk Hà",
+    "platform": "unknown",
+    "documents": 15,
+    "files": 30,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23504": {
+    "name": "Đăk Pxi",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23510": {
+    "name": "Đăk Ui",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23512": {
+    "name": "Đăk Mar",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23515": {
+    "name": "Ngọk Réo",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23527": {
+    "name": "Sa Thầy",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23530": {
+    "name": "Rờ Kơi",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23534": {
+    "name": "Sa Bình",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23535": {
+    "name": "Ia Đal",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23536": {
+    "name": "Mô Rai",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23538": {
+    "name": "Ia Tơi",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "23548": {
+    "name": "Ya Ly",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  }
+}

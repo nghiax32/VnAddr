@@ -1,0 +1,754 @@
+{
+  "18073": {
+    "name": "Thành Sen",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18100": {
+    "name": "Trần Phú",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18115": {
+    "name": "Bắc Hồng Lĩnh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18118": {
+    "name": "Nam Hồng Lĩnh",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18133": {
+    "name": "Hương Sơn",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18160": {
+    "name": "Sơn Hồng",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18163": {
+    "name": "Sơn Tiến",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18172": {
+    "name": "Sơn Tây",
+    "platform": "unknown",
+    "documents": 5,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 6,
+    "unread_clauses": [
+      "1. Sáp nhập nguyên trạng diện tích và dân số các thôn: Cây Tắt, Tân Thủy, Hồ Sen và Cây Thị, đặt tên là thôn Hà Tân. Nhà văn hóa thôn Hà Tân đặt tại thôn Tân Thủy (cũ). Số lượng cử tri đại diện Kết quả lấy ý kiến hộ gia đình Tên thôn STT Số cử tri sắp xếp Tổng số Số cử tri Số cử tri đại diện Tỷ lệ Tỷ lệ Tỷ lệ hộ gia đại diện không tham gia (%) (%) (%) đình đồng ý đồng ý lấy ý kiến 1 Cây Tắt 183 183 100 176 96,17 7 3,83 2 Tân Thuỷ 155 155 100 142 91,61 13 8,39 3 Hồ Sen 169 155 91,72 144 92,90 11 7,10 4 Cây Thị 138 132 95,65 122 92,42 10 7,58 Cộng 645 625 96,90 584 93,44 41 6,56",
+      "4. Sáp nhập phần lớn diện tích và dân số các thôn: Hà Chua (442 hộ, 1.594 nhân khẩu), Khí Tượng (166 hộ, 593 nhân khẩu ) và một phần dân cư thôn Kim Thành (22 hộ, 97 nhân khẩu ) lấy tên là thôn Hà Chua. Nhà văn hóa thôn Hà Chua đặt tại thôn Hà Chua (cũ). Số lượng cử tri đại diện hộ Kết quả lấy ý kiến gia đình Số cử tri Số cử Tên thôn sắp Tổng Số cử STT đại diện tri xếp số hộ Tỷ lệ tri đại Tỷ lệ Tỷ lệ tham gia không gia (%) diện (%) (%) lấy ý đồng đình đồng ý kiến ý 1 Hà Chua 435 435 100,00 427 98,16 8 1,84 2 Khí Tượng 176 158 89,77 158 100 0 0,00 Cộng 611 593 97,05 585 98,65 8 1,35",
+      "5. Sáp nhập nguyên trạng diện tích và dân số các thôn: thôn 1, một phần thôn 2 (144, 509 nhân khẩu), một phần thôn 4 (179, nhân khẩu 677) một phần thôn Khí Tượng (20 hộ, 71 nhân khẩu), đặt tên là thôn Trung Tâm. Nhà văn hóa thôn Trung Tâm đặt tại thôn 2 (cũ). Số lượng cử tri đại diện hộ Kết quả lấy ý kiến gia đình Số cử tri Số cử Tên thôn sắp Tổng Số cử STT đại diện tri xếp số hộ Tỷ lệ tri đại Tỷ lệ Tỷ lệ tham gia không gia (%) diện (%) (%) lấy ý đồng đình đồng ý kiến ý 1 Thôn 1 219 215 98,17 214 99,53 1 0,47 2 Thôn 2 218 212 97,25 197 92,92 15 7,08 Cộng 437 427 97,71 411 96,25 16 3,75",
+      "6. Sáp nhập nguyên trạng diện tích và dân số các thôn: Thôn 3, Thôn 5, một phần thôn 4 (75 hộ, 303 nhân khẩu), một phần thôn 2 (101 hộ, 423 nhân khẩu), đặt tên là thôn Tây Sơn. Nhà văn hóa thôn Tây Sơn đặt tại thôn 4 (cũ). Số lượng cử tri đại diện hộ Kết quả lấy ý kiến gia đình Số cử tri Số cử Tên thôn sắp Tổng Số cử STT đại diện tri xếp số hộ Tỷ lệ tri đại Tỷ lệ Tỷ lệ tham gia không gia (%) diện (%) (%) lấy ý đồng đình đồng ý kiến ý 1 Thôn 3 202 193 95,54 184 95,34 9 4,66 2 Thôn 4 228 227 99,56 227 100 0 0,00 3 Thôn 5 146 146 100 141 96,58 5 3,42 Cộng 576 566 98,26 552 97,53 14 2,47",
+      "6. Sáp nhập nguyên trạng diện tích và dân số các thôn: Thôn 6, một phần thôn Khí Tượng (12 hộ, 25 nhân khẩu ), một phần thôn Hà Chua (03 hộ, 10 nhân khẩu), đặt tên là thôn Kim Thịnh. Nhà văn hóa thôn Kim Thịnh đặt tại thôn 6 (cũ). Số lượng cử tri đại diện hộ Kết quả lấy ý kiến gia đình Tên thôn sắp Tổng Số cử tri Số cử Số cử STT Tỷ xếp số hộ đại diện tri đại Tỷ lệ tri Tỷ lệ lệ gia tham gia diện (%) không (%) (%) đình lấy ý kiến đồng ý đồng ý 1 Thôn 6 139 139 100 139 100 0 0"
+    ]
+  },
+  "18184": {
+    "name": "Sơn Giang",
+    "platform": "unknown",
+    "documents": 9,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 24,
+    "unread_clauses": [
+      "- Tổ chức lại các đơn vị thôn theo hướng phù hợp với quy mô dân số, số hộ gia đình và điều kiện thực tế của địa phương; bảo đảm đáp ứng tiêu chuẩn theo quy định của Trung ương và của tỉnh. các chi hội, đoàn thể và người hoạt động không chuyên trách; góp phần thực hiện chủ trương tinh giản tổ chức bộ máy, sử dụng hiệu quả ngân sách nhà nước. đảm sự lãnh đạo toàn diện của chi bộ, nâng cao chất lượng hoạt động của Ban Công tác Mặt trận và các tổ chức đoàn thể trong công tác tuyên truyền, vận động Nhân dân thực hiện chủ trương của Đảng, chính sách, pháp luật của Nhà nước và các nhiệm vụ chính trị của địa phương. Ban Công tác Mặt trận và các chức danh ở thôn có năng lực, uy tín, trách nhiệm, đáp ứng yêu cầu nhiệm vụ trong tình hình mới; đồng thời khắc phục khó khăn về nguồn nhân sự tham gia hoạt động ở khu dân cư. phong tục tập quán và không gian sinh hoạt cộng đồng tương đồng; phát huy truyền thống đoàn kết, hỗ trợ lẫn nhau trong phát triển kinh tế - xã hội, xây dựng nông thôn mới và giữ gìn bản sắc văn hóa địa phương. nguyên, môi trường, bảo đảm quốc phòng - an ninh, trật tự an toàn xã hội; nâng cao hiệu quả cải cách hành chính và chuyển đổi số ở cơ sở. hóa ở khu dân cư; nâng cao hiệu quả sử dụng nhà văn hóa thôn, đáp ứng tốt hơn nhu cầu hội họp, sinh hoạt văn hóa, văn nghệ, thể dục thể thao của Nhân dân. Từ những cơ sở nêu trên, việc xây dựng và triển khai Đề án sắp xếp các thôn trên địa bàn xã Sơn Giang là cần thiết, phù hợp với chủ trương của Đảng, quy định của Nhà nước và yêu cầu phát triển của địa phương trong giai đoạn hiện nay; góp phần xây dựng hệ thống chính trị ở cơ sở tinh gọn, hoạt động hiệu lực, hiệu quả, đáp ứng yêu cầu quản lý và phục vụ Nhân dân trong điều kiện thực hiện mô hình chính quyền địa phương 02 cấp."
+    ]
+  },
+  "18196": {
+    "name": "Sơn Kim 1",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18199": {
+    "name": "Sơn Kim 2",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18202": {
+    "name": "Tứ Mỹ",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18223": {
+    "name": "Kim Hoa",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18229": {
+    "name": "Đức Thọ",
+    "platform": "unknown",
+    "documents": 14,
+    "files": 5,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 145,
+    "unread_clauses": [
+      "2.3. Thành lập thôn Yên Trung trên cơ sở sắp xếp, tổ chức lại từ 02 thôn và một phần thôn Đại Lợi gồm: Thôn 7, Thôn 8 và 17 hộ dân thuộc thôn Đại Lợi (phía trên đường tàu). Việc điều chuyển 17 hộ dân thuộc thôn Đại Lợi (khu vực phía trên đường tàu) về thôn Yên Trung nhằm bảo đảm tính liền vùng, thuận lợi cho công tác quản lý, tổ chức sinh hoạt cộng đồng và phù hợp với điều kiện đi lại, sinh hoạt thực tế của Nhân dân. Thôn Yên Trung có diện tích 0,901 km2; quy mô 637 hộ dân; 2.614 nhân khẩu. Thôn Yên Trung tiếp nhận, quản lý và sử dụng các nhà văn hóa, khu thể thao và các thiết chế văn hóa cộng đồng hiện có của các thôn trước khi sắp xếp để phục vụ hoạt động của thôn và nhu cầu sinh hoạt cộng đồng của Nhân dân."
+    ]
+  },
+  "18244": {
+    "name": "Đức Minh",
+    "platform": "unknown",
+    "documents": 10,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18262": {
+    "name": "Đức Quang",
+    "platform": "unknown",
+    "documents": 7,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18277": {
+    "name": "Đức Thịnh",
+    "platform": "unknown",
+    "documents": 10,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 35,
+    "unread_clauses": []
+  },
+  "18304": {
+    "name": "Đức Đồng",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18313": {
+    "name": "Vũ Quang",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18322": {
+    "name": "Mai Hoa",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18328": {
+    "name": "Thượng Đức",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18352": {
+    "name": "Nghi Xuân",
+    "platform": "unknown",
+    "documents": 6,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18364": {
+    "name": "Đan Hải",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18373": {
+    "name": "Tiên Điền",
+    "platform": "unknown",
+    "documents": 10,
+    "files": 6,
+    "scanned_files": 1,
+    "best_evidence": "plan",
+    "rows": 24,
+    "unread_clauses": [
+      "3. Thành lập thôn Yên Tiên trên cơ sở sắp xếp: thôn Nam Ngọc, thôn Yên Hòa (thôn Hợp Giáp cũ) và phần dân cư thuộc thôn Yên Khánh, thôn Yên Thông từ phía Nam cầu Bàu Bợ đến tuyến Quốc lộ ven biển. Số lượng cử tri đại diện hộ gia Kết quả lấy ý kiến đình Tên thôn, tổ dân STT Số cử tri đại Số cử phố sắp xếp Tổng số Số cử tri diện tham Tỷ lệ Tỷ lệ tri Tỷ lệ hộ gia đại diện gia lấy ý (%) (%) không (%) đình đồng ý kiến đồng ý 1 Thôn Nam Ngọc 233 233 100,00 233 100,00 0 0,00 Thôn Yên Hòa (Hợp 2 185 185 100,00 184 99,46 1 0,54 Giáp cũ) Cụm dân cư Yên 3 Thông và Yên 41 41 100,00 41 100,00 0 0,00 Khánh Tổng 459 459 100,00 458 99,78 1 0,22",
+      "4. Thành lập thôn Yên Hòa trên cơ sở sắp xếp: thôn Yên Thông, thôn Yên Khánh, thôn Yên Hòa (địa bàn thôn Trung Lộc cũ), trừ phần dân cư thuộc thôn Yên Khánh, thôn Yên Thông nằm trong khu vực từ phía Nam cầu Bàu Bợ đến tuyến Quốc lộ ven biển. Số lượng cử tri đại diện Kết quả lấy ý kiến hộ gia đình Tên thôn, tổ dân STT phố sắp xếp Tổng số Số cử tri Số cử tri Số cử đại diện Tỷ lệ Tỷ lệ tri Tỷ lệ hộ gia đại diện tham gia (%) (%) không (%) đình đồng ý lấy ý kiến đồng ý 1 Thôn Yên Thông 166 166 100,00 166 100,00 0 0,00 2 Thôn Yên Khánh 186 186 100,00 186 100,00 0 0,00 Thôn Yên Hòa 3 120 120 100,00 120 100,00 0 0,00 (Trung Lộc cũ) Tổng 472 472 100,00 472 100,00 0 0,00 Yên; 01 hộ ý kiến đổi tên thôn Yên Hoà sang thôn Yên Tiên."
+    ]
+  },
+  "18394": {
+    "name": "Cổ Đạm",
+    "platform": "unknown",
+    "documents": 7,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18406": {
+    "name": "Can Lộc",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18409": {
+    "name": "Hồng Lộc",
+    "platform": "unknown",
+    "documents": 5,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18418": {
+    "name": "Tùng Lộc",
+    "platform": "unknown",
+    "documents": 8,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18436": {
+    "name": "Trường Lưu",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18466": {
+    "name": "Gia Hanh",
+    "platform": "unknown",
+    "documents": 7,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18481": {
+    "name": "Xuân Lộc",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18484": {
+    "name": "Đồng Lộc",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18496": {
+    "name": "Hương Khê",
+    "platform": "unknown",
+    "documents": 6,
+    "files": 6,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18502": {
+    "name": "Hà Linh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18523": {
+    "name": "Hương Bình",
+    "platform": "unknown",
+    "documents": 6,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18532": {
+    "name": "Hương Phố",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18544": {
+    "name": "Hương Xuân",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18547": {
+    "name": "Phúc Trạch",
+    "platform": "unknown",
+    "documents": 6,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18550": {
+    "name": "Hương Đô",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18562": {
+    "name": "Thạch Hà",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18568": {
+    "name": "Lộc Hà",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "resolution_ocr",
+    "rows": 55,
+    "unread_clauses": [
+      "3.4. Thôn Trung Nghĩa: Giữ nguyên (492 hộ, 2207 khẩu).",
+      "3.7. Thôn Xuân Phượng: Giữ nguyên ( 455 hộ, 2075 khẩu).",
+      "3.8. Thôn Long Hải: Giữ nguyên ( 528 hộ, 2696 khẩu) .",
+      "3.9. Thôn Yên Điềm: Giữ nguyên (có 535 hộ, 1984 khẩu).",
+      "3.12. Thành lập Thôn An Lộc (574 hộ với 2079 khẩu) trên cơ sở sáp nhập thôn Bình Nguyên (100 hộ, 396 khẩu), thôn Quyết Thắng (227 hộ, 856 khẩu) và thôn Chân Thành gồm (247 hộ, 927 khẩu)."
+    ]
+  },
+  "18583": {
+    "name": "Mai Phụ",
+    "platform": "unknown",
+    "documents": 9,
+    "files": 6,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "(1) Sắp xếp thôn Thanh Hoà và thôn Thanh Lương thành thôn Thanh Tiến 1 Thôn Thanh Hoà 326 326 100 326 100 0 0 2 Thôn Thanh Lương 362 362 100 352 97,78 8 2,22 Tổng 688 688 100 678 98,83 8 1,17",
+      "(2) Sắp xếp thôn Thanh Ngọc, thôn Thanh Mỹ và thôn Bắc Sơn thành thôn Ngọc Mỹ 1 Thôn Thanh Ngọc 148 148 100 137 92,57 11 7,43 2 Thôn Thanh Mỹ 186 186 100 186 100 0 0 3 Thôn Bắc Sơn 209 209 100 209 100 0 0 Tổng 543 540 100 532 97,97 11 2,03",
+      "(3) Sắp xếp thôn Mỹ Hoà, thôn Đông Châu và thôn Thái Hòa thành thôn Phù Lưu 1 Thôn Mỹ Hòa 157 157 100 157 100 0 0 2 Thôn Đông Châu 200 200 100 196 98 4 2,05 3 Thôn Thái Hòa 72 72 100 72 100 0 0 Tổng 429 429 100 425 99,07 4 0,94",
+      "(4) Sắp xếp thôn Báo Ân với thôn Đại Yên thành thôn An Sơn 0 0 1 Thôn Báo Ân 267 267 100 267 100 2 Thôn Đại Yên 367 367 100 367 100 0 0 0 0 Tổng 634 634 100 634 100",
+      "(5) Sắp xếp thôn Hà Ân, thôn Hữu Ninh và thôn Tây Giang thành thôn Thạch Mỹ 1 Thôn Hà Ân 271 271 100 264 97,42 7 2,58 2 Thôn Hữu Ninh 274 274 100 269 98,18 5 1,82 3 Thôn Tây Giang 105 105 100 103 98,1 2 1,9 Tổng 650 650 100 636 97,85 14 2,15",
+      "(6) Sắp xếp thôn Phú Mỹ, thôn Tân Phú và thôn Liên Giang thành thôn Vĩnh Lộc 1 Thôn Phú Mỹ 260 260 100 256 98,46 4 1,54 2 Thôn Tân Phú 238 238 100 238 100 0 0 3 Thôn Liên Giang 226 226 100 224 99,12 2 0,88 Tổng 724 724 100 718 99,17 6 0,83",
+      "(7) Sắp xếp thôn Sơn Phú và thôn Đồng Sơn thành thôn Sơn Phú 1 Thôn Sơn Phú 250 250 100 250 100 0 0 2 Thôn Đồng Sơn 359 359 100 351 97,77 8 2,23 Tổng 609 609 100 601 98,69 8 1,31",
+      "(8) Sắp xếp thôn Bằng Châu, thôn Tiến Châu, thôn Đức Châu và thôn Hồng Lạc thành thôn Thạch Châu 1 Thôn Bằng Châu 188 188 100 173 92,02 15 7,98 2 Thôn Tiến Châu 154 154 100 153 99,35 1 0,65 3 Thôn Đức Châu 157 157 100 157 100 0 0 4 Thôn Hồng Lạc 207 207 100 206 99,52 1 0,48 Tổng 706 706 100 689 97,59 17 2,41",
+      "(9) Sắp xếp thôn Thanh Tân, thôn Kim Ngọc và thôn Quang Phú thành thôn Gia Thiện 1 Thôn Thanh Tân 186 186 100 186 100 0 0 2 Thôn Kim Ngọc 189 189 100 189 100 0 0 3 Thôn Quang Phú 205 205 100 205 100 0 0 Tổng 580 580 100 580 100 0 0",
+      "(10) Sắp xếp thôn An Lộc, thôn Châu Hạ, thôn Lâm Châu và thôn Minh Qúy thành thôn Gia Mỹ 1 Thôn Minh Quý 163 163 100 163 100 0 0 2 Thôn An Lộc 174 174 100 174 100 0 0 3 Thôn Lâm Châu 115 115 100 114 99,13 1 0,87 4 Thôn Châu Hạ 208 208 100 208 100 0 0 Tổng 660 660 100 659 99,85 1 0,15",
+      "(11) Sắp xếp thôn Liên Tiến, thôn Đông Vĩnh và thôn Hợp Tiến thành thôn Thạch Bắc 1 Thôn Hợp Tiến 267 267 100 266 99,63 1 0,37 2 Thôn Đông Vĩnh 187 187 100 187 100 0 0 3 Thôn Liên Tiến 217 213 98,16 213 100 0 0 Tổng 671 667 99,4 666 99,85 1 0,15",
+      "(12) Sắp xếp thôn Đông Thắng với thôn Mai Lâm và một số hộ dân thuộc các tổ liên gia số 1, 2, 3, 4, 5 thôn Hợp Tiến thành thôn Mai Lâm 1 Thôn Đông Thắng 207 207 100 206 99,52 1 0,48 2 Thôn Mai Lâm 164 164 100 164 100 0 0 Tổng 371 371 100 370 99,73 1 0,27 Chung toàn xã 7.265 7.261 99,94 7.188 99,02 71 0.98"
+    ]
+  },
+  "18586": {
+    "name": "Đông Kinh",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18601": {
+    "name": "Việt Xuyên",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18604": {
+    "name": "Thạch Khê",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18619": {
+    "name": "Đồng Tiến",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18628": {
+    "name": "Thạch Lạc",
+    "platform": "unknown",
+    "documents": 5,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18634": {
+    "name": "Toàn Lưu",
+    "platform": "unknown",
+    "documents": 5,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18652": {
+    "name": "Hà Huy Tập",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18667": {
+    "name": "Thạch Xuân",
+    "platform": "unknown",
+    "documents": 5,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18673": {
+    "name": "Cẩm Xuyên",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18676": {
+    "name": "Thiên Cầm",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18682": {
+    "name": "Yên Hòa",
+    "platform": "unknown",
+    "documents": 7,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 22,
+    "unread_clauses": [
+      "3.6. Sáp nhập Thôn Hồ Phượng (248 hộ/909 khẩu) và Thôn Bình Thọ (với 276 hộ/1.057 khẩu). Sau sắp xếp thôn có quy mô 524 hộ gia đình với 1.966 nhân khẩu:"
+    ]
+  },
+  "18685": {
+    "name": "Cẩm Bình",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 1,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18736": {
+    "name": "Cẩm Hưng",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18739": {
+    "name": "Cẩm Duệ",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 5,
+    "scanned_files": 2,
+    "best_evidence": "plan",
+    "rows": 69,
+    "unread_clauses": [
+      "3. Thành lập thôn Mỹ Sơn trên cơ sở sắp xếp thôn Mỹ Sơn với một phần diện tích, dân số thôn Mỹ Trung (tổ liên gia số 1.2.3.8). Số lượng cử tri đại diện Kết quả lấy ý kiến hộ gia đình Số cử Tên thôn sắp Tổng tri đại Số cử Số cử STT xếp số hộ diện Tỷ lệ tri đại Tỷ lệ tri Tỷ lệ gia tham (%) diện (%) không (%) đình gia lấy đồng ý đồng ý ý kiến 1 Thôn Mỹ Sơn 244 232 95,08% 232 100% 0 0% Tổ liên gia 2 1,2,3,8 thôn 122 120 94,69% 89 74,4% 27 24,8% Mỹ Trung Tổng 366 352 96,17% 321 91,20% 27 7.8%",
+      "4. Thành lập thôn Mỹ Lâm trên cơ sở sắp xếp thôn Mỹ Lâm với phần còn lại thôn Mỹ Trung (tổ liên gia số 4,5,6,7). Số lượng cử tri đại diện Kết quả lấy ý kiến hộ gia đình Số cử tri Tên thôn sắp Tổng Số cử Số cử STT đại diện xếp số hộ Tỷ lệ tri đại Tỷ lệ tri Tỷ lệ tham gia (%) diện (%) không (%) gia lấy ý đình đồng ý đồng ý kiến 1 Thôn Mỹ Lâm 321 100% 321 100% 0 0% Tổ 4,5,6,7 thôn 2 146 128 87,3% 114 91.9% 13 10,1% Mỹ Trung Tổng 467 449 74,7% 432 96,2% 13 2,8%",
+      "3. Thành lập thôn Mỹ Sơn trên cơ sở sắp xếp thôn Mỹ Sơn với một phần diện tích, dân số thôn Mỹ Trung (tổ liên gia số 1.2.3.8). Số lượng cử tri đại diện Kết quả lấy ý kiến hộ gia đình Số cử Tên thôn sắp Tổng tri đại Số cử Số cử STT xếp số hộ diện Tỷ lệ tri đại Tỷ lệ tri Tỷ lệ gia tham (%) diện (%) không (%) đình gia lấy đồng ý đồng ý ý kiến 1 Thôn Mỹ Sơn 244 232 95,08% 232 100% 0 0% Tổ liên gia 2 1,2,3,8 thôn 122 120 94,69% 89 74,4% 27 24,8% Mỹ Trung Tổng 366 352 96,17% 321 91,20% 27 7.8%",
+      "4. Thành lập thôn Mỹ Lâm trên cơ sở sắp xếp thôn Mỹ Lâm với phần còn lại thôn Mỹ Trung (tổ liên gia số 4,5,6,7). Số lượng cử tri đại diện Kết quả lấy ý kiến hộ gia đình Số cử tri Tên thôn sắp Tổng Số cử Số cử STT đại diện xếp số hộ Tỷ lệ tri đại Tỷ lệ tri Tỷ lệ tham gia (%) diện (%) không (%) gia lấy ý đình đồng ý đồng ý kiến 1 Thôn Mỹ Lâm 321 100% 321 100% 0 0% Tổ 4,5,6,7 thôn 2 146 128 87,3% 114 91.9% 13 10,1% Mỹ Trung Tổng 467 449 74,7% 432 96,2% 13 2,8%",
+      "3. Thành lập thôn Mỹ Sơn trên cơ sở sắp xếp thôn Mỹ Sơn với một phần diện tích, dân số thôn Mỹ Trung (tổ liên gia số 1.2.3.8). Số lượng cử tri đại diện Kết quả lấy ý kiến hộ gia đình Số cử Tên thôn sắp Tổng tri đại Số cử Số cử STT xếp số hộ diện Tỷ lệ tri đại Tỷ lệ tri Tỷ lệ gia tham (%) diện (%) không (%) đình gia lấy đồng ý đồng ý ý kiến 1 Thôn Mỹ Sơn 244 232 95,08% 232 100% 0 0% Tổ liên gia 2 1,2,3,8 thôn 122 120 94,69% 89 74,4% 27 24,8% Mỹ Trung Tổng 366 352 96,17% 321 91,20% 27 7.8%",
+      "4. Thành lập thôn Mỹ Lâm trên cơ sở sắp xếp thôn Mỹ Lâm với phần còn lại thôn Mỹ Trung (tổ liên gia số 4,5,6,7). Số lượng cử tri đại diện Kết quả lấy ý kiến hộ gia đình Số cử tri Tên thôn sắp Tổng Số cử Số cử STT đại diện xếp số hộ Tỷ lệ tri đại Tỷ lệ tri Tỷ lệ tham gia (%) diện (%) không (%) gia lấy ý đình đồng ý đồng ý kiến 1 Thôn Mỹ Lâm 321 100% 321 100% 0 0% Tổ 4,5,6,7 thôn 2 146 128 87,3% 114 91.9% 13 10,1% Mỹ Trung Tổng 467 449 74,7% 432 96,2% 13 2,8%"
+    ]
+  },
+  "18742": {
+    "name": "Cẩm Trung",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18748": {
+    "name": "Cẩm Lạc",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18754": {
+    "name": "Sông Trí",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18766": {
+    "name": "Kỳ Xuân",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18775": {
+    "name": "Kỳ Anh",
+    "platform": "unknown",
+    "documents": 7,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 7,
+    "unread_clauses": [
+      "3.1. Giữ nguyên thôn Phú Tân với quy mô 572 hộ gia đình với 1885 nhân khẩu; Lý do: quy mô dân số đông, diện tích tự nhiên rộng, mang đậm các nét phong tục, truyền thống văn hóa đặc thù khó hòa nhập cơ học.",
+      "3.2. Sắp xếp thôn Phú Long (674 hộ/2.347 khẩu) với thôn Phú Sơn (182 hộ /634 khẩu) thành thôn Phú Long, sau sắp xếp thôn có quy mô 856 hộ gia đình với 2.981 nhân khẩu; Lý do: năm 2008 thôn Phú Sơn được tách ra từ thôn Phú Long. Nhà văn hoá đặt tại thôn Phú Long.",
+      "3.6. Sắp xếp thôn Tân Giang (298 hộ/1.188 nhân khẩu) với thôn Tân Phan (227 hộ/726 nhân khẩu) và 11 hộ gia đình với 39 khẩu của thôn Tân Khê, thành thôn Kỳ Giang, sau sắp xếp thôn có quy mô 537 hộ gia đình với 1.953 nhân khẩu; Lý do: Thôn Tân Phan được tách ra từ thôn Tân Giang, trước đây 2 thôn này thuộc HTX Tân Giang. Nhà văn hoá đặt tại thôn Tân Giang.",
+      "3.7. Sắp xếp thôn Tân Thắng (292 hộ/995 nhân khẩu, đồng thời điều chỉnh địa giới hành chính của các hộ gia đình trước đây đấu giá đất ở vùng Đồng Quan thuộc thôn Minh Tiến, xã Kỳ Tiến củ về thôn Tân Thắng) với thôn Tân Đình (185 hộ/652 nhân khẩu) và phần lớn còn lại thôn Tân Khê (290 hộ/1.006 nhân khẩu) thành thôn Tân Thắng, sau sắp xếp thôn có quy mô 767 hộ gia đình với 2653 nhân khẩu; Lý do: Các thôn này trước đây thuộc HTX Tân Thắng, sau tách ra thành lập các thôn. Nhà văn hoá đặt tại thôn Tân Đình.",
+      "3.8. Sắp xếp thôn Tân Phong (385 hộ/1.173 nhân khẩu) với thôn Tân Thành (267 hộ/828 nhân khẩu) thành thôn Tân Phong, sau sắp xếp thôn có quy mô 652 hộ gia đình với 2.001 nhân khẩu; Lý do: Hai thôn này trước đây thuộc HTX Tân Phong, có địa giới liền kề, có đất sản xuất và tập tục sinh hoạt đồng nhất. Nhà văn hoá đặt tại thôn Tân Phong.",
+      "3.11. Sắp xếp thôn Hồ Vân Giang (221 hộ/714 nhân khẩu) với thôn Yên Sơn (234 hộ/781 nhân khẩu) thành thôn Hồ Nam Sơn, sau sắp xếp thôn có quy mô 455 hộ gia đình với 1.495 nhân khẩu; Lý do: Các thôn này được tách ra từ làng Nam Sơn cũ, có phong tục tập quán và địa giới hành chính liền kề, nhân dân sống xung quanh chân núi hương. Nhà văn hoá đặt tại thôn Hồ Vân Giang.",
+      "3.12. Sắp xếp thôn Đồng Trụ Đông (264 hộ/915 nhân khẩu) với thôn Đồng Trụ Tây (284 hộ/868 nhân khẩu) thành thôn Đồng Trụ, sau sắp xếp thôn có quy mô 548 hộ gia đình với 1.783 nhân khẩu; Lý do: hai thôn Đồng Trụ Tây và Đồng Trụ Đông trước tách ra từ thôn Đồng Trụ trước đây, có 31 hộ dân thôn Yên Sơn sinh sống và sản xuất xen kẽ với nhân dân thôn Đồng Trụ. Nhà văn hoá đặt tại thôn Đồng Trụ Tây.",
+      "3.13. Sắp xếp thôn Kim Nam Tiến (305 hộ/1056 nhân khẩu) với thôn Bình Lợi (250 hộ/790 nhân khẩu) thành thôn Quyết Tiến, sau sắp xếp thôn có quy mô 555 hộ gia đình với 1846 nhân khẩu; Lý do: Hai thôn này trước đây thuộc HTX Quyết Tiến, sau tách ra thành lập các thôn, có vị trí địa lý liền kề, chung đất sản xuất và phong tục tập quán. Nhà văn hoá đặt tại thôn Kim Nam Tiến",
+      "3.14. Sắp xếp thôn Sơn Thịnh (324 hộ/1162 nhân khẩu) với thôn Hồ Hải (267 hộ/935 nhân khẩu) và 20 hộ gia đình, 74 nhân khẩu của thôn Hưng Phú (vùng Chợ Phủ) thành thôn Tứ Yên, sau sắp xếp thôn có quy mô 611 hộ gia đình với 2171 nhân khẩu; Lý do: Các thôn này trước đây thuộc làng Tứ Yên, dân cư sống quây quần, chung phong tục tập quán đến sản xuất. Nhà văn hoá đặt tại thôn Sơn Thịnh.",
+      "3.15. Sắp xếp thôn Hoàng Diệu (272 hộ/970 nhân khẩu) và số còn lại của thôn Hưng Phú (284 hộ/1.043 nhân khẩu) với thành thôn Kỳ Tiến, sau sắp xếp thôn có quy mô 556 hộ gia đình với 2.073 nhân khẩu; Lý do: Hai thôn liền kề nhau, một số hộ của thôn Hưng Phú điều chỉnh về thôn khác để đảm bảo thuận tiện cho các hộ dân trong sinh hoạt. Nhà văn hoá tạm thời đặt tại thôn Hoàng Diệu, trong tương lai quy hoạch nhà văn hoá tại khu vực chợ Trâu.",
+      "3.16. Sắp xếp thôn Minh Tiến (300 hộ/1085 nhân khẩu) với thôn Tân An (120 hộ/453 nhân khẩu) và 17 hộ gia đình với 60 nhân khẩu vùng Đồng Trèng của thôn Hưng Phú thành thôn Tân Tiến sau sắp xếp thôn có quy mô 437 hộ gia đình với 1598 nhân khẩu; Lý do: Hai thôn Tân An, Minh Tiến có vị trí giáp ranh, liền kề, điều chỉnh cụm dân cư Đồng Trèng của thôn Hưng Phú hiện nay đang sinh sống liền kề với các hộ dân thôn Minh Tiến, sau khi thực hiện sắp xếp xong thôn, tiến hành xây dựng trục đường từ thôn Tân An đi Minh Tiến. Nhà văn hoá đặt tại thôn Minh Tiến."
+    ]
+  },
+  "18781": {
+    "name": "Hải Ninh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18787": {
+    "name": "Kỳ Văn",
+    "platform": "unknown",
+    "documents": 6,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "- Thành lập 02 thôn mới trên cơ sở sắp xếp nguyên trạng từ 02 thôn liền kề;",
+      "- Thành lập 09 thôn mới trên cơ sở sắp xếp, tổ chức lại các thôn nguyên trạng với 01 phần của các thôn liền kề. b) Giữ ổn định 01 thôn, không tiến hành sắp xếp, không thực hiện thay đổi tên (thôn Nam Xuân có yếu tố đặc thù đã được phê duyệt theo Quyết định số 1508/QĐ-UBND ngày 09/6/2026 của UBND tỉnh) c) Sau khi hoàn thành sắp xếp, toàn xã có 12; giảm 08 thôn so với hiện nay (tỷ lệ giảm 40%). Quy mô số hộ gia đình của 12 thôn mới như sau: STT Tên gọi mới của thôn sau sắp xếp Được sắp xếp từ các thôn cũ số hộ/khẩu Quy mô số hộ gia đình của thôn mới sau sắp xếp Số hộ Số nhân khẩu Thôn Văn Thanh Thôn Thanh Sơn Sáp nhập toàn bộ 298 hộ/998 nhân khẩu 1.787 Thôn Sa Xá Sáp nhập toàn bộ 221 hộ/789 nhân khẩu Thôn Văn Mỹ Thôn Hòa Hợp Sáp nhập toàn bộ 289 hộ/1.022 nhân khẩu 1.794 Thôn Nam Mỹ Lợi Sáp nhập toàn bộ 211 hộ/772 nhân khẩu Thôn Đồng Văn Thôn Đại Đồng Sáp nhập toàn bộ 279 hộ/1.019 nhân khẩu 1.399 Thôn Văn Lạc sáp nhập 112 hộ/380 nhân khẩu (Gồm 4 tổ liên gia số 9: 29 hộ, 10: 30 hộ, 11: 35 hộ, 14: 18 hộ) Thôn Văn Lạc Thôn Văn Lạc Sáp nhập phần còn lại 256 hộ/965 nhân khẩu (Sau khi chuyển 112 hộ về thôn Đồng Văn và 11 hộ về thôn Văn Sơn) 1.677 Thôn Liên Sơn Sáp nhập một phần 187 hộ/712 nhân khẩu (các hộ ở phía Bắc tuyến đường từ nhà ông Bảy đến nhà ông Công) Thôn Văn Sơn Thôn Mỹ Liên Sáp nhập toàn bộ 325 hộ/1.180 nhân khẩu 1.661 Thôn Liên Sơn Sáp nhập một phần 127 hộ/445 nhân khẩu (Các hộ ở phía Nam tuyến đường từ nhà ông Bảy đến nhà ông Công) Văn Lạc 11 hộ/36khẩu của thôn Văn Lạc (thuộc Tổ liên gia số 7) Thôn Tây Xuân Thôn Bắc Xuân Sáp nhập toàn bộ 125 hộ/452 nhân khẩu 1.260 Thôn Tây Xuân Sáp nhập một phần 227 hộ/844 nhân khẩu (phần còn lại sau khi đã sáp nhập một phần vào thôn Hồng Xuân) Thôn Hồng Xuân Thôn Hồng Xuân Sáp nhập toàn bộ 272 hộ/833 nhân khẩu 1.100 Thôn Tây Xuân Sáp nhập một phần 80 hộ/267 nhân khẩu (Gồm 5 tổ liên gia số 3: 10 hộ, số 4: 12 hộ, số 5: 12 hộ , số 6: 17 hộ, số 7: 29 hộ) Thôn Trường Xuân Thôn Trường Xuân Sáp nhập toàn bộ 321hộ/948 nhân khẩu 1.051 Thôn Trung Xuân Sáp nhập 29 hộ/103 nhân khẩu (Gồm tổ liên gia ông Nguyễn Thanh Bình: 14 hộ, ông Nguyễn Ngọc Điệp: 11 hộ và 1 phần tổ ông Nguyễn Đình Ngôn: 4 hộ) Thôn Trung Xuân Thôn Minh Xuân Sáp nhập toàn bộ 185 hộ/718 nhân khẩu 1.596 Thôn Trung Xuân Sáp nhập phần còn lại 243hộ/878 nhân khẩu (sau khi chuyển 29 hộ về Trường Xuân) Thôn Xuân Sơn Thôn Đông Xuân Sáp nhập toàn bộ 304 hộ/1.162nhân khẩu 1.718 Thôn Nam Sơn Sáp nhập toàn bộ 142hộ/521 nhân khẩu Thôn Liên Sơn Sáp nhập 9 hộ/35 nhân khẩu (thuộc tổ liên gia số 9- Trại Cố Liêu) Thôn Đất Đỏ Thôn Trung Sơn Sáp nhập toàn bộ 223 hộ/780 nhân khẩu 1.620 Thôn Đất Đỏ Sáp nhập toàn bộ 159 hộ/557 nhân khẩu Thôn Bắc Sơn Sáp nhập toàn bộ 81 hộ/283 nhân khẩu Thôn Nam Xuân Giữ nguyên hiện trạng do có yếu tố đặc thù theo Quyết định số 1508/QĐ-UBND ngày 09/6/2026 của UBND tỉnh 1.097 Tổng 5.015 17.782"
+    ]
+  },
+  "18790": {
+    "name": "Kỳ Khang",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18814": {
+    "name": "Kỳ Hoa",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18823": {
+    "name": "Vũng Áng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18832": {
+    "name": "Hoành Sơn",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18838": {
+    "name": "Kỳ Lạc",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "18844": {
+    "name": "Kỳ Thượng",
+    "platform": "unknown",
+    "documents": 8,
+    "files": 5,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 15,
+    "unread_clauses": [
+      "1. Sắp xếp, tổ chức lại 1.823 thôn, tổ dân phố (gồm 1.719 thôn, tổ dân phố chưa đạt tiêu chuẩn quy mô và 104 thôn, tổ dân phố liền kề) để thành lập mới 749 thôn, tổ dân phố mới. Cụ thể:",
+      "- Thành lập 476 thôn, tổ dân phố mới trên cơ sở sắp xếp nguyên trạng từ 02 thôn, tổ dân phố liền kề;",
+      "- Thành lập 121 thôn, tổ dân phố mới trên cơ sở sắp xếp nguyên trạng từ 03 thôn, tổ dân phố liền kề;",
+      "- Thành lập 51 thôn, tổ dân phố mới trên cơ sở sắp xếp nguyên trạng từ 04 thôn, tổ dân phố liền kề trở lên;",
+      "- Thành lập 101 thôn, tổ dân phố mới trên cơ sở sắp xếp, tổ chức chức lại các thôn, tổ dân phố nguyên trạng với 01 phần của các thôn, tổ dân phố liên kề."
+    ]
+  }
+}

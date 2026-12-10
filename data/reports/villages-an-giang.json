@@ -1,0 +1,1048 @@
+{
+  "30292": {
+    "name": "Bình Đức",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30301": {
+    "name": "Mỹ Thới",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30307": {
+    "name": "Long Xuyên",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30313": {
+    "name": "Mỹ Hòa Hưng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30316": {
+    "name": "Châu Đốc",
+    "platform": "unknown",
+    "documents": 5,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30325": {
+    "name": "Vĩnh Tế",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 13,
+    "unread_clauses": [
+      "(8) Giữ nguyên 06 khóm hiện có đạt tiêu chuẩn theo quy định, gồm: Khóm Vĩnh Đông, khóm Vĩnh Đông 1, khóm Vĩnh Phước, khóm Vĩnh Phước 1, khóm Mỹ Phú và Khóm Vĩnh Tây 2 (đổi tên thành khóm Vĩnh Tây 1)."
+    ]
+  },
+  "30337": {
+    "name": "An Phú",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30341": {
+    "name": "Khánh Bình",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30346": {
+    "name": "Nhơn Hội",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30352": {
+    "name": "Phú Hữu",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30367": {
+    "name": "Vĩnh Hậu",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30376": {
+    "name": "Tân Châu",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30377": {
+    "name": "Long Phú",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30385": {
+    "name": "Vĩnh Xương",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30388": {
+    "name": "Tân An",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30403": {
+    "name": "Châu Phong",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30406": {
+    "name": "Phú Tân",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30409": {
+    "name": "Chợ Vàm",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30421": {
+    "name": "Phú Lâm",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30430": {
+    "name": "Hòa Lạc",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30436": {
+    "name": "Phú An",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30445": {
+    "name": "Bình Thạnh Đông",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30463": {
+    "name": "Châu Phú",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30469": {
+    "name": "Mỹ Đức",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30478": {
+    "name": "Vĩnh Thạnh Trung",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30481": {
+    "name": "Thạnh Mỹ Tây",
+    "platform": "unknown",
+    "documents": 8,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30487": {
+    "name": "Bình Mỹ",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30502": {
+    "name": "Thới Sơn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30505": {
+    "name": "Chi Lăng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30520": {
+    "name": "Tịnh Biên",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30526": {
+    "name": "An Cư",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30538": {
+    "name": "Núi Cấm",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30544": {
+    "name": "Tri Tôn",
+    "platform": "unknown",
+    "documents": 8,
+    "files": 11,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "2. Thành lập Tổ bầu cử a) Chậm nhất 10 ngày trước ngày tổ chức cuộc họp cộng đồng dân cư để bầu Trưởng ấp (chậm nhất ngày 25/11/2026), Chủ tịch Ủy ban nhân dân xã ban hành quyết định thành lập Tổ bầu cử sau khi thống nhất với Ban Thường trực Ủy ban Mặt trận Tổ quốc Việt Nam xã. b) Tổ bầu cử gồm: Đại diện Ban Công tác Mặt trận ở ấp làm Tổ trưởng; các thành viên là đại diện các tổ chức chính trị - xã hội và đại diện hộ gia đình ở ấp. Người ứng cử Trưởng ấp không tham gia Tổ bầu cử. c) Các quyết định tổ chức bầu Trưởng ấp và thành lập Tổ bầu cử phải được thông báo đến Nhân dân ở ấp, niêm yết tại nhà văn hóa, nhà sinh hoạt cộng đồng và thông báo trên hệ thống truyền thanh hoặc bằng hình thức phù hợp với điều kiện của địa phương chậm nhất 07 ngày trước ngày bầu (chậm nhất ngày 28/11/2026).",
+      "1. Sáp nhập ấp An Lộc vào ấp Cây Me Ấp An Lộc mới sau khi sắp xếp, sáp nhập có diện tích tự nhiên 681 ha (trên cơ sở nhập toàn bộ diện tích tự nhiên 158 ha của ấp An Lộc và 523 ha của ấp Cây Me) và quy mô số hộ gia đình là 834 hộ (trên cơ sở nhập toàn bộ 404 hộ của An Lộc với 430 hộ của ấp Cây Me) và 20 Tổ An ninh nhân dân. - Tên gọi mới: Ấp An Lộc.",
+      "2. Giữ nguyên các ấp có quy mô số hộ gia đình (dưới 400) nhưng có áp dụng yếu tố đặc thù 1.2.1.Giữ nguyên ấp Bằng Rò: Đây là ấp có điều kiện kinh tế xã hội đặc biệt khó khăn thuộc vùng dân tộc thiểu số và miền núi . - Tên gọi: Ấp Bằng Rò",
+      "1.2.2. Giữ nguyên ấp Rò Leng: Đây là ấp có điều kiện kinh tế xã hội đặc biệt khó khăn thuộc vùng dân tộc thiểu số và miền núi (hiện còn 06 hộ đang nhập hệ thống dữ liệu dân cư).",
+      "2. Thành lập Tổ bầu cử a) Chậm nhất 10 ngày trước ngày tổ chức cuộc họp cộng đồng dân cư để bầu Trưởng ấp (chậm nhất ngày 25/11/2026), Chủ tịch Ủy ban nhân dân xã ban hành quyết định thành lập Tổ bầu cử sau khi thống nhất với Ban Thường trực Ủy ban Mặt trận Tổ quốc Việt Nam xã. b) Tổ bầu cử gồm: Đại diện Ban Công tác Mặt trận ở ấp làm Tổ trưởng; các thành viên là đại diện các tổ chức chính trị - xã hội và đại diện hộ gia đình ở ấp. Người ứng cử Trưởng ấp không tham gia Tổ bầu cử. c) Các quyết định tổ chức bầu Trưởng ấp và thành lập Tổ bầu cử phải được thông báo đến Nhân dân ở ấp, niêm yết tại nhà văn hóa, nhà sinh hoạt cộng đồng và thông báo trên hệ thống truyền thanh hoặc bằng hình thức phù hợp với điều kiện của địa phương chậm nhất 07 ngày trước ngày bầu (chậm nhất ngày 28/11/2026)."
+    ]
+  },
+  "30547": {
+    "name": "Ba Chúc",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30568": {
+    "name": "Vĩnh Gia",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30577": {
+    "name": "Ô Lâm",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30580": {
+    "name": "Cô Tô",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30589": {
+    "name": "An Châu",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30595": {
+    "name": "Cần Đăng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30604": {
+    "name": "Vĩnh An",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30607": {
+    "name": "Bình Hòa",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30619": {
+    "name": "Vĩnh Hanh",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30628": {
+    "name": "Chợ Mới",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30631": {
+    "name": "Long Điền",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30643": {
+    "name": "Cù Lao Giêng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30658": {
+    "name": "Nhơn Mỹ",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30664": {
+    "name": "Long Kiến",
+    "platform": "unknown",
+    "documents": 4,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30673": {
+    "name": "Hội An",
+    "platform": "unknown",
+    "documents": 10,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30682": {
+    "name": "Thoại Sơn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30685": {
+    "name": "Phú Hòa",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30688": {
+    "name": "Óc Eo",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30691": {
+    "name": "Tây Phú",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30697": {
+    "name": "Vĩnh Trạch",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30709": {
+    "name": "Định Mỹ",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30742": {
+    "name": "Rạch Giá",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 4,
+    "scanned_files": 4,
+    "best_evidence": "resolution_ocr",
+    "rows": 4,
+    "unread_clauses": [
+      "- Sắp xếp toàn bộ khu phố 1 và khu phố 3 (VJ Lợi cð), thành khu phế Vĩnh Lợi Ì;",
+      "- Sắp xếp toàn bộ khu phố 1 và khu phố 3 (Rạch sSởi cỡ), thành khu phố Rạch Sỏi 1;",
+      "- Sắp xếp toàn bộ khu phố 2 và khu phố 4 (4n Bình cØ), thành khu phố An Bình 2;",
+      "- Sắp xếp toàn bộ khu phố 1 và khu phố 2 (Vữnh Thanh Vân cỡ), thành khu phố Vĩnh Thanh Vân 2.",
+      "- Sắp xếp toàn bộ khu phố 1 và khu phố 3 (4z Hòa cỡ), thành khu phố Rạch Giá; __ - Sắp xếp toàn bộ khu phố 3 và khu phố 4 (Viu}» Thanh Vân cð), thành khu phô Vĩnh Thanh Vân l1;",
+      "- Sắp xếp toàn bộ khu phố 2 và khu phố 4 (Vữaj Bảo cñ), thành khu phố Vĩnh Bảo 2. (kèm theo Phụ lục 1)"
+    ]
+  },
+  "30760": {
+    "name": "Vĩnh Thông",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30766": {
+    "name": "Tô Châu",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30769": {
+    "name": "Hà Tiên",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30781": {
+    "name": "Tiên Hải",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30787": {
+    "name": "Kiên Lương",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30790": {
+    "name": "Hòa Điền",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30793": {
+    "name": "Vĩnh Điều",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30796": {
+    "name": "Giang Thành",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30811": {
+    "name": "Sơn Hải",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30814": {
+    "name": "Hòn Nghệ",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30817": {
+    "name": "Hòn Đất",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30823": {
+    "name": "Bình Sơn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30826": {
+    "name": "Bình Giang",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30835": {
+    "name": "Sơn Kiên",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30838": {
+    "name": "Mỹ Thuận",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30850": {
+    "name": "Tân Hiệp",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30856": {
+    "name": "Tân Hội",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30874": {
+    "name": "Thạnh Đông",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30880": {
+    "name": "Châu Thành",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "plan",
+    "rows": 22,
+    "unread_clauses": []
+  },
+  "30886": {
+    "name": "Thạnh Lộc",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 2,
+    "scanned_files": 2,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30898": {
+    "name": "Bình An",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30904": {
+    "name": "Giồng Riềng",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30910": {
+    "name": "Thạnh Hưng",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30928": {
+    "name": "Ngọc Chúc",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30934": {
+    "name": "Hòa Hưng",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30943": {
+    "name": "Long Thạnh",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30949": {
+    "name": "Hòa Thuận",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30952": {
+    "name": "Gò Quao",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30958": {
+    "name": "Định Hòa",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 1,
+    "best_evidence": "resolution_ocr",
+    "rows": 2,
+    "unread_clauses": [
+      "1. Sáp nhập ấp Thới Bình và ấp Khương Bình thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Khương Bình",
+      "2. Sáp nhập ấp Xuân Đông và áp Thu Đông thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Thu Đông",
+      "3. Sáp nhập áp Hòa An và ấp Hiệp An thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Hiệp An",
+      "4. Sáp nhập ấp Phước Tiền và ấp Phước An thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Phước An",
+      "5. Sáp nhập ấp Thạnh Hòa 3 và ấp Hòa Thành thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Hòa Thành S Tổng số hộ: 740 hộ.",
+      "6. Sáp nhập ấp Hòa Út và ấp Hòa Ấn thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Hòa Út",
+      "7. Sáp nhập ấp Hòa Thiện và áp Hòa Mỹ thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Hòa Mỹ",
+      "9. Sáp nhập ấp Hòa Xuân và áp Hòa Thanh thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Hòa Thanh"
+    ]
+  },
+  "30970": {
+    "name": "Vĩnh Hòa Hưng",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30982": {
+    "name": "Vĩnh Tuy",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30985": {
+    "name": "An Biên",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "30988": {
+    "name": "Tây Yên",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31006": {
+    "name": "Đông Thái",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31012": {
+    "name": "Vĩnh Hòa",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31018": {
+    "name": "An Minh",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31024": {
+    "name": "Đông Hòa",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31027": {
+    "name": "U Minh Thượng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31031": {
+    "name": "Tân Thạnh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31036": {
+    "name": "Đông Hưng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31042": {
+    "name": "Vân Khánh",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "plan",
+    "rows": 10,
+    "unread_clauses": []
+  },
+  "31051": {
+    "name": "Vĩnh Phong",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 1,
+    "best_evidence": "resolution_ocr",
+    "rows": 6,
+    "unread_clauses": []
+  },
+  "31064": {
+    "name": "Vĩnh Bình",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31069": {
+    "name": "Vĩnh Thuận",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31078": {
+    "name": "Phú Quốc",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31105": {
+    "name": "Thổ Châu",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31108": {
+    "name": "Kiên Hải",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 3,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Sáp nhập ấp III vào ấp II Ấp III hiện có 119 hộ dân, có 03 tổ nhân dân tự quản, là ấp có quy mô hộ dân thấp nhất trên địa bàn đặc khu Kiên Hải. Trong khi đó, ấp II hiện có 534 hộ dân, 12 tổ nhân dân tự quản, có địa bàn tiếp giáp và thuận lợi trong việc tổ chức sắp xếp, sáp nhập theo quy định."
+    ]
+  }
+}

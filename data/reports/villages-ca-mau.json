@@ -1,0 +1,655 @@
+{
+  "31825": {
+    "name": "Bạc Liêu",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31834": {
+    "name": "Vĩnh Trạch",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31840": {
+    "name": "Hiệp Thành",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31843": {
+    "name": "Hồng Dân",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31849": {
+    "name": "Ninh Quới",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31858": {
+    "name": "Vĩnh Lộc",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31864": {
+    "name": "Ninh Thạnh Lợi",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31867": {
+    "name": "Phước Long",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31876": {
+    "name": "Vĩnh Phước",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31882": {
+    "name": "Vĩnh Thanh",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31885": {
+    "name": "Phong Hiệp",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31891": {
+    "name": "Hòa Bình",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31894": {
+    "name": "Châu Thới",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31900": {
+    "name": "Vĩnh Lợi",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31906": {
+    "name": "Hưng Hội",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 15,
+    "unread_clauses": [
+      "Sắp xếp toàn bộ dân số, diện tích ấp Vườn Cò, Ngọc Được | Ngọc Được"
+    ]
+  },
+  "31918": {
+    "name": "Vĩnh Mỹ",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31927": {
+    "name": "Vĩnh Hậu",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31942": {
+    "name": "Giá Rai",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31951": {
+    "name": "Láng Tròn",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31957": {
+    "name": "Phong Thạnh",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31972": {
+    "name": "Gành Hào",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31975": {
+    "name": "Đông Hải",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31985": {
+    "name": "Long Điền",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31988": {
+    "name": "An Trạch",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "31993": {
+    "name": "Định Thành",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32002": {
+    "name": "An Xuyên",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32014": {
+    "name": "Lý Văn Lâm",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32025": {
+    "name": "Tân Thành",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32041": {
+    "name": "Hòa Thành",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32044": {
+    "name": "Nguyễn Phích",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32047": {
+    "name": "U Minh",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32059": {
+    "name": "Khánh An",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32062": {
+    "name": "Khánh Lâm",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32065": {
+    "name": "Thới Bình",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32069": {
+    "name": "Biển Bạch",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32071": {
+    "name": "Trí Phải",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32083": {
+    "name": "Tân Lộc",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32092": {
+    "name": "Hồ Thị Kỷ",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32095": {
+    "name": "Trần Văn Thời",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32098": {
+    "name": "Sông Đốc",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32104": {
+    "name": "Đá Bạc",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32110": {
+    "name": "Khánh Bình",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32119": {
+    "name": "Khánh Hưng",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32128": {
+    "name": "Cái Nước",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32134": {
+    "name": "Lương Thế Trân",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32137": {
+    "name": "Tân Hưng",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32140": {
+    "name": "Hưng Mỹ",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32152": {
+    "name": "Đầm Dơi",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32155": {
+    "name": "Tạ An Khương",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32161": {
+    "name": "Trần Phán",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32167": {
+    "name": "Tân Thuận",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32182": {
+    "name": "Quách Phẩm",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Thành lập ấp Bào Hầm trên cơ sở sắp xếp toàn bộ diện tích, dân số ấp Bào Hầm, ấp Ngã Oác thuộc xã Quách Phẩm, trụ sở đặt tại ấp Ngã Oác (hiện nay) a) Kết quả lấy phiếu: Số lượng cử tri đại diện hộ Kết quả lấy ý kiến gia đình Tổng số Số cử tri Số cử Số cử cử tri đại diện tri đại tri đại STT Ấp đại diện hộ gia diện hộ diện hộ hộ gia đình Tỷ lệ Tỷ lệ gia Tỷ lệ gia đình tham gia đình đình trên địa lấy ý không đồng ý bàn kiến đồng ý 1 ấp Bào Hầm 269 195 72,49 195 72,49 00 00 2 ấp Ngã Oác 256 209 81,64 206 80,46 03 1,17 Tổng 525 404 76,95 401 76,38 03 0,57 b) Các ý kiến khác (nếu có): Không",
+      "2. Thành lập ấp Xóm Mới trên cơ sở sắp xếp toàn bộ diện tích, dân số ấp Xóm Mới, ấp Khai Hoang Vàm thuộc xã Quách Phẩm, trụ sở đặt tại ấp Xóm Mới (hiện nay) a) Kết quả lấy phiếu: Số lượng cử tri đại diện hộ STT Ấp Kết quả lấy ý kiến gia đình Tổng số Số cử tri Số cử Số cử cử tri đại diện tri đại tri đại đại diện hộ gia diện hộ diện hộ hộ gia đình Tỷ lệ Tỷ lệ gia Tỷ lệ gia đình tham gia đình đình trên địa lấy ý không đồng ý bàn kiến đồng ý 1 ấp Xóm Mới 377 267 70,82 267 70,82 00 00 2 ấp Khai Hoang Vàm 268 190 70,89 190 70,89 00 00 Tổng 645 457 70,85 457 70,85 00 00 b) Các ý kiến khác (nếu có): Không",
+      "3. Thành lập ấp Bà Hính trên cơ sở sắp xếp toàn bộ diện tích, dân số ấp Bà Hính, ấp Lung Trường, một phần ấp Lung Vinh với 4.200 m2, 14 hộ, 60 khẩu thuộc xã Quách Phẩm, trụ sở đặt tại ấp Bà Hính (hiện nay) a) Kết quả lấy phiếu: Số lượng cử tri đại diện hộ Kết quả lấy ý kiến gia đình Tổng số Số cử tri Số cử Số cử cử tri đại diện tri đại tri đại STT Ấp đại diện hộ gia diện hộ Tỷ lệ diện hộ hộ gia đình Tỷ lệ gia Tỷ lệ (%) gia đình tham gia đình đình trên địa lấy ý không đồng ý bàn kiến đồng ý 1 ấp Bà Hính 216 172 79,62 172 79,62 00 00 2 ấp Lung Trường 373 331 88,73 327 87,66 4 1,07 3 ấp Lung Vinh 14 10 71,42 10 71,42 0 0 Tổng 603 513 85,07 509 84,41 4 0,66 b) Các ý kiến khác (nếu có): Không",
+      "4. Thành lập ấp Khai Hoang trên cơ sở sắp xếp toàn bộ diện tích, dân số ấp Cầu Ván, ấp Khai Hoang thuộc xã Quách Phẩm, trụ sở đặt tại ấp Khai Hoang (hiện nay) a) Kết quả lấy phiếu: Số lượng cử tri đại diện hộ Kết quả lấy ý kiến gia đình Tổng số Số cử tri Số cử Số cử cử tri đại diện tri đại tri đại STT Ấp đại diện hộ gia diện hộ diện hộ hộ gia đình Tỷ lệ Tỷ lệ gia Tỷ lệ gia đình tham gia đình đình trên địa lấy ý không đồng ý bàn kiến đồng ý 1 ấp Cầu Ván 268 191 71,26 189 70,52 02 0,74 2 ấp Khai Hoang 262 241 91,98 241 91,98 00 0 Tổng 530 432 81,50 430 81,13 02 0,37 b) Các ý kiến khác (nếu có): Không",
+      "5. Thành lập ấp Kinh Chuối trên cơ sở sắp xếp 3,41 km2 diện tích, 303 hộ, 1.480 khẩu ấp Lung Vinh, toàn bộ diện tích tự nhiên, dân số ấp Kinh Chuối thuộc xã Quách Phẩm, trụ sở đặt tại ấp Lung Vinh (hiện nay) a) Kết quả lấy phiếu: Số lượng cử tri đại diện hộ Kết quả lấy ý kiến gia đình Tổng số Số cử tri Số cử Số cử cử tri đại diện tri đại tri đại STT Ấp đại diện hộ gia diện hộ diện hộ hộ gia đình Tỷ lệ Tỷ lệ gia Tỷ lệ gia đình tham gia đình đình trên địa lấy ý không đồng ý bàn kiến đồng ý 1 ấp Kinh Chuối 325 228 70,15 228 70,15 0 0 2 ấp Lung Vinh 303 227 74,91 216 71,28 11 3,63 Tổng 628 455 72,45 444 70,70 11 1,75 b) Các ý kiến khác (nếu có): Không",
+      "6. Thành lập ấp Xóm Rẫy trên cơ sở sắp xếp toàn bộ diện tích, dân số ấp Xóm Rẫy, ấp Kinh Ngang thuộc xã Quách Phẩm, trụ sở đặt tại ấp Xóm Rẫy (hiện nay) a) Kết quả lấy phiếu: Số lượng cử tri đại diện hộ Kết quả lấy ý kiến gia đình Tổng số Số cử tri Số cử Số cử cử tri đại diện tri đại tri đại STT Ấp đại diện hộ gia diện hộ Tỷ lệ diện hộ Tỷ lệ Tỷ lệ hộ gia đình gia (%) gia (%) (%) đình tham gia đình đình trên địa lấy ý không đồng ý bàn kiến đồng ý 1 ấp Xóm Rẫy 366 265 72,4 265 72,4 0 0 2 ấp Kinh Ngang 243 176 72,42 171 70,31 5 2,05 Tổng 609 441 72,41 436 71,59 5 0,82 b) Các ý kiến khác (nếu có): Không",
+      "7. Thành lập ấp Bến Bào trên cơ sở sắp xếp toàn bộ diện tích, dân số ấp Bến Bào, ấp Cây Kè thuộc xã Quách Phẩm, trụ sở đặt tại ấp Cây Kè (hiện nay) a) Kết quả lấy phiếu: Số lượng cử tri đại diện hộ Kết quả lấy ý kiến gia đình Tổng số Số cử tri Số cử Số cử cử tri đại diện tri đại tri đại STT Ấp đại diện hộ gia diện hộ Tỷ lệ diện hộ Tỷ lệ Tỷ lệ hộ gia đình gia (%) gia (%) (%) đình tham gia đình đình trên địa lấy ý không đồng ý bàn kiến đồng ý 1 ấp Bến Bào 272 204 75 204 75 00 00 2 ấp Cây Kè 362 286 79,01 286 79,01 00 00 Tổng 634 490 77,28 490 77,28 00 00 b) Các ý kiến khác (nếu có): Không",
+      "8. Thành lập ấp Kinh Giữa trên cơ sở sắp xếp toàn bộ diện tích, dân số ấp Kinh Giữa, ấp Nhà Dài thuộc xã Quách Phẩm, trụ sở đặt tại ấp Nhà Dài (hiện nay) a) Kết quả lấy phiếu: Số lượng cử tri đại diện hộ Kết quả lấy ý kiến gia đình Tổng số Số cử tri Số cử Số cử cử tri đại diện tri đại tri đại STT Ấp đại diện hộ gia diện hộ diện hộ hộ gia đình Tỷ lệ Tỷ lệ gia Tỷ lệ gia đình tham gia đình đình trên địa lấy ý không đồng ý bàn kiến đồng ý 1 ấp Kinh Giữa 277 211 76,2 211 76,2 00 00 2 ấp Nhà Dài 328 252 76,82 249 75,91 03 0,9 Tổng 605 463 76,52 460 76,03 03 0,49 b) Các ý kiến khác (nếu có): Không * Tổng hợp chung kết quả lấy ý kiến Nhân dân đối với Đề án sắp xếp, tổ chức lại các ấp trên địa bàn xã Quách Phẩm (sắp xếp 16 ấp để thành lập 08 ấp) Tổng số cử tri đại diện hộ gia đình trên địa bàn 16 ấp: 4.779 cử tri; số cử tri tham gia lấy ý kiến: 3.655 cử tri, chiếm tỷ lệ 76,48% so với tổng số cử tri; số đồng ý: 3,627 cử tri, chiếm tỷ lệ 99,23% so với tổng số cử tri tham gia lấy ý kiến, chiếm tỷ lệ 75,89% so với tổng số cử tri trên địa bàn 16 ấp; số không đồng ý: 28 cử tri, chiếm tỷ lệ 0,76% so với số cử tri tham gia lấy ý kiến, chiếm 0,58% so với tổng số cử tri trên địa bàn 16 ấp. * Các ý kiến khác: Qua triển khai, hầu hết cử tri thống nhất rất cao với chủ trương sắp xếp, tổ chức lại 16 ấp trên địa bàn xã. Tuy nhiên, bên cạnh đó có 28 cử tri băn khoăn về đặt tên ấp mới sau sắp xếp, tổ chức lại 16 ấp trên địa bàn xã cụ thể các ấp sau: Ấp Ngã Oác có 03 ý kiến, ấp Lung Trường 04 ý kiến, ấp Cầu Ván 02 ý kiến, ấp Lung Vinh 11 ý kiến, ấp Kinh Ngang 05 ý kiến, ấp Nhà Dài 03 ý kiến tất cả ý kiến cử tri không thống nhất thay đổi tên gọi ấp sau sắp xếp muốn giữ lại tên gọi ấp hiện tại. Trên đây là Báo cáo tổng hợp kết quả lấy ý kiến Nhân dân về Đề án sắp xếp, tổ chức lại các ấp trên địa bàn xã; Ủy ban nhân dân xã cáo Hội đồng nhân dân xã./. Nơi nhận: TM. ỦY BAN NHÂN DÂN xã; Huỳnh Việt Hùng",
+      "5.1. Giữ nguyên diện tích và dân số của 3 ấp a) Quy mô b) Vị trí địa lý: c) Nhà văn hoá ấp: 01 d) Số lượng người hoạt động không chuyên trách và cán bộ hội, đoàn thể của ấp Cái Keo: 09 người. đ) Địa điểm sinh hoạt cộng đồng: Nhà văn hóa ấp Cái Keo a) Quy mô b) Vị trí địa lý: c) Nhà văn hoá ấp: 01 d) Số lượng người hoạt động không chuyên trách và cán bộ hội, đoàn thể của ấp Xóm Dừa: 09 người. đ) Địa điểm sinh hoạt cộng đồng: Nhà văn hóa ấp Xóm Dừa a) Quy mô Diện tích tự nhiên: 4,49 km2 Tổng số hộ dân: 449 hộ Tổng số nhân khẩu: 2.047 người b) Vị trí địa lý: c) Nhà văn hoá ấp: 01 d) Số lượng người hoạt động không chuyên trách và cán bộ hội, đoàn thể của ấp Nhà Cũ: 09 người. đ) Địa điểm sinh hoạt cộng đồng: Nhà văn hóa Nhà Cũ",
+      "5.2. Sắp xếp sáp nhập 16 ấp thành 8 ấp cụ thể sau:"
+    ]
+  },
+  "32185": {
+    "name": "Thanh Tùng",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32188": {
+    "name": "Tân Tiến",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32191": {
+    "name": "Năm Căn",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32201": {
+    "name": "Đất Mới",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32206": {
+    "name": "Tam Giang",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32212": {
+    "name": "Cái Đôi Vàm",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32214": {
+    "name": "Phú Mỹ",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32218": {
+    "name": "Phú Tân",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32227": {
+    "name": "Nguyễn Việt Khái",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32236": {
+    "name": "Tân Ân",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32244": {
+    "name": "Phan Ngọc Hiển",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "32248": {
+    "name": "Đất Mũi",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  }
+}

@@ -1,0 +1,769 @@
+{
+  "03646": {
+    "name": "Tô Hiệu",
+    "platform": null,
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03664": {
+    "name": "Chiềng An",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03670": {
+    "name": "Chiềng Cơi",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03679": {
+    "name": "Chiềng Sinh",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03688": {
+    "name": "Mường Chiên",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03694": {
+    "name": "Mường Giôn",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03703": {
+    "name": "Quỳnh Nhai",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 30,
+    "scanned_files": 5,
+    "best_evidence": "resolution",
+    "rows": 1,
+    "unread_clauses": [
+      "1. Sắp xếp, tổ chức lại 30 bản, tiểu khu thành 14 bản, tiểu khu (có phụ lục số I kèm theo).",
+      "3. Giữ nguyên hiện trạng 10 bản, tiểu khu (có phụ lục số III kèm theo)."
+    ]
+  },
+  "03712": {
+    "name": "Mường Sại",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03721": {
+    "name": "Thuận Châu",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 17,
+    "scanned_files": 7,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03724": {
+    "name": "Bình Thuận",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03727": {
+    "name": "Mường É",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 15,
+    "scanned_files": 11,
+    "best_evidence": "resolution_ocr",
+    "rows": 32,
+    "unread_clauses": []
+  },
+  "03754": {
+    "name": "Chiềng La",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03757": {
+    "name": "Mường Khiêng",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03760": {
+    "name": "Mường Bám",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03763": {
+    "name": "Long Hẹ",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03781": {
+    "name": "Co Mạ",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03784": {
+    "name": "Nậm Lầu",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03799": {
+    "name": "Muổi Nọi",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03808": {
+    "name": "Mường La",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 30,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03814": {
+    "name": "Chiềng Lao",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03820": {
+    "name": "Ngọc Chiến",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 4,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03847": {
+    "name": "Mường Bú",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03850": {
+    "name": "Chiềng Hoa",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03856": {
+    "name": "Bắc Yên",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03862": {
+    "name": "Xím Vàng",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 2,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03868": {
+    "name": "Tà Xùa",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03871": {
+    "name": "Pắc Ngà",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03880": {
+    "name": "Tạ Khoa",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03892": {
+    "name": "Chiềng Sại",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03901": {
+    "name": "Suối Tọ",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03907": {
+    "name": "Mường Cơi",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03910": {
+    "name": "Phù Yên",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03922": {
+    "name": "Gia Phù",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03943": {
+    "name": "Mường Bang",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03958": {
+    "name": "Tường Hạ",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 9,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "3. Thành lập nhóm trẻ, lớp mẫu giáo độc lập",
+      "3. Thành lập nhóm trẻ, lớp mẫu giáo độc lập"
+    ]
+  },
+  "03961": {
+    "name": "Kim Bon",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03970": {
+    "name": "Tân Phong",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03979": {
+    "name": "Mộc Sơn",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03980": {
+    "name": "Mộc Châu",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03982": {
+    "name": "Thảo Nguyên",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03985": {
+    "name": "Chiềng Sơn",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03997": {
+    "name": "Tân Yên",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04000": {
+    "name": "Đoàn Kết",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04006": {
+    "name": "Song Khủa",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04018": {
+    "name": "Tô Múa",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04033": {
+    "name": "Vân Sơn",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04045": {
+    "name": "Lóng Sập",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 15,
+    "scanned_files": 7,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "- Thành lập đội bóng chuyền, bóng đá tham gia giải đấu."
+    ]
+  },
+  "04048": {
+    "name": "Vân Hồ",
+    "platform": null,
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04057": {
+    "name": "Xuân Nha",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04075": {
+    "name": "Yên Châu",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 15,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 35,
+    "unread_clauses": [
+      "2. Tồn tại, hạn chế và nguyên nhân a) Tồn tại, hạn chế Một số kiến nghị của cử tri tuy đã được chỉ đạo giải quyết và trả lời, nhưng chưa thể xử lý triệt để ngay, phải đề nghị cơ quan chức năng phối hợp giải quyết và xin hỗ trợ nguồn lực từ cấp trên, nhất là các nội dung liên quan đến lĩnh vực đầu tư xây dựng, nâng cấp, sửa chữa về giao thông, thủy lợi, ...do khả năng cân đối ngân sách của xã không đảm bảo. Có 15/50 nội dung kiến nghị chiếm 30%, ý kiến cần nguồn vốn. chưa rõ lộ trình, thời gian cụ thể. quyền và lợi ích chính đáng của người dân như: kiến nghị của cử tri về việc chi trả tiền công tiêu hủy gia súc thuộc diện bắt buộc phải tiêu hủy do bị bệnh dịch tả lợn Châu Phi, khi thực hiện tiêu hủy các hộ dân đã ứng trước để thanh toán tiền công thực hiện. Tuy nhiên đến nay chưa được thanh toán (02 hộ tại bản Sốp Sạng); kiến nghị cửa cử tri bản Mé (xã Chiềng khoi cũ) về việc gia đình trước đây có thỏa thuận đổi đất 5% của xã lấy đất trong sổ đỏ của gia đình để làm đường đi chung vào khu canh tác của tập thể tạo điều kiện thuận lợi cho việc đi lại sản xuất của cộng đồng. Tuy nhiên đến nay nhiều năm gia đình chưa được cấp giấy chứng nhận quyền sử dụng đối với diện tích trên. b) Nguyên nhân Các ý kiến, kiến nghị của cử tri liên quan đến đầu tư xây dựng, nâng cấp, sửa chữa các công trình giao thông, thủy lợi... đòi hỏi phải có nguồn vốn đầu tư lớn, trong khi khả năng ngân sách xã có hạn, đồng thời cần có thời gian và lộ trình thực hiện nên trong một thời gian ngắn, không thể giải quyết đáp ứng nguyện vọng của cử tri ngay được.",
+      "(1) Thành lập bản Nhôm trên cơ sở sắp nhập bản Nhôm và bản Chủm.",
+      "(2) Thành lập bản Chai trên cơ sở sắp nhập bản Chai và bản Hượn.",
+      "(10) Thành lập Tiểu khu 03/02 trên cơ sở sáp nhập Tiểu khu 1 và Tiểu khu 3.",
+      "(11) Thành lập tiểu khu Mường Vạt trên cơ sở sáp nhập Tiểu khu 6, tiểu khu Mường Vạt và tiểu khu Nà Và.",
+      "(12) Thành lập Tiểu khu 02/9 trên cơ sở sáp nhập Tiểu khu 2, tiểu khu 4 và tiểu khu Huổi Hẹ.",
+      "(13) Thành lập Tiểu khu 19/5 trên cơ sở sáp nhập Tiểu khu 5, tiểu khu Bắt Đông và tiểu khu Mương Khóng.",
+      "b) Giữ nguyên 08 bản trên địa bàn xã, gồm:"
+    ]
+  },
+  "04078": {
+    "name": "Chiềng Hặc",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04087": {
+    "name": "Yên Sơn",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04096": {
+    "name": "Lóng Phiêng",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04099": {
+    "name": "Phiêng Khoài",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 20,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04105": {
+    "name": "Mai Sơn",
+    "platform": "vnpt",
+    "documents": 8,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04108": {
+    "name": "Chiềng Sung",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 26,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 16,
+    "unread_clauses": []
+  },
+  "04117": {
+    "name": "Mường Chanh",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04123": {
+    "name": "Chiềng Mung",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04132": {
+    "name": "Chiềng Mai",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04136": {
+    "name": "Tà Hộc",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04144": {
+    "name": "Phiêng Cằm",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04159": {
+    "name": "Phiêng Pằn",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04168": {
+    "name": "Sông Mã",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04171": {
+    "name": "Bó Sinh",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04183": {
+    "name": "Mường Lầm",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04186": {
+    "name": "Nậm Ty",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 30,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04195": {
+    "name": "Chiềng Sơ",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04204": {
+    "name": "Chiềng Khoong",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 30,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04210": {
+    "name": "Huổi Một",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04219": {
+    "name": "Mường Hung",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04222": {
+    "name": "Chiềng Khương",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04228": {
+    "name": "Púng Bánh",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04231": {
+    "name": "Sốp Cộp",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04240": {
+    "name": "Mường Lèo",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "04246": {
+    "name": "Mường Lạn",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  }
+}

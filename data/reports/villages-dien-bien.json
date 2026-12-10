@@ -1,0 +1,463 @@
+{
+  "03127": {
+    "name": "Điện Biên Phủ",
+    "platform": "unknown",
+    "documents": 8,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03151": {
+    "name": "Mường Lay",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03158": {
+    "name": "Sín Thầu",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03160": {
+    "name": "Mường Nhé",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03162": {
+    "name": "Nậm Kè",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03163": {
+    "name": "Mường Toong",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03164": {
+    "name": "Quảng Lâm",
+    "platform": null,
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03166": {
+    "name": "Mường Chà",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03169": {
+    "name": "Nà Hỳ",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03172": {
+    "name": "Na Sang",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03175": {
+    "name": "Chà Tở",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03176": {
+    "name": "Nà Bủng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03181": {
+    "name": "Mường Tùng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03193": {
+    "name": "Pa Ham",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03194": {
+    "name": "Nậm Nèn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03199": {
+    "name": "Si Pa Phìn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03202": {
+    "name": "Mường Pồn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03203": {
+    "name": "Na Son",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03208": {
+    "name": "Xa Dung",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03214": {
+    "name": "Mường Luân",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03217": {
+    "name": "Tủa Chùa",
+    "platform": "unknown",
+    "documents": 12,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Sắp xếp tổ dân phố Đoàn Kết với tổ dân phố Thành Công để thành lập thôn mới thôn mới có tên gọi thôn Đoàn Kết. quy mô số hộ gia đình theo tiêu chuẩn quy định.",
+      "2. Sắp xếp tổ dân phố Đồng Tâm với tổ dân phố Thống Nhất để thành lập thôn mới, thôn mới có tên gọi thôn Đồng Tâm. 174,67% quy mô số hộ gia đình theo tiêu chuẩn quy định.",
+      "3. Sắp xếp tổ dân phố Thắng Lợi 1 với tổ dân phố Thắng Lợi 2 để thành lập thôn mới, thôn mới có tên gọi thôn Thắng Lợi. 160% quy mô số hộ gia đình theo tiêu chuẩn quy định.",
+      "4. Sắp xếp Bản Bó với Bản Bó Én để thành lập bản mới, bản mới có tên gọi bản Bó. số hộ gia đình theo tiêu chuẩn quy định.",
+      "5. Sắp xếp bản Nong Tóng, bản Pá Tong và 77 hộ 301 nhận khẩu của bản Nà Tòng để thành lập bản mới, bản mới có tên gọi bản Nà Tòng. 181,3% quy mô số hộ gia đình theo tiêu chuẩn quy định.",
+      "8. Sắp xếp Bản Phai Tung với Bản Tiên Phong để thành lập bản mới, bản mới có tên gọi bản Phai Tung. 134% quy mô số hộ gia đình theo tiêu chuẩn quy định.",
+      "11. Sắp xếp thôn Huổi Lếch với thôn Đông Phi để thành lập thôn mới, thôn mới có tên gọi thôn Đông Phi. 85,33% quy mô số hộ gia đình theo tiêu chuẩn quy định.",
+      "12. Sắp xếp thôn Súng Ún với thôn Kể Cải để thành lập thôn mới, thôn mới có tên gọi thôn Kể Cải. 74,67% quy mô số hộ gia đình theo tiêu chuẩn quy định.",
+      "13. Sắp xếp thôn Từ Ngài I với thôn Từ Ngài II để thành lập thôn mới, thôn mới có tên gọi thôn Từ Ngài. 115,33% quy mô số hộ gia đình theo tiêu chuẩn quy định.",
+      "14. Sáp nhập 8 hộ, 41 nhân khẩu cụm dân cư Nả Mắn của bản Nà Tòng và thôn Phiêng Bung để thành lập thôn mới, thôn mới có tên gọi thôn Phiêng Bung. bảo 96,66% quy mô số hộ gia đình theo tiêu chuẩn quy định."
+    ]
+  },
+  "03220": {
+    "name": "Tủa Thàng",
+    "platform": null,
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03226": {
+    "name": "Sín Chải",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03241": {
+    "name": "Sính Phình",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03244": {
+    "name": "Sáng Nhè",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03253": {
+    "name": "Tuần Giáo",
+    "platform": null,
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03256": {
+    "name": "Mường Ảng",
+    "platform": "unknown",
+    "documents": 7,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03260": {
+    "name": "Pú Nhung",
+    "platform": null,
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03268": {
+    "name": "Mường Mùn",
+    "platform": null,
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03283": {
+    "name": "Chiềng Sinh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03295": {
+    "name": "Quài Tở",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03301": {
+    "name": "Búng Lao",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03313": {
+    "name": "Mường Lạn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03316": {
+    "name": "Nà Tấu",
+    "platform": null,
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03325": {
+    "name": "Mường Phăng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03328": {
+    "name": "Thanh Nưa",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03334": {
+    "name": "Mường Thanh",
+    "platform": null,
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03349": {
+    "name": "Thanh Yên",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03352": {
+    "name": "Thanh An",
+    "platform": "unknown",
+    "documents": 3,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03356": {
+    "name": "Sam Mứn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03358": {
+    "name": "Núa Ngam",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03368": {
+    "name": "Mường Nhà",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03370": {
+    "name": "Pu Nhi",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03382": {
+    "name": "Phình Giàng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "03385": {
+    "name": "Tìa Dình",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  }
+}

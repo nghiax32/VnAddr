@@ -1,0 +1,957 @@
+{
+  "20194": {
+    "name": "Hải Vân",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20197": {
+    "name": "Liên Chiểu",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20200": {
+    "name": "Hòa Khánh",
+    "platform": "unknown",
+    "documents": 8,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20209": {
+    "name": "Thanh Khê",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 1,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Tổ chức lại tổ dân phố trên địa bàn phường Thanh Khê có 80 tô dân phó, trong đó có 03 tổ dân phó có yếu tố đặc thù quy mô dưới 450 hộ gia đình."
+    ]
+  },
+  "20242": {
+    "name": "Hải Châu",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20257": {
+    "name": "Hòa Cường",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20260": {
+    "name": "Cẩm Lệ",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20263": {
+    "name": "Sơn Trà",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20275": {
+    "name": "An Hải",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20285": {
+    "name": "Ngũ Hành Sơn",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20305": {
+    "name": "An Khê",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20308": {
+    "name": "Bà Nà",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20314": {
+    "name": "Hòa Xuân",
+    "platform": "unknown",
+    "documents": 7,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "a) Giữ nguyên các tổ dân phố đủ tiêu chuẩn theo quy định của Trung ương về quy mô số hộ gia đình: Tên TDP giữ Quy mô số hộ gia STT Tên gọi Tổ dân phố mới nguyên đình của TDP 1 TDP số 77 600 Tổ dân phố Thanh Lương 3 2 TDP số 78 487 Tổ dân phố Thanh Lương 1 3 TDP số 82 450 Tổ dân phố Diên Hồng 4 TDP 88 721 Tổ dân phố Trung Lương 11 5 Đông Hòa 722 Tổ dân phố Đông Hòa 6 Giáng Đông 459 Tổ dân phố Giáng Đông 7 Cồn Mong 456 Tổ dân phố Cồn Mong 8 Quá Giáng 1 465 Tổ dân phố Quá Giáng 1 9 Quá Giáng 2 485 Tổ dân phố Quá Giáng 2 10 Giáng Nam 1 455 Tổ dân phố Giáng Nam 1 11 Giáng Nam 2 464 Tổ dân phố Giáng Nam 2",
+      "b) Sáp nhập thôn/tổ dân phố để thành lập thôn/tổ dân phố mới: Quy mô Tên ST Tên TDP trước số hộ Phương án sắp xếp thôn/TDP T khi sắp xếp gia đình sau khi của TDP trước sắp xếp khi sắp xếp 1 TDP số 1 142 2 TDP số 2 117 Tổ dân phố Sáp nhập Tổ 1,2,3,4: 519 hộ 3 TDP số 3 135 Liêm Lạc 4 TDP số 4 125 5 TDP số 5 112 Tổ dân phố 6 TDP số 6 125 Sáp nhập Tổ 5, 6, 7: 458 hộ Cổ Mân 1 7 TDP số 7 221 8 TDP số18 105 Sáp nhập Tổ 18, 19, và một 9 TDP số19 106 phần Tổ 21, 22 thuộc KDC 4 và Tổ 9 thuộc KDC 5: 484 hộ. Tổ dân phố 10 TDP số21 19 Ranh giới từ Phạm Hữu Nghi- Cổ Mân 2 11 TDP số22 96 Văn Tiến Dũng-Hoàng Châu 12 TDP số 9 158 Ký 13 TDP số 8 156 14 TDP số20 84 Sáp nhập Tổ 23, 24, 25, 26 thuộc KDC số 9 và một phần TDP số21 51 Tổ 21, 22, Tổ 20 thuộc KDC TDP số22 57 Tổ dân phố 4; Tổ 8 thuộc KDC số 5: 765 15 TDP số23 94 Tùng Lâm hộ; Ranh giới từ Phạm Hữu 16 TDP số24 64 Nghi-Văn Tiến Dũng-Trương 17 TDP số25 119 Minh Ký 18 TDP số26 140 19 TDP số27 151 20 TDP số28 80 Sáp nhập Tổ 27, 28, 29, 30: Tổ dân phố 21 TDP số29 132 535 hộ Lỗ Giáng 4 22 TDP số30 172 23 TDP số 10 137 24 TDP số 11 108 QL1A-Lương Khắc Ninh-Đô Tổ dân phố 25 TDP số 12 105 Đốc Lân-Nguyễn Văn Tấn; Nhơn Hòa 26 TDP số 14 59 502 hộ 1 27 TDP số 13 93 Phạm Hùng-Nguyễn Văn Tấn Tổ dân phố 28 TDP số 15 132 29 TDP số 16 145 Xuân; 469 hộ 2 30 TDP số 17 192 31 TDP số31 116 32 TDP số32 118 Sáp nhập Tổ 31, 32, 33, 34: Tổ dân phố 33 TDP số33 93 468 hộ Lỗ Giáng 6 34 TDP số34 141 35 TDP số35 130 Sáp nhập Tổ 35, 36, 37: 539 Tổ dân phố 36 TDP số36 146 hộ Lỗ Giáng 3 37 TDP số37 263 38 TDP số 38 95 Tổ dân phố 39 TDP số 39 104 Sáp nhập 38, 39, 40, 41: 528 Cẩm Nam 40 TDP số40 101 hộ; 528 hộ 41 TDP số 41 228 42 TDP số52 80 43 TDP số53 141 Sáp nhập Tổ 52, 53, 54, 55, Tổ dân phố 44 TDP số54 97"
+    ]
+  },
+  "20320": {
+    "name": "Hòa Vang",
+    "platform": "unknown",
+    "documents": 34,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20332": {
+    "name": "Hòa Tiến",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "a) Giữ nguyên các thôn đủ tiêu chuẩn theo quy định của Trung ương về quy mô số hộ gia đình: Tên thôn trước sắp Tên thôn sau sắp Quy mô số hộ gia Số TT xếp xếp đình của thôn 1 Thôn Hương Lam Thôn Hương Lam 511 2 Thôn 5 Thôn Đồng Nghệ 580 3 Thôn La Bông Thôn La Bông 794 4 Thôn Cẩm Nê Thôn Cẩm Nê 640 5 Thôn Lệ Sơn Bắc Thôn Lệ Sơn Bắc 668 6 Thôn Lệ Sơn Nam Thôn Lệ Sơn Nam 541",
+      "b) Sáp nhập thôn để thành lập thôn mới: Quy mô số hộ gia Quy mô số hộ Tên thôn Số đình của Phương án Tên thôn sau gia đình của trước khi TT thôn sắp xếp khi sắp xếp thôn sau khi sắp xếp trước khi sắp xếp sắp xếp Phú Sơn Nam Phú Sơn 1 Sáp nhập (Sáp nhập 1/2 thôn một phần Phú Sơn 1 Phú Sơn 1 Tổ 1 (43 617 vào thôn Nam hộ), một 168 Phú Sơn phần Tổ 2 Nam (38 hộ), Tổ 6 (49 hộ), Tổ 7 (38 hộ) Sáp nhập 2 Phú Sơn 2 480 1/2 thôn Phú Sơn 677 Phú Sơn 1 vào thôn Phú Sơn 2 Phú Sơn 1 (Sáp nhập một phần Tổ 1 (19 hộ), một phần Tổ 2 197 (21 hộ), Tổ 3 (73 hộ), Tổ 4 (45 hộ), Tổ 5 (39 hộ) 3 Phú Sơn 3 348 Phú Sơn Sáp nhập 733 Phú Sơn Bắc Tây 4 La Châu 364 Sáp nhập La Châu 671 Gò Hà 307 5 La Châu Bắc Sáp nhập An Trạch 659 Bắc An 97 An Trạch 487 6 Lệ Sơn 2 446 Sáp nhập Lệ Sơn 713 Nam Sơn 267 7 Dương Sơn 395 Sáp nhập Một phần toàn bộ thôn Yến thôn Dương Nê 1 gồm Sơn với 1 Dương Sơn 496 một phần 101 phần Tổ 1 (58 thôn Yến hộ) và một Nê 1 phần Tổ 2 (43 hộ) 8 Tách một Yến Nê Yến Nê 1 658 phần Tổ 1 647 Đông (58 hộ) và một phần Tổ 2 (43 hộ) để nhập vào thôn Dương Sơn 9 Thạch Bồ 196 Yến Nê Sáp nhập 815 Tây Yến Nê 2 619 c) Không sắp xếp thôn có yếu tố đặc thù: Không"
+    ]
+  },
+  "20333": {
+    "name": "Hoàng Sa",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20335": {
+    "name": "Bàn Thạch",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20341": {
+    "name": "Tam Kỳ",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20350": {
+    "name": "Hương Trà",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20356": {
+    "name": "Quảng Phú",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20364": {
+    "name": "Chiên Đàn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20380": {
+    "name": "Tây Hồ",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20392": {
+    "name": "Phú Ninh",
+    "platform": "unknown",
+    "documents": 10,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20401": {
+    "name": "Hội An Tây",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20410": {
+    "name": "Hội An",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20413": {
+    "name": "Hội An Đông",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20434": {
+    "name": "Tân Hiệp",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20443": {
+    "name": "Hùng Sơn",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 2,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20455": {
+    "name": "Tây Giang",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20458": {
+    "name": "Avương",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20467": {
+    "name": "Đông Giang",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20476": {
+    "name": "Sông Kôn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20485": {
+    "name": "Sông Vàng",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20494": {
+    "name": "Bến Hiên",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20500": {
+    "name": "Đại Lộc",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20506": {
+    "name": "Thượng Đức",
+    "platform": "vnpt",
+    "documents": 4,
+    "files": 3,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20515": {
+    "name": "Hà Nha",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 7,
+    "scanned_files": 2,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20539": {
+    "name": "Vu Gia",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20542": {
+    "name": "Phú Thuận",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20551": {
+    "name": "Điện Bàn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20557": {
+    "name": "Điện Bàn Bắc",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20569": {
+    "name": "Điện Bàn Tây",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20575": {
+    "name": "An Thắng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20579": {
+    "name": "Điện Bàn Đông",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20587": {
+    "name": "Gò Nổi",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20599": {
+    "name": "Nam Phước",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20611": {
+    "name": "Thu Bồn",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20623": {
+    "name": "Duy Xuyên",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20635": {
+    "name": "Duy Nghĩa",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20641": {
+    "name": "Quế Sơn",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20650": {
+    "name": "Xuân Phú",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20656": {
+    "name": "Nông Sơn",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20662": {
+    "name": "Quế Sơn Trung",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": [
+      "1. Sắp xếp, sáp nhập toàn bộ quy mô diện tích và hộ gia đình một số thôn để thành lập các thôn mới: là thôn Phước Xuân với quy mô 572 hộ và diện tích khoảng 942,5 ha. Trung Sơn, với quy mô 738 hộ và diện tích khoảng 1.791,9 ha. thôn Thượng Đức, với quy mô 565 hộ và diện tích khoảng 356,6 ha.",
+      "2. Sắp xếp, sáp nhập toàn bộ quy mô diện tích, hộ gia đình thôn Phú Cường 1 và khoảng 181,5 ha diện tích, 135 hộ gia đình của thôn Phú Cường 2 thành lập thôn mới có tên gọi là thôn Phú Cường với quy mô 487 hộ và khoảng 603,6 ha.",
+      "- Nhập khoảng 72 ha diện tích và 54 hộ gia đình thuộc tổ 5 (Vườn Dâu) của thôn Phú Cường 2 vào thôn Xuân Lư, nâng quy mô thôn Xuân Lư lên 551 hộ và khoảng 269,8 ha.",
+      "- Nhập khoảng 17,8 ha diện tích và 43 hộ gia đình thuộc tổ 4 (Quan Điền) của thôn Phú Cường 2 vào thôn Thạch Khê, nâng quy mô thôn Thạch Khê lên 412 hộ và khoảng 334,1 ha.",
+      "- Nhập khoảng 2,8 ha diện tích và 14 hộ gia đình thuộc tổ 7 thôn An Thành vào thôn Đồng Thành, nâng quy mô thôn Đồng Thành lên 312 hộ và khoảng 230,5 ha.",
+      "- Nhập khoảng 5,3ha diện tích và 14 hộ gia đình thuộc thôn Phước Đức vào thôn Phú Đa, nâng quy mô thôn Phú Đa lên 317 hộ và khoảng 100,9 ha. Thành nhập về thôn Đồng Thành, quy mô thôn An Thành còn lại 348 hộ và khoảng 258,5 ha. thôn Phú Đa, quy mô thôn Phước Đức còn lại 437 hộ và khoảng 186,4 ha."
+    ]
+  },
+  "20669": {
+    "name": "Quế Phước",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20695": {
+    "name": "Thạnh Mỹ",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20698": {
+    "name": "La Êê",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20704": {
+    "name": "La Dêê",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20707": {
+    "name": "Nam Giang",
+    "platform": "vnpt",
+    "documents": 6,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20710": {
+    "name": "Bến Giằng",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20716": {
+    "name": "Đắc Pring",
+    "platform": "vnpt",
+    "documents": 3,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "resolution",
+    "rows": 8,
+    "unread_clauses": []
+  },
+  "20722": {
+    "name": "Khâm Đức",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20728": {
+    "name": "Phước Hiệp",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20734": {
+    "name": "Phước Năng",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20740": {
+    "name": "Phước Chánh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20752": {
+    "name": "Phước Thành",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20767": {
+    "name": "Việt An",
+    "platform": "vnpt",
+    "documents": 5,
+    "files": 7,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20770": {
+    "name": "Phước Trà",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20779": {
+    "name": "Hiệp Đức",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20791": {
+    "name": "Thăng Bình",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20794": {
+    "name": "Thăng An",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20818": {
+    "name": "Đồng Dương",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20827": {
+    "name": "Thăng Phú",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20836": {
+    "name": "Thăng Trường",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20848": {
+    "name": "Thăng Điền",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20854": {
+    "name": "Tiên Phước",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20857": {
+    "name": "Sơn Cẩm Hà",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20875": {
+    "name": "Lãnh Ngọc",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20878": {
+    "name": "Thạnh Bình",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20900": {
+    "name": "Trà My",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20908": {
+    "name": "Trà Liên",
+    "platform": "vnpt",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20920": {
+    "name": "Trà Đốc",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20923": {
+    "name": "Trà Tân",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20929": {
+    "name": "Trà Giáp",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20938": {
+    "name": "Trà Leng",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20941": {
+    "name": "Trà Tập",
+    "platform": "unreachable",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20944": {
+    "name": "Nam Trà My",
+    "platform": "unknown",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20950": {
+    "name": "Trà Linh",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20959": {
+    "name": "Trà Vân",
+    "platform": "unreachable",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20965": {
+    "name": "Núi Thành",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20971": {
+    "name": "Tam Xuân",
+    "platform": "vnpt",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20977": {
+    "name": "Đức Phú",
+    "platform": "unknown",
+    "documents": 1,
+    "files": 1,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20984": {
+    "name": "Tam Anh",
+    "platform": "vnpt",
+    "documents": 2,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "20992": {
+    "name": "Tam Hải",
+    "platform": "unknown",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  },
+  "21004": {
+    "name": "Tam Mỹ",
+    "platform": "unknown",
+    "documents": 5,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
+    "unread_clauses": []
+  }
+}
