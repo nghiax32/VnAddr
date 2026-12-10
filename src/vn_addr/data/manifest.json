@@ -1,5 +1,5 @@
 {
-  "version": "2026.09.20-r3",
+  "version": "2026.09.20-r4",
   "sources": {
     "new_units": "19/2025/QĐ-TTg, with the changes listed in entity_changes",
     "mapping": {
@@ -13,11 +13,12 @@
     "crosswalk rows without an old commune code": 1
   },
   "villages": {
-    "villages": 6216,
-    "mappings": 4748,
+    "villages": 7431,
+    "mappings": 5429,
     "linked_2021_2026": 93,
-    "communes_2026": 104,
-    "rows_2026_left_out": 4504
+    "communes_2026": 139,
+    "rows_2026_left_out": 5467,
+    "rows_2026_former_commune_not_found": 0
   },
   "files": {
     "province_new": {
@@ -65,12 +66,12 @@
       "sha256": "a273a126f5670eeacbebe9882324d768dfeb2b602f3cfc36fd4337a9bcb808ed"
     },
     "village": {
-      "rows": 6216,
-      "sha256": "17cc3e88ab5a42142c6dd0a7a235e838b57cc6bc284e998f7cacc0f489867b05"
+      "rows": 7431,
+      "sha256": "01268ca39cc926a329863eb2c5b14e8bbcccd94ceb684884e83986d01c66780a"
     },
     "village_mapping": {
-      "rows": 4748,
-      "sha256": "7c18819b5af80d74be553c3c1c41789ffdae194f0240b34196f75edfec7083ea"
+      "rows": 5429,
+      "sha256": "35ca160591af2f420d7a9c6c76def202fcad347e932d7886ab5c1127f1eaefa9"
     },
     "commune_lookup": {
       "rows": 33721,

@@ -76,8 +76,9 @@
     "files": 2,
     "scanned_files": 1,
     "best_evidence": "resolution_ocr",
-    "rows": 5,
+    "rows": 3,
     "unread_clauses": [
+      "2. Thành lập tổ dân phố Hòa Trung trên cơ sở nhập toàn bộ tổ dân phố tổ dân phô Kim Hòa với tô dân phố Hòa Trung B.",
       "3. Thành lập tổ dân phó Ngô Thượng trên cơ sở nhập toàn bộ tổ dân phố Ngõ Tân với tô dân phô Thượng. ... #. Thành lập tô dân phố Tiên Ngoại trên cơ sở nhập toàn bộ tô dân phố Yên Nội, tô dân phô Yên Bảo, tổ dân phố Minh Lương Nội và tổ dân phố Trung Liêu.",
       "5. Thành lập tô đân ghố Tín Nhì trên cơ sở nhập toàn bộ tổ dân phố Đọi Tín với tô dân phô Đọi Nhỉ.\"°.. _.",
       "6. Thành lập tỗ dân pRổ Đọi Sơn trên cơ sở nhập toàn bộ tổ dân phố Nhất Hà với tô dân phố Lĩnh Trung. „ 7. Thành lập tô dân phó Châu Sơn trên cơ sở nhập toàn bộ tổ dân phố Câu Tủ, tô dân phố Thọ Câu, tô dân phố Lê Xá và tổ dân phô Trung Thượng."
@@ -109,8 +110,8 @@
     "documents": 2,
     "files": 2,
     "scanned_files": 1,
-    "best_evidence": "other",
-    "rows": 16,
+    "best_evidence": "resolution_ocr",
+    "rows": 24,
     "unread_clauses": []
   },
   "13396": {
@@ -130,11 +131,13 @@
     "files": 2,
     "scanned_files": 2,
     "best_evidence": "resolution_ocr",
-    "rows": 10,
+    "rows": 18,
     "unread_clauses": [
       "1. Đổi tên Tổ dân phó số 1 thành: Tổ dân phố Nhật Tân 1.",
+      "3. Thành lập Tổ dân phố Nhật Tân 3 trên cơ sở sáp nhập toàn bộ Tổ dân phó số 3 với Tô dân phô sô 4.",
       "4. Đổi tên Tổ dân phó số 6 thành: Tổ dân phố Nhật Tân 4.",
-      "8. Đổi tên tổ dân phố Thọ Lão 1 thành: Tổ dân phố Hoàng Tây I."
+      "8. Đổi tên tổ dân phố Thọ Lão 1 thành: Tổ dân phố Hoàng Tây I.",
+      "1. Sắp xếp, tổ chức lại tổ dân phố trên địa bàn phường Kim Thanh, cụ thể là:"
     ]
   },
   "13420": {
@@ -382,9 +385,11 @@
     "documents": 1,
     "files": 3,
     "scanned_files": 1,
-    "best_evidence": "",
-    "rows": 0,
-    "unread_clauses": []
+    "best_evidence": "plan",
+    "rows": 22,
+    "unread_clauses": [
+      "1.7. Sắp xếp toàn bộ tổ dân phố Tây Đại Đê với tổ dân phố Trung Thượng Đại Đê với Đông Đại Đê. Thành tổ dân phố Đại Đê, với tổng số hộ gia đình là 575 hộ; số nhân khẩu là 1891 người."
+    ]
   },
   "13708": {
     "name": "Mỹ Lộc",
@@ -496,7 +501,33 @@
     "scanned_files": 0,
     "best_evidence": "plan",
     "rows": 70,
-    "unread_clauses": []
+    "unread_clauses": [
+      "(1) Sắp xếp toàn bộ thôn Tử Vinh với thôn Thụy Nội thành thôn Thành Công, với tổng số 625 hộ gia đình và 2.491 nhân khẩu.",
+      "(2) Sắp xếp toàn bộ thôn Nhân Nghĩa, thôn Lương Đống và thôn Minh Lương thành thôn Yên Lương, với tổng số 766 hộ gia đình và 2.912 nhân khẩu.",
+      "(3) Sắp xếp toàn bộ thôn An Ngọc và thôn Hoàng Mẫu thành thôn Quyết Thắng, với tổng số 647 hộ gia đình và 2.502 nhân khẩu.",
+      "(4) Sắp xếp toàn bộ xóm Chùa, xóm Hậu, xóm Hạ và thôn Nhân Trạch thành thôn Đông Thắng, với tổng số 935 hộ gia đình và 3.671 nhân khẩu.",
+      "(5) Sắp xếp toàn bộ thôn Tam Quang, thôn Thân Thượng và thôn Dương Hồi thành thôn Nam Thắng, với tổng số 778 hộ gia đình và 2.998 nhân khẩu.",
+      "(6) Sắp xếp toàn bộ thôn Tân Thịnh và thôn Phúc Chỉ thành thôn Yên Thắng, với tổng số 1.016 hộ gia đình và 3.852 nhân khẩu.",
+      "(7) Sắp xếp toàn bộ thôn Phù Đô, thôn Hùng Tâm, thôn Đồng Quang và thôn Đồng Lạc thành thôn Tây Thắng, với tổng số 717 hộ gia đình và 2.530 nhân khẩu.",
+      "(8) Sắp xếp toàn bộ xóm Bắc Sơn, xóm Hoa Lư, xóm Trung Thứ và xóm Cộng Hòa thành thôn Thượng Đồng, với tổng số 841 hộ gia đình và 2.839 nhân khẩu.",
+      "(9) Sắp xếp toàn bộ xóm Kênh Hội, xóm Văn Tiên và thôn Văn Hưng thành thôn Văn Hưng, với tổng số 735 hộ gia đình và 2.554 nhân khẩu.",
+      "(10) Sắp xếp toàn bộ xóm Thượng Thôn, xóm Tân Cầu và xóm Đằng Chương thành thôn Tống Văn Trân, với tổng số 1.017 hộ gia đình và 3.832 nhân khẩu.",
+      "(11) Sắp xếp toàn bộ xóm Quyết Tiến, xóm Đông Thịnh và xóm Tân Hưng thành thôn Cát Đằng, với tổng số 800 hộ gia đình và 2.836 nhân khẩu.",
+      "(12) Sắp xếp toàn bộ xóm Hùng Vương và thôn Tân Trung thành thôn Yên Tiến, với tổng số 668 hộ gia đình và 2.445 nhân khẩu.",
+      "- Sắp xếp toàn bộ thôn Tử Vinh với thôn Thụy Nội thành thôn Thành Công, với tổng số 625 hộ gia đình và 2.491 nhân khẩu.",
+      "- Sắp xếp toàn bộ thôn Nhân Nghĩa, thôn Lương Đống và thôn Minh Lương thành thôn Yên Lương, với tổng số 766 hộ gia đình và 2.912 nhân khẩu.",
+      "- Sắp xếp toàn bộ thôn An Ngọc và thôn Hoàng Mẫu thành thôn Quyết Thắng, với tổng số 647 hộ gia đình và 2.502 nhân khẩu.",
+      "- Sắp xếp toàn bộ xóm Chùa, xóm Hậu, xóm Hạ và thôn Nhân Trạch thành thôn Đông Thắng, với tổng số 935 hộ gia đình và 3.671 nhân khẩu.",
+      "- Sắp xếp toàn bộ thôn Tam Quang, thôn Thân Thượng và thôn Dương Hồi thành thôn Nam Thắng, với tổng số 778 hộ gia đình và 2.998 nhân khẩu.",
+      "- Sắp xếp toàn bộ thôn Tân Thịnh và thôn Phúc Chỉ thành thôn Yên Thắng, với tổng số 1.016 hộ gia đình và 3.852 nhân khẩu.",
+      "- Sắp xếp toàn bộ thôn Phù Đô, thôn Hùng Tâm, thôn Đồng Quang và thôn Đồng Lạc thành thôn Tây Thắng, với tổng số 717 hộ gia đình và 2.530 nhân khẩu.",
+      "- Sắp xếp toàn bộ xóm Bắc Sơn, xóm Hoa Lư, xóm Trung Thứ và xóm Cộng Hòa thành thôn Thượng Đồng, với tổng số 841 hộ gia đình và 2.839 nhân khẩu.",
+      "- Sắp xếp toàn bộ xóm Kênh Hội, xóm Văn Tiên và thôn Văn Hưng thành thôn Văn Hưng, với tổng số 735 hộ gia đình và 2.554 nhân khẩu.",
+      "- Sắp xếp toàn bộ xóm Thượng Thôn, xóm Tân Cầu và xóm Đằng Chương thành thôn Tống Văn Trân, với tổng số 1.017 hộ gia đình và 3.832 nhân khẩu.",
+      "- Sắp xếp toàn bộ xóm Quyết Tiến, xóm Đông Thịnh và xóm Tân Hưng thành thôn Cát Đằng, với tổng số 800 hộ gia đình và 2.836 nhân khẩu.",
+      "- Sắp xếp toàn bộ xóm Hùng Vương và thôn Tân Trung thành thôn Yên Tiến, với tổng số 668 hộ gia đình và 2.445 nhân khẩu.",
+      "- Sắp xếp tổ chức Đảng phải thống nhất, đồng bộ với việc sắp xếp tổ chức chính quyền, Mặt trận Tổ quốc và các tổ chức chính trị - xã hội. 12 thôn mới. b) Mặt trận Tổ quốc và các tổ chức chính trị - xã hội trận tại các thôn mới theo quy định của Điều lệ Mặt trận Tổ quốc Việt Nam. Hội Cựu chiến binh, Đoàn Thanh niên Cộng sản Hồ Chí Minh và các tổ chức hội quần chúng khác thực hiện việc sắp xếp, kiện toàn các chi hội, chi đoàn, tổ chức trực thuộc phù hợp với quy mô và địa bàn của các thôn mới. việc triển khai các nhiệm vụ chính trị, các phong trào thi đua yêu nước và các cuộc vận động tại cộng đồng dân cư. c) Đối với người trực tiếp tham gia hoạt động ở thôn, xóm bố trí các chức danh người trực tiếp tham gia hoạt động ở cộng đồng dân cư gồm:"
+    ]
   },
   "13870": {
     "name": "Yên Cường",
@@ -524,9 +555,13 @@
     "documents": 8,
     "files": 7,
     "scanned_files": 1,
-    "best_evidence": "",
-    "rows": 0,
-    "unread_clauses": []
+    "best_evidence": "plan_ocr",
+    "rows": 3,
+    "unread_clauses": [
+      "(6) Sắp xếp toàn bộ thôn I Nghĩa Trung gồm 352 hộ gia đình, 1.203 nhân khẩu; thôn 2 Nghĩa Trung gồm 183 hộ gia đình, 656 nhân khẩu và “hôn 3 Nghĩa Trung gồm 204 hộ gia đình, 742 nhân khẩu thành thôn Thụ Ích, gồm 739 hộ gia đình, 2.601 nhân khẩu.",
+      "(11) Sắp xếp toàn bộ thôn 6 Nghĩa Thái gồm 272 hộ gia đình, 865 nhân khẩu và fhôn 7 Nghĩa Thái gồm 373 hộ gia đình, 1.222 nhân khâu thành thôn Nhân Hậu, gồm 645 hộ gia đình, 2.087 nhân khẩu.",
+      "(15) Sắp xếp toàn bộ thôn hôn Đắc Thắng Nghĩa Châu gồm 401 hộ gia đình, 1.353 nhân khẩu và fhên Đào Hạ Nghĩa Châu gôm 489 hộ gia đình, 1.534 nhân khẩu thành thôn Đào Khê, gồm 890 hộ gia đình, 2.887 nhân khẩu."
+    ]
   },
   "13894": {
     "name": "Rạng Đông",
@@ -545,7 +580,7 @@
     "files": 3,
     "scanned_files": 0,
     "best_evidence": "resolution",
-    "rows": 89,
+    "rows": 97,
     "unread_clauses": []
   },
   "13918": {
@@ -555,7 +590,7 @@
     "files": 12,
     "scanned_files": 0,
     "best_evidence": "plan",
-    "rows": 36,
+    "rows": 44,
     "unread_clauses": []
   },
   "13927": {
@@ -566,7 +601,10 @@
     "scanned_files": 1,
     "best_evidence": "plan_ocr",
     "rows": 8,
-    "unread_clauses": []
+    "unread_clauses": [
+      "1.2. Sắp xếp toàn bộ Đội 9, Đội 10, Đội II và Đội 12 Nghĩa Hồng thành Thôn 2, với tổng số hộ gia đình là 637 hộ; số nhân khẩu là 1.928 người. Tên gọi dự kiến: Thôn 2 người. 1.3 Sắp xếp toàn bộ Đội 4, Đội 5, Đội 6, Đội 7 và Đội § Nghĩa Hồng thành Thôn 3, với tổng số hộ gia đình là 877 hộ; số nhân khẩu là 2.769 người. Tên gọi dự kiến: Thôn 3 1.4 Sắp xếp toàn bộ Đội 1, Đội 2 và Đội 3 Nghĩa Hồng thành Thôn 4, với tông số hộ gia đình là 854 hộ; số nhân khẩu là 2.806 người. Tên gọi dự kiến: Thôn 4 người. lã Sắp. xếp toàn bộ Đội 1, Đội 2, Đội 6 và Đội 7 Nghĩa Phong thành thôn 5, với tổng số hộ gia đình là 691 hộ; số nhân khẩu là 2.185 người. Tên gọi dự kiến: Thôn 5 người. 1.6 Sắp xếp toàn bộ Đội 8, Đội 9 và Đội 10 Nghĩa Phong thành thôn 06, với tổng số hộ gia đình là 615 hộ; số nhân khẩu là 2.031 người. Tên gọi dự kiến: Thôn 6 người. LN ¿ Sắp. xếp toàn bộ Đội 3, Đội 4, Đội 5 và Đội l1 Nghĩa Phong thành thôn 7, với tổng số hộ gia đình là 727 hộ; số nhân khâu là 2.425 người. Tên gọi dự kiến: Thôn 7 người. 1.8 Sắp xếp toàn bộ Đội 12, Đội 13, Đội 14 và Đội 15 Nghĩa Phong thành thôn 8, với tổng số hộ gia đình là 619 hộ; số nhân khẩu là 1.942 người. Tên gọi dự kiến: Thôn 8 người. 1.9 Sắp. xếp toàn bộ Xóm l1, xóm 2, Xóm 3 và xóm 6 Nghĩa Phú thành thôn 9, với tổng số hộ gia đình là 784 hộ; số nhân khẩu là 2.620 người. Tên gọi dự kiến: Thôn 9 người. 1.10 Sắp xếp toàn bộ Xóm 4, Xóm 5Š và xóm 7 Nghĩa Phú thành thôn 10, với tông số hộ gia đình là 722 hộ; số nhân khẩu là 2.460 người. Tên gọi dự kiến: Thôn 10 người. 1.11 Sắp xếp toàn bộ Xóm 8, xóm 9, Xóm 10 và xóm II Nghĩa Phú thành thôn 11, với tổng số hộ gia đình là 814 hộ; số nhân khẩu là 2.653 người. Tên gọi dự kiến: Thôn 11 người. 1.12 Sắp xếp toàn bộ Xóm 12, Xóm 13, Xóm 14 và Xóm l5 Nghĩa Phú thành thôn 12, với tổng số hộ gia đình là 652 hộ; số nhân khẩu là 2.149 người. Tên gọi dự kiến: Thôn 12 người. ( Có phụ lục kèm theo ])",
+      "1.2. Sắp xếp toàn bộ Đội 9, Đội 10, Đội 11 và Đội 12 Nghĩa Hồng thành Thôn 2, với tổng số hộ gia đình là 637 hộ; số nhân khẩu là 1.928 người. Tên gọi dự kiến: Thôn 2 người. 1.3 Sắp xếp toàn bộ Đội 4, Đội 5, Đội 6, Đội 7 và Đội 8 Nghĩa Hồng thành Thôn 3, với tổng số hộ gia đình là 877 hộ; số nhân khẩu là 2.769 người. Tên gọi dự kiến: Thôn 3 1.4 Sắp xếp toàn bộ Đội 1, Đội 2 và Đội 3 Nghĩa Hồng thành Thôn 4, với tổng số hộ gia đình là 854 hộ; số nhân khẩu là 2.806 người. Tên gọi dự kiến: Thôn 4 người. 1.5 Sắp xếp toàn bộ Đội 1, Đội 2, Đội 6 và Đội 7 Nghĩa Phong thành thôn 5, với tổng số hộ gia đình là 691 hộ; số nhân khẩu là 2.185 người. Tên gọi dự kiến: Thôn 5 người. 1.6 Sắp xếp toàn bộ Đội 8, Đội 9 và Đội 10 Nghĩa Phong thành thôn 06, với tổng số hộ gia đình là 615 hộ; số nhân khẩu là 2.031 người. Tên gọi dự kiến: Thôn 6 người. 1.7 Sắp xếp toàn bộ Đội 3, Đội 4, Đội 5 và Đội 11 Nghĩa Phong thành thôn 7, với tổng số hộ gia đình là 727 hộ; số nhân khẩu là 2.425 người. Tên gọi dự kiến: Thôn 7 người. 1.8 Sắp xếp toàn bộ Đội 12, Đội 13, Đội 14 và Đội 15 Nghĩa Phong thành thôn 8, với tổng số hộ gia đình là 619 hộ; số nhân khẩu là 1.942 người. Tên gọi dự kiến: Thôn 8 người. 1.9 Sắp xếp toàn bộ Xóm 1, xóm 2, Xóm 3 và xóm 6 Nghĩa Phú thành thôn 9, với tổng số hộ gia đình là 784 hộ; số nhân khẩu là 2.620 người. Tên gọi dự kiến: Thôn 9 người. 1.10 Sắp xếp toàn bộ Xóm 4, Xóm 5 và xóm 7 Nghĩa Phú thành thôn 10, với tổng số hộ gia đình là 722 hộ; số nhân khẩu là 2.460 người. Tên gọi dự kiến: Thôn 10 người. 1.11 Sắp xếp toàn bộ Xóm 8, xóm 9, Xóm 10 và xóm 11 Nghĩa Phú thành thôn 11, với tổng số hộ gia đình là 814 hộ; số nhân khẩu là 2.653 người. Tên gọi dự kiến: Thôn 11 người. 1.12 Sắp xếp toàn bộ Xóm 12, Xóm 13, Xóm 14 và Xóm 15 Nghĩa Phú thành thôn 12, với tổng số hộ gia đình là 652 hộ; số nhân khẩu là 2.149 người. Tên gọi dự kiến: Thôn 12 người. ( Có phụ lục kèm theo I)"
+    ]
   },
   "13939": {
     "name": "Quỹ Nhất",
@@ -594,8 +632,8 @@
     "documents": 9,
     "files": 4,
     "scanned_files": 0,
-    "best_evidence": "",
-    "rows": 0,
+    "best_evidence": "plan",
+    "rows": 32,
     "unread_clauses": []
   },
   "13972": {
@@ -647,8 +685,26 @@
     "best_evidence": "",
     "rows": 0,
     "unread_clauses": [
-      "3.2. Giữ nguyên hiện trạng đối với 03 thôn, xóm đã đạt tiêu chuẩn theo quy định; trong đó có 01 thôn giữ nguyên tên gọi, 02 xóm đổi tên theo tên gọi truyền thống, cụ thể: (1) Thôn Phúc Thiện, số hộ gia đình là 425 hộ; số nhân khẩu là 1.597 người. Giữ nguyên hiện trạng và tên gọi “Thôn Phúc Thiện”. (2) Xóm 2, số hộ gia đình là 411 hộ; số nhân khẩu là 1.354 người. Giữ nguyên hiện trạng, đổi tên dự kiến thành “Thôn An Nông”. (3) Xóm 12, số hộ gia đình là 441 hộ; số nhân khẩu là 1.607 người. Giữ nguyên hiện trạng, đổi tên dự kiến thành “Thôn Lạc Chính”.",
-      "1.5. Việc đặt tên thôn, tổ dân phố được thực hiện đồng thời trong quy trình thành lập, sắp xếp, tổ chức lại thôn, tổ dân phố; việc đổi tên thôn, tổ dân phố thực hiện trong trường hợp trùng tên thôn, tổ dân phố trong cùng một đơn vị hành chính cấp xã hoặc theo nguyện vọng của Nhân dân ở thôn, tổ dân phố. Trong quá trình sắp xếp, tổ chức lại thôn, tổ dân phố các địa phương có thể nghiên cứu sử dụng tên của một trong các thôn, tổ dân phố trước khi sắp xếp để hạn chế tác động do phải thay đổi giấy tờ nhân thân, địa chỉ liên lạc của cá nhân và tổ chức; sử dụng tên, địa danh truyền thống của làng, xã cũ trước đây.",
+      "1.1. Sắp xếp, tổ chức lại thôn là nhiệm vụ chính trị trọng tâm, phải đặt dưới sự lãnh đạo trực tiếp, toàn diện của Đảng ủy, Ban Thường vụ Đảng ủy, sự quản lý, điều hành của chính quyền, sự phối hợp chặt chẽ của Mặt trận Tổ quốc, các tổ chức chính trị - xã hội và sự đồng thuận của Nhân dân.",
+      "(1) Sắp xếp thôn Thi Châu A với thôn Thi Châu B, sau sắp xếp tổng số hộ gia đình là 504 hộ; số nhân khẩu là 1.807 người. Tên gọi dự kiến: “Thôn Thi Châu”.",
+      "(2) Sắp xếp toàn bộ thôn Phượng với thôn Quán Chiền, sau sắp xếp tổng số hộ gia đình là 499 hộ; số nhân khẩu là 1.809 người. Tên gọi dự kiến: “Thôn Phượng Chiền”.",
+      "(3) Sắp xếp thôn Chiền A với thôn Chiền B, sau sắp xếp tổng số hộ gia đình là 412 hộ; số nhân khẩu là 1.444 người. Tên gọi dự kiến: “Thôn Chiền”.",
+      "(4) Sắp xếp xóm 1+2 với xóm 3+4, sau sắp xếp tổng số hộ gia đình là 541 hộ; số nhân khẩu là 2.018 người. Tên gọi dự kiến: “Thôn Đông Bái Dương”.",
+      "(5) Sắp xếp xóm 5 Bái Dương với xóm 6+7, sau sắp xếp tổng số hộ gia đình là 523 hộ; số nhân khẩu là 1.860 người. Tên gọi dự kiến: “Thôn Tây Bái Dương”.",
+      "(6) Sắp xếp thôn Tây Đầm với thôn Đông Đầm, sau sắp xếp tổng số hộ gia đình là 403 hộ; số nhân khẩu là 1.400 người. Tên gọi dự kiến: “Thôn Long Đầm”.",
+      "(7) Sắp xếp thôn Xẫy Phan với thôn Cổ Lũng, sau sắp xếp tổng số hộ gia đình là 450 hộ; số nhân khẩu là 1.553 người. Tên gọi dự kiến: “Thôn Cổ Lũng”.",
+      "(8) Sắp xếp thôn Rót với thôn Xứ Trưởng, sau sắp xếp tổng số hộ gia đình là 483 hộ; số nhân khẩu là 1.647 người. Tên gọi dự kiến: “Thôn Xứ Trưởng Rót”.",
+      "(9) Sắp xếp xóm Tây Hành Quần với xóm Đông Hành Quần, sau sắp xếp tổng số hộ gia đình là 549 hộ; số nhân khẩu là 1.766 người. Tên gọi dự kiến: “Thôn Hành Quần”.",
+      "(10) Sắp xếp xóm Tây Cổ Nông với xóm Đông Cổ Nông, sau sắp xếp tổng số hộ gia đình là 556 hộ; số nhân khẩu là 1.871 người. Tên gọi dự kiến: “Thôn Cổ Nông”.",
+      "(11) Sắp xếp xóm Tây Thượng Trên, xóm Tây Thượng Dưới, xóm Đông Thượng Trên và xóm Đông Thượng Dưới, sau sắp xếp tổng số hộ gia đình là 756 hộ; số nhân khẩu là 2.679 người. Tên gọi dự kiến: “Thôn Thượng Nông”.",
+      "(12) Sắp xếp xóm 3 với xóm 4, sau sắp xếp tổng số hộ gia đình là 516 hộ; số nhân khẩu là 1.795 người. Tên gọi dự kiến: “Thôn Thạch Cầu”.",
+      "(13) Sắp xếp xóm 5 với xóm 6, sau sắp xếp tổng số hộ gia đình là 731 hộ; số nhân khẩu là 2.604 người. Tên gọi dự kiến: “Thôn Đông Đồng Quỹ”.",
+      "(14) Sắp xếp xóm 7 với xóm 8, sau sắp xếp tổng số hộ gia đình là 721 hộ; số nhân khẩu là 2.562 người. Tên gọi dự kiến: “Thôn Tây Đồng Quỹ”.",
+      "(15) Sắp xếp xóm 10 với xóm 11, sau sắp xếp tổng số hộ gia đình là 619 hộ; số nhân khẩu là 2.120 người. Tên gọi dự kiến: “Thôn Nam Trực”.",
+      "(16) Sắp xếp thôn Nho Lâm với xóm 9, sau sắp xếp tổng số hộ gia đình là 482 hộ; số nhân khẩu là 1.683 người. Tên gọi dự kiến: “Thôn Đạo Nho”.",
+      "(17) Sắp xếp thôn Cổ Chử với 85 hộ của xóm Bãi Cát cũ, sau sắp xếp tổng số hộ gia đình là 419 hộ; số nhân khẩu là 1.376 người. Tên gọi dự kiến: “Thôn Cổ Chử”.",
+      "(18) Sắp xếp xóm 1 với 135 hộ của xóm Minh Hồng cũ, sau sắp xếp tổng số hộ gia đình là 404 hộ; số nhân khẩu là 1.417 người. Tên gọi dự kiến: “Thôn Hồng Thái”.",
+      "3.2. Giữ nguyên hiện trạng đối với 03 thôn, xóm đã đạt tiêu chuẩn theo quy định; trong đó có 01 thôn giữ nguyên tên gọi, 02 xóm đổi tên theo tên gọi truyền thống, cụ thể:",
       "1. Sáp nhập 02 Thôn a) Thành Thôn mới như sau: - Tên gọi của thôn mới: Thôn Phan Xẫy – Xã Bình Minh thôn mới: 07 người, giảm. 07 người gồm: (01 đồng chí Bí thư chi bộ, 01 Trưởng thôn, 01 Trưởng ban CTMTCS, 01 chi hội trưởng CCB, 01 Bí thư chi đoàn, 01 chi hội trưởng nông dân, 01 chi hội trưởng phụ nữ) b) Đánh giá tác động: thể giảm 05 người. dư sau sáp nhập, tổng số tiền 5.296.800 đồng/ tháng. Gồm (01 đồng chí Bí thư chi bộ: 1.639.000 đồng, 01 Trưởng xóm 1.639.000 đồng, 01 Trưởng ban CTMTCS kiêm nhiệm 596.000 đồng, 01 chi hội trưởng CCB 193.700 đồng, 01 Bí thư chi đoàn 193.700 đồng, 01 chi hội trưởng nông dân 193.700 đồng, 01 chi hội trưởng phụ nữ 193.700 đồng) văn hoá, điện, đường giữ nguyên hiện trang của 02 thôn làng cổ. Nhà văn hóa của thôn Phan mới xây dựng năm 2017 do nhân dân đóng góp nằm ở Trung tâm của thôn Phan, Công trình tín ngưỡng phủ phan thờ mẫu, lẽ hội truyền thống ngày 06/3 âm lịch hàng năm, do nhân dân thôn Phan xây dựng. Nhà văn hóa thôn Xẫy tu sửa nâng cấp năm 2017 từ ngôi đền cũ nằm ở Trung tâm của Thôn Xẫy, công trình tín ngưỡng đền Xẫy lễ hội truyền thống ngày 03/01 tết âm lịch hàng năm, do nhân dân xây dựng. Các công trình văn hóa, tín ngưỡng truyền thống, phong tục tập quán của 2 thôn khác nhau.",
       "2. Sáp nhập 02 xóm. a) Thành xóm mới như sau: - Tên gọi của Xóm mới: Xóm Hồng Cát – xã Bình Minh thôn mới: 07 người, giảm 07 người (01 đồng chí Bí thư chi bộ, 01 Trưởng thôn, 01 Trưởng ban CTMTCS, 01 chi hội trưởng CCB, 01 Bí thư chi đoàn, 01 chi hội trưởng nông dân, 01 chi hội trưởng phụ nữ) b) Đánh giá tác động: thể giảm. 05 người. dư sau sáp nhập, tổng số tiền 3.657.800 đồng/tháng. Gồm (01 đồng chí Bí thư chi bộ: 1.639.000 đồng, 01 Trưởng ban CTMTCS kiêm nhiệm 596.000 đồng, 01 chi hội trưởng CCB 193.700 đồng, 01 Bí thư chi đoàn 193.700 đồng, 01 chi hội trưởng nông dân 193.700 đồng, 01 chi hội trưởng phụ nữ 193.700 đồng) văn hoá, điện, đường. Giữ nguyên nhà văn hóa xóm Minh Hồng là nơi sinh hoạt chung cho xóm mới. công trình tín ngưỡng tôn giáo xóm Minh Hồng đền thờ phía tây xóm do nhân dân xây dựng; Miếu thờ thành Hoàng làng của xóm Bãi cát do nhân dân xây dựng."
     ]
@@ -670,7 +726,7 @@
     "files": 16,
     "scanned_files": 1,
     "best_evidence": "plan",
-    "rows": 28,
+    "rows": 32,
     "unread_clauses": []
   },
   "14038": {
@@ -760,12 +816,28 @@
     "files": 36,
     "scanned_files": 8,
     "best_evidence": "resolution",
-    "rows": 110,
+    "rows": 74,
     "unread_clauses": [
       "1. Sáp nhập xóm I1 gồm I51 hộ gia đình 541 nhân khẩu với xóm 12 gồm 236 hộ gia đình 928 nhân khẩu thành xóm mới như sau: a) Tên gọi của xóm mới: Xóm 5 xóm mới: 07 người, giảm 05 người. b) Đánh giá tác động: giảm 05 người. sau sáp nhập theo quy định của UBND tỉnh Nam Định. văn hoá, điện, đường... Đối với các nhà văn hóa của các xóm cũ vẫn sử dụng sinh hoạt của khu dân cư cũ. Về hệ thống đường, điện và các công trình xây dựng của xóm cũ thì khu dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán nếu như chưa trả hết nợ. Khi xóm mới đi vào hoạt động việc kiến thiết những vấn đề chung trong toàn xóm thì cả xóm bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện.",
       "2. Sáp nhập xóm 13 gồm 245 hộ gia đình 1.046 nhân khẩu với xóm 14 gồm 229 hộ gia đình 924 nhân khẩu thành xóm mới như sau: a) Tên gọi của xóm mới: Xóm 6 Xóm mới: 7 người, giảm 5Š người b) Đánh giá tác động: thể giảm 04 người. sau sáp nhập theo quy định của UBND tỉnh Nam Định. văn hoá, điện, đường... Đối với các nhà văn hóa của các xóm cũ vẫn sử dụng sinh hoạt của khu dân cư cũ. Về hệ thống đường, điện và các công trình xây dựng của xóm cũ thì khu dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán nếu như chưa trả hết nợ. Khi xóm mới đi vào hoạt động việc kiến thiết những vấn đề chung trong toàn xóm thì cả xóm bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện.",
       "3. Sáp nhập xóm 15 gồm 183 hộ gia đình 599 nhân khẩu với xóm 16 gồm 219 hộ gia đình 774 nhân khẩu thành xóm mới như sau: a) Tên gọi của xóm mới: Xóm 7 xóm mới: 07 người, giảm 05 người. b) Đánh giá tác động: thê giảm 04 người. sau sáp nhập theo quy định của UBND tỉnh Nam Định. văn hoá, điện, đường... Đối với các nhà văn hóa của các xóm cũ vẫn sử dụng sinh hoạt của khu dân cư cũ. Về hệ thống đường, điện và các công trình xây dựng của xóm cũ thì khu dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán nêu như chưa trả hết nợ. Khi xóm mới đi vào hoạt động việc kiến thiết những vấn đề chung trong toàn xóm thì cả xóm bàn bạc thực hiện. Đồi với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện.",
       "4. Sáp nhập xóm 17 gồm 167 hộ gia đình 607 nhân khẩu với xóm 18 gồm 185 hộ gia đình 609 nhân khẩu thành xóm mới như sau: a) Tên gọi của xóm mới: Xóm 8 xóm mới: 07 người, giảm 05 người b) Đánh giá tác động: thê giảm 04 người. sau sáp nhập theo quy định của UBND tỉnh Nam Định. văn hoá, điện, đường... Đối với các nhà văn hóa của các xóm cũ vẫn sử dụng sinh hoạt của khu dân cư cũ. Về hệ thống đường, điện và các công trình xây dựng của xóm cũ thì khu dân cư đó tiếp tục sử dụng đồng thời thanh quyết toán nếu như chưa trả hết nợ. Khi xóm mới đi vào hoạt động việc kiến thiết . những vấn đề chung trong toàn xóm thì cả xóm bàn bạc thực hiện. Đối với nâng cấp, sửa chữa làm mới các tuyến đường, hệ thống đèn đường tại các khu dân cư do khu dân cư đó đóng góp thực hiện.",
+      "- Thành lập mới hoặc kiện toàn các Chi bộ thôn trên cơ sở sáp nhập các thôn cũ. của Điều lệ Đảng. mới; đảm bảo sự lãnh đạo trực tiếp, toàn diện của Chi bộ đối với thôn. nâng cao chất lượng sinh hoạt Chi bộ.",
+      "1.1. Sắp xếp toàn bộ thôn 1 (gồm 381 hộ và 1.307 nhân khẩu), thôn 2 (gồm 340 hộ và 1.202 nhân khẩu), thôn 6 (gồm 167 hộ và 593 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Thủy Nhai",
+      "1.2. Sắp xếp toàn bộ thôn 3 (gồm 230 hộ và 685 nhân khẩu), thôn 4 (gồm 382 hộ và 1.191 nhân khẩu), thôn 5 (gồm 236 hộ với 689 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Xuân Thuỷ",
+      "1.3. Sắp xếp toàn bộ thôn 7 (gồm 405 hộ và 1.421nhân khẩu), thôn 8 (gồm 350 hộ và 1.076 nhân khẩu), thôn 9 (gồm 345 hộ và 1.165 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Thọ Vực.",
+      "1.4. Sắp xếp toàn bộ thôn 11 (gồm 391 hộ và 1.468 nhân khẩu) với thôn 12 (gồm 471 hộ và 1.976 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Vạn Lộc",
+      "1.5. Sắp xếp toàn bộ thôn 10 (gồm 370 hộ và 1.310 nhân khẩu), thôn 13 (gồm 394 hộ và 1.366 nhân khẩu), thôn 14 (gồm 345 hộ và 1.220 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Thanh Trà Khê.",
+      "1.6. Sắp xếp toàn bộ thôn 15 (gồm 315 hộ và 944 nhân khẩu), thôn 16 (gồm 295 hộ và 955 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Hưng Đạo.",
+      "1.7. Sắp xếp toàn bộ thôn 17 (gồm 248 hộ và 803 nhân khẩu), thôn 18 (gồm 224 hộ và 794 nhân khẩu), thôn 19 (gồm 197 hộ và 622 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Phú Xuân.",
+      "1.8. Sắp xếp toàn bộ thôn 20 (gồm 299 hộ và 1.159 nhân khẩu) và thôn 21 (gồm 292 hộ và 977 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Hồng Thái.",
+      "1.9. Sắp xếp toàn bộ thôn 22 (gồm 386 hộ và 1.293 nhân khẩu) và thôn 23 (gồm 223 hộ và 706 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Ngũ Khu.",
+      "1.10. Sắp xếp toàn bộ thôn 24 (gồm 351 hộ và 1.034 nhân khẩu) và thôn 25 (gồm 310 hộ và 944 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn An Đạo.",
+      "1.11. Sắp xếp toàn bộ thôn 27 (gồm 385 hộ và 1.012 nhân khẩu) với thôn 28 (gồm 413 hộ và 1.370 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Liêu Đông 2.",
+      "1.12. Sắp xếp toàn bộ thôn 29 (gồm 399 hộ, 1.144 nhân khẩu) với thôn 30 (gồm 450 hộ, 1.481 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Nam Phú.",
+      "1.13. Sắp xếp toàn bộ thôn 31 (gồm 335 hộ, 1.276 nhân khẩu), thôn 32 (gồm 373 hộ, 1.451 nhân khẩu) và thôn 33 (gồm 385 hộ, 1.495 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Phú Bình.",
+      "1.14. Sắp xếp toàn bộ thôn 34 (gồm 489 hộ, 1.795 nhân khẩu), thôn 35 (gồm 427 hộ, 1.515 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Đại Phú.",
+      "1.15. Sắp xếp toàn bộ thôn 36 (gồm 450 hộ, 1.773 nhân khẩu) và thôn 37 (gồm 648 hộ, 2.895 nhân khẩu) thành thôn mới, cụ thể như sau: - Tên gọi thôn mới: Thôn Phú Thành.",
       "1.16. Giữ nguyên thôn 26 (gồm 465 hộ và 1.532 nhân khẩu) Lý do không thực hiện sắp xếp, tổ chức lại: Thôn đủ điều kiện, tiêu chuẩn theo quy định.",
       "1. Sắp xếp, sáp nhập chỉ bộ thôn (xóm), tổ dân phố đảm bảo mỗi thôn (xóm), tổ dân phó có một chỉ bộ hoàn thiện về cơ cấu, tổ chức, năng lực lãnh đạo và sức chiến đấu; thống nhất, đồng bộ với việc sắp xếp, sáp nhập thôn (xóm), tổ dân phố trên địa bàn huyện, giai đoạn 2021-2022."
     ]
@@ -785,10 +857,23 @@
     "platform": "vnpt",
     "documents": 6,
     "files": 7,
-    "scanned_files": 3,
+    "scanned_files": 2,
     "best_evidence": "resolution_ocr",
     "rows": 30,
-    "unread_clauses": []
+    "unread_clauses": [
+      "1. Sắp xếp xóm Thanh Bắc (gồm 350 hộ và 1.317 nhân khẩu) với xóm Thanh Thiện (gồm 243 hộ và 923 nhân khẩu) thành thôn mới, cụ thể như sau: a) Tên gọi và quy mô thôn sau sắp xếp - Tên gọi xóm mới: Thôn Nam Thiện. Thanh Thiện (cũ) làm nhà văn hóa trung tâm của thôn mới; các nhà văn hóa còn lại tiếp tục khai thác làm điểm sinh hoạt cộng đồng, hội họp hoặc phục vụ các hoạt động văn hóa, thể thao của Nhân dân. đoàn thể, cán bộ trực tiếp tham gia hoạt động ở thôn sau sắp xếp: 08 người (tùy điều kiện tình hình, căn cứ quy định và hướng dẫn của cấp có thẩm quyền để bố trí phân bổ, điều chỉnh số lượng), giảm 7 người. b) Đánh giá tác động sau sắp xếp thực tế do hai xóm có vị trí liền kề, hạ tầng kết nối thuận lợi, Nhân dân có sự tương đồng về phong tục, tập quán và đời sống sinh hoạt cộng đồng. dân cư, tổ chức hoạt động cộng đồng và triển khai nhiệm vụ chính trị ở cơ sở. người; số lượng cán bộ hội, đoàn thể, cán bộ trực tiếp tham gia hoạt động ở thôn, xóm giảm 04 người, góp phần tinh gọn đầu mối, giảm chi ngân sách và nâng cao hiệu quả hoạt động của hệ thống chính trị ở khu dân cư. Đối với các trường hợp dôi dư, UBND xã sẽ thực hiện sắp xếp, giải quyết chế độ, chính sách theo quy định hiện hành. thanh và hạ tầng khác được rà soát, bố trí, khai thác theo hướng sử dụng hiệu quả, tránh lãng phí, đáp ứng nhu cầu sinh hoạt cộng đồng của Nhân dân. sau sắp xếp sử dụng theo phong tục, tập quán và quy định hiện hành.",
+      "2. Sắp xếp xóm Thanh Đông (gồm 388 hộ và 1.575 nhân khẩu) với xóm Thanh Phú (gồm 283 hộ và 904 nhân khẩu) thành thôn mới, cụ thể như sau: a) Tên gọi và quy mô thôn sau sắp xếp - Tên gọi xóm mới: Thôn Đông Phú. Thanh Phú (cũ) làm nhà văn hóa trung tâm của thôn mới; các nhà văn hóa còn lại tiếp tục khai thác làm điểm sinh hoạt cộng đồng, hội họp hoặc phục vụ các hoạt động văn hóa, thể thao của Nhân dân. đoàn thể, cán bộ trực tiếp tham gia hoạt động ở thôn sau sắp xếp: 08 người (tùy điều kiện tình hình, căn cứ quy định và hướng dẫn của cấp có thẩm quyền để bố trí phân bổ, điều chỉnh số lượng), giảm 06 người. b) Đánh giá tác động sau sắp xếp thực tế do hai xóm có vị trí liền kề, hạ tầng kết nối thuận lợi, Nhân dân có sự tương đồng về phong tục, tập quán và đời sống sinh hoạt cộng đồng. dân cư, tổ chức hoạt động cộng đồng và triển khai nhiệm vụ chính trị ở cơ sở. người; số lượng cán bộ hội, đoàn thể, cán bộ trực tiếp tham gia hoạt động ở thôn, xóm giảm 03 người, góp phần tinh gọn đầu mối, giảm chi ngân sách và nâng cao hiệu quả hoạt động của hệ thống chính trị ở khu dân cư. Đối với các trường hợp dôi dư, UBND xã sẽ thực hiện sắp xếp, giải quyết chế độ, chính sách theo quy định hiện hành. thanh và hạ tầng khác được rà soát, bố trí, khai thác theo hướng sử dụng hiệu quả, tránh lãng phí, đáp ứng nhu cầu sinh hoạt cộng đồng của Nhân dân. sau sắp xếp sử dụng theo phong tục, tập quán và quy định hiện hành.",
+      "3. Sắp xếp xóm Thanh Nam (gồm 289 hộ và 929 nhân khẩu) với xóm Thanh Hà (gồm 397 hộ và 1.381 nhân khẩu) thành thôn mới, cụ thể như sau: a) Tên gọi và quy mô thôn sau sắp xếp - Tên gọi xóm mới: Thôn Hà Nam. Thanh Hà (cũ) làm nhà văn hóa trung tâm của thôn mới; các nhà văn hóa còn lại tiếp tục khai thác làm điểm sinh hoạt cộng đồng, hội họp hoặc phục vụ các hoạt động văn hóa, thể thao của Nhân dân. đoàn thể, cán bộ trực tiếp tham gia hoạt động ở thôn sau sắp xếp: 08 người (tùy điều kiện tình hình, căn cứ quy định và hướng dẫn của cấp có thẩm quyền để bố trí phân bổ, điều chỉnh số lượng), giảm 07 người. b) Đánh giá tác động sau sắp xếp thực tế do hai xóm có vị trí liền kề, hạ tầng kết nối thuận lợi, Nhân dân có sự tương đồng về phong tục, tập quán và đời sống sinh hoạt cộng đồng. dân cư, tổ chức hoạt động cộng đồng và triển khai nhiệm vụ chính trị ở cơ sở. người; số lượng cán bộ hội, đoàn thể, cán bộ trực tiếp tham gia hoạt động ở thôn, xóm giảm 04 người, góp phần tinh gọn đầu mối, giảm chi ngân sách và nâng cao hiệu quả hoạt động của hệ thống chính trị ở khu dân cư. Đối với các trường hợp dôi dư, UBND xã sẽ thực hiện sắp xếp, giải quyết chế độ, chính sách theo quy định hiện hành. thanh và hạ tầng khác được rà soát, bố trí, khai thác theo hướng sử dụng hiệu quả, tránh lãng phí, đáp ứng nhu cầu sinh hoạt cộng đồng của Nhân dân. sau sắp xếp sử dụng theo phong tục, tập quán và quy định hiện hành.",
+      "4. Sắp xếp xóm Thanh Ninh (gồm 288 hộ và 926 nhân khẩu) với xóm Thanh Hồng (gồm 226 hộ và 866 nhân khẩu) thành thôn mới, cụ thể như sau: a) Tên gọi và quy mô thôn sau sắp xếp - Tên gọi xóm mới: Thôn Nam Thành. Thanh Ninh (cũ) làm nhà văn hóa trung tâm của thôn mới; các nhà văn hóa còn lại tiếp tục khai thác làm điểm sinh hoạt cộng đồng, hội họp hoặc phục vụ các hoạt động văn hóa, thể thao của Nhân dân. đoàn thể, cán bộ trực tiếp tham gia hoạt động ở thôn sau sắp xếp: 08 người (tùy điều kiện tình hình, căn cứ quy định và hướng dẫn của cấp có thẩm quyền để bố trí phân bổ, điều chỉnh số lượng), giảm 05 người. b) Đánh giá tác động sau sắp xếp kiện thực tế do hai xóm có vị trí liền kề, hạ tầng kết nối thuận lợi, Nhân dân có sự tương đồng về phong tục, tập quán và đời sống sinh hoạt cộng đồng. dân cư, tổ chức hoạt động cộng đồng và triển khai nhiệm vụ chính trị ở cơ sở. người; số lượng cán bộ hội, đoàn thể, cán bộ trực tiếp tham gia hoạt động ở thôn, xóm giảm 03 người, góp phần tinh gọn đầu mối, giảm chi ngân sách và nâng cao hiệu quả hoạt động của hệ thống chính trị ở khu dân cư. Đối với các trường hợp dôi dư, UBND xã sẽ thực hiện sắp xếp, giải quyết chế độ, chính sách theo quy định hiện hành. thanh và hạ tầng khác được rà soát, bố trí, khai thác theo hướng sử dụng hiệu quả, tránh lãng phí, đáp ứng nhu cầu sinh hoạt cộng đồng của Nhân dân. sau sắp xếp sử dụng theo phong tục, tập quán và quy định hiện hành.",
+      "5. Sắp xếp xóm Thanh Long (gồm 366 hộ và 1.304 nhân khẩu) với xóm Thanh Hùng (gồm 337 hộ và 1.175 nhân khẩu) thành thôn mới, cụ thể như sau: a) Tên gọi và quy mô thôn sau sắp xếp - Tên gọi xóm mới: Thôn Hùng Long. Thanh Long (cũ) làm nhà văn hóa trung tâm của thôn mới; các nhà văn hóa còn lại tiếp tục khai thác làm điểm sinh hoạt cộng đồng, hội họp hoặc phục vụ các hoạt động văn hóa, thể thao của Nhân dân. đoàn thể, cán bộ trực tiếp tham gia hoạt động ở thôn sau sắp xếp: 08 người (tùy điều kiện tình hình, căn cứ quy định và hướng dẫn của cấp có thẩm quyền để bố trí phân bổ, điều chỉnh số lượng), giảm 07 người. b) Đánh giá tác động sau sắp xếp kiện thực tế do hai xóm có vị trí liền kề, hạ tầng kết nối thuận lợi, Nhân dân có sự tương đồng về phong tục, tập quán và đời sống sinh hoạt cộng đồng. dân cư, tổ chức hoạt động cộng đồng và triển khai nhiệm vụ chính trị ở cơ sở. người; số lượng cán bộ hội, đoàn thể, cán bộ trực tiếp tham gia hoạt động ở thôn, xóm giảm 04 người, góp phần tinh gọn đầu mối, giảm chi ngân sách và nâng cao hiệu quả hoạt động của hệ thống chính trị ở khu dân cư. Đối với các trường hợp dôi dư, UBND xã sẽ thực hiện sắp xếp, giải quyết chế độ, chính sách theo quy định hiện hành. thanh và hạ tầng khác được rà soát, bố trí, khai thác theo hướng sử dụng hiệu quả, tránh lãng phí, đáp ứng nhu cầu sinh hoạt cộng đồng của Nhân dân. sau sắp xếp sử dụng theo phong tục, tập quán và quy định hiện hành.",
+      "6. Sắp xếp xóm Thanh Giáo (gồm 291 hộ và 966 nhân khẩu) với xóm Tân Châu (gồm 440 hộ và 1.470 nhân khẩu) thành thôn mới, cụ thể như sau: a) Tên gọi và quy mô thôn sau sắp xếp - Tên gọi xóm mới: Thôn Giao Thanh Tân Châu (cũ) làm nhà văn hóa trung tâm của thôn mới; các nhà văn hóa còn lại tiếp tục khai thác làm điểm sinh hoạt cộng đồng, hội họp hoặc phục vụ các hoạt động văn hóa, thể thao của Nhân dân. đoàn thể, cán bộ trực tiếp tham gia hoạt động ở thôn sau sắp xếp: 08 người (tùy điều kiện tình hình, căn cứ quy định và hướng dẫn của cấp có thẩm quyền để bố trí phân bổ, điều chỉnh số lượng), giảm 08 người. b) Đánh giá tác động sau sắp xếp thực tế do hai xóm có vị trí liền kề, hạ tầng kết nối thuận lợi, Nhân dân có sự tương đồng về phong tục, tập quán và đời sống sinh hoạt cộng đồng. dân cư, tổ chức hoạt động cộng đồng và triển khai nhiệm vụ chính trị ở cơ sở. người; số lượng cán bộ hội, đoàn thể, cán bộ trực tiếp tham gia hoạt động ở thôn, xóm giảm 08 người, góp phần tinh gọn đầu mối, giảm chi ngân sách và nâng cao hiệu quả hoạt động của hệ thống chính trị ở khu dân cư. Đối với các trường hợp dôi dư, UBND xã sẽ thực hiện sắp xếp, giải quyết chế độ, chính sách theo quy định hiện hành. thanh và hạ tầng khác được rà soát, bố trí, khai thác theo hướng sử dụng hiệu quả, tránh lãng phí, đáp ứng nhu cầu sinh hoạt cộng đồng của Nhân dân. sau sắp xếp sử dụng theo phong tục, tập quán và quy định hiện hành.",
+      "1.1. Sắp xếp toàn bộ xóm Thanh Bắc với xóm Thanh Thiện thành thôn Nam Thiện, với tổng số hộ gia đình là 593 hộ; số nhân khẩu là 2.240 người. Tên gọi dự kiến: thôn Nam Thiện người.",
+      "1.2. Sắp xếp toàn bộ xóm Thanh Đông với xóm Thanh Phú thành thôn Đông Phú, với tổng số hộ gia đình là 671 hộ; số nhân khẩu là 2.479 người. Tên gọi dự kiến: thôn Đông Phú người.",
+      "1.3. Sắp xếp toàn bộ xóm Thanh Nam với xóm Thanh Hà thành thôn Hà Nam, với tổng số hộ gia đình là 686 hộ; số nhân khẩu là 2.310 người. Tên gọi dự kiến: thôn Hà Nam người.",
+      "1.4. Sắp xếp toàn bộ xóm Thanh Ninh với xóm Thanh Hồng thành thôn Nam Thành, với tổng số hộ gia đình là 514 hộ; số nhân khẩu là 1.792 người. Tên gọi dự kiến: thôn Nam Thành người.",
+      "1.5. Sắp xếp toàn bộ xóm Thanh Hùng với xóm Thanh Long thành thôn Hùng Long, với tổng số hộ gia đình là 703 hộ; số nhân khẩu là 2.479 người. Tên gọi dự kiến: thôn Hùng Long người.",
+      "1.6. Sắp xếp toàn bộ xóm Thanh Giáo với xóm Tân Châu thành thôn Giao Thanh, với tổng số hộ gia đình là 731 hộ; số nhân khẩu là 2.436 người. Tên gọi dự kiến: thôn Giao Thanh người."
+    ]
   },
   "14167": {
     "name": "Giao Thủy",
@@ -858,7 +943,9 @@
     "scanned_files": 0,
     "best_evidence": "plan",
     "rows": 57,
-    "unread_clauses": []
+    "unread_clauses": [
+      "3.1. Sắp xếp, tổ chức lại thôn trên địa bàn xã để thành lập các thôn mới."
+    ]
   },
   "14218": {
     "name": "Hải Tiến",
@@ -896,9 +983,13 @@
     "documents": 11,
     "files": 12,
     "scanned_files": 2,
-    "best_evidence": "",
-    "rows": 0,
-    "unread_clauses": []
+    "best_evidence": "plan_ocr",
+    "rows": 59,
+    "unread_clauses": [
+      "(12) Sắp xếp toàn bộ xóm Phượng Đông 1 với xóm Phượng Đông 2 thành thôn PHƯỢNG ĐÔNG với tổng số hộ gia đình: 721 hộ: q3) Sắp xếp toàn bộ xóm Trung Tự với xóm Chùa thành thôn TRUNG TỰ với tông số hộ gia đình: 714 hộ;",
+      "(18) Sắp xếp toàn bộ xóm 13 Hải Nam, xóm 14 Hải Nam với xóm 17 Hải Nam thành thôn AN THỌ với tông sô hộ gia đình: 770 hộ; q2) Sắp xếp toàn bộ xóm 19 Hải Nam, xóm 15 Hải Nam, xóm 16 Hải Nam với xóm 18 Hải Nam thành thôn TRUNG THÀNH với tổng số hộ gia đình: 981 hộ;",
+      "(22) Sắp xếp toàn bộ xóm 4 Hải Lộc với xóm 6 Hải Lộc, xóm 7 Hải Lộc và xóm § Hải Lộc thành thôn HẢI NHUẬN với tổng số hộ gia đình: 1.040 hộ;"
+    ]
   },
   "14281": {
     "name": "Hải An",
@@ -907,12 +998,15 @@
     "files": 8,
     "scanned_files": 4,
     "best_evidence": "plan",
-    "rows": 17,
+    "rows": 11,
     "unread_clauses": [
       "2. Thành lập thộn An Nhân trên cơ sở nhập toàn bộ xóm 3 với xóm 4.",
+      "3. Thành lập thôn An Trạch trên cơ sở nhập toàn bộx óm 5 với xóm 6.",
       "4. Thành lập thôn An Đạo trên cơ sởn hập toàn bộ xóm 7 với xóm 9.",
+      "6. Thành lập thôn An Phú trên cơ sở nhập toàn bộx óm 11 với xóm 12.",
       "7. Thành lập thôn An Phong trên cơ sở nhập toản bộx óm 13 với xóm 14 và xóm l5.",
-      "8. Thành lập thôn An Lễt rên cơ sở nhập toàn bộ Xóm 16 với xóm 19."
+      "8. Thành lập thôn An Lễt rên cơ sở nhập toàn bộ Xóm 16 với xóm 19.",
+      "9. Thành lập thôn Phúc Hải trên cơ sở nhập toàn bộx óm l7 với xóm 18."
     ]
   },
   "14287": {
@@ -921,11 +1015,12 @@
     "documents": 15,
     "files": 24,
     "scanned_files": 7,
-    "best_evidence": "resolution_ocr",
-    "rows": 112,
+    "best_evidence": "resolution",
+    "rows": 109,
     "unread_clauses": [
       "1. Sáp nhập các thôn, xóm thuộc diện phải sáp nhập (dưới 100% tiêu chuẩn về số hộ gia đình theo quy mô xã quy định tại Nghị định số 185/2026/NĐ- CP ngày 26 tháng 5 năm 2026 của Chính phủ ) Tổng số thôn, xóm dưới 100% tiêu chuẩn về số hộ gia đình (thôn, xóm có dưới 400 hộ theo quy mô xã) phải thực hiện sáp nhập gồm 26 thôn, xóm",
-      "2. Sáp nhập các thôn, xóm thuộc diện khuyến khích sáp nhập: 02 thôn, xóm."
+      "2. Sáp nhập các thôn, xóm thuộc diện khuyến khích sáp nhập: 02 thôn, xóm.",
+      "5. Thành lập thôn Quế Hải trên cơ sở nhập toàn bộ xóm 3 với xóm 4 và xóm"
     ]
   },
   "14308": {
@@ -1034,8 +1129,8 @@
     "documents": 3,
     "files": 4,
     "scanned_files": 1,
-    "best_evidence": "",
-    "rows": 0,
+    "best_evidence": "plan",
+    "rows": 44,
     "unread_clauses": []
   },
   "14434": {
@@ -1065,7 +1160,7 @@
     "files": 3,
     "scanned_files": 0,
     "best_evidence": "resolution",
-    "rows": 23,
+    "rows": 46,
     "unread_clauses": []
   },
   "14464": {
@@ -1145,11 +1240,12 @@
     "files": 10,
     "scanned_files": 1,
     "best_evidence": "resolution_ocr",
-    "rows": 98,
+    "rows": 93,
     "unread_clauses": [
       "2. Thành lập thôn Xuân Dương trên c",
       "3. Thành lập thôn Yên Khê trên cơ Thông 2, thôn Hạ Giá, thôn Trại.",
-      "8. Thành lập thôn Nhuận Hải trên cơ sở n Hải; thôn Đông B - Nhuận Hải, thôn Trun Hải, thôn Hạ - Nhuận Hải,"
+      "8. Thành lập thôn Nhuận Hải trên cơ sở n Hải; thôn Đông B - Nhuận Hải, thôn Trun Hải, thôn Hạ - Nhuận Hải,",
+      "4. Thành lập thôn Khánh Vân 1 trên cơ sở nhập toàn bộ thôn1 Xuân Tiến, thôn 2 Xuân Tiến, thôn 7 Xuân Tiến, thôn 8 Xuân Tiến, thôn 6 Vân Tiến."
     ]
   },
   "14563": {
@@ -1176,7 +1272,9 @@
     "rows": 0,
     "unread_clauses": [
       "35. Thành lập hội Thông báo kết quả đại hội và phê duyệt đổi tên hội, phê duyệt điều lệ hội 37 Hội tự giải thể 38 Báo cáo tổ chức đại hội thành lập, đại hội nhiệm kỳ, đại hội bất thường của hội 39 Chia, tách; sáp nhập; hợp nhất hội 40 Công nhận ban vận động thành lập hội Cho phép hội hoạt động trở lại sau khi bị đình chỉ có thời hạn 42 Thủ tục thi tuyển viên chức (nghị định số 85/2023/nđ-cp) Thủ tục tiếp nhận vào viên chức không giữ chức vụ quản lý 50 Thủ tục xét tuyển viên chức (85/2023/nđ-cp) 51 Cấp giấy xác nhận thân nhân của người có công Di chuyển hài cốt liệt sĩ đang an táng tại nghĩa trang liệt 52 sĩ đi nơi khác theo nguyện vọng của đại diện thân nhân hoặc người hưởng trợ cấp thờ cúng liệt sĩ Di chuyển hài cốt liệt sĩ đang an táng ngoài nghĩa trang liệt sĩ về an táng tại nghĩa trang liệt sĩ theo nguyện vọng của đại diện thân nhân hoặc người hưởng trợ cấp thờ cúng liệt sĩ Hưởng trợ cấp khi người có công đang hưởng trợ cấp ưu đãi từ trần Giải quyết chế độ hỗ trợ để theo học đến trình độ đại học tại các cơ sở giáo dục thuộc hệ thống giáo dục quốc dân Giải quyết chế độ người hoạt động kháng chiến giải phóng dân tộc, bảo vệ tổ quốc và làm nghĩa vụ quốc tế 57 Giải quyết chế độ người có công giúp đỡ cách mạng. Công nhận và giải quyết chế độ con đẻ của người hoạt động kháng chiến bị nhiễm chất độc hóa học Công nhận và giải quyết chế độ người hoạt động cách 59 mạng, kháng chiến, bảo vệ tổ quốc, làm nghĩa vụ quốc tế bị địch bắt tù, đày Công nhận và giải quyết chế độ ưu đãi người hoạt động cách mạng. 61 Công nhận và giải quyết chế độ ưu đãi người hoạt động kháng chiến bị nhiễm chất độc hóa học Công nhận đối với người bị thương trong chiến tranh không thuộc quân đội, công an Cấp tiền mua phương tiện trợ giúp, dụng cụ chỉnh hình, phương tiện, thiết bị phục hồi chức năng đối với trường 63 hợp đang sống tại gia đình hoặc đang được nuôi dưỡng tập trung tại các cơ sở nuôi dưỡng, điều dưỡng do địa phương quản lý Cấp bổ sung hoặc cấp lại giấy chứng nhận người có công 65 do ngành lao động - thương binh và xã hội quản lý và giấy chứng nhận thân nhân liệt sĩ Tiếp nhận người có công vào cơ sở nuôi dưỡng, điều dưỡng người có công do tỉnh quản lý Giải quyết chế độ ưu đãi đối với trường hợp tặng hoặc 67 truy tặng danh hiệu vinh dự nhà nước “bà mẹ việt nam anh hùng\" Giải quyết chế độ ưu đãi đối với anh hùng lực lượng vũ 68 trang nhân dân, anh hùng lao động trong thời kỳ kháng chiến hiện không công tác trong quân đội, công an Giải quyết chế độ ưu đãi đối với vợ hoặc chồng liệt sĩ lấy chồng hoặc vợ khác 70 Giải quyết chế độ trợ cấp thờ cúng liệt sĩ. 71 Giải quyết chế độ trợ cấp ưu đãi đối với thân nhân liệt sĩ Tiếp nhận người có công vào cơ sở nuôi dưỡng, điều dưỡng người có công do bộ nội vụ quản lý Cấp bằng “tổ quốc ghi công” đối với người hy sinh hoặc mất tích trong chiến tranh 74 Cấp đổi bằng “tổ quốc ghi công” Công nhận và giải quyết chế độ ưu đãi người hoạt động cách mạng 76 Cấp lại bằng “tổ quốc ghi công” Cấp bằng “tổ quốc ghi công” đối với người hy sinh thuộc các trường hợp quy định tại điều 14 pháp lệnh nhưng 77 chưa được cấp bằng “tổ quốc ghi công” mà thân nhân đã được giải quyết chế độ ưu đãi từ ngày 01 tháng 01 năm 1995 đến ngày 30 tháng 9 năm 2006 78 Cấp bằng “tổ quốc ghi công” Giải quyết chế độ trợ cấp một lần đối với người được cử làm chuyên gia sang giúp lào, căm-pu-chi-a Thủ tục liên thông đăng ký điều chỉnh đóng bảo hiểm xã 80 hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp và báo cáo tình hình sử dụng lao động Đăng ký khai sinh, đăng ký thường trú, cấp thẻ bảo hiểm y tế cho trẻ em dưới 6 tuổi Đăng ký khai tử, xóa đăng ký thường trú, giải quyết mai 82 táng phí, tử tuất Thẩm định báo cáo đánh giá tác động môi trường; cấp giấy phép nhận chìm ở biển Thẩm định báo cáo đánh giá tác động môi trường; cấp 84 giấy phép nhận chìm ở biển ở biển và giao khu vực biển",
+      "1. Sắp xếp, tổ chức lại 39 tổ dân phố thành 13 tổ dân phố, cụ thể:",
       "2. Đổi tên 01 tổ dân phố: Đổi tên tổ dân phố Phú Hào thành tổ dân phố Hào Phú. Sau khi sắp xếp, tổ chức lại, đổi tên các tổ dân phố trên địa bàn phường Đông Hoa Lư có 14 (mười bốn) tổ dân phố.",
+      "1. Sắp xếp, tổ chức lại 39 tổ dân phố thành 13 tổ dân phố.",
       "2. Đổi tên 01 tổ dân phố Phú Hào thành tổ dân phố Hào Phú."
     ]
   },
@@ -1308,7 +1406,19 @@
     "scanned_files": 0,
     "best_evidence": "resolution",
     "rows": 103,
-    "unread_clauses": []
+    "unread_clauses": [
+      "1.4. Sắp xếp toàn bộ tổ dân phố Cầu Mễ với tổ dân phố Bình Hào, tổ dân phố Cầu Cọ và tổ dân phố Trại Sối thành tổ dân phố Hồ Yên Thắng, với tổng số hộ gia đình là 561 hộ; số nhân khẩu là 1.969 người. Tên gọi dự kiến: Tổ dân phố Hồ Yên Thắng. trí: 03 người.",
+      "1.5. Sắp xếp toàn bộ tổ dân phố 1 với tổ dân phố 2, tổ dân phố 3, tổ dân phố 7 và tổ dân phố 8 thành tổ dân phố Mai Sơn, với tổng số hộ gia đình là 852 hộ; số nhân khẩu là 2.690 người. Tên gọi dự kiến: Tổ dân phố Mai Sơn. trí: 03 người.",
+      "1.6. Sắp xếp toàn bộ tổ dân phố 4 với tổ dân phố 5 và tổ dân phố 6 thành tổ dân phố Mơ, với tổng số hộ gia đình là 588 hộ; số nhân khẩu là 1.977 người. Tên gọi dự kiến: Tổ dân phố Mơ. trí: 03 người.",
+      "1.7. Sắp xếp toàn bộ tổ dân phố Lý Nhân với tổ dân phố Ghềnh thành tổ dân phố Lý Nhân, với tổng số hộ gia đình là 557 hộ; số nhân khẩu là 1.784 người. Tên gọi dự kiến: Tổ dân phố Lý Nhân. trí: 03 người.",
+      "1.8. Sắp xếp toàn bộ tổ dân phố Đàm Khánh Đông với tổ dân phố Đàm Khánh Tây, tổ dân phố Đồi Cao 1, tổ dân phố Đồi Cao 2 và tổ dân phố Quyết Thắng thành tổ dân phố Đàm Khánh, với tổng số hộ gia đình là 833 hộ; số nhân khẩu là 2.828 người. Tên gọi dự kiến: Tổ dân phố Đàm Khánh. trí: 03 người.",
+      "1.9. Sắp xếp toàn bộ tổ dân phố Lam Sơn 1 với tổ dân phố Lam Sơn với tổ dân phố Chợ Bến và tổ dân phố Bình Khang thành tổ dân phố Lam Sơn, với tổng số hộ gia đình là 872 hộ; số nhân khẩu là 2.785 người. Tên gọi dự kiến: Tổ dân phố Lam Sơn. trí: 03 người.",
+      "1.10. Sắp xếp toàn bộ tổ dân phố 3 Đồng Phú với tổ dân phố 4 Tịch Trân và tổ dân phố 5 Tịch Trân thành tổ dân phố Tịch Trân, với tổng số hộ gia đình là 681 hộ; số nhân khẩu là 2.204 người. Tên gọi dự kiến: Tổ dân phố Tịch Trân. trí: 03 người.",
+      "1.11. Sắp xếp toàn bộ tổ dân phố 4 Đồng Phú với tổ dân phố 6 Đồng Nhân và tổ dân phố 7 Đồng Nhân thành tổ dân phố Khánh Thượng, với tổng số hộ gia đình là 592 hộ; số nhân khẩu là 1.866 người. Tên gọi dự kiến: Tổ dân phố Khánh Thượng. trí: 03 người.",
+      "1.12. Sắp xếp toàn bộ tổ dân phố 1 Thắng Động, tổ dân phố 2 Thắng Động, tổ dân phố 3 Thắng Động, tổ dân phố 9 Thắng Động, tổ dân phố 10 Thắng Động và tổ dân phố Thái Hòa thành tổ dân phố Thắng Động, với tổng số hộ gia đình là 560 hộ; số nhân khẩu là 1714 người. Tên gọi dự kiến: Tổ dân phố Thắng Động. trí: 03 người.",
+      "1.1. Tổ chức Đảng : Thành lập 12 chi bộ Đảng trên cơ sở sắp xếp, tổ chức lại 46 chi bộ của 46 tổ dân phố tương ứng với 12 tổ dân phố sau sắp xếp.",
+      "1.4. Sắp xếp, tổ chức lại các đội ngũ khác như: tổ phó tổ dân phố, nhân viên y tế, cộng tác viên dân số, lực lượng bảo vệ an ninh, trật tự; tổ đội trưởng và dân quân tự vệ trong 12 tổ dân phố mới theo quy định."
+    ]
   },
   "14728": {
     "name": "Yên Từ",

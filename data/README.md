@@ -2,7 +2,7 @@
 
 **English** | [Tiếng Việt](#tiếng-việt)
 
-The documents the pipeline downloads, what it reads out of them, and the checks it runs, from the official texts to the tables the library will ship. `pipeline.export` writes the tables the library ships to its data folder (`src/vn_addr/data/`, version `2026.09.20-r3`): the units of 2025 and before, the mappings with the document and clause of each row (the text of each clause kept once, in `clauses`), the commune history, and the villages with their mappings, with a `manifest.json` that gives the source files, row counts and sha256 of each table. Villages have no official code, so each one gets an id made from its commune, type, normalised name and the date it was formed (or, when the resolution gives no date, the round that formed it); only rows read from a resolution are exported (plans and notices are not), and a village formed in 2021 is linked to the same village in the 2026 resolution of its new commune (93 links).
+The documents the pipeline downloads, what it reads out of them, and the checks it runs, from the official texts to the tables the library will ship. `pipeline.export` writes the tables the library ships to its data folder (`src/vn_addr/data/`, version `2026.09.20-r4`): the units of 2025 and before, the mappings with the document and clause of each row (the text of each clause kept once, in `clauses`), the commune history, and the villages with their mappings, with a `manifest.json` that gives the source files, row counts and sha256 of each table. Villages have no official code, so each one gets an id made from its commune, type, normalised name and the date it was formed (or, when the resolution gives no date, the round that formed it); only rows read from a resolution are exported (plans and notices are not), and a village formed in 2021 is linked to the same village in the 2026 resolution of its new commune (93 links).
 
 ## Layout
 
@@ -75,7 +75,7 @@ flowchart TD
 | **`commune_history.csv`** | 12,000 | **Each commune of 2019 followed to 2025**: one row per (commune of 2019, commune of 2025), with every step's document, clause and effective date. |
 | **`commune_lookup.csv`** | 33,720 | Short form of the history for lookups: a commune's name **as it stood in 2019, 2020 or 2024** → its new commune. For old addresses written at any of those times. |
 | **`villages-nam-dinh-2021.csv`** | 2,509 | Nam Định villages, 2021 round: old village → new village, with page and OCR evidence. |
-| **`villages-<province>.csv`** | 6,650 | Villages, 2026 round, one file per province (33 files): 2,146 rows from the resolutions of 104 communes in 19 provinces, and 4,504 rows from plans and other documents, which are not exported. |
+| **`villages-<province>.csv`** | 8,294 | Villages, 2026 round, one file per province (33 files): 3,010 rows from the resolutions of 139 communes in 21 provinces, and 5,284 rows from plans and other documents, which are not exported. |
 
 - **`crosswalk` covers the last step, the history the steps before it.** `commune_history` and `commune_lookup` follow a commune from 2019 to the state just before 1 July 2025 through the resolutions, then take the last step from `crosswalk`. The village files go one level below the commune.
 - **A commune has a type as well as a name.** `thị trấn Đầm Hà` and `xã Đầm Hà` of the same district are two communes, so the lookup keeps `commune_type` (`xa`, `phuong`, `thi_tran`) and `district_type` (`huyện`, `thị xã`, `thành phố`, `quận`) next to the names.
@@ -132,7 +132,7 @@ Reviewed decisions, kept next to the code that reads them:
 
 # Tiếng Việt
 
-Các văn bản pipeline tải về, những gì đọc ra từ chúng và các phép kiểm tra, từ văn bản chính thức tới các bảng mà thư viện sẽ ship. `pipeline.export` ghi các bảng mà thư viện ship vào thư mục dữ liệu của nó (`src/vn_addr/data/`, phiên bản `2026.09.20-r3`): đơn vị hành chính năm 2025 và trước đó, mapping kèm văn bản và điều khoản của từng dòng (nguyên văn mỗi khoản lưu một lần trong `clauses`), chuỗi xã qua các đợt, và thôn cùng mapping thôn, kèm `manifest.json` ghi file nguồn, số dòng và sha256 của từng bảng. Thôn không có mã chính thức nên mỗi thôn có một id sinh từ xã, loại, tên đã chuẩn hóa và ngày thành lập (nghị quyết không ghi ngày thì dùng đợt sắp xếp đã lập ra thôn); chỉ export các dòng đọc từ nghị quyết (không lấy kế hoạch, thông báo), và thôn lập năm 2021 được nối với chính thôn đó trong nghị quyết 2026 của xã mới (93 dòng nối).
+Các văn bản pipeline tải về, những gì đọc ra từ chúng và các phép kiểm tra, từ văn bản chính thức tới các bảng mà thư viện sẽ ship. `pipeline.export` ghi các bảng mà thư viện ship vào thư mục dữ liệu của nó (`src/vn_addr/data/`, phiên bản `2026.09.20-r4`): đơn vị hành chính năm 2025 và trước đó, mapping kèm văn bản và điều khoản của từng dòng (nguyên văn mỗi khoản lưu một lần trong `clauses`), chuỗi xã qua các đợt, và thôn cùng mapping thôn, kèm `manifest.json` ghi file nguồn, số dòng và sha256 của từng bảng. Thôn không có mã chính thức nên mỗi thôn có một id sinh từ xã, loại, tên đã chuẩn hóa và ngày thành lập (nghị quyết không ghi ngày thì dùng đợt sắp xếp đã lập ra thôn); chỉ export các dòng đọc từ nghị quyết (không lấy kế hoạch, thông báo), và thôn lập năm 2021 được nối với chính thôn đó trong nghị quyết 2026 của xã mới (93 dòng nối).
 
 ## Cấu trúc
 
@@ -205,7 +205,7 @@ flowchart TD
 | **`commune_history.csv`** | 12.000 | **Từng xã năm 2019 đi tới 2025**: mỗi dòng là một cặp (xã năm 2019, xã năm 2025), kèm văn bản, khoản và ngày hiệu lực của từng bước. |
 | **`commune_lookup.csv`** | 33.720 | Dạng rút gọn của lịch sử để tra: tên xã **như ở năm 2019, 2020 hoặc 2024** → xã mới. Dùng cho địa chỉ cũ ghi ở bất kỳ mốc nào trong số đó. |
 | **`villages-nam-dinh-2021.csv`** | 2.509 | Thôn Nam Định đợt 2021: thôn cũ → thôn mới, kèm trang và bằng chứng OCR. |
-| **`villages-<tỉnh>.csv`** | 6.650 | Thôn đợt 2026, mỗi tỉnh một file (33 file): 2.146 dòng từ nghị quyết của 104 xã ở 19 tỉnh, và 4.504 dòng từ kế hoạch và văn bản khác, không export. |
+| **`villages-<tỉnh>.csv`** | 8.294 | Thôn đợt 2026, mỗi tỉnh một file (33 file): 3.010 dòng từ nghị quyết của 139 xã ở 21 tỉnh, và 5.284 dòng từ kế hoạch và văn bản khác, không export. |
 
 - **`crosswalk` lo bước cuối, lịch sử lo các bước trước đó.** `commune_history` và `commune_lookup` đi theo một xã từ 2019 tới trạng thái ngay trước 01/7/2025 qua các nghị quyết, rồi lấy bước cuối từ `crosswalk`. Các file thôn đi xuống dưới cấp xã.
 - **Xã có loại chứ không chỉ có tên.** `thị trấn Đầm Hà` và `xã Đầm Hà` cùng huyện là hai xã, nên bảng tra giữ `commune_type` (`xa`, `phuong`, `thi_tran`) và `district_type` (`huyện`, `thị xã`, `thành phố`, `quận`) bên cạnh tên.
