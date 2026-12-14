@@ -51,9 +51,10 @@ VILLAGE_TYPES = (
 )
 TYPE_WORD = re.compile(rf"^(?P<type>{VILLAGE_TYPES})\s+(?P<name>.+)$", re.IGNORECASE)
 # OCR sometimes drops the full stop or reads it as a comma ("1 Thành lập", "7, Thành lập"); a
-# line "4, phường Đông Lễ cũ" is the end of a village name broken over two lines.
+# line "4, phường Đông Lễ cũ" or "1, thôn Xuân Dương 2, ..." is the end of a village name broken
+# over two lines.
 CLAUSE = re.compile(
-    r"^(?P<num>\d+(?:\.\d+)*)(?:\.\s+|,\s+(?!(?i:phường|xã|thị trấn)(?!\w))|"
+    rf"^(?P<num>\d+(?:\.\d+)*)(?:\.\s+|,\s+(?!(?i:phường|xã|thị trấn|{VILLAGE_TYPES})(?!\w))|"
     r"\s+(?=Thành lập|Giữ nguyên|Đổi tên))(?P<text>.*)$"
 )
 # A point under a clause: "(1) Thành lập ấp Trường Khánh trên cơ sở ...".
@@ -87,7 +88,8 @@ PLAN = re.compile(
     r"(?:,\s*với tổng số.*?)?\s*Tên gọi(?: dự kiến)?:\s*(?P<new>.+?)\.?$",
     re.IGNORECASE,
 )
-SPLIT_LIST = re.compile(r",\s*|\s+với\s+|\s+và\s+")
+# "thôn Đông A - Nhuận Hải; thôn Đông B - Nhuận Hải, ..." lists villages with a semicolon too.
+SPLIT_LIST = re.compile(r"[,;]\s*|\s+với\s+|\s+và\s+")
 # Household, population and area counts written into the sentence, removed up to "trên cơ sở"
 # or the end: "thôn Cổ Viễn với tổng số hộ gia đình là 603 hộ, số nhân khẩu là 2.503 người trên
 # cơ sở ...", "Tổ dân phố Yên Lạc, số hộ gia đình là 583 hộ, số nhân khẩu là 1.941 người.",
@@ -128,10 +130,11 @@ class Row:
 
 
 # The commune before 2025 written after a village: "Khu phố 1, phường Đông Lương cũ" (also with
-# no comma: "Khu phố 4 Phường 5 cũ"), or without its type after a numbered village and a comma:
-# "thôn 2, Xuân Du cũ". It is moved into the
-# name behind a mark while the clause is read, and taken out of the name after.
+# no comma: "Khu phố 4 Phường 5 cũ", or in parentheses: "ấp Nhơn Phú (xã Nhơn Ái cũ)"), or
+# without its type after a numbered village and a comma: "thôn 2, Xuân Du cũ". It is moved into
+# the name behind a mark while the clause is read, and taken out of the name after.
 FORMER_AFTER = re.compile(
+    r"(?<=\w)\s*\(\s*(?:phường|xã|thị trấn)\s+(?P<paren>[^,;()]{1,25}?)\s+(?:cũ|trước đây)\s*\)|"
     r"(?<=\w)\s*,?\s*(?:phường|xã|thị trấn)\s+(?P<typed>[^,;()]{1,25}?)\s+(?:cũ|trước đây)(?!\w)|"
     r"(?<=\d)\s*,\s*(?!(?:thôn|xóm|làng|ấp|bản|tổ|khu|cụm|thuộc)\b)"
     r"(?P<bare>[^\s,;()][^,;()]{0,24}?)\s+(?:cũ|trước đây)(?!\w)",
@@ -141,7 +144,9 @@ FORMER_MARK = " Xxcuxx "
 
 
 def tag_former(clause: str) -> str:
-    return FORMER_AFTER.sub(lambda m: FORMER_MARK + (m["typed"] or m["bare"]).strip(), clause)
+    return FORMER_AFTER.sub(
+        lambda m: FORMER_MARK + (m["paren"] or m["typed"] or m["bare"]).strip(), clause
+    )
 
 
 def untag_former(rows: list[Row]) -> None:
@@ -280,7 +285,7 @@ KEEP_RENAMED = re.compile(
 )
 GENERAL_KEEP = re.compile(
     r"^Giữ nguyên(?:\s+(?:hiện trạng|nguyên trạng|trạng|toàn bộ))*"
-    r"(?:\s+không\s+(?:thực hiện\s+)?sắp xếp)?(?:\s+đối với)?\s+(?P<list>.+)$",
+    r"(?:,?\s+không\s+(?:thực hiện\s+)?sắp xếp)?(?:\s+đối với)?\s+(?P<list>.+)$",
     re.I,
 )
 # Words of a sentence, not of a village name.
@@ -572,7 +577,7 @@ def read_general(sentence: str) -> list[tuple[str, str, str, str, str]] | None:
     if match := GENERAL_KEEP.match(text):
         kept = re.sub(
             r",?\s*(?:(?:giữ nguyên\s+|đặt\s+)?tên(?: gọi)?|"
-            r"do\s+(?:đã|đạt|chưa|bảo đảm|đảm bảo))\b.*$",
+            r"do\s+(?:đã|đạt|chưa|bảo đảm|đảm bảo)|trên cơ sở)\b.*$",
             "",
             match.group("list"),
         )
@@ -844,6 +849,8 @@ def parse_document(text: str, base: dict[str, str], kind: str = "") -> tuple[lis
         common = dict(base, evidence=kind, adopted=adopted, effective=effective, clause=number)
         source = f"{marker} {clause}"
         clause = tag_former(clause)
+        # the type written twice in the document: "nhập toàn bộ tổ dân phố tổ dân phố Kim Hòa"
+        clause = re.sub(rf"(?<!\w)({VILLAGE_TYPES})\s+\1(?!\w)", r"\1", clause)
         # the commune itself after the new village: "thành khu vực 5, phường Long Mỹ, thành phố
         # Cần Thơ."
         if name := base.get("commune_name", ""):

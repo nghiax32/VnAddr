@@ -76,13 +76,8 @@
     "files": 2,
     "scanned_files": 1,
     "best_evidence": "resolution_ocr",
-    "rows": 3,
-    "unread_clauses": [
-      "2. Thành lập tổ dân phố Hòa Trung trên cơ sở nhập toàn bộ tổ dân phố tổ dân phô Kim Hòa với tô dân phố Hòa Trung B.",
-      "3. Thành lập tổ dân phó Ngô Thượng trên cơ sở nhập toàn bộ tổ dân phố Ngõ Tân với tô dân phô Thượng. ... #. Thành lập tô dân phố Tiên Ngoại trên cơ sở nhập toàn bộ tô dân phố Yên Nội, tô dân phô Yên Bảo, tổ dân phố Minh Lương Nội và tổ dân phố Trung Liêu.",
-      "5. Thành lập tô đân ghố Tín Nhì trên cơ sở nhập toàn bộ tổ dân phố Đọi Tín với tô dân phô Đọi Nhỉ.\"°.. _.",
-      "6. Thành lập tỗ dân pRổ Đọi Sơn trên cơ sở nhập toàn bộ tổ dân phố Nhất Hà với tô dân phố Lĩnh Trung. „ 7. Thành lập tô dân phó Châu Sơn trên cơ sở nhập toàn bộ tổ dân phố Câu Tủ, tô dân phố Thọ Câu, tô dân phố Lê Xá và tổ dân phô Trung Thượng."
-    ]
+    "rows": 21,
+    "unread_clauses": []
   },
   "13366": {
     "name": "Hà Nam",
@@ -195,10 +190,8 @@
     "files": 2,
     "scanned_files": 1,
     "best_evidence": "resolution_ocr",
-    "rows": 12,
-    "unread_clauses": [
-      "1. Thành lập thốn Liêm Thuận trên cơ sở nhập toàn bộ thôn Chằm Vải với thôn Gừa Sông.\" --- -"
-    ]
+    "rows": 14,
+    "unread_clauses": []
   },
   "13489": {
     "name": "Thanh Lâm",
@@ -257,10 +250,10 @@
     "files": 1,
     "scanned_files": 1,
     "best_evidence": "resolution_ocr",
-    "rows": 24,
+    "rows": 26,
     "unread_clauses": [
-      "1. Thành lập thôn Tiên Xuân, với tổng số hộ gia đình là 844 hộ, số nhân khẩu là “S⁄ 2.800 ngHốt Mông CƠ SỞ TIÊNH to bộ bố 3 an HỀ 4 ke, Su : An biệt 1.785 người trên cơ sở nhập một phần của thôn 2 Bối Cầu (thôn Bồi Cầu cũ) với một phần của thôn 3 Bối Cầu (thôn Phú Đa cũ) nằm ở phía Tây đường 495B.",
-      "3. Thành lập thôn An Viễn với tổng số hộ gia đình là 652 hộ, số nhân khẩu là 2.012 người trên cơ sở nhập một phần của thôn 2 Bối Cầu (thôn An Đề cũ) với một phần của thôn 3 Bồi Cầu (thôn Viễn Lai cũ) nằm ở phía Đông đường 495B."
+      "2. Thành lập thôn Bối Cầu với tổng số hộ gia đình là 528 hộ, số nhân khẩu là 1.785 người trên cơ sở nhập một phần của thôn 2 Bối Cầu (thôn Bối Cầu cũ) với một phần của thôn 3 Bối Cầu (thôn Phú Đa cũ) nằm ở phía Tây đường 495B.",
+      "3. Thành lập thôn An Viễn với tổng số hộ gia đình là 652 hộ, số nhân khẩu là 2.012 người trên cơ sở nhập một phần của thôn 2 Bối Cầu (thôn An Đề cũ) với một phần của thôn 3 Bối Cầu (thôn Viễn Lai cũ) nằm ở phía Đông đường 495B."
     ]
   },
   "13558": {
@@ -1213,11 +1206,8 @@
     "files": 10,
     "scanned_files": 1,
     "best_evidence": "resolution_ocr",
-    "rows": 93,
+    "rows": 115,
     "unread_clauses": [
-      "2. Thành lập thôn Xuân Dương trên c",
-      "3. Thành lập thôn Yên Khê trên cơ Thông 2, thôn Hạ Giá, thôn Trại.",
-      "8. Thành lập thôn Nhuận Hải trên cơ sở n Hải; thôn Đông B - Nhuận Hải, thôn Trun Hải, thôn Hạ - Nhuận Hải,",
       "4. Thành lập thôn Khánh Vân 1 trên cơ sở nhập toàn bộ thôn1 Xuân Tiến, thôn 2 Xuân Tiến, thôn 7 Xuân Tiến, thôn 8 Xuân Tiến, thôn 6 Vân Tiến."
     ]
   },

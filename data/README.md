@@ -75,7 +75,7 @@ flowchart TD
 | **`commune_history.csv`** | 12,000 | **Each commune of 2019 followed to 2025**: one row per (commune of 2019, commune of 2025), with every step's document, clause and effective date. |
 | **`commune_lookup.csv`** | 33,720 | Short form of the history for lookups: a commune's name **as it stood in 2019, 2020 or 2024** → its new commune. For old addresses written at any of those times. |
 | **`villages-nam-dinh-2021.csv`** | 2,509 | Nam Định villages, 2021 round: old village → new village, with page and OCR evidence. |
-| **`villages-<province>.csv`** | 8,654 | Villages, 2026 round, one file per province (33 files): 3,141 rows from the resolutions of 141 communes in 22 provinces, and 5,513 rows from plans and other documents, which are not exported. |
+| **`villages-<province>.csv`** | 8,717 | Villages, 2026 round, one file per province (33 files): 3,204 rows from the resolutions of 141 communes in 22 provinces, and 5,513 rows from plans and other documents, which are not exported. |
 
 - **`crosswalk` covers the last step, the history the steps before it.** `commune_history` and `commune_lookup` follow a commune from 2019 to the state just before 1 July 2025 through the resolutions, then take the last step from `crosswalk`. The village files go one level below the commune.
 - **A commune has a type as well as a name.** `thị trấn Đầm Hà` and `xã Đầm Hà` of the same district are two communes, so the lookup keeps `commune_type` (`xa`, `phuong`, `thi_tran`) and `district_type` (`huyện`, `thị xã`, `thành phố`, `quận`) next to the names.

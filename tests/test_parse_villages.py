@@ -1160,3 +1160,84 @@ def test_a_village_less_some_households_is_a_part() -> None:
         ("split_partial", "xóm", "Bồi Sơn 2", "xóm", "Hiệp Lực"),
         ("split_partial", "xóm", "Bồi Sơn 2", "xóm", "Bồi Sơn"),
     ]
+
+
+def test_a_list_with_a_semicolon_and_a_name_broken_before_its_number() -> None:
+    # Ninh Bình, xã Yên Khánh, resolution 21/NQ-HĐND of 23 June 2026, Điều 1, khoản 2 and 8, as on
+    # the page image (page 1):
+    # https://yenkhanh.ninhbinh.gov.vn/uploads/images/N%C4%82M%202026/H%C4%90ND%20xa%CC%83/MX-M5070_20260624_093152.pdf
+    text = (
+        "Điều 1. Sắp xếp, tổ chức lại thôn trên địa bàn xã như sau:\n"
+        "2. Thành lập thôn Xuân Dương trên cơ sở nhập toàn bộ thôn Xuân Dương\n"
+        "1, thôn Xuân Dương 2, thôn Khê Thượng.\n"
+        "8. Thành lập thôn Nhuận Hải trên cơ sở nhập toàn bộ thôn Đông A - Nhuận\n"
+        "Hải; thôn Đông B - Nhuận Hải, thôn Trung A - Nhuận Hải, thôn Trung B - Nhuận\n"
+        "Hải, thôn Hạ - Nhuận Hải.\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    assert [(r.clause, r.old_name, r.new_name) for r in rows] == [
+        ("2", "Xuân Dương 1", "Xuân Dương"),
+        ("2", "Xuân Dương 2", "Xuân Dương"),
+        ("2", "Khê Thượng", "Xuân Dương"),
+        ("8", "Đông A - Nhuận Hải", "Nhuận Hải"),
+        ("8", "Đông B - Nhuận Hải", "Nhuận Hải"),
+        ("8", "Trung A - Nhuận Hải", "Nhuận Hải"),
+        ("8", "Trung B - Nhuận Hải", "Nhuận Hải"),
+        ("8", "Hạ - Nhuận Hải", "Nhuận Hải"),
+    ]
+
+
+def test_a_type_written_twice_is_read_once() -> None:
+    # Ninh Bình, phường Tiên Sơn, resolution 19/NQ-HĐND of 23 June 2026, Điều 1, khoản 2, as on
+    # the page image (page 1):
+    # https://s3-cdn.ninhbinh.gov.vn/nbportalcdn/tenant-tienson1/van-ban-dang-tai/nghi-quyet-sap-xep-to-chuc-lai-tdp-1782960088-313874.pdf
+    text = (
+        "Điều 1. Sắp xếp, tổ chức lại tổ dân phố trên địa bàn phường như sau:\n"
+        "2. Thành lập tổ dân phố Hòa Trung trên cơ sở nhập toàn bộ tổ dân phố tổ\n"
+        "dân phố Kim Hòa với tổ dân phố Hòa Trung B.\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    assert [(r.old_type, r.old_name, r.new_name) for r in rows] == [
+        ("tổ dân phố", "Kim Hòa", "Hòa Trung"),
+        ("tổ dân phố", "Hòa Trung B", "Hòa Trung"),
+    ]
+
+
+def test_a_former_commune_in_parentheses() -> None:
+    # Cần Thơ, xã Nhơn Ái, resolution of 24 June 2026, Điều 1, khoản 9, as on the page image
+    # (page 2):
+    # https://storage-vnportal.vnpt.vn/cto-chinhquyen/5049/HĐND/8.%20Nghị%20quyết%20thông%20qua%20đề%20án%20sắp%20xếp%20ấp.pdf
+    text = (
+        "Điều 1. Thông qua Đề án như sau:\n"
+        "9. Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của ấp Nhơn Bình, ấp Nhơn Bình A và"
+        " một phần diện tích tự nhiên, quy mô dân số của ấp Nhơn Phú (xã Nhơn Ái cũ) sau khi sắp"
+        " xếp theo quy định thành lập ấp mới có tên gọi là ấp Nhơn Bình.\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    assert [(r.action, r.old_name, r.old_commune, r.new_name) for r in rows] == [
+        ("merged", "Nhơn Bình", "", "Nhơn Bình"),
+        ("merged", "Nhơn Bình A", "", "Nhơn Bình"),
+        ("split_partial", "Nhơn Phú", "Nhơn Ái", "Nhơn Bình"),
+    ]
+
+
+def test_villages_kept_as_they_are() -> None:
+    # Lạng Sơn, xã Châu Sơn, resolution, Điều 1, khoản 11:
+    # https://chauson.langson.gov.vn/upload/105824/20260630/NQ_sap_xep_thon__xa_Chau_Son_2026_d4b52.pdf
+    # Cần Thơ, xã Thạnh Xuân, resolution 17, Điều 1, khoản 9:
+    # https://storage-vnportal.vnpt.vn/cto-chinhquyen/5452/VĂN%20BẢN/NGHỊ%20QUYẾT%20SỐ%2017%20VỀ%20SẮP%20XẾP%20TỔ%20CHỨC%20LẠI%20ẤP%20THUỘC%20XÃ%20THẠNH%20XUÂN%20(%20KỲ%20HỌP%20GIỮA%20NĂM%202026).pdf
+    text = (
+        "Điều 1. Sắp xếp như sau:\n"
+        "11. Giữ nguyên trạng, không sắp xếp đối với thôn Khe Luồng (58 hộ gia đình);\n"
+        "9. Giữ nguyên ấp Phú Thạnh trên cơ sở toàn bộ diện tích tự nhiên và 844 hộ gia đình của"
+        " ấp Phú Thạnh với tên gọi là ấp Phú Thạnh.\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    assert [(r.action, r.old_type, r.old_name, r.new_name) for r in rows] == [
+        ("unchanged", "thôn", "Khe Luồng", "Khe Luồng"),
+        ("unchanged", "ấp", "Phú Thạnh", "Phú Thạnh"),
+    ]

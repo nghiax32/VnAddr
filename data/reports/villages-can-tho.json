@@ -326,12 +326,8 @@
     "files": 2,
     "scanned_files": 1,
     "best_evidence": "resolution_ocr",
-    "rows": 28,
-    "unread_clauses": [
-      "4. Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của ấp Nhơn Phú A và toàn bộ diện tích tự nhiên, quy mô dân số của ấp Nhơn Phú (xã Nhơn Nghĩa cũ) sau khi sắp xếp theo quy định thành lập ấp mới có tên gọi là ấ Ấp Nhơn Phú A.",
-      "9. Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của ấp Nhơn Bình, ấp Nhơn Bình A và một phần diện tích tự nhiên, quy mô dân số của ấp Nhơn Phú (xã Nhơn Ái cũ) sau khi sắp xếp theo quy định thành lập ấp mới có tên gọi là ấp Nhơn Bình.",
-      "10. Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của ấp Nhơn Phú (xã Nhơn Ái cũ) và một phần diện tích tự nhiên, quy mô dân số của ấp Nhơn Thọ 2 sau khi sắp xếp theo quy định thành lập ấp mới có tên gọi là ấp Nhơn Phú."
-    ]
+    "rows": 35,
+    "unread_clauses": []
   },
   "31321": {
     "name": "Vị Thanh",
@@ -415,10 +411,8 @@
     "files": 1,
     "scanned_files": 0,
     "best_evidence": "resolution",
-    "rows": 46,
-    "unread_clauses": [
-      "9. Giữ nguyên ấp Phú Thạnh trên cơ sở toàn bộ diện tích tự nhiên và 844 hộ gia đình của ấp Phú Thạnh với tên gọi là ấp Phú Thạnh."
-    ]
+    "rows": 47,
+    "unread_clauses": []
   },
   "31366": {
     "name": "Châu Thành",
@@ -682,11 +676,8 @@
     "files": 3,
     "scanned_files": 3,
     "best_evidence": "resolution_ocr",
-    "rows": 37,
-    "unread_clauses": [
-      "11. Nhập toàn bộ diện tích tự nhiên, quy mô dân số của Khu vực l1 và Khu vực 12 thành khu vực mới, đặt tên là Khu vực I1.",
-      "16. Giữ nguyên toàn bộ diện tích tự nhiên, quy mô dân số của Khu vực ló, ø1ữ nguyên tên gọi là Khu vực 16."
-    ]
+    "rows": 40,
+    "unread_clauses": []
   },
   "31510": {
     "name": "Phú Lợi",
@@ -745,10 +736,8 @@
     "files": 1,
     "scanned_files": 1,
     "best_evidence": "resolution_ocr",
-    "rows": 10,
-    "unread_clauses": [
-      "2. Thành lập â ấp Mỹ Huề trên cơ sở sáp nhập toàn bộ diện tích tự nhiên, quy mô dân sỐ hộ gia đình của âp Mỹ Thuận và toàn bộ diện tích tự nhiên, quy mô hộ gia đình của ấp Mỹ Huè. Đặt trụ sở làm việc tại Nhà văn hóa âp Mỹ Huê hiện nay."
-    ]
+    "rows": 12,
+    "unread_clauses": []
   },
   "31561": {
     "name": "Đại Hải",
