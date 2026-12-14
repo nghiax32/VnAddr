@@ -134,31 +134,31 @@ flowchart TD
     T --> O[Result: status, best,<br/>candidates, source]
 ```
 
-- **Two official sources for every commune row:** the Statistics Office's conversion table gives the old → new pairs with codes, and the resolution gives the article and clause. The resolutions are parsed and checked against the table, including whether the old commune was merged whole or in part (10,560 of the 10,566 rows are matched to a clause); any disagreement becomes a report to review rather than a silent choice. The trade-off is that the table carries no document number or date, so each downloaded copy is recorded by its SHA-256 and later corrections from the Statistics Office have to be tracked.
+- **Two official sources for every commune row:** the Statistics Office's conversion table gives the old → new pairs with codes, and the resolution gives the article and clause. The resolutions are parsed and checked against the table, including whether the old commune was merged whole or in part (10,560 of the 10,566 rows are matched to a clause). Where the two disagree, one rule applies throughout: where an old commune went, and whether whole or in part, follows the resolution, the legal act; codes and names follow Decision 19/2025 and the table. Each such decision is written into the data (`note` in `ward_mapping`, and the table `source_conflicts`). The trade-off is that the table carries no document number or date, so each downloaded copy is recorded by its SHA-256 and later corrections from the Statistics Office have to be tracked.
 - **Villages come from a second set of sources:** People's Council resolutions (provincial before 2025, communal in 2026), as appendix tables or numbered clauses, with an effective date for each change, so a village renamed twice is followed to its current name. The trade-off is uneven coverage: these resolutions are spread over many provincial and commune websites, some only as scans that need OCR, and where data is missing the village name is kept as written and the result says it was not converted.
 - **The build pipeline is separate from the package:** fetching, extraction and parsing run once per data release and are not installed with the library. The package only ships the validated data, loaded on first use rather than at import.
 - **Matching goes from cheap to expensive:** exact lookup on (province, district, commune), then (province, commune), then without diacritics, and only then fuzzy matching, limited to the province already identified. Limiting the search keeps it fast and avoids matching a name from another province; the trade-off is that a province that cannot be recognised has to be resolved first, by fuzzy matching on the province names.
 - **Old-format input needs the old district:** names such as `Phường 15` exist in many districts, so the parser keeps the district even though the new system no longer has one.
-- **Data is versioned by date**, currently `2026.09.20-r4`, so a later change to a unit (such as the communes made wards in 2026) becomes a new data release, and the same input with the same data version always gives the same result.
+- **Data is versioned by date**, currently `2026.09.20-r6`, so a later change to a unit (such as the communes made wards in 2026) becomes a new data release, and the same input with the same data version always gives the same result.
 
 ## Results
 
-**Data** (version `2026.09.20-r4`, the units in force on 20 September 2026): 34 provinces and 3,321 communes, 10,035 old communes, 10,565 old → new commune rows of which 10,560 carry the article and clause of a 2025 resolution (the other 5 are rows where the resolution and the conversion table disagree, listed for review), the communes of 2019 followed to 2025 (all but 4, whose 2023 resolution has not been found), and 7,431 villages: the 2021 round of the old Nam Định province and the 2026 resolutions of 139 communes in 21 provinces, read from the websites of 3,091 communes in 33 provinces. Details and checks are in [data/README.md](data/README.md).
+**Data** (version `2026.09.20-r6`, the units in force on 20 September 2026): 34 provinces and 3,321 communes, 10,035 old communes, 10,565 old → new commune rows, all with the article and clause of a 2025 resolution (7 decisions where the resolution and the conversion table differ: 3 follow the resolution, one of which leaves a row of the table out, and 4 differ only in the spelling of a name), the communes of 2019 followed to 2025 (all but 4, whose 2023 resolution has not been found), and 7,610 villages: the 2021 round of the old Nam Định province and the 2026 resolutions of 141 communes in 22 provinces, read from the websites of 3,091 communes in 33 provinces. Details and checks are in [data/README.md](data/README.md).
 
 **Accuracy** on 1,800 synthetic addresses ([eval/](eval/), each category 150 addresses made from the official lists; the other libraries' online geocoding turned off):
 
 | Category | VnAddr | vietnamadminunits 1.0.4 | onflow-location-platform 1.1.2 |
 |---|---:|---:|---:|
-| clean | 100.0% | 99.3% | 99.3% |
-| no diacritics | 98.7% | 98.7% | 100.0% |
+| clean | 100.0% | 100.0% | 100.0% |
+| no diacritics | 98.7% | 98.7% | 98.7% |
 | abbreviations (`p.`, `q.`, `tp.`) | 100.0% | 100.0% | 96.7% |
-| one-letter typo | 96.0% | 2.7% | 2.7% |
-| district left out | 98.0% | 0.0% | 6.7% |
-| components in the other order | 100.0% | 97.3% | 100.0% |
-| no commas, with a street, upper case | 100.0% | 100.0% | 99.8% |
-| already in the 2025 units | 97.3% | 0.0% | 1.3% |
-| commune under a district without it (right answer: none) | 100.0% | 100.0% | 97.3% |
-| **all of the above** | **99.1%** | **72.5%** | **73.0%** |
+| one-letter typo | 95.3% | 3.3% | 3.3% |
+| district left out | 94.7% | 0.0% | 6.0% |
+| components in the other order | 100.0% | 96.0% | 100.0% |
+| no commas, with a street, upper case | 100.0% | 99.8% | 99.3% |
+| already in the 2025 units | 96.7% | 0.0% | 0.7% |
+| commune under a district without it (right answer: none) | 100.0% | 100.0% | 96.7% |
+| **all of the above** | **98.7%** | **72.5%** | **72.7%** |
 | split commune: the answer is one of the parts | 100% | 100% | 100% |
 | split commune: all the parts are returned | 100% | 0% | 0% |
 
@@ -175,10 +175,10 @@ The remaining misses are mostly addresses that are ambiguous as written, such as
 
 ## Known limits
 
-- **Village coverage is partial.** Village data covers the 2021 round of the old Nam Định province and the 2026 resolutions of 139 communes in 21 provinces (21 of the 129 Ninh Bình communes); most communes publish only a plan or nothing, and elsewhere the village name is kept as written.
+- **Village coverage is partial.** Village data covers the 2021 round of the old Nam Định province and the 2026 resolutions of 141 communes in 22 provinces (21 of the 129 Ninh Bình communes); most communes publish only a plan or nothing, and elsewhere the village name is kept as written.
 - **A split commune needs the village to be resolved.** There is no street or coordinate data, so an address in a split commune without a known village returns every part as `ambiguous`.
 - **The district matters for some names.** Numbered wards (`Phường 11`) and names found in both the old and the 2025 units of one province are `ambiguous` without the district.
-- **Typos are matched within the district or the province.** Fuzzy matching uses a cutoff of 83 within a known district and 88 within a province: a one-letter typo is found in 96% of the evaluation addresses, and a commune name put under a district without it matches another commune in 0.7% of a separate sample.
+- **Typos are matched within the district or the province.** Fuzzy matching uses a cutoff of 83 within a known district and 88 within a province: a one-letter typo is found in 95% of the evaluation addresses, and a commune name put under a district without it matches another commune in 0.7% of a separate sample.
 - **Changes after the data date need a new release.** The data covers the changes up to 20 September 2026; later resolutions (such as the boundary between Hà Nội and Phú Thọ, proposed in Government resolution 351/NQ-CP) come in a later data version.
 
 ## Goals
@@ -373,31 +373,31 @@ flowchart TD
     T --> O[Kết quả: status, best,<br/>candidates, source]
 ```
 
-- **Mỗi dòng cấp xã có hai nguồn chính thức:** bảng chuyển đổi của Cục Thống kê cho cặp xã cũ → xã mới kèm mã, nghị quyết cho điều, khoản. Nghị quyết được parse và đối chiếu với bảng, kể cả việc xã cũ được nhập toàn bộ hay một phần (10.560/10.566 dòng được nối với một khoản); chỗ lệch thành báo cáo để review thay vì âm thầm chọn một bên. Trade-off là bảng không có số hiệu hay ngày ban hành, nên mỗi bản tải về được ghi sha256 và phải theo dõi các lần đính chính của Cục Thống kê.
+- **Mỗi dòng cấp xã có hai nguồn chính thức:** bảng chuyển đổi của Cục Thống kê cho cặp xã cũ → xã mới kèm mã, nghị quyết cho điều, khoản. Nghị quyết được parse và đối chiếu với bảng, kể cả việc xã cũ được nhập toàn bộ hay một phần (10.560/10.566 dòng được nối với một khoản). Chỗ hai nguồn lệch nhau được xử lý theo một quy tắc duy nhất: xã cũ đi về đâu, toàn bộ hay một phần thì theo nghị quyết, là văn bản pháp lý; mã và tên theo Quyết định 19/2025 và bảng chuyển đổi. Mỗi quyết định được ghi vào dữ liệu (cột `note` của `ward_mapping` và bảng `source_conflicts`). Trade-off là bảng không có số hiệu hay ngày ban hành, nên mỗi bản tải về được ghi sha256 và phải theo dõi các lần đính chính của Cục Thống kê.
 - **Thôn lấy từ một nguồn thứ hai:** nghị quyết HĐND (tỉnh với các đợt trước 2025, xã với đợt 2026), dạng bảng phụ lục hoặc các khoản đánh số, mỗi thay đổi có ngày hiệu lực, nên thôn đổi tên hai lần vẫn được lần tới tên hiện hành. Trade-off là độ phủ không đều: các nghị quyết này nằm rải rác trên cổng của nhiều tỉnh và xã, có văn bản chỉ là bản scan phải OCR, và chỗ thiếu dữ liệu thì tên thôn được giữ như input, kết quả ghi rõ là chưa chuyển đổi.
 - **Pipeline build dữ liệu tách khỏi package:** fetch, extract và parse chạy một lần cho mỗi bản dữ liệu và không được cài cùng thư viện. Package chỉ chứa dữ liệu đã validate, load khi dùng lần đầu chứ không load lúc import.
 - **Match đi từ rẻ đến đắt:** exact lookup theo (tỉnh, huyện, xã), rồi (tỉnh, xã), rồi bản bỏ dấu, sau cùng mới fuzzy match, giới hạn trong tỉnh đã xác định. Giới hạn phạm vi giúp chạy nhanh và tránh khớp nhầm tên ở tỉnh khác; trade-off là nếu chưa nhận ra tỉnh thì phải xác định tỉnh trước, bằng fuzzy match trên danh sách tên tỉnh.
 - **Địa chỉ theo hệ cũ cần cả huyện cũ:** những tên như `Phường 15` có ở nhiều quận, nên parser giữ lại huyện dù hệ mới không còn cấp này.
-- **Dữ liệu có version theo ngày**, hiện là `2026.09.20-r4`, nên một thay đổi đơn vị về sau (như các xã lên phường năm 2026) thành một bản dữ liệu mới, và cùng input với cùng version dữ liệu luôn cho cùng kết quả.
+- **Dữ liệu có version theo ngày**, hiện là `2026.09.20-r6`, nên một thay đổi đơn vị về sau (như các xã lên phường năm 2026) thành một bản dữ liệu mới, và cùng input với cùng version dữ liệu luôn cho cùng kết quả.
 
 ## Kết quả đo
 
-**Dữ liệu** (phiên bản `2026.09.20-r4`, các đơn vị hiện hành ngày 20/9/2026): 34 tỉnh và 3.321 xã, 10.035 xã cũ, 10.565 dòng xã cũ → xã mới, trong đó 10.560 dòng có điều, khoản của nghị quyết 2025 (5 dòng còn lại là chỗ nghị quyết và bảng chuyển đổi lệch nhau, đã liệt kê để duyệt), các xã năm 2019 được nối tới 2025 (trừ 4 xã, chưa tìm được nghị quyết năm 2023 của chúng), và 7.431 thôn: đợt 2021 của tỉnh Nam Định cũ và nghị quyết năm 2026 của 139 xã ở 21 tỉnh, đọc từ cổng thông tin của 3.091 xã ở 33 tỉnh. Chi tiết và các phép kiểm tra ở [data/README.md](data/README.md).
+**Dữ liệu** (phiên bản `2026.09.20-r6`, các đơn vị hiện hành ngày 20/9/2026): 34 tỉnh và 3.321 xã, 10.035 xã cũ, 10.565 dòng xã cũ → xã mới, dòng nào cũng có điều, khoản của nghị quyết 2025 (7 quyết định ở chỗ nghị quyết và bảng chuyển đổi khác nhau: 3 quyết định theo nghị quyết, trong đó một quyết định bỏ một dòng của bảng, và 4 quyết định chỉ khác cách viết tên), các xã năm 2019 được nối tới 2025 (trừ 4 xã, chưa tìm được nghị quyết năm 2023 của chúng), và 7.610 thôn: đợt 2021 của tỉnh Nam Định cũ và nghị quyết năm 2026 của 141 xã ở 22 tỉnh, đọc từ cổng thông tin của 3.091 xã ở 33 tỉnh. Chi tiết và các phép kiểm tra ở [data/README.md](data/README.md).
 
 **Độ chính xác** trên 1.800 địa chỉ tự sinh ([eval/](eval/), mỗi loại 150 địa chỉ sinh từ danh mục chính thức; tắt geocoding trực tuyến của các thư viện khác):
 
 | Loại | VnAddr | vietnamadminunits 1.0.4 | onflow-location-platform 1.1.2 |
 |---|---:|---:|---:|
-| chuẩn | 100,0% | 99,3% | 99,3% |
-| không dấu | 98,7% | 98,7% | 100,0% |
+| chuẩn | 100,0% | 100,0% | 100,0% |
+| không dấu | 98,7% | 98,7% | 98,7% |
 | viết tắt (`p.`, `q.`, `tp.`) | 100,0% | 100,0% | 96,7% |
-| sai một chữ cái | 96,0% | 2,7% | 2,7% |
-| thiếu huyện | 98,0% | 0,0% | 6,7% |
-| đảo thứ tự các thành phần | 100,0% | 97,3% | 100,0% |
-| không dấu phẩy, có tên đường, viết hoa | 100,0% | 100,0% | 99,8% |
-| đã ở hệ 2025 | 97,3% | 0,0% | 1,3% |
-| xã đặt dưới huyện không có xã đó (đáp án đúng: không có) | 100,0% | 100,0% | 97,3% |
-| **tất cả các loại trên** | **99,1%** | **72,5%** | **73,0%** |
+| sai một chữ cái | 95,3% | 3,3% | 3,3% |
+| thiếu huyện | 94,7% | 0,0% | 6,0% |
+| đảo thứ tự các thành phần | 100,0% | 96,0% | 100,0% |
+| không dấu phẩy, có tên đường, viết hoa | 100,0% | 99,8% | 99,3% |
+| đã ở hệ 2025 | 96,7% | 0,0% | 0,7% |
+| xã đặt dưới huyện không có xã đó (đáp án đúng: không có) | 100,0% | 100,0% | 96,7% |
+| **tất cả các loại trên** | **98,7%** | **72,5%** | **72,7%** |
 | xã bị chia tách: kết quả là một trong các phần | 100% | 100% | 100% |
 | xã bị chia tách: trả đủ mọi phần | 100% | 0% | 0% |
 
@@ -414,10 +414,10 @@ Phần lớn chỗ trượt còn lại là địa chỉ mơ hồ ngay từ cách
 
 ## Giới hạn
 
-- **Cấp thôn mới có một phần.** Dữ liệu thôn gồm đợt 2021 của tỉnh Nam Định cũ và nghị quyết 2026 của 139 xã ở 21 tỉnh (21/129 xã của Ninh Bình); phần lớn xã chỉ đăng kế hoạch hoặc không đăng gì, nơi chưa có dữ liệu thì tên thôn được giữ như input.
+- **Cấp thôn mới có một phần.** Dữ liệu thôn gồm đợt 2021 của tỉnh Nam Định cũ và nghị quyết 2026 của 141 xã ở 22 tỉnh (21/129 xã của Ninh Bình); phần lớn xã chỉ đăng kế hoạch hoặc không đăng gì, nơi chưa có dữ liệu thì tên thôn được giữ như input.
 - **Xã bị chia tách cần thôn để phân giải.** Chưa có dữ liệu đường phố hay tọa độ, nên địa chỉ ở xã bị chia mà không có thôn đã biết sẽ trả mọi phần, trạng thái `ambiguous`.
 - **Một số tên cần có huyện.** Phường đánh số (`Phường 11`) và tên có ở cả hệ cũ lẫn hệ 2025 trong cùng một tỉnh sẽ là `ambiguous` nếu thiếu huyện.
-- **Lỗi gõ được khớp trong phạm vi huyện hoặc tỉnh.** Fuzzy match dùng ngưỡng 83 khi đã biết huyện và 88 trong phạm vi tỉnh: sai một chữ cái được nhận ra ở 96% địa chỉ đánh giá, và tên xã đặt dưới một huyện không có xã đó bị khớp nhầm sang xã khác ở 0,7% một mẫu riêng.
+- **Lỗi gõ được khớp trong phạm vi huyện hoặc tỉnh.** Fuzzy match dùng ngưỡng 83 khi đã biết huyện và 88 trong phạm vi tỉnh: sai một chữ cái được nhận ra ở 95% địa chỉ đánh giá, và tên xã đặt dưới một huyện không có xã đó bị khớp nhầm sang xã khác ở 0,7% một mẫu riêng.
 - **Thay đổi sau ngày dữ liệu cần bản mới.** Dữ liệu gồm các thay đổi tới ngày 20/9/2026; nghị quyết về sau (như điều chỉnh địa giới Hà Nội – Phú Thọ, đang ở hồ sơ trình theo Nghị quyết 351/NQ-CP của Chính phủ) sẽ có trong bản dữ liệu sau.
 
 ## Mục tiêu

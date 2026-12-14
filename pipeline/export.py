@@ -14,8 +14,8 @@ Inputs:  data/interim/parsed/province_new.csv, ward_new.csv, entity_changes.csv
          data/raw/national/nso_chuyen_doi_moi_cu.manifest.json
 Outputs: src/vn_addr/data/<table>.json, one file per table of the data model:
            province_new, ward_new, entity_changes, province_old, district_old, ward_old,
-           province_mapping, ward_mapping, district_mapping, clauses, commune_history,
-           commune_lookup,
+           province_mapping, ward_mapping, district_mapping, clauses, source_conflicts,
+           commune_history, commune_lookup,
            village, village_mapping (pipeline.export_villages)
          src/vn_addr/data/VERSION   data date and revision, e.g. 2026.09.20-r1
          src/vn_addr/data/manifest.json
@@ -31,6 +31,15 @@ document and clause of the 2025 resolution where pipeline.crosscheck_crosswalk m
 (empty where the two sources disagree; see data/reports/crosscheck_crosswalk.csv). The text of
 each clause is kept once, in clauses (source_doc, source_clause -> source_text). A row without an
 old commune code (an area, not a commune) is left out of ward_old and ward_mapping.
+
+Where the two sources disagree, one rule is applied throughout: where an old commune went, and
+whether whole or in part, follows the resolution (the legal act; the conversion table carries it
+out), while the codes and names of units follow Decision 19/2025 and the conversion table.
+pipeline/source_conflicts.csv lists each decision with what both sources say: "link" gives a row
+its clause where only the spelling of a name differs, "set" changes a row's mapping_type, "add"
+adds a row the table lacks and "remove" leaves out a row the resolution does not support. The
+decision is written in the note column of ward_mapping, and all decisions, the removed rows
+included, are shipped as the table source_conflicts.
 
 Five island districts had no communes (Bạch Long Vĩ, Cồn Cỏ, Hoàng Sa, Lý Sơn, Côn Đảo), so the
 conversion table has no row for them; pipeline/districts_without_communes.csv lists them with
@@ -59,7 +68,8 @@ from pipeline.parse_resolutions import PARSED_DIR
 OUT = Path("src/vn_addr/data")
 NSO_MANIFEST = Path("data/raw/national/nso_chuyen_doi_moi_cu.manifest.json")
 DISTRICTS_WITHOUT_COMMUNES = Path(__file__).parent / "districts_without_communes.csv"
-REVISION = 4
+SOURCE_CONFLICTS = Path(__file__).parent / "source_conflicts.csv"
+REVISION = 6
 DECISION = "19/2025/QĐ-TTg"
 TABLE = "Bảng chuyển đổi ĐVHC mới - cũ (Cục Thống kê)"
 PROVINCE_COUNT = 34
@@ -162,9 +172,10 @@ def island_districts(
 
 
 def mappings(
-    crosswalk: list[Row], sources: list[Row]
+    crosswalk: list[Row], sources: list[Row], conflicts: list[Row]
 ) -> tuple[Table, Table, dict[tuple[str, str], str]]:
-    """province_mapping, ward_mapping and the text of each clause cited."""
+    """province_mapping, ward_mapping and the text of each clause cited, with the decisions of
+    pipeline/source_conflicts.csv applied."""
     clause = {(s["new_ward_code"], s["old_ward_code"], s["old_ward_name"]): s for s in sources}
     provinces: dict[str, str] = {}
     rows: list[list[object]] = []
@@ -190,17 +201,62 @@ def mappings(
                 r["note"],
                 s.get("source_doc", ""),
                 s.get("source_clause", ""),
+                "",
             ]
         )
+    resolve_conflicts(rows, conflicts, texts)
     columns = ["old_ward_code", "new_ward_code", "mapping_type", "table_note"]
     return (
         (
             ["old_province_code", "new_province_code", "source_doc"],
             [[old, provinces[old], TABLE] for old in sorted(provinces)],
         ),
-        ([*columns, "source_doc", "source_clause"], sorted(rows, key=str)),
+        ([*columns, "source_doc", "source_clause", "note"], sorted(rows, key=str)),
         texts,
     )
+
+
+def resolve_conflicts(
+    rows: list[list[object]], conflicts: list[Row], texts: dict[tuple[str, str], str]
+) -> None:
+    """Apply the decisions of SOURCE_CONFLICTS to the ward_mapping rows in place. A decision
+    that finds no row to change (or, for "add", finds one already there) stops the step, as does
+    a clause whose text is not known."""
+    for c in conflicts:
+        key = (c["old_ward_code"], c["new_ward_code"])
+        found = [r for r in rows if (r[0], r[1]) == key]
+        if (c["action"] == "add") == bool(found):
+            raise SystemExit(f"source_conflicts.csv: {c['action']} {key}: row found {len(found)}")
+        if c["action"] == "remove":
+            rows.remove(found[0])
+            continue
+        if (c["source_doc"], c["source_clause"]) not in texts:
+            raise SystemExit(
+                f"source_conflicts.csv: no text for {c['source_doc']} {c['source_clause']}"
+            )
+        if c["action"] == "add":
+            found = [[*key, c["mapping_type"], "", "", "", ""]]
+            rows.append(found[0])
+        row = found[0]
+        if c["action"] == "link" and row[4]:
+            raise SystemExit(f"source_conflicts.csv: link {key}: row already has a clause")
+        row[2] = c["mapping_type"]
+        row[4], row[5], row[6] = c["source_doc"], c["source_clause"], c["note"]
+
+
+def conflict_table(conflicts: list[Row]) -> Table:
+    columns = [
+        "old_ward_code",
+        "new_ward_code",
+        "action",
+        "mapping_type",
+        "source_doc",
+        "source_clause",
+        "conversion_table",
+        "resolution",
+        "note",
+    ]
+    return columns, [[c[k] for k in columns] for c in conflicts]
 
 
 def clause_table(texts: dict[tuple[str, str], str]) -> Table:
@@ -312,8 +368,9 @@ def main() -> int:
     crosswalk = read(PARSED_DIR / "crosswalk.csv")
     changes = read(PARSED_DIR / "entity_changes.csv")
     province_old, district_old, ward_old = old_units(crosswalk)
+    conflicts = read(SOURCE_CONFLICTS)
     province_mapping, ward_mapping, texts = mappings(
-        crosswalk, read(PARSED_DIR / "crosswalk_sources.csv")
+        crosswalk, read(PARSED_DIR / "crosswalk_sources.csv"), conflicts
     )
     ward_new = read(PARSED_DIR / "ward_new.csv")
     district_mapping = island_districts(district_old, ward_new, texts)
@@ -329,6 +386,7 @@ def main() -> int:
         "ward_mapping": ward_mapping,
         "district_mapping": district_mapping,
         "clauses": clause_table(texts),
+        "source_conflicts": conflict_table(conflicts),
         "commune_history": from_csv(
             read(PARSED_DIR / "commune_history.csv"),
             [

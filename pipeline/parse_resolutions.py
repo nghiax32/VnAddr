@@ -308,6 +308,86 @@ def parse_summary(doc_id: str, number: int, text: str, summary: Summary) -> list
     return rows
 
 
+def units(rows: list[Row]) -> dict[tuple[str, str, str], list[Row]]:
+    """The rows of each old unit, keyed by (type, name, district as written).
+
+    The resolution links the parts of a split unit itself: "phần còn lại của xã X sau khi sắp
+    xếp theo quy định tại khoản N" is the unit whose "một phần" is in khoản N, so those rows are
+    joined first, whether or not the district is written in each of them. A unit written
+    without its district then joins the one unit of its name that has a district ("xã Bình
+    Thạnh" and "xã Bình Thạnh (huyện Thủ Thừa)"), unless one is used whole and the other split:
+    those are communes of the same name in different districts, which the crosscheck with the
+    conversion table tells apart.
+    """
+    parent = list(range(len(rows)))
+
+    def find(i: int) -> int:
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    def union(i: int, j: int) -> None:
+        parent[find(i)] = find(j)
+
+    first: dict[tuple[str, str, str, bool], int] = {}
+    for i, r in enumerate(rows):
+        split_share = not r.old_qualifier and r.share in ("part", "rest")
+        union(i, first.setdefault((r.old_type, r.old_name, r.old_qualifier, split_share), i))
+    for i, r in enumerate(rows):
+        refs = {int(x) for x in r.rest_after_clauses.split(";") if x}
+        if r.share != "rest":
+            continue
+        for j, p in enumerate(rows):
+            if (
+                p.share == "part"
+                and p.clause in refs
+                and (p.old_type, p.old_name)
+                == (
+                    r.old_type,
+                    r.old_name,
+                )
+            ):
+                union(j, i)
+
+    def groups() -> dict[int, list[int]]:
+        out: dict[int, list[int]] = defaultdict(list)
+        for i in range(len(rows)):
+            out[find(i)].append(i)
+        return out
+
+    def split(members: list[int]) -> bool:
+        return any(rows[i].share in ("part", "rest") for i in members)
+
+    for members in list(groups().values()):
+        r = rows[members[0]]
+        if any(rows[i].old_qualifier for i in members):
+            continue
+        named = [
+            m
+            for m in groups().values()
+            if (rows[m[0]].old_type, rows[m[0]].old_name) == (r.old_type, r.old_name)
+            and any(rows[i].old_qualifier for i in m)
+        ]
+        if len(named) == 1 and split(named[0]) == split(members):
+            union(members[0], named[0][0])
+    out: dict[tuple[str, str, str], list[Row]] = {}
+    for members in groups().values():
+        r = rows[members[0]]
+        quals = sorted({rows[i].old_qualifier for i in members if rows[i].old_qualifier})
+        clauses = sorted({rows[i].clause for i in members})
+        qual = quals[0] if len(quals) == 1 else "khoản " + ", ".join(map(str, clauses))
+        if not quals and not any(
+            find(m[0]) != find(members[0])
+            and (rows[m[0]].old_type, rows[m[0]].old_name) == (r.old_type, r.old_name)
+            and not any(rows[i].old_qualifier for i in m)
+            for m in groups().values()
+        ):
+            qual = ""
+        out[(r.old_type, r.old_name, qual)] = [rows[i] for i in members]
+    return out
+
+
 def check(rows: list[Row], summary: Summary) -> None:
     formed = {(r.clause, r.new_name) for r in rows if r.share != "unchanged"}
     unchanged = [r for r in rows if r.share == "unchanged"]
@@ -320,19 +400,7 @@ def check(rows: list[Row], summary: Summary) -> None:
     else:
         summary.checks.append(f"ok   total: {len(formed)} formed + {len(unchanged)} unchanged")
 
-    def key(r: Row) -> tuple[str, str, str]:
-        return (r.old_type, r.old_name, r.old_qualifier)
-
-    by_unit: dict[tuple[str, str, str], list[Row]] = defaultdict(list)
-    for r in rows:
-        by_unit[key(r)].append(r)
-    # A unit written once with its district and once without ("xã Bình Thạnh" and "xã Bình
-    # Thạnh (huyện Thủ Thừa)") is the same unit when only one district is ever written.
-    for unit in [u for u in by_unit if not u[2]]:
-        named = [u for u in by_unit if u[:2] == unit[:2] and u[2]]
-        if len(named) == 1:
-            by_unit[named[0]] += by_unit.pop(unit)
-    for unit, uses in sorted(by_unit.items()):
+    for unit, uses in sorted(units(rows).items()):
         shares = sorted(r.share for r in uses)
         label = " ".join(x for x in unit if x)
         if shares in (["full"], ["unchanged"], ["renamed"]):

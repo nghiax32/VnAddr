@@ -804,7 +804,9 @@ def total_of(text: str) -> int | None:
 
 
 # Count mismatches reviewed and accepted, with the reason: "province_total" (computed and
-# stated commune totals, read here) and "not_followed" (communes of an old province not
+# stated commune totals, read here), "district_count <district>" (the communes a resolution
+# states for one district against those found under it, read here) and "not_followed"
+# (communes of an old province not
 # followed to 2025, against 0 expected, read by pipeline.commune_history). An entry only
 # applies while both numbers stay as recorded, so a change in the data brings it back.
 ACCEPTED = Path(__file__).parent / "accepted_discrepancies.csv"
@@ -891,6 +893,10 @@ def main() -> int:
             }
         )
         mismatches = {d: c for d, c in counts.items() if c["stated"] != c["computed"]}
+        for d, c in mismatches.items():
+            key = (scope, f"district_count {d}", c["computed"], c["stated"])
+            if key in reviewed:
+                c["accepted"] = reviewed[key]
         summary[scope] = {
             "rows": len(rows),
             "unread": unread,
@@ -912,7 +918,8 @@ def main() -> int:
             total["accepted"] = reviewed[key]
         print(
             f"{scope}: {len(rows)} rows, {len(unread)} unread, "
-            f"{len(counts) - len(mismatches)}/{len(counts)} district counts match, "
+            f"{len(counts) - len(mismatches)}/{len(counts)} district counts match"
+            f" ({sum('accepted' in c for c in mismatches.values())} accepted), "
             f"province {total['computed']}/{total['stated']}"
             f"{' (accepted)' if 'accepted' in total else ''}, "
             f"{len(missing)} new names not found in the next state"

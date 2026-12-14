@@ -256,7 +256,7 @@
   },
   "21292": {
     "name": "Sơn Hạ",
-    "platform": "unknown",
+    "platform": "shared",
     "documents": 0,
     "files": 0,
     "scanned_files": 0,
@@ -484,15 +484,9 @@
     "documents": 1,
     "files": 2,
     "scanned_files": 0,
-    "best_evidence": "",
-    "rows": 0,
+    "best_evidence": "resolution",
+    "rows": 12,
     "unread_clauses": [
-      "1. Sáp nhập nguyên trạng Thôn Nước Đang (125 hộ, 368 người) và Thôn Đồng Vào (155 hộ, 497 người). Thôn mới được đặt tên: Ba Lục. Phía Tây giáp: Xã Ba Dinh; Phía Nam giáp: Xã Ba Tô; Phía Bắc giáp: Giáp xã Ba Dinh và thôn Ba Bích, xã Ba Tơ.",
-      "2. Sáp nhập nguyên trạng Thôn Con Rã (151 hộ, 565 người) và Thôn Đồng Tiên (153 hộ, 529 người). Thôn mới được đặt tên: Ba Bích Dung, xã Ba Tơ; Phía Tây giáp: Thôn Đá Bàn, xã Ba Tơ; Phía Nam giáp: Thôn Ba Lục, xã Ba Tơ; Phía Bắc giáp: Thôn Đá Bàn và thôn Kon Dung, xã Ba Tơ.",
-      "3. Sáp nhập Thôn Nước Trinh (74 hộ, 221 người) và Thôn Đồng Chùa (196 hộ, 585 người). Thôn mới được đặt tên: Ba Chùa Phía Tây giáp: Thôn Gò Ghềm, xã Ba Dinh; Phía Nam giáp: Thôn Đá Bàn, xã Ba Tơ; Phía Bắc giáp: Xã Ba Vinh.",
-      "4. Sáp nhập Thôn Gò Loa-Đồng Xoài (162 hộ, 503 người) và Thôn Gò Rét-Ma Nghít (161 hộ, 567 người). Thôn mới được đặt tên: Ba Trung. giáp: Thôn Tài Năng, xã Ba Tơ; Phía Nam giáp: Thôn Kon Dung, xã Ba Tơ và xã Đặng Thùy Trâm Phía Bắc giáp: Thôn Ba Cung, xã Ba Tơ.",
-      "5. Sáp nhập Thôn Đồng Dâu-Kon Kua (145 hộ, 511 người) và Thôn Làng Giấy-Dốc Mốc (245 hộ, 750 người). Thôn mới được đặt tên: Ba Cung. giáp: Thôn Ba Chùa, xã Ba Tơ; Phía Nam giáp: Thôn Ba Trung, xã Ba Tơ; Phía Bắc giáp: Xã Ba Vinh.",
-      "6. Sáp nhập Thôn Bắc Hoàn Đồn (206 hộ, 805 người) và Thôn Nam Hoàn Đồn (272 hộ, 1097 người). Thôn mới được đặt tên: Ba Đình. Phía Tây giáp: Thôn Đá Bàn, xã Ba Tơ; Phía Nam giáp: Thôn Kon Dung, xã Ba Tơ, Phía Bắc giáp: Thôn Ba Cung và thôn Ba Chùa, xã Ba Tơ",
       "7. Sáp nhập Thôn Uy Năng (178 hộ, 658 người) và Thôn Tài Năng (321 hộ, 1368 người). Thôn mới được đặt tên: Thôn mới được đặt tên: Tài Năng Phía Tây giáp: Thôn Ba Đình, xã Ba Tơ; Phía Nam giáp: Thôn Kon Dung, xã Ba Tơ, Phía Bắc giáp: Thôn Ba Cung, xã Ba Tơ."
     ]
   },
@@ -552,21 +546,13 @@
   },
   "21523": {
     "name": "Ba Tô",
-    "platform": "unknown",
-    "documents": 1,
-    "files": 2,
+    "platform": "shared",
+    "documents": 0,
+    "files": 0,
     "scanned_files": 0,
     "best_evidence": "",
     "rows": 0,
-    "unread_clauses": [
-      "1. Sáp nhập nguyên trạng Thôn Nước Đang (125 hộ, 368 người) và Thôn Đồng Vào (155 hộ, 497 người). Thôn mới được đặt tên: Ba Lục. Phía Tây giáp: Xã Ba Dinh; Phía Nam giáp: Xã Ba Tô; Phía Bắc giáp: Giáp xã Ba Dinh và thôn Ba Bích, xã Ba Tơ.",
-      "2. Sáp nhập nguyên trạng Thôn Con Rã (151 hộ, 565 người) và Thôn Đồng Tiên (153 hộ, 529 người). Thôn mới được đặt tên: Ba Bích Dung, xã Ba Tơ; Phía Tây giáp: Thôn Đá Bàn, xã Ba Tơ; Phía Nam giáp: Thôn Ba Lục, xã Ba Tơ; Phía Bắc giáp: Thôn Đá Bàn và thôn Kon Dung, xã Ba Tơ.",
-      "3. Sáp nhập Thôn Nước Trinh (74 hộ, 221 người) và Thôn Đồng Chùa (196 hộ, 585 người). Thôn mới được đặt tên: Ba Chùa Phía Tây giáp: Thôn Gò Ghềm, xã Ba Dinh; Phía Nam giáp: Thôn Đá Bàn, xã Ba Tơ; Phía Bắc giáp: Xã Ba Vinh.",
-      "4. Sáp nhập Thôn Gò Loa-Đồng Xoài (162 hộ, 503 người) và Thôn Gò Rét-Ma Nghít (161 hộ, 567 người). Thôn mới được đặt tên: Ba Trung. giáp: Thôn Tài Năng, xã Ba Tơ; Phía Nam giáp: Thôn Kon Dung, xã Ba Tơ và xã Đặng Thùy Trâm Phía Bắc giáp: Thôn Ba Cung, xã Ba Tơ.",
-      "5. Sáp nhập Thôn Đồng Dâu-Kon Kua (145 hộ, 511 người) và Thôn Làng Giấy-Dốc Mốc (245 hộ, 750 người). Thôn mới được đặt tên: Ba Cung. giáp: Thôn Ba Chùa, xã Ba Tơ; Phía Nam giáp: Thôn Ba Trung, xã Ba Tơ; Phía Bắc giáp: Xã Ba Vinh.",
-      "6. Sáp nhập Thôn Bắc Hoàn Đồn (206 hộ, 805 người) và Thôn Nam Hoàn Đồn (272 hộ, 1097 người). Thôn mới được đặt tên: Ba Đình. Phía Tây giáp: Thôn Đá Bàn, xã Ba Tơ; Phía Nam giáp: Thôn Kon Dung, xã Ba Tơ, Phía Bắc giáp: Thôn Ba Cung và thôn Ba Chùa, xã Ba Tơ",
-      "7. Sáp nhập Thôn Uy Năng (178 hộ, 658 người) và Thôn Tài Năng (321 hộ, 1368 người). Thôn mới được đặt tên: Thôn mới được đặt tên: Tài Năng Phía Tây giáp: Thôn Ba Đình, xã Ba Tơ; Phía Nam giáp: Thôn Kon Dung, xã Ba Tơ, Phía Bắc giáp: Thôn Ba Cung, xã Ba Tơ."
-    ]
+    "unread_clauses": []
   },
   "21529": {
     "name": "Ba Vì",

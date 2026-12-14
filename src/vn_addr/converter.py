@@ -236,8 +236,10 @@ def _from_old_communes(parsed: Parsed, original: str) -> ConversionResult:
             unit = _new_unit(
                 r["new_ward_code"], village_names.get(r["new_ward_code"], final_village), street
             )
-            reason = f"{_how(parsed.ward)} ({_levels(parsed)}) -> {r['mapping_type']}" + (
-                f"; {r['table_note']}" if r["table_note"] else ""
+            reason = (
+                f"{_how(parsed.ward)} ({_levels(parsed)}) -> {r['mapping_type']}"
+                + (f"; {r['table_note']}" if r["table_note"] else "")
+                + (f"; {r['note']}" if r.get("note") else "")
             )
             candidates.append(
                 Candidate(

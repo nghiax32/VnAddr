@@ -107,36 +107,36 @@ old_unit,75,25225,Xã Đăk Ơ,name,Xã Đăk Ơ,Xã Đak Ơ,"spelling only (dia
 old_unit,80,25462,Phường IV,name,Phường IV,Phường 4,
 old_unit,75,26119,Xã Đak Lua,name,Xã Đak Lua,Xã Đắc Lua,
 old_unit,82,30055,Xã Mỹ Quí,name,Xã Mỹ Quí,Xã Mỹ Quý,
-mapping,20,06079,Xã Hồng Phong,new communes,Hồng Phong (06079),Hồng Phong (06079); Đồng Đăng (06184),
+mapping,20,06079,Xã Hồng Phong,new communes,Hồng Phong (06079),Hồng Phong (06079); Đồng Đăng (06184),the library adds the new communes of old communes of the same name
+mapping,22,06886,Xã Hải Lạng,new communes,Hải Lạng (06886); Ba Chẽ (06970),Hải Hòa (06799); Hải Lạng (06886); Ba Chẽ (06970),source_conflicts.csv
 mapping,01,09013,Xã Văn Khê,new communes,Yên Lãng (08980); Tiến Thắng (08995); Mê Linh (09022); Ô Diên (09817),Yên Lãng (08980); Tiến Thắng (08995); Mê Linh (09022),
-mapping,31,10798,Xã Hòa Bình,new communes,Kim Thành (10804); Hà Nam (10843),Kim Thành (10804); Hà Nam (10843); Nguyễn Bỉnh Khiêm (11911),
-mapping,31,11890,Xã Hòa Bình,new communes,Nguyễn Bỉnh Khiêm (11911),Kim Thành (10804); Hà Nam (10843); Nguyễn Bỉnh Khiêm (11911),
-mapping,68,23053,Xã Hòa Thắng,new communes,Hòa Thắng (23053),Hồng Thái (23041); Hòa Thắng (23053),
+mapping,31,10798,Xã Hòa Bình,new communes,Kim Thành (10804); Hà Nam (10843),Kim Thành (10804); Hà Nam (10843); Nguyễn Bỉnh Khiêm (11911),the library adds the new communes of old communes of the same name
+mapping,31,11890,Xã Hòa Bình,new communes,Nguyễn Bỉnh Khiêm (11911),Kim Thành (10804); Hà Nam (10843); Nguyễn Bỉnh Khiêm (11911),the library adds the new communes of old communes of the same name
 mapping,80,25462,Phường IV,new communes,Tân Ninh (25459),Tân Ninh (25459); Long An (27694),
 mapping,80,27691,Phường 4,new communes,Long An (27694),Tân Ninh (25459); Long An (27694),crosswalk_corrections.csv
 mapping,80,28036,Thị trấn Thủ Thừa,new communes,Thủ Thừa (28036),Thủ Thừa (28036); Nhựt Tảo (28087),
-mapping,82,28252,Phường 4,new communes,Đạo Thạnh (28249),Đạo Thạnh (28249); Cao Lãnh (29869),
-mapping,82,28270,Phường 6,new communes,Thới Sơn (28270),Thới Sơn (28270); Cao Lãnh (29869),
-mapping,82,28437,Phường 3,new communes,Mỹ Phước Tây (28435),Mỹ Phước Tây (28435); Cao Lãnh (29869),
-mapping,82,28439,Phường 4,new communes,Cai Lậy (28439),Cai Lậy (28439); Cao Lãnh (29869),
-mapping,86,28924,Xã Hòa Lộc,new communes,Tân Thành Bình (28921),Tân Thành Bình (28921); Hòa Hiệp (29734),
-mapping,86,29623,Xã Mỹ An,new communes,Nhơn Phú (29623),Thạnh Phú (29182); Nhơn Phú (29623),
-mapping,86,29734,Xã Hòa Lộc,new communes,Hòa Hiệp (29734),Tân Thành Bình (28921); Hòa Hiệp (29734),
-mapping,82,29902,Phường 3,new communes,Sa Đéc (29905),Cao Lãnh (29869); Sa Đéc (29905),
-mapping,82,29908,Phường 4,new communes,Sa Đéc (29905),Cao Lãnh (29869); Sa Đéc (29905),
-mapping,92,31246,Xã Thạnh Quới,new communes,Thạnh Quới (31246),Thạnh Quới (31246); Gia Hòa (31726),
-mapping,92,31268,Xã Tân Thạnh,new communes,Trường Thành (31288),Trường Thành (31288); Tân Thạnh (31666),
-mapping,92,31378,Xã Phú Hữu,new communes,Phú Hữu (31378),Phú Hữu (31378); Trường Khánh (31654),
-mapping,92,31379,Xã Phú Tân,new communes,Phú Hữu (31378),Phú Hữu (31378); Thuận Hòa (31582),
-mapping,92,31438,Xã Tân Long,new communes,Thạnh Hòa (31408),Thạnh Hòa (31408); Tân Long (31741),
-mapping,92,31474,Xã Long Bình,new communes,Long Bình (31473),Long Bình (31473); Tân Long (31741),
-mapping,92,31480,Xã Long Phú,new communes,Long Phú 1 (31480),Long Phú 1 (31480); Long Phú (31639),
-mapping,92,31483,Xã Thuận Hưng,new communes,Xà Phiên (31495),Xà Phiên (31495); Mỹ Hương (31591),
-mapping,92,31582,Xã Phú Tân,new communes,Thuận Hòa (31582),Phú Hữu (31378); Thuận Hòa (31582),
-mapping,92,31606,Xã Thuận Hưng,new communes,Mỹ Hương (31591),Xà Phiên (31495); Mỹ Hương (31591),
-mapping,92,31657,Xã Phú Hữu,new communes,Trường Khánh (31654),Phú Hữu (31378); Trường Khánh (31654),
-mapping,92,31666,Xã Tân Thạnh,new communes,Tân Thạnh (31666),Trường Thành (31288); Tân Thạnh (31666),
-mapping,92,31669,Xã Long Phú,new communes,Long Phú (31639),Long Phú 1 (31480); Long Phú (31639),
-mapping,92,31714,Xã Thạnh Quới,new communes,Gia Hòa (31726),Thạnh Quới (31246); Gia Hòa (31726),
-mapping,92,31741,Xã Tân Long,new communes,Tân Long (31741),Thạnh Hòa (31408); Tân Long (31741),
-mapping,92,31744,Xã Long Bình,new communes,Tân Long (31741),Long Bình (31473); Tân Long (31741),
+mapping,82,28252,Phường 4,new communes,Đạo Thạnh (28249),Đạo Thạnh (28249); Cao Lãnh (29869),the library adds the new communes of old communes of the same name
+mapping,82,28270,Phường 6,new communes,Thới Sơn (28270),Thới Sơn (28270); Cao Lãnh (29869),the library adds the new communes of old communes of the same name
+mapping,82,28437,Phường 3,new communes,Mỹ Phước Tây (28435),Mỹ Phước Tây (28435); Cao Lãnh (29869),the library adds the new communes of old communes of the same name
+mapping,82,28439,Phường 4,new communes,Cai Lậy (28439),Cai Lậy (28439); Cao Lãnh (29869),the library adds the new communes of old communes of the same name
+mapping,86,28924,Xã Hòa Lộc,new communes,Tân Thành Bình (28921),Tân Thành Bình (28921); Hòa Hiệp (29734),the library adds the new communes of old communes of the same name
+mapping,86,29623,Xã Mỹ An,new communes,Nhơn Phú (29623),Thạnh Phú (29182); Nhơn Phú (29623),the library adds the new communes of old communes of the same name
+mapping,86,29734,Xã Hòa Lộc,new communes,Hòa Hiệp (29734),Tân Thành Bình (28921); Hòa Hiệp (29734),the library adds the new communes of old communes of the same name
+mapping,82,29902,Phường 3,new communes,Sa Đéc (29905),Cao Lãnh (29869); Sa Đéc (29905),the library adds the new communes of old communes of the same name
+mapping,82,29908,Phường 4,new communes,Sa Đéc (29905),Cao Lãnh (29869); Sa Đéc (29905),the library adds the new communes of old communes of the same name
+mapping,92,31246,Xã Thạnh Quới,new communes,Thạnh Quới (31246),Thạnh Quới (31246); Gia Hòa (31726),the library adds the new communes of old communes of the same name
+mapping,92,31268,Xã Tân Thạnh,new communes,Trường Thành (31288),Trường Thành (31288); Tân Thạnh (31666),the library adds the new communes of old communes of the same name
+mapping,92,31378,Xã Phú Hữu,new communes,Phú Hữu (31378),Phú Hữu (31378); Trường Khánh (31654),the library adds the new communes of old communes of the same name
+mapping,92,31379,Xã Phú Tân,new communes,Phú Hữu (31378),Phú Hữu (31378); Thuận Hòa (31582),the library adds the new communes of old communes of the same name
+mapping,92,31438,Xã Tân Long,new communes,Thạnh Hòa (31408),Thạnh Hòa (31408); Tân Long (31741),the library adds the new communes of old communes of the same name
+mapping,92,31474,Xã Long Bình,new communes,Long Bình (31473),Long Bình (31473); Tân Long (31741),the library adds the new communes of old communes of the same name
+mapping,92,31480,Xã Long Phú,new communes,Long Phú 1 (31480),Long Phú 1 (31480); Long Phú (31639),the library adds the new communes of old communes of the same name
+mapping,92,31483,Xã Thuận Hưng,new communes,Xà Phiên (31495),Xà Phiên (31495); Mỹ Hương (31591),the library adds the new communes of old communes of the same name
+mapping,92,31582,Xã Phú Tân,new communes,Thuận Hòa (31582),Phú Hữu (31378); Thuận Hòa (31582),the library adds the new communes of old communes of the same name
+mapping,92,31606,Xã Thuận Hưng,new communes,Mỹ Hương (31591),Xà Phiên (31495); Mỹ Hương (31591),the library adds the new communes of old communes of the same name
+mapping,92,31657,Xã Phú Hữu,new communes,Trường Khánh (31654),Phú Hữu (31378); Trường Khánh (31654),the library adds the new communes of old communes of the same name
+mapping,92,31666,Xã Tân Thạnh,new communes,Tân Thạnh (31666),Trường Thành (31288); Tân Thạnh (31666),the library adds the new communes of old communes of the same name
+mapping,92,31669,Xã Long Phú,new communes,Long Phú (31639),Long Phú 1 (31480); Long Phú (31639),the library adds the new communes of old communes of the same name
+mapping,92,31714,Xã Thạnh Quới,new communes,Gia Hòa (31726),Thạnh Quới (31246); Gia Hòa (31726),the library adds the new communes of old communes of the same name
+mapping,92,31741,Xã Tân Long,new communes,Tân Long (31741),Thạnh Hòa (31408); Tân Long (31741),the library adds the new communes of old communes of the same name
+mapping,92,31744,Xã Long Bình,new communes,Tân Long (31741),Long Bình (31473); Tân Long (31741),the library adds the new communes of old communes of the same name

@@ -222,8 +222,6 @@
       "ok   total: 114 formed + 0 unchanged",
       "warn phuong Minh Đức quận Đồ Sơn: same name in 2 clauses ['full', 'full']",
       "warn xa Bình Xuyên huyện Bình Giang: same name in 2 clauses ['full', 'full']",
-      "FAIL xa Hòa Bình: whole unit also used elsewhere ['full', 'part', 'rest']",
-      "FAIL xa Lê Lợi huyện Gia Lộc: whole unit also used elsewhere ['full', 'part', 'rest']",
       "warn xa Quốc Tuấn huyện Nam Sách: same name in 2 clauses ['full', 'full']",
       "warn xa Tân Phong huyện Ninh Giang: same name in 2 clauses ['full', 'full']",
       "warn xa Vĩnh Hưng huyện Vĩnh Bảo: same name in 2 clauses ['full', 'full']",
@@ -463,9 +461,6 @@
     "rows": 302,
     "checks": [
       "ok   total: 96 formed + 0 unchanged",
-      "FAIL xa Bình Thạnh: split unit used only once ['part']",
-      "FAIL xa Bình Thạnh huyện Thủ Thừa: split unit used only once ['rest']",
-      "FAIL xa Bình Thạnh huyện Thủ Thừa: clause 84 refers to khoản [20], but the unit is split in khoản []",
       "info 5 district qualifiers inferred from a list"
     ]
   },

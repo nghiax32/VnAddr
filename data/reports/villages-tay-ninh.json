@@ -125,12 +125,12 @@
   },
   "25534": {
     "name": "Tân Thành",
-    "platform": "vnpt",
-    "documents": 1,
-    "files": 1,
-    "scanned_files": 1,
-    "best_evidence": "resolution_ocr",
-    "rows": 4,
+    "platform": "shared",
+    "documents": 0,
+    "files": 0,
+    "scanned_files": 0,
+    "best_evidence": "",
+    "rows": 0,
     "unread_clauses": []
   },
   "25549": {
@@ -844,7 +844,7 @@
     "files": 4,
     "scanned_files": 2,
     "best_evidence": "plan_ocr",
-    "rows": 16,
+    "rows": 12,
     "unread_clauses": []
   },
   "28075": {

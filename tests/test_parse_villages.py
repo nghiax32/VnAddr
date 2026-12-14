@@ -1006,3 +1006,157 @@ def test_an_area_with_a_space_after_the_decimal_comma() -> None:
         ("Tam Cường 4", "Đông Am 1"),
         ("Tam Cường 5", "Đông Am 1"),
     ]
+
+
+def test_the_name_of_the_new_village_after_a_colon() -> None:
+    # An Giang, xã Định Hòa, resolution 16 (OCR text, Điều 1, khoản 1):
+    # https://dinhhoa.angiang.gov.vn/sites/default/files/2026/09/filedinhkembaiviet/nq-16-sap-xep-thanh-lap-cac-ap.pdf
+    clause = (
+        "Sáp nhập ấp Thới Bình và ấp Khương Bình thành 01 ấp mới - Tên gọi ấp sau sáp nhập:"
+        " ấp Khương Bình"
+    )
+    assert read_general(general_sentence(clause)) == [
+        ("merged", "ấp", "Khương Bình", "ấp", "Thới Bình"),
+        ("merged", "ấp", "Khương Bình", "ấp", "Khương Bình"),
+    ]
+
+
+def test_the_name_ends_before_the_size_of_the_new_village() -> None:
+    # Điện Biên, xã Tủa Chùa, resolution on rearranging villages of 18 June 2026, khoản 11:
+    # https://tuachua.dienbien.gov.vn/Cms_Data/Contents/TUACHUA/Folders/QuanLyVanBan/~contents/TXQ2DCB3ENFR76TK/3-Nghi-quyet-sap-xep-thon-ban-to-dan-pho-18-06-2026_15h10p57-_signed.pdf
+    text = (
+        "11. Sắp xếp thôn Huổi Lếch với thôn Đông Phi để thành lập thôn mới, thôn\n"
+        "mới có tên gọi thôn Đông Phi.\n"
+        "- Thôn Đông Phi sau khi thành lập có 128 hộ; 788 nhân khẩu đảm bảo\n"
+        "85,33% quy mô số hộ gia đình theo tiêu chuẩn quy định.\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    assert [(r.old_name, r.new_type, r.new_name) for r in rows] == [
+        ("Huổi Lếch", "thôn", "Đông Phi"),
+        ("Đông Phi", "thôn", "Đông Phi"),
+    ]
+
+
+def test_a_new_name_after_a_colon_and_the_commune_after_the_village() -> None:
+    # Cần Thơ, phường Long Mỹ, resolution on merging the khu vực, khoản 1 and 5:
+    # https://storage-vnportal.vnpt.vn/cto-chinhquyen/5069/Nghị quyết HĐND/21. NGHI QUYET SÁT NHẬP KHU VỰC HOÀN CHỈNH (1).pdf  # noqa: E501
+    text = (
+        "1. Sáp nhập toàn bộ diện tích tự nhiên và hộ gia đình của khu vực 2, khu vực 3:\n"
+        "lấy tên thành khu vực 2, phường Long Mỹ, thành phố Cần Thơ.\n"
+        "5. Đổi tên khu vực 8: thành khu vực 5, phường Long Mỹ, thành phố Cần Thơ.\n"
+    )
+    rows, unread = parse_document(text, dict(BASE, commune_name="Long Mỹ"), "resolution")
+    assert unread == []
+    assert [(r.clause, r.action, r.old_name, r.new_name) for r in rows] == [
+        ("1", "merged", "2", "2"),
+        ("1", "merged", "3", "2"),
+        ("5", "renamed", "8", "5"),
+    ]
+
+
+def test_a_village_kept_whole_under_a_new_name() -> None:
+    # Gia Lai, xã Hòa Hội, resolution 14/NQ-HĐND, khoản 5:
+    # https://hoahoi.gialai.gov.vn/upload/105742/20261104/NGHI_QUYET_SAP_NHAP_THON-_14-NQ_0098e.pdf
+    text = (
+        "5. Giữ nguyên trạng thôn Hòa Đại (1.039 hộ); đổi tên thôn Hòa Đại thành thôn\nCát Hiệp.\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    assert [(r.action, r.old_name, r.new_name) for r in rows] == [
+        ("renamed", "Hòa Đại", "Cát Hiệp")
+    ]
+
+
+def test_a_full_stop_after_a_word_cut_off_from_its_line() -> None:
+    # Hải Phòng, xã Tân Kỳ, resolution on rearranging villages, khoản 1:
+    # https://cdn.haiphong.gov.vn/gov-hpg/6851/tintuc/2026/6/_chuan_nq-hdnd-sap-xep-to-chuc-lai-thon.signed639184097414969871.pdf
+    text = (
+        "1. Thành lập thôn Ngọc Sơn trên cơ sở sắp xếp, tổ chức lại thôn Ngọc Chấn có\n"
+        "2\n"
+        "diện tích tự nhiên 61,8 ha, 279 hộ gia đình, 832 nhân khẩu và thôn Trung Sơn có diện\n"
+        "tích tự nhiên 98,2 ha, 368 hộ gia đình, 1.134 nhân khẩu.\n"
+        "- Thôn Ngọc Sơn có diện tích tự nhiên là 160 ha, 647 hộ gia đình, 1.966 nhân\n"
+        "khẩu. Vị trí địa lý, ranh giới: phía Đông giáp xã Tứ Kỳ; phía Tây giáp thôn Ngọc Kỳ;\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    assert [(r.old_name, r.new_name) for r in rows] == [
+        ("Ngọc Chấn", "Ngọc Sơn"),
+        ("Trung Sơn", "Ngọc Sơn"),
+    ]
+
+
+def test_amounts_in_parentheses_after_toan_bo() -> None:
+    # Hải Phòng, xã Lai Khê, resolution 15, Điều 1, khoản 4, as on the page image (page 2):
+    # https://cdn.haiphong.gov.vn/gov-hpg/6823/tintuc/2026/6/15.-nq-hdnd_0001.signed639183477064747571.pdf
+    text = (
+        "4. Thành lập thôn Tuấn Hưng trên cơ sở sắp xếp, sáp nhập toàn bộ diện tích\n"
+        "tự nhiên (90 ha), quy mô hộ gia đình (423 hộ, 1.357 nhân khẩu) của thôn An Bình\n"
+        "với toàn bộ diện tích tự nhiên (97 ha), quy mô hộ gia đình (477 hộ, 1.458 nhân\n"
+        "khẩu) thôn Bùng Dựa (Tổng số hộ gia đình sau sáp nhập 900 hộ; 2.815 nhân\n"
+        "khẩu, diện tích 187 ha).\n"
+    )
+    rows, unread = parse_document(text, BASE, "resolution")
+    assert unread == []
+    assert [(r.old_name, r.new_name) for r in rows] == [
+        ("An Bình", "Tuấn Hưng"),
+        ("Bùng Dựa", "Tuấn Hưng"),
+    ]
+
+
+def test_a_portal_shared_by_two_communes_is_of_the_commune_its_documents_name(
+    tmp_path: Path,
+) -> None:
+    # Made-up test data: two communes whose names differ only in their marks were given the
+    # same portal, and its one document names "xã Ba Tơ".
+    path = tmp_path / "nghi-quyet.docx"
+    with zipfile.ZipFile(path, "w") as docx:
+        docx.writestr(
+            "word/document.xml",
+            "<w:document><w:body><w:p><w:r><w:t>Sắp xếp thôn trên địa bàn xã Ba Tơ"
+            "</w:t></w:r></w:p></w:body></w:document>",
+        )
+    documents = [{"title": "Nghị quyết", "files": [{"path": str(path), "url": "u"}]}]
+    state: dict[str, dict[str, object]] = {
+        "21484": {"name": "Ba Tơ", "base": "https://bato.example/", "documents": documents},
+        "21523": {"name": "Ba Tô", "base": "https://bato.example/", "documents": documents},
+        "21500": {"name": "Ba Vì", "base": "https://bavi.example/", "documents": documents},
+    }
+    assert parse_villages.portal_owners(state) == {"21484": "21484", "21523": "21484"}
+
+
+def test_a_village_named_thanh_lap() -> None:
+    # Thái Nguyên, xã Đại Từ, resolution 23/NQ-HĐND of 25 June 2026, Điều 1, khoản 8, as on the
+    # page image (page 2):
+    # https://storage-vnportal.vnpt.vn/gov-tnn/10284/FileQuanTriTinTuc/23. NQ sáp nhập_0001.signed.pdf  # noqa: E501
+    clause = (
+        "Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của xóm Thành Lập và xóm Văn Thanh"
+        " thành xóm mới có tên gọi là xóm Thành Lập."
+    )
+    assert read_general(general_sentence(clause)) == [
+        ("merged", "xóm", "Thành Lập", "xóm", "Thành Lập"),
+        ("merged", "xóm", "Thành Lập", "xóm", "Văn Thanh"),
+    ]
+
+
+def test_a_village_less_some_households_is_a_part() -> None:
+    # Nghệ An, xã Bạch Ngọc, resolution 16/NQ-HĐND of 24 June 2026, Điều 1, khoản 3 and 8, as on
+    # the page image (page 2); the rest of xóm 1 goes to xóm Lam Sơn 2 in khoản 4:
+    # https://datafiles.nghean.gov.vn/nan-ubnd/7049/quantritintuc202610/NQ 16 năm 2026.pdf
+    lam_son = (
+        "Thành lập xóm Lam Sơn 1 trên cơ sở sắp xếp xóm 1 (trừ 10 hộ nhập vào xóm Lam Sơn 2) và"
+        " 1 phần xóm 3 (xóm 6 và xóm 7 cũ) với 438 hộ, diện tích 3,68 km2."
+    )
+    boi_son = (
+        "Thành lập xóm Bồi Sơn 2 trên cơ sở sắp xếp xóm Hiệp Lực (trừ 28 hộ nhập vào xóm Bồi Sơn"
+        " 3) và 1 phần xóm Bồi Sơn với 441 hộ, diện tích 2,65 km2."
+    )
+    assert read_general(general_sentence(lam_son)) == [
+        ("split_partial", "xóm", "Lam Sơn 1", "xóm", "1"),
+        ("split_partial", "xóm", "Lam Sơn 1", "xóm", "3"),
+    ]
+    assert read_general(general_sentence(boi_son)) == [
+        ("split_partial", "xóm", "Bồi Sơn 2", "xóm", "Hiệp Lực"),
+        ("split_partial", "xóm", "Bồi Sơn 2", "xóm", "Bồi Sơn"),
+    ]

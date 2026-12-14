@@ -23,7 +23,10 @@ Checks:
 3. mapping:  for each old commune code, the new communes it moves into. The library keys its
    mapping by name ("tinhtiengiang_thanhphomytho_phuong4"); the keys are turned into codes
    through its own two tables. A district without communes (the five special zones) has no
-   commune code and is left out, as in pipeline.crosscheck_crosswalk.
+   commune code and is left out, as in pipeline.crosscheck_crosswalk. The decisions of
+   pipeline/source_conflicts.csv are applied first, as pipeline.export does. Where the library
+   adds to an old commune only new communes of other old communes of the same name in its
+   province, the row is noted as such: the library matches by name.
 """
 
 from __future__ import annotations
@@ -40,6 +43,7 @@ from importlib.metadata import version
 from pathlib import Path
 
 from pipeline.crosscheck_crosswalk import district_key, norm
+from pipeline.export import SOURCE_CONFLICTS
 from pipeline.parse_resolutions import PARSED_DIR, REPORTS_DIR
 
 WARDS = PARSED_DIR / "ward_new.csv"
@@ -49,6 +53,7 @@ REPORT = REPORTS_DIR / "diff_vietnamadminunits.csv"
 FIELDS = ["check", "province", "code", "name", "field", "ours", "theirs", "note"]
 TYPES = {"Phường": "phuong", "Xã": "xa", "Đặc khu": "dac_khu"}
 SPELLING = "spelling only (diacritics, spaces, hyphens)"
+SAME_NAME = "the library adds the new communes of old communes of the same name"
 
 Row = dict[str, str]
 
@@ -236,19 +241,28 @@ def their_mapping(
 
 
 def compare_mapping(
-    crosswalk: list[Row], wards: list[Row], theirs: dict[str, set[str]]
+    crosswalk: list[Row], wards: list[Row], theirs: dict[str, set[str]], conflicts: list[Row]
 ) -> list[Row]:
     name = {w["code"]: w["name"] for w in wards}
     ours: dict[str, set[str]] = defaultdict(set)
     first: dict[str, Row] = {}
     corrected: set[str] = set()
+    same_name: dict[tuple[str, str], set[str]] = defaultdict(set)
     for r in crosswalk:
         if not r["old_ward_code"]:
             continue
         ours[r["old_ward_code"]].add(r["new_ward_code"])
         first.setdefault(r["old_ward_code"], r)
+        same_name[(r["new_province_code"], norm(r["old_ward_name"]))].add(r["old_ward_code"])
         if r["correction"]:
             corrected.add(r["old_ward_code"])
+    decided = set()
+    for c in conflicts:
+        decided.add(c["old_ward_code"])
+        if c["action"] == "add":
+            ours[c["old_ward_code"]].add(c["new_ward_code"])
+        elif c["action"] == "remove":
+            ours[c["old_ward_code"]].discard(c["new_ward_code"])
 
     def names(codes: set[str]) -> str:
         return "; ".join(f"{name.get(c, '')} ({c})" for c in sorted(codes))
@@ -259,6 +273,14 @@ def compare_mapping(
             continue
         row = first.get(code)
         note = "crosswalk_corrections.csv" if code in corrected else ""
+        if code in decided:
+            note = "source_conflicts.csv"
+        elif row and not note:
+            namesakes = same_name[(row["new_province_code"], norm(row["old_ward_name"]))]
+            joined = set().union(*(ours[c] for c in namesakes))
+            mine = ours.get(code, set())
+            if len(namesakes) > 1 and mine < theirs.get(code, set()) <= joined:
+                note = SAME_NAME
         found.append(
             diff(
                 "mapping",
@@ -285,7 +307,9 @@ def main() -> int:
     found = (
         compare_new(wards, new, read(CHANGES))
         + compare_old(crosswalk, legacy)
-        + compare_mapping(crosswalk, wards, their_mapping(converter, new, legacy))
+        + compare_mapping(
+            crosswalk, wards, their_mapping(converter, new, legacy), read(SOURCE_CONFLICTS)
+        )
     )
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     with REPORT.open("w", encoding="utf-8", newline="") as handle:

@@ -5,8 +5,8 @@
     "documents": 0,
     "files": 0,
     "scanned_files": 0,
-    "best_evidence": "",
-    "rows": 0,
+    "best_evidence": "plan",
+    "rows": 2,
     "unread_clauses": []
   },
   "31135": {
@@ -46,12 +46,10 @@
     "files": 2,
     "scanned_files": 0,
     "best_evidence": "plan",
-    "rows": 126,
+    "rows": 132,
     "unread_clauses": [
-      "1.5. Thành lập khu vực Quyết Thắng trên cơ sở sáp nhập toàn bộ diện tích tự nhiên, 591 hộ gia đình của Khu vực 13; toàn bộ diện tích tự nhiên, 594 hộ gia đình của Khu vực 14; một phần diện tích tự nhiên, 307 Khu vực 15, thành khu vực mới có tên gọi là Quyết Thắng. Sau khi thành lập, khu vực gồm toàn bộ diện tích tự nhiên, 1.492 hộ gia đình.",
       "1.17. Thành lập khu vực Thuận Hòa trên cơ sở sáp nhập toàn bộ diện tích tự nhiên, 327 hộ gia đình của khu vực Thới Thuận B; toàn bộ diện tích tự nhiên, 249 hộ gia đình của khu vực Thới Hòa A1 và một phần diện tích tự nhiên, 70 gia đình của khu vực Thới Hòa C1; thành khu vực mới có tên gọi là Thuận Hòa. Sau khi thành lập, khu vực gồm toàn bộ diện tích tự nhiên, 576 hộ gia đình.",
       "1.18. Thành lập khu vực Thới Hòa B trên cơ sở sáp nhập toàn bộ diện tích tự nhiên, 315 hộ gia đình của khu vực Thới Hòa A2; toàn bộ diện tích tự nhiên, 323 hộ gia đình của khu vực Thới Hòa B1; và một phần diện tích tự nhiên, 167 hộ gia đình của khu vực Thới Hòa C1 thành khu vực mới có tên gọi là Thới Hòa B. Sau khi thành lập, khu vực gồm toàn bộ diện tích tự nhiên, 875 hộ gia đình.",
-      "5. Thành lập khu vực Quyết Thắng trên cơ sở sáp nhập toàn bộ diện tích tự nhiên, 591 hộ gia đình của Khu vực 13; toàn bộ diện tích tự nhiên, 594 hộ gia đình của Khu vực 14; một phần diện tích tự nhiên, 307 Khu vực 15, thành khu vực mới có tên gọi là Quyết Thắng.",
       "17. Thành lập khu vực Thuận Hòa trên cơ sở sáp nhập toàn bộ diện tích tự nhiên, 327 hộ gia đình của khu vực Thới Thuận B; toàn bộ diện tích tự nhiên, 249 hộ gia đình của khu vực Thới Hòa A1 và một phần diện tích tự nhiên, 70 gia đình của khu vực Thới Hòa C1; thành khu vực mới có tên gọi là Thuận Hòa.",
       "18. Thành lập khu vực Thới Hòa B trên cơ sở sáp nhập toàn bộ diện tích tự nhiên, 315 hộ gia đình của khu vực Thới Hòa A2; toàn bộ diện tích tự nhiên, 323 hộ gia đình của khu vực Thới Hòa B1; và một phần diện tích tự nhiên, 167 hộ gia đình của khu vực Thới Hòa C1 thành khu vực mới có tên gọi là Thới Hòa B."
     ]
@@ -328,7 +326,7 @@
     "files": 2,
     "scanned_files": 1,
     "best_evidence": "resolution_ocr",
-    "rows": 26,
+    "rows": 28,
     "unread_clauses": [
       "4. Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của ấp Nhơn Phú A và toàn bộ diện tích tự nhiên, quy mô dân số của ấp Nhơn Phú (xã Nhơn Nghĩa cũ) sau khi sắp xếp theo quy định thành lập ấp mới có tên gọi là ấ Ấp Nhơn Phú A.",
       "9. Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của ấp Nhơn Bình, ấp Nhơn Bình A và một phần diện tích tự nhiên, quy mô dân số của ấp Nhơn Phú (xã Nhơn Ái cũ) sau khi sắp xếp theo quy định thành lập ấp mới có tên gọi là ấp Nhơn Bình.",
@@ -597,18 +595,9 @@
     "documents": 1,
     "files": 1,
     "scanned_files": 0,
-    "best_evidence": "plan",
-    "rows": 6,
-    "unread_clauses": [
-      "1. Sáp nhập toàn bộ diện tích tự nhiên và hộ gia đình của khu vực 2, khu vực 3: lấy tên thành khu vực 2, phường Long Mỹ, thành phố Cần Thơ.",
-      "2. Sáp nhập toàn bộ diện tích tự nhiên và hộ gia đình của khu vực 4, khu vực 5: đổi tên thành khu vực 3, phường Long Mỹ, thành phố Cần Thơ.",
-      "3. Sáp nhập toàn bộ diện tích tự nhiên và hộ gia đình của khu vực 6, khu vực 7: đổi tên thành khu vực 4, phường Long Mỹ, thành phố Cần Thơ.",
-      "4. Sáp nhập toàn bộ diện tích tự nhiên và hộ gia đình của khu vực 10, khu vực 13: đổi tên thành khu vực 7, phường Long Mỹ, thành phố Cần Thơ.",
-      "5. Đổi tên khu vực 8: thành khu vực 5, phường Long Mỹ, thành phố Cần Thơ.",
-      "6. Đổi tên khu vực 9: thành khu vực 6, phường Long Mỹ, thành phố Cần Thơ.",
-      "7. Đổi tên khu vực 11: thành khu vực 8, phường Long Mỹ, thành phố Cần Thơ.",
-      "8. Đổi tên khu vực 12: thành khu vực 9, phường Long Mỹ, thành phố Cần Thơ."
-    ]
+    "best_evidence": "resolution",
+    "rows": 18,
+    "unread_clauses": []
   },
   "31473": {
     "name": "Long Bình",
@@ -619,7 +608,6 @@
     "best_evidence": "plan",
     "rows": 10,
     "unread_clauses": [
-      "b) Thành lập khu vực 2 trên cơ sở sáp nhập toàn bộ diện tích tự nhiên và 495 hộ gia đình của khu vực 2; toàn bộ diện tích tự nhiên và 348 hộ gia đình của khu vực 7 thành khu vực mới có tên gọi là khu vực 2. gia đình; định tại điểm g khoản 1 Điều 10 Nghị định số 185/2026/NĐ-CP (dưới 550 hộ gia đình); thống văn hóa, phong tục tập quán.",
       "6.2. Thành lập khu vực 16 trên cơ sở sáp nhập một diện tích tự nhiên và 100 hộ gia đình của khu vực 15; toàn bộ diện tích tự nhiên và 486 hộ gia đình của khu vực 16 thành khu vực mới có tên gọi là khu vực 16. a) Kết quả sau sắp xếp; gia đình; b) Cơ sở và lý do của việc sắp xếp: tại điểm g khoản 1 Điều 10 Nghị định số 185/2026/NĐ-CP (dưới 550 hộ gia đình); thống văn hóa, phong tục tập quán.",
       "8.1. Thành lập khu vực Thị Trấn trên cơ sở toàn bộ diện tích tự nhiên, 316 hộ gia đình của khu vực Thị trấn; toàn bộ diện tích tự nhiên, 443 hộ gia đình của khu vực Yên Bình thành khu vực mới có tên gọi là Khu vực Thị Trấn. a) Kết quả sau sắp xếp: 759 hộ gia đình; b) Cơ sở và lý do của việc sắp xếp: tại điểm g khoản 1 Điều 10 Nghị định số 185/2026/NĐ-CP (dưới 550 hộ gia đình); thống văn hóa, phong tục tập quán.",
       "8.18. Thành lập khu vực 8 trên cơ sở lấy một phần diện tích tự nhiên và hộ gia đình của khu vực 2 (khu dân cư lô số 49), thành khu vực mới có tên gọi là Khu vực 8. a) Kết quả sau sắp xếp: hộ gia đình, trúc làm trụ sở, trong lúc chờ xây dựng nhà văn hóa theo vị trí đất được quy hoạch. b) Cơ sở và lý do của việc sắp xếp 26 tháng 6 năm 2026 của Chính phủ; thống văn hóa, phong tục tập quán.",
@@ -987,7 +975,7 @@
     "files": 1,
     "scanned_files": 0,
     "best_evidence": "resolution",
-    "rows": 28,
+    "rows": 30,
     "unread_clauses": []
   },
   "31717": {

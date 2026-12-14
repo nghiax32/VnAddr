@@ -7,7 +7,9 @@ Steps:
   probe     for each province, tries a few communes against host patterns
             ("<slug>.<domain>", "xa<slug>.<domain>", ...) and writes the pattern that answers to
             pipeline/village_portals.csv; a province without a pattern is left out of the scan
-  discover  fetches each commune's home page and records its portal platform
+  discover  fetches each commune's home page and records its portal platform; communes whose
+            names differ only in their marks share an address, and the portal is given to the
+            one its home page names (shared_portals)
   search    searches the portal's document list for village rearrangement documents
   download  saves the attached files of the documents found
   all       discover, search and download
@@ -51,7 +53,8 @@ import os
 import re
 import sys
 import time
-from collections import Counter
+import unicodedata
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -76,6 +79,9 @@ ROOT = Path("data/raw/villages")
 REPORT = Path("data/reports/villages_scan.md")
 DELAY = 1.0
 MAX_ATTEMPTS = 3
+# A portal shared by several communes is of the one its home page names at least this many
+# times as often as any other.
+SHARED_MARGIN = 3
 PROBE_SAMPLE = 3
 # Host patterns tried by probe, most common first. {slug}: the commune name without diacritics
 # or spaces ("phuvinh"); {kind}: "xa", "phuong" or "dackhu".
@@ -531,6 +537,74 @@ def discover(client: Client, state: State, row: dict[str, str], retry: bool) -> 
         print(
             f"  {commune['code']} {commune['name']:<22} {entry.get('platform', entry.get('error'))}"
         )
+    shared_portals(client, state, row)
+
+
+def mentions(html: str, name: str) -> int:
+    """How many times a page names a commune, written with its marks."""
+    name = re.escape(unicodedata.normalize("NFC", name))
+    return len(re.findall(name + r"(?!\w)", unicodedata.normalize("NFC", html)))
+
+
+def shared_portals(client: Client, state: State, row: dict[str, str]) -> None:
+    """Names that differ only in their marks ("Ba Tơ", "Ba Tô") give the same portal address.
+    The portal is of the commune its home page names most often, at least SHARED_MARGIN times as
+    often as any other; the other communes are marked "shared", with the owner in "shared_with",
+    and their documents (the owner's) are dropped. When no commune stands out, all of them are
+    marked shared, with no owner.
+
+    A shared commune is then looked for once under the other HOST_PATTERNS ("xa<slug>" where the
+    province uses "<slug>"); an address is taken only when its home page names the commune at
+    least SHARED_MARGIN times as often as the commune it shared with, and the commune is then
+    discovered there on the next run."""
+    groups: dict[str, list[str]] = defaultdict(list)
+    for code, entry in state.entries.items():
+        if entry.get("base") and entry.get("platform") != "shared":
+            groups[str(entry["base"])].append(code)
+    for base, codes in sorted(groups.items()):
+        if len(codes) < 2:
+            continue
+        html = client.page(base)
+        counts = {code: mentions(html, str(state.entries[code]["name"])) for code in codes}
+        ranked = sorted(counts.values(), reverse=True)
+        owner = ""
+        if ranked[0] and ranked[0] >= SHARED_MARGIN * ranked[1]:
+            owner = max(counts, key=lambda c: counts[c])
+        for code in codes:
+            entry = state.entries[code]
+            if code == owner:
+                continue
+            entry["platform"] = "shared"
+            entry["shared_with"] = owner
+            for key in ("documents", "search_version", "searched_at", "title"):
+                entry.pop(key, None)
+            print(f"  {code} {entry['name']:<22} shares {base} with {owner or 'another commune'}")
+        state.save()
+    for code, entry in sorted(state.entries.items()):
+        if entry.get("platform") != "shared" or "alternatives_tried" in entry:
+            continue
+        other = state.entries.get(str(entry["shared_with"]), {})
+        commune = {"slug": str(entry["slug"]), "type": str(entry["type"])}
+        for pattern in HOST_PATTERNS:
+            if pattern == row["host_pattern"]:
+                continue
+            base = f"https://{host(pattern, commune, row['domain'])}/"
+            try:
+                html = client.page(base)
+            except httpx.HTTPError:
+                continue
+            own = mentions(html, str(entry["name"]))
+            if own and own >= SHARED_MARGIN * mentions(html, str(other.get("name", ""))):
+                entry["base"] = base
+                entry["platform"] = platform(html)
+                entry.pop("shared_with")
+                entry.pop("title", None)
+                if entry["platform"] == "unknown":
+                    entry["title"] = title_of(html)
+                print(f"  {code} {entry['name']:<22} own portal {base}")
+                break
+        entry["alternatives_tried"] = _now()[:10]
+        state.save()
 
 
 def search(client: Client, state: State, retry: bool, again: str = "") -> None:

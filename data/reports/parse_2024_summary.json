@@ -1639,13 +1639,15 @@
       },
       "huyện Yên Dũng": {
         "stated": 18,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Yên Dũng nhập vào thành phố Bắc Giang (1191/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (209/209). Đã duyệt ngày 14/12/2026."
       }
     },
     "count_mismatches": {
       "huyện Yên Dũng": {
         "stated": 18,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Yên Dũng nhập vào thành phố Bắc Giang (1191/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (209/209). Đã duyệt ngày 14/12/2026."
       }
     },
     "new_names_not_in_next_state": [],
@@ -1800,11 +1802,13 @@
       },
       "huyện Phục Hòa": {
         "stated": 7,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Phục Hòa, huyện Quảng Uyên và xã Quốc Toản (huyện Trà Lĩnh) lập huyện Quảng Hòa; phần còn lại của huyện Trà Lĩnh nhập vào huyện Trùng Khánh (897/NQ-UBTVQH14, Điều 1, khoản 1 và 2). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (161/161). Đã duyệt ngày 14/12/2026."
       },
       "huyện Quảng Uyên": {
         "stated": 11,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Phục Hòa, huyện Quảng Uyên và xã Quốc Toản (huyện Trà Lĩnh) lập huyện Quảng Hòa; phần còn lại của huyện Trà Lĩnh nhập vào huyện Trùng Khánh (897/NQ-UBTVQH14, Điều 1, khoản 1 và 2). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (161/161). Đã duyệt ngày 14/12/2026."
       },
       "huyện Nguyên Bình": {
         "stated": 17,
@@ -1816,29 +1820,35 @@
       },
       "huyện Trà Lĩnh": {
         "stated": 8,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Phục Hòa, huyện Quảng Uyên và xã Quốc Toản (huyện Trà Lĩnh) lập huyện Quảng Hòa; phần còn lại của huyện Trà Lĩnh nhập vào huyện Trùng Khánh (897/NQ-UBTVQH14, Điều 1, khoản 1 và 2). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (161/161). Đã duyệt ngày 14/12/2026."
       },
       "huyện Trùng Khánh": {
         "stated": 14,
-        "computed": 21
+        "computed": 21,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Phục Hòa, huyện Quảng Uyên và xã Quốc Toản (huyện Trà Lĩnh) lập huyện Quảng Hòa; phần còn lại của huyện Trà Lĩnh nhập vào huyện Trùng Khánh (897/NQ-UBTVQH14, Điều 1, khoản 1 và 2). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (161/161). Đã duyệt ngày 14/12/2026."
       }
     },
     "count_mismatches": {
       "huyện Phục Hòa": {
         "stated": 7,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Phục Hòa, huyện Quảng Uyên và xã Quốc Toản (huyện Trà Lĩnh) lập huyện Quảng Hòa; phần còn lại của huyện Trà Lĩnh nhập vào huyện Trùng Khánh (897/NQ-UBTVQH14, Điều 1, khoản 1 và 2). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (161/161). Đã duyệt ngày 14/12/2026."
       },
       "huyện Quảng Uyên": {
         "stated": 11,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Phục Hòa, huyện Quảng Uyên và xã Quốc Toản (huyện Trà Lĩnh) lập huyện Quảng Hòa; phần còn lại của huyện Trà Lĩnh nhập vào huyện Trùng Khánh (897/NQ-UBTVQH14, Điều 1, khoản 1 và 2). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (161/161). Đã duyệt ngày 14/12/2026."
       },
       "huyện Trà Lĩnh": {
         "stated": 8,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Phục Hòa, huyện Quảng Uyên và xã Quốc Toản (huyện Trà Lĩnh) lập huyện Quảng Hòa; phần còn lại của huyện Trà Lĩnh nhập vào huyện Trùng Khánh (897/NQ-UBTVQH14, Điều 1, khoản 1 và 2). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (161/161). Đã duyệt ngày 14/12/2026."
       },
       "huyện Trùng Khánh": {
         "stated": 14,
-        "computed": 21
+        "computed": 21,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Phục Hòa, huyện Quảng Uyên và xã Quốc Toản (huyện Trà Lĩnh) lập huyện Quảng Hòa; phần còn lại của huyện Trà Lĩnh nhập vào huyện Trùng Khánh (897/NQ-UBTVQH14, Điều 1, khoản 1 và 2). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (161/161). Đã duyệt ngày 14/12/2026."
       }
     },
     "new_names_not_in_next_state": [],
@@ -1995,11 +2005,13 @@
       },
       "huyện Thạch Hà": {
         "stated": 22,
-        "computed": 33
+        "computed": 33,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: xã Hộ Độ (huyện Lộc Hà) nhập vào thành phố Hà Tĩnh, phần còn lại của huyện Lộc Hà nhập vào huyện Thạch Hà (1283/NQ-UBTVQH15, Điều 1, khoản 1 và 2). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (216/216). Đã duyệt ngày 14/12/2026."
       },
       "huyện Lộc Hà": {
         "stated": 12,
-        "computed": 1
+        "computed": 1,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: xã Hộ Độ (huyện Lộc Hà) nhập vào thành phố Hà Tĩnh, phần còn lại của huyện Lộc Hà nhập vào huyện Thạch Hà (1283/NQ-UBTVQH15, Điều 1, khoản 1 và 2). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (216/216). Đã duyệt ngày 14/12/2026."
       },
       "huyện Can Lộc": {
         "stated": 18,
@@ -2025,11 +2037,13 @@
     "count_mismatches": {
       "huyện Thạch Hà": {
         "stated": 22,
-        "computed": 33
+        "computed": 33,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: xã Hộ Độ (huyện Lộc Hà) nhập vào thành phố Hà Tĩnh, phần còn lại của huyện Lộc Hà nhập vào huyện Thạch Hà (1283/NQ-UBTVQH15, Điều 1, khoản 1 và 2). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (216/216). Đã duyệt ngày 14/12/2026."
       },
       "huyện Lộc Hà": {
         "stated": 12,
-        "computed": 1
+        "computed": 1,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: xã Hộ Độ (huyện Lộc Hà) nhập vào thành phố Hà Tĩnh, phần còn lại của huyện Lộc Hà nhập vào huyện Thạch Hà (1283/NQ-UBTVQH15, Điều 1, khoản 1 và 2). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (216/216). Đã duyệt ngày 14/12/2026."
       }
     },
     "new_names_not_in_next_state": [],
@@ -2268,29 +2282,35 @@
     "district_counts": {
       "huyện Cát Tiên": {
         "stated": 9,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Cát Tiên, huyện Đạ Tẻh và huyện Đạ Huoai nhập thành huyện Đạ Huoai (1245/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (142/142). Đã duyệt ngày 14/12/2026."
       },
       "huyện Đạ Tẻh": {
         "stated": 9,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Cát Tiên, huyện Đạ Tẻh và huyện Đạ Huoai nhập thành huyện Đạ Huoai (1245/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (142/142). Đã duyệt ngày 14/12/2026."
       },
       "huyện Đạ Huoai": {
         "stated": 9,
-        "computed": 27
+        "computed": 27,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Cát Tiên, huyện Đạ Tẻh và huyện Đạ Huoai nhập thành huyện Đạ Huoai (1245/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (142/142). Đã duyệt ngày 14/12/2026."
       }
     },
     "count_mismatches": {
       "huyện Cát Tiên": {
         "stated": 9,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Cát Tiên, huyện Đạ Tẻh và huyện Đạ Huoai nhập thành huyện Đạ Huoai (1245/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (142/142). Đã duyệt ngày 14/12/2026."
       },
       "huyện Đạ Tẻh": {
         "stated": 9,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Cát Tiên, huyện Đạ Tẻh và huyện Đạ Huoai nhập thành huyện Đạ Huoai (1245/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (142/142). Đã duyệt ngày 14/12/2026."
       },
       "huyện Đạ Huoai": {
         "stated": 9,
-        "computed": 27
+        "computed": 27,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Cát Tiên, huyện Đạ Tẻh và huyện Đạ Huoai nhập thành huyện Đạ Huoai (1245/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (142/142). Đã duyệt ngày 14/12/2026."
       }
     },
     "new_names_not_in_next_state": [],
@@ -2565,11 +2585,13 @@
     "district_counts": {
       "huyện Quế Sơn": {
         "stated": 13,
-        "computed": 19
+        "computed": 19,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Nông Sơn nhập vào huyện Quế Sơn (1241/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (241/241). Đã duyệt ngày 14/12/2026."
       },
       "huyện Nông Sơn": {
         "stated": 6,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Nông Sơn nhập vào huyện Quế Sơn (1241/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (241/241). Đã duyệt ngày 14/12/2026."
       },
       "huyện Hiệp Đức": {
         "stated": 11,
@@ -2579,11 +2601,13 @@
     "count_mismatches": {
       "huyện Quế Sơn": {
         "stated": 13,
-        "computed": 19
+        "computed": 19,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Nông Sơn nhập vào huyện Quế Sơn (1241/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (241/241). Đã duyệt ngày 14/12/2026."
       },
       "huyện Nông Sơn": {
         "stated": 6,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Nông Sơn nhập vào huyện Quế Sơn (1241/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (241/241). Đã duyệt ngày 14/12/2026."
       }
     },
     "new_names_not_in_next_state": [],
@@ -2773,7 +2797,8 @@
     "district_counts": {
       "thành phố Thanh Hóa": {
         "stated": 34,
-        "computed": 48
+        "computed": 48,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Đông Sơn nhập vào thành phố Thanh Hóa (1238/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (559/559). Đã duyệt ngày 14/12/2026."
       },
       "thị xã Bỉm Sơn": {
         "stated": 7,
@@ -2809,7 +2834,8 @@
       },
       "huyện Đông Sơn": {
         "stated": 14,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Đông Sơn nhập vào thành phố Thanh Hóa (1238/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (559/559). Đã duyệt ngày 14/12/2026."
       },
       "huyện Thiệu Hóa": {
         "stated": 25,
@@ -2879,11 +2905,13 @@
     "count_mismatches": {
       "thành phố Thanh Hóa": {
         "stated": 34,
-        "computed": 48
+        "computed": 48,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Đông Sơn nhập vào thành phố Thanh Hóa (1238/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (559/559). Đã duyệt ngày 14/12/2026."
       },
       "huyện Đông Sơn": {
         "stated": 14,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Đông Sơn nhập vào thành phố Thanh Hóa (1238/NQ-UBTVQH15, Điều 1, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (559/559). Đã duyệt ngày 14/12/2026."
       }
     },
     "new_names_not_in_next_state": [],
@@ -2903,7 +2931,8 @@
       },
       "huyện Phú Lộc": {
         "stated": 17,
-        "computed": 27
+        "computed": 27,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Nam Đông nhập vào huyện Phú Lộc (1314/NQ-UBTVQH15, Điều 3, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (141/141). Đã duyệt ngày 14/12/2026."
       },
       "huyện A Lưới": {
         "stated": 18,
@@ -2911,7 +2940,8 @@
       },
       "huyện Nam Đông": {
         "stated": 10,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Nam Đông nhập vào huyện Phú Lộc (1314/NQ-UBTVQH15, Điều 3, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (141/141). Đã duyệt ngày 14/12/2026."
       },
       "huyện Phú Vang": {
         "stated": 19,
@@ -2921,11 +2951,13 @@
     "count_mismatches": {
       "huyện Phú Lộc": {
         "stated": 17,
-        "computed": 27
+        "computed": 27,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Nam Đông nhập vào huyện Phú Lộc (1314/NQ-UBTVQH15, Điều 3, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (141/141). Đã duyệt ngày 14/12/2026."
       },
       "huyện Nam Đông": {
         "stated": 10,
-        "computed": 0
+        "computed": 0,
+        "accepted": "Số xã theo huyện lệch vì huyện đã được sắp xếp lại về sau: huyện Nam Đông nhập vào huyện Phú Lộc (1314/NQ-UBTVQH15, Điều 3, khoản 1). Số xã được đếm theo huyện ở trạng thái sau, nên không so được theo từng huyện; tổng cấp tỉnh khớp (141/141). Đã duyệt ngày 14/12/2026."
       }
     },
     "new_names_not_in_next_state": [],

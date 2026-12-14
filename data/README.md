@@ -2,7 +2,7 @@
 
 **English** | [Tiếng Việt](#tiếng-việt)
 
-The documents the pipeline downloads, what it reads out of them, and the checks it runs, from the official texts to the tables the library will ship. `pipeline.export` writes the tables the library ships to its data folder (`src/vn_addr/data/`, version `2026.09.20-r4`): the units of 2025 and before, the mappings with the document and clause of each row (the text of each clause kept once, in `clauses`), the commune history, and the villages with their mappings, with a `manifest.json` that gives the source files, row counts and sha256 of each table. Villages have no official code, so each one gets an id made from its commune, type, normalised name and the date it was formed (or, when the resolution gives no date, the round that formed it); only rows read from a resolution are exported (plans and notices are not), and a village formed in 2021 is linked to the same village in the 2026 resolution of its new commune (93 links).
+The documents the pipeline downloads, what it reads out of them, and the checks it runs, from the official texts to the tables the library will ship. `pipeline.export` writes the tables the library ships to its data folder (`src/vn_addr/data/`, version `2026.09.20-r5`): the units of 2025 and before, the mappings with the document and clause of each row (the text of each clause kept once, in `clauses`; where the resolution and the conversion table differ, the decision is in `source_conflicts` and in the `note` column of `ward_mapping`), the commune history, and the villages with their mappings, with a `manifest.json` that gives the source files, row counts and sha256 of each table. Villages have no official code, so each one gets an id made from its commune, type, normalised name and the date it was formed (or, when the resolution gives no date, the round that formed it); only rows read from a resolution are exported (plans and notices are not), and a village formed in 2021 is linked to the same village in the 2026 resolution of its new commune (93 links).
 
 ## Layout
 
@@ -75,7 +75,7 @@ flowchart TD
 | **`commune_history.csv`** | 12,000 | **Each commune of 2019 followed to 2025**: one row per (commune of 2019, commune of 2025), with every step's document, clause and effective date. |
 | **`commune_lookup.csv`** | 33,720 | Short form of the history for lookups: a commune's name **as it stood in 2019, 2020 or 2024** → its new commune. For old addresses written at any of those times. |
 | **`villages-nam-dinh-2021.csv`** | 2,509 | Nam Định villages, 2021 round: old village → new village, with page and OCR evidence. |
-| **`villages-<province>.csv`** | 8,294 | Villages, 2026 round, one file per province (33 files): 3,010 rows from the resolutions of 139 communes in 21 provinces, and 5,284 rows from plans and other documents, which are not exported. |
+| **`villages-<province>.csv`** | 8,654 | Villages, 2026 round, one file per province (33 files): 3,141 rows from the resolutions of 141 communes in 22 provinces, and 5,513 rows from plans and other documents, which are not exported. |
 
 - **`crosswalk` covers the last step, the history the steps before it.** `commune_history` and `commune_lookup` follow a commune from 2019 to the state just before 1 July 2025 through the resolutions, then take the last step from `crosswalk`. The village files go one level below the commune.
 - **A commune has a type as well as a name.** `thị trấn Đầm Hà` and `xã Đầm Hà` of the same district are two communes, so the lookup keeps `commune_type` (`xa`, `phuong`, `thi_tran`) and `district_type` (`huyện`, `thị xã`, `thành phố`, `quận`) next to the names.
@@ -99,7 +99,7 @@ An address still written "xã Yên Mật, huyện Kim Sơn" finds both rows in `
 | `unit_changes.json` | Were the resolutions after 1 July 2025 read completely (clause letters in order, every clause read), and did every reading from the page images apply? |
 | `unit_change_scan.json` | Which docids of vanban.chinhphu.vn were listed, and is every unit-change resolution issued from 1 July 2025 among the sources? Lists Government resolutions on a proposal to change units, which precede such a resolution |
 | `parse_summary.json` | Were the 34 resolutions of 2025 read completely, and do the commune totals match? |
-| `crosscheck_crosswalk.csv` | Where do the 2025 resolutions and the Statistics Office table disagree? (10,560 rows agree; the others wait for review) |
+| `crosscheck_crosswalk.csv` | Where do the 2025 resolutions and the Statistics Office table disagree? (10,560 rows agree; the others are decided in `pipeline/source_conflicts.csv` or are areas and island districts, not communes) |
 | `coverage.md` | Do the commune tables agree with each other: 34 provinces and 3,321 communes, the totals each 2025 resolution states, every new commune reached by the conversion table, each old code naming one commune, the history ending at listed communes? Lists the problems, those recorded for review, and the coverage by province (`pipeline.validate`) |
 | `diff_vietnamadminunits.csv` | Where do the tables differ from the data of the vietnamadminunits library (MIT license), which is used only to compare with: new units, old units and the mapping, with a note where a difference is a later change or spelling only (`pipeline.crosscheck_vietnamadminunits`) |
 | `parse_2024_summary.json` | For the 2019–2025 rounds: do the commune counts per district and per province match what each resolution states? (96 of 104 folders match every check) |
@@ -132,7 +132,7 @@ Reviewed decisions, kept next to the code that reads them:
 
 # Tiếng Việt
 
-Các văn bản pipeline tải về, những gì đọc ra từ chúng và các phép kiểm tra, từ văn bản chính thức tới các bảng mà thư viện sẽ ship. `pipeline.export` ghi các bảng mà thư viện ship vào thư mục dữ liệu của nó (`src/vn_addr/data/`, phiên bản `2026.09.20-r4`): đơn vị hành chính năm 2025 và trước đó, mapping kèm văn bản và điều khoản của từng dòng (nguyên văn mỗi khoản lưu một lần trong `clauses`), chuỗi xã qua các đợt, và thôn cùng mapping thôn, kèm `manifest.json` ghi file nguồn, số dòng và sha256 của từng bảng. Thôn không có mã chính thức nên mỗi thôn có một id sinh từ xã, loại, tên đã chuẩn hóa và ngày thành lập (nghị quyết không ghi ngày thì dùng đợt sắp xếp đã lập ra thôn); chỉ export các dòng đọc từ nghị quyết (không lấy kế hoạch, thông báo), và thôn lập năm 2021 được nối với chính thôn đó trong nghị quyết 2026 của xã mới (93 dòng nối).
+Các văn bản pipeline tải về, những gì đọc ra từ chúng và các phép kiểm tra, từ văn bản chính thức tới các bảng mà thư viện sẽ ship. `pipeline.export` ghi các bảng mà thư viện ship vào thư mục dữ liệu của nó (`src/vn_addr/data/`, phiên bản `2026.09.20-r5`): đơn vị hành chính năm 2025 và trước đó, mapping kèm văn bản và điều khoản của từng dòng (nguyên văn mỗi khoản lưu một lần trong `clauses`; chỗ nghị quyết và bảng chuyển đổi khác nhau thì quyết định nằm trong `source_conflicts` và cột `note` của `ward_mapping`), chuỗi xã qua các đợt, và thôn cùng mapping thôn, kèm `manifest.json` ghi file nguồn, số dòng và sha256 của từng bảng. Thôn không có mã chính thức nên mỗi thôn có một id sinh từ xã, loại, tên đã chuẩn hóa và ngày thành lập (nghị quyết không ghi ngày thì dùng đợt sắp xếp đã lập ra thôn); chỉ export các dòng đọc từ nghị quyết (không lấy kế hoạch, thông báo), và thôn lập năm 2021 được nối với chính thôn đó trong nghị quyết 2026 của xã mới (93 dòng nối).
 
 ## Cấu trúc
 
@@ -205,7 +205,7 @@ flowchart TD
 | **`commune_history.csv`** | 12.000 | **Từng xã năm 2019 đi tới 2025**: mỗi dòng là một cặp (xã năm 2019, xã năm 2025), kèm văn bản, khoản và ngày hiệu lực của từng bước. |
 | **`commune_lookup.csv`** | 33.720 | Dạng rút gọn của lịch sử để tra: tên xã **như ở năm 2019, 2020 hoặc 2024** → xã mới. Dùng cho địa chỉ cũ ghi ở bất kỳ mốc nào trong số đó. |
 | **`villages-nam-dinh-2021.csv`** | 2.509 | Thôn Nam Định đợt 2021: thôn cũ → thôn mới, kèm trang và bằng chứng OCR. |
-| **`villages-<tỉnh>.csv`** | 8.294 | Thôn đợt 2026, mỗi tỉnh một file (33 file): 3.010 dòng từ nghị quyết của 139 xã ở 21 tỉnh, và 5.284 dòng từ kế hoạch và văn bản khác, không export. |
+| **`villages-<tỉnh>.csv`** | 8.654 | Thôn đợt 2026, mỗi tỉnh một file (33 file): 3.141 dòng từ nghị quyết của 141 xã ở 22 tỉnh, và 5.513 dòng từ kế hoạch và văn bản khác, không export. |
 
 - **`crosswalk` lo bước cuối, lịch sử lo các bước trước đó.** `commune_history` và `commune_lookup` đi theo một xã từ 2019 tới trạng thái ngay trước 01/7/2025 qua các nghị quyết, rồi lấy bước cuối từ `crosswalk`. Các file thôn đi xuống dưới cấp xã.
 - **Xã có loại chứ không chỉ có tên.** `thị trấn Đầm Hà` và `xã Đầm Hà` cùng huyện là hai xã, nên bảng tra giữ `commune_type` (`xa`, `phuong`, `thi_tran`) và `district_type` (`huyện`, `thị xã`, `thành phố`, `quận`) bên cạnh tên.
@@ -229,7 +229,7 @@ Một địa chỉ còn ghi "xã Yên Mật, huyện Kim Sơn" tìm thấy cả 
 | `unit_changes.json` | Các nghị quyết sau 01/7/2025 đã đọc hết chưa (chữ đánh khoản đúng thứ tự, khoản nào cũng đọc được), và mọi chỗ đọc lại từ ảnh đã áp chưa? |
 | `unit_change_scan.json` | Đã rà những docid nào của vanban.chinhphu.vn, và mọi nghị quyết thay đổi đơn vị hành chính ban hành từ 01/7/2025 đã có trong danh sách nguồn chưa? Kèm các nghị quyết của Chính phủ về hồ sơ Đề án thay đổi đơn vị, là bước trước của các nghị quyết đó |
 | `parse_summary.json` | 34 nghị quyết 2025 đã đọc hết chưa, tổng số xã có khớp không? |
-| `crosscheck_crosswalk.csv` | Nghị quyết 2025 và bảng Cục Thống kê lệch nhau ở đâu? (10.560 dòng khớp; các dòng còn lại chờ duyệt) |
+| `crosscheck_crosswalk.csv` | Nghị quyết 2025 và bảng Cục Thống kê lệch nhau ở đâu? (10.560 dòng khớp; các dòng còn lại đã quyết định trong `pipeline/source_conflicts.csv`, hoặc là khu vực và huyện đảo, không phải xã) |
 | `coverage.md` | Các bảng cấp xã có khớp nhau không: 34 tỉnh và 3.321 xã, tổng số xã từng nghị quyết 2025 ghi, mọi xã mới đều có trong bảng chuyển đổi, mỗi mã cũ chỉ một xã, chuỗi xã kết thúc ở xã có trong danh mục? Ghi các vấn đề, vấn đề nào đã ghi nhận để duyệt, và độ phủ theo tỉnh (`pipeline.validate`) |
 | `diff_vietnamadminunits.csv` | Các bảng lệch với dữ liệu của thư viện vietnamadminunits (giấy phép MIT, chỉ dùng để so) ở đâu: đơn vị mới, đơn vị cũ và mapping, có ghi chú khi chỗ lệch là thay đổi về sau hoặc chỉ khác cách viết (`pipeline.crosscheck_vietnamadminunits`) |
 | `parse_2024_summary.json` | Với các đợt 2019–2025: số xã từng huyện và từng tỉnh có khớp số mỗi nghị quyết ghi không? (96/104 thư mục khớp mọi kiểm tra) |

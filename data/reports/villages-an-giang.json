@@ -851,17 +851,8 @@
     "files": 1,
     "scanned_files": 1,
     "best_evidence": "resolution_ocr",
-    "rows": 2,
-    "unread_clauses": [
-      "1. Sáp nhập ấp Thới Bình và ấp Khương Bình thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Khương Bình",
-      "2. Sáp nhập ấp Xuân Đông và áp Thu Đông thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Thu Đông",
-      "3. Sáp nhập áp Hòa An và ấp Hiệp An thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Hiệp An",
-      "4. Sáp nhập ấp Phước Tiền và ấp Phước An thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Phước An",
-      "5. Sáp nhập ấp Thạnh Hòa 3 và ấp Hòa Thành thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Hòa Thành S Tổng số hộ: 740 hộ.",
-      "6. Sáp nhập ấp Hòa Út và ấp Hòa Ấn thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Hòa Út",
-      "7. Sáp nhập ấp Hòa Thiện và áp Hòa Mỹ thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Hòa Mỹ",
-      "9. Sáp nhập ấp Hòa Xuân và áp Hòa Thanh thành 01 ấp mới - Tên gọi ấp sau sáp nhập: ấp Hòa Thanh"
-    ]
+    "rows": 18,
+    "unread_clauses": []
   },
   "30970": {
     "name": "Vĩnh Hòa Hưng",
@@ -990,7 +981,7 @@
     "files": 1,
     "scanned_files": 1,
     "best_evidence": "resolution_ocr",
-    "rows": 6,
+    "rows": 8,
     "unread_clauses": []
   },
   "31064": {

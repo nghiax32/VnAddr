@@ -564,7 +564,7 @@
     "files": 1,
     "scanned_files": 0,
     "best_evidence": "other",
-    "rows": 16,
+    "rows": 14,
     "unread_clauses": []
   },
   "05551": {
@@ -692,8 +692,8 @@
   },
   "05665": {
     "name": "Văn Lăng",
-    "platform": "vnpt",
-    "documents": 4,
+    "platform": "shared",
+    "documents": 0,
     "files": 0,
     "scanned_files": 0,
     "best_evidence": "",
@@ -896,7 +896,7 @@
     "files": 1,
     "scanned_files": 1,
     "best_evidence": "resolution_ocr",
-    "rows": 38,
+    "rows": 50,
     "unread_clauses": []
   },
   "05845": {

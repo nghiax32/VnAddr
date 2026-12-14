@@ -124,6 +124,6 @@ def test_their_name_keys_are_turned_into_codes() -> None:
     ]
     mapping = their_mapping(converter, theirs_new, theirs_old)  # type: ignore[arg-type]
     assert mapping == {"28252": {"28249", "29869"}}
-    [found] = compare_mapping([PHUONG_4_MY_THO], [DAO_THANH, CAO_LANH], mapping)
+    [found] = compare_mapping([PHUONG_4_MY_THO], [DAO_THANH, CAO_LANH], mapping, [])
     assert found["ours"] == "Đạo Thạnh (28249)"
     assert found["theirs"] == "Đạo Thạnh (28249); Cao Lãnh (29869)"
